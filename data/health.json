@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-11-28T12:17:19+00:00",
+ "checked": "2026-11-28T14:59:03+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -58,7 +58,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-11-28T08:47:21+00:00",
+   "at": "2026-11-28T14:58:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -70,7 +70,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-11-28T08:47:28+00:00",
+   "at": "2026-11-28T14:58:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -82,7 +82,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-11-28T08:47:34+00:00",
+   "at": "2026-11-28T14:58:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -250,7 +250,7 @@
   },
   {
    "url": "/x/bay-area-waterspouts-tornado-warning",
-   "at": "2026-11-28T08:47:40+00:00",
+   "at": "2026-11-28T14:58:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -286,7 +286,7 @@
   },
   {
    "url": "/x/california-sues-openai",
-   "at": "2026-11-28T08:47:47+00:00",
+   "at": "2026-11-28T14:58:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -778,7 +778,7 @@
   },
   {
    "url": "/x/how-many-episodes-of-pride-and-prejudice-netflix",
-   "at": "2026-11-28T08:46:54+00:00",
+   "at": "2026-11-28T14:58:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -826,7 +826,7 @@
   },
   {
    "url": "/x/how-to-self-clean-a-washing-machine",
-   "at": "2026-11-28T08:47:01+00:00",
+   "at": "2026-11-28T14:58:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1078,7 +1078,7 @@
   },
   {
    "url": "/x/is-trinity-netflix-based-on-a-true-story",
-   "at": "2026-11-28T08:47:59+00:00",
+   "at": "2026-11-28T14:59:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1582,7 +1582,7 @@
   },
   {
    "url": "/x/robert-pattinson-james-bond",
-   "at": "2026-11-28T08:47:53+00:00",
+   "at": "2026-11-28T14:58:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2266,9 +2266,9 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-11-28T08:47:09+00:00",
+   "at": "2026-11-28T14:58:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2302,7 +2302,7 @@
   },
   {
    "url": "/x/what-is-the-pirate-shop-token-in-fortnite",
-   "at": "2026-11-28T08:47:15+00:00",
+   "at": "2026-11-28T14:58:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2970,8 +2970,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 163,
+  "URL is unknown to Google": 164,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 13
  }
 }
