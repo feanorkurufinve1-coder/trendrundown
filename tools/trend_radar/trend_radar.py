@@ -28,7 +28,10 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.6"
+VERSION = "1.7"
+# 1.7 (28.11.2026): question_groups — группы одинаковых вопросов из растущих запросов Google Trends (второй сборщик присылает
+# laptop/latest.json): «did bronson reed die» ×24, «is bo jackson from ohio state related to bo jackson» ×12. Радар только
+# находит и считает; решает и пишет Claude («он должен искать, а ты решать и писать» — владелец, 28.11).
 # 1.6 (28.11.2026): меньше мусора в «ранних трендах» — Mastodon связывается с подсказкой только по фразе целиком (а не по двум
 # общим словам); термины из работы/спорта/финансов (overtime, cash app, mlb standings, last name) не ранние; сокращения из 2–4 букв
 # ранние только с другим подтверждением; то, про что на сайте уже есть страница, помечается covered=<адрес>; варианты одной
@@ -191,6 +194,7 @@ def load_state():
     st.setdefault("last_sweep", "")
     st.setdefault("sweeps", 0)
     st.setdefault("cursor", 0)          # с какого начала продолжать обход, если прервали
+    st.setdefault("clusters_first", {})  # 1.7: ключ группы вопросов -> день, когда её впервые увидели
     return st
 
 
@@ -1136,6 +1140,102 @@ def mark_covered_and_same(cands, pages):
             seen.append((c["term"], w))
 
 
+LATEST_URL = "https://raw.githubusercontent.com/%s/main/laptop/latest.json" % REPO
+# 1.7: вопросы, которые не годятся в страницы: расписания и счёт, где смотреть, таблицы, погода, рецепты, цены;
+# и вопросы о личном (ориентация) — их не пишем вообще
+Q_SKIP = re.compile(r"(?i)\b(what time|when does|when is|what channel|where to watch|how to watch|watch live|live stream|"
+                    r"streaming on|score|odds|spread|standings|posiciones|tickets?|weather|forecast|near me|recipe|"
+                    r"price of|stock price|open today|hours today|gay|lesbian|lgbtq?|sexuality|bisexual|dating|race|ethnicity|"
+                    r"nationality|religion|religious)\b|"
+                    r"[áéíóúñ¿¡]|\b(de|contra|vs\.?)\b")
+Q_STOP = set("what does is are was were the a an to of in on for and or did does do how why who when where which "
+             "stand definition meaning mean means related relate son daughter wife husband parents kids family brother sister "
+             "age old height net worth birthday college high school draft projection time history weight loss today "
+             "new news latest real true still alive dead".split())
+Q_STOP |= {stem(x) for x in Q_STOP}
+Q_DEF = re.compile(r"(?i)\b(stand for|stands for|definition|meaning|what is an? )\b")
+Q_ASK = re.compile(r"(?i)(did|is|are|was|were|why|what|how|who|does|do|when|will|has)\b")
+
+
+def question_clusters(st, health, pages):
+    """1.7: «Сам ищет, Claude решает и пишет» (решение владельца 28.11). Берёт растущие запросы Google Trends, которые
+    присылает второй сборщик на ноутбуке (laptop/latest.json в репозитории), и собирает ГРУППЫ одинаковых вопросов об одном
+    новом предмете: «did bronson reed die», «did wwe bronson reed die», «bronson reed death»… Чем больше вариантов, тем
+    сильнее интерес. Сама ничего не решает: отдаёт группы на сайт, страницы пишет Claude."""
+    try:
+        d = json.loads(fetch(LATEST_URL + "?t=%d" % int(time.time()), tries=2, accept="application/json"))
+    except Exception as e:
+        health.fail("question_groups", "не получил laptop/latest.json: %s" % str(e)[:80])
+        return []
+    made = str(d.get("made", ""))[:16]
+    rows = []
+    for x in d.get("rising") or []:
+        if isinstance(x, dict) and x.get("q"):
+            rows.append((x["q"], str(x.get("growth", "")), False))
+    for q in d.get("new_rising") or []:
+        if isinstance(q, str):
+            rows.append((q, "", True))
+    for x in d.get("new_sugg") or []:
+        if isinstance(x, dict) and x.get("s"):
+            rows.append((x["s"], "", True))
+    seen_q, groups = set(), []
+    for q, growth, new in rows:
+        qn = norm_text(q)
+        if not qn or qn in seen_q or Q_SKIP.search(q) or BLOCK.search(q) or HEALTH.search(q):
+            continue
+        seen_q.add(qn)
+        w = {x for x in sig_words(q) if x not in Q_STOP}
+        if len(w) < 1:
+            continue
+        for g in groups:
+            if len(w & g["core"]) >= 2 or (len(w) == 1 and w <= g["core"]) or (len(g["core"]) == 1 and g["core"] <= w):
+                g["q"].append(q)
+                g["words"].update(w)
+                g["new"] += 1 if new else 0
+                g["breakout"] += 1 if growth.lower() == "breakout" else 0
+                break
+        else:
+            groups.append({"core": set(w), "words": set(w), "q": [q], "new": 1 if new else 0,
+                           "breakout": 1 if growth.lower() == "breakout" else 0})
+    out = []
+    day = today()
+    for g in groups:
+        if len(g["q"]) < 5:
+            continue
+        # слова, которые есть в большинстве вариантов, — это и есть предмет вопроса
+        cnt = {}
+        for q in g["q"]:
+            for x in set(sig_words(q)):
+                cnt[x] = cnt.get(x, 0) + 1
+        core = sorted([x for x, n in cnt.items() if n * 2 >= len(g["q"]) and x not in Q_STOP], key=lambda x: -cnt[x])[:4]
+        if not core:
+            continue
+        key = " ".join(sorted(core))
+        first = st["clusters_first"].setdefault(key, day)
+        cov = None
+        cw = set(core)
+        for slug, sw, aw in pages:
+            # главное слово группы обязательно должно быть в странице: иначе «bo jackson ohio state» совпало бы
+            # со страницей про шутку «Ohio isn't a state»
+            if core[0] in aw and ((len(cw) == 1 and cw <= sw) or len(cw & aw) >= min(3, len(cw))):
+                cov = slug
+                break
+        ex = sorted(g["q"], key=len)
+        # подпись по-человечески: самый короткий вариант, где есть все главные слова (а не обрезанные «reed bronson»)
+        full = [q for q in ex if cw <= set(sig_words(q))]
+        label = (full or ex)[0]
+        kind = "definition" if sum(1 for q in g["q"] if Q_DEF.search(q)) * 10 >= len(g["q"]) * 7 else "question"
+        out.append({"subject": label, "key": key, "type": kind, "n": len(g["q"]), "new_variants": g["new"],
+                    "breakout": g["breakout"], "first_seen": first, "fresh": days_ago(first) <= 2,
+                    "examples": sorted(g["q"], key=lambda q: (not Q_ASK.match(q), len(q)))[:8],
+                    **({"covered": cov} if cov else {})})
+    cut = (now_utc() - timedelta(days=30)).strftime("%Y-%m-%d")
+    st["clusters_first"] = {k: v for k, v in st["clusters_first"].items() if v >= cut}
+    out.sort(key=lambda c: (-(not c.get("covered")), -c["fresh"], -c["n"]))
+    health.ok("question_groups", len(out), "из %d запросов сборщика (%s)" % (len(rows), made))
+    return out[:25]
+
+
 def make_pack(st, health, started):
     extra = {"ud": ud_wotd(health), "kym": kym(health), "trends": google_trends(health), "bsky": bluesky(health)}
     cands = build_candidates(st, extra)
@@ -1148,7 +1248,13 @@ def make_pack(st, health, started):
     for c in cands:
         score(c, st["sweeps"], st.get("baseline_day", ""))
     cands.sort(key=lambda c: -c["score"])
-    mark_covered_and_same(cands, our_pages(health))
+    pages = our_pages(health)
+    mark_covered_and_same(cands, pages)
+    try:
+        qgroups = question_clusters(st, health, pages)
+    except Exception as e:                      # новая часть не должна ронять весь проход
+        health.fail("question_groups", "ошибка: %s" % str(e)[:120])
+        qgroups = []
     cands.sort(key=lambda c: -c["score"])
 
     def slim(c):
@@ -1180,6 +1286,7 @@ def make_pack(st, health, started):
                              if st["sweeps"] < 2 else "")},
             "health": dict(health),
             "early": [c["term"] for c in cands if c.get("early")][:15],
+            "question_groups": qgroups,
             "candidates": [slim(c) for c in cands[:MAX_CANDIDATES]],
             "reddit_questions": [{"t": p["t"][:200], "sub": p.get("sub", ""), "url": p["url"], "at": p.get("at", "")} for p in loose[:120]],
             "new_phrases": [{"q": q, "first": r[0], "days": r[2]} for q, r in newp[:250]]}
@@ -1194,6 +1301,11 @@ def write_top(pack):
             f.write("Радар трендов %s — лучшие кандидаты (%s)\n\n" % (VERSION, pack["made"][:16].replace("T", " ")))
             for i, c in enumerate(pack["candidates"][:40], 1):
                 f.write("%2d. %-28s оценка %5.1f  [%s]\n      %s\n" % (i, c["term"], c["score"], c["kind"], "; ".join(c["why"])))
+            if pack.get("question_groups"):
+                f.write("\nГруппы одинаковых вопросов (Google Trends):\n")
+                for g in pack["question_groups"][:15]:
+                    f.write("  %-32s вариантов %3d%s%s\n" % (g["subject"], g["n"], "  НОВАЯ" if g.get("fresh") else "",
+                                                            ("  уже есть: " + g["covered"]) if g.get("covered") else ""))
             f.write("\nИсточники:\n")
             for k, v in pack["health"].items():
                 f.write("  %-16s %s\n" % (k, ("да, %s" % v["n"]) if v["ok"] else ("НЕТ: " + v.get("err", ""))))
