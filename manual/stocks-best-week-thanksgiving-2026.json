@@ -1,0 +1,53 @@
+{
+ "news": true,
+ "kind": "event",
+ "subject": "U.S. stock market rally, Thanksgiving week 2026",
+ "query": "stock market best week",
+ "title": "Stock market best week: Why the S&P 500 jumped 5.6% at Thanksgiving",
+ "answer": "The U.S. stock market had its best week in more than a year during Thanksgiving week 2026: the S&P 500 rose 5.6% and closed at 7,297.49 on Friday, Nov. 27. The Dow gained 592 points that day to 50,774.94, its best week since October 2022, as chip and AI stocks bounced back from a sharp sell-off.",
+ "in_the_news": "The rally came right after a stretch when worries about AI and technology stocks had dragged the market down, so many investors are asking whether the slide is over. It also lands in many 401(k) statements just before year-end.",
+ "body": "Friday's session was shortened: U.S. markets were closed on Thanksgiving Day and closed early on Black Friday. In those few hours the S&P 500 added 1.6%, the Dow Jones Industrial Average rose 1.2% and the Nasdaq composite climbed 2.3% to 24,129.50, the Associated Press reported. For the full week, the S&P 500's 5.6% gain was its biggest since April 2025, according to the AP. TradingKey's market data put the Dow up about 5.5% for the week and the Nasdaq up about 6.7%.\n\nThe week itself was bumpy. Stocks rallied on Monday, then swung sharply on Tuesday and Wednesday after several days of erratic moves in the most influential technology companies, the AP said. On Friday, buyers returned to beaten-down semiconductor and memory-chip makers: Micron rose 7.6%, and the Philadelphia Semiconductor Index gained about 4.7%, with all 30 of its members higher. Amazon climbed nearly 4% as early Black Friday shopping data came in. Not everything rose: Vertex Pharmaceuticals fell more than 5% after the FDA pushed a decision on a kidney-disease treatment into 2027.\n\nThe term in plain words — a market correction: Wall Street calls it a correction when an index falls 10% or more from its most recent record close, and a bear market when the drop reaches 20%. Citi analysts said the S&P 500 entered a technical correction during the tech-led slide just before Thanksgiving week, TradingKey reported. A week of more than 5% gains does not by itself end a correction; that happens only when the index climbs back to its old high. Strategists also warned that computer-driven funds had been heavy sellers: Goldman Sachs estimated they sold about $70 billion of global stocks over the prior week.\n\nWhat comes next: Monday, Nov. 30, is a full trading day and also Cyber Monday, when retailers' online sales give investors an early read on holiday spending. Early December brings the November jobs report and the run-up to the Federal Reserve's last policy meeting of 2026, where persistent inflation could weigh on the interest-rate outlook. Volatility remains elevated: the VIX, Wall Street's \"fear gauge,\" fell about 11% on Friday but still ended near 24, above its long-run average of about 20.",
+ "faq": [
+  {
+   "q": "Was the stock market open on Black Friday 2026?",
+   "a": "Yes, but only for a shortened session on Friday, Nov. 27. U.S. stock markets were closed on Thanksgiving Day, Nov. 26, and reopen for a full day on Monday, Nov. 30."
+  },
+  {
+   "q": "Which stocks led the Thanksgiving-week rally?",
+   "a": "Semiconductor and memory-chip companies led, including Micron, SanDisk, Seagate and Western Digital, after a sharp sell-off in chip and AI stocks. Amazon also rose on early Black Friday shopping data."
+  },
+  {
+   "q": "Is the stock market back at a record high?",
+   "a": "Not yet. Analysts said the S&P 500 had slipped into a correction before the rally, and one strong week did not bring it back to its previous record close."
+  },
+  {
+   "q": "Should I change my 401(k) after a big week?",
+   "a": "One week, up or down, says little about long-term returns. Financial planners generally advise sticking to a plan that matches your timeline rather than reacting to short swings. This is general information, not financial advice."
+  }
+ ],
+ "links": [
+  [
+   "AP via BNN Bloomberg",
+   "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
+   "https://www.bnnbloomberg.ca/markets/2026/11/27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/"
+  ],
+  [
+   "The Motley Fool via Yahoo Finance",
+   "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
+   "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+  ],
+  [
+   "TradingKey",
+   "Dow Gains Nearly 600 Points in Half-Day US Session for Biggest Weekly Gain Since October 2022",
+   "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+  ],
+  [
+   "Just The News",
+   "Dow rose by nearly 600 points Friday, having its best week since 2022",
+   "https://justthenews.com/nation/economy/dow-rose-nearly-600-points-having-its-best-week-2022"
+  ]
+ ],
+ "made": "2026-11-28T16:43:00Z",
+ "first": "2026-11-28T16:43:00Z",
+ "image_prompt": "A single polished brass upward arrow sculpture standing on a dark walnut desk, soft warm morning light from a window, plain blurred background, realistic photo style"
+}
