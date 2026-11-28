@@ -58,7 +58,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-11-28T14:58:26+00:00",
+   "at": "2026-11-28T21:02:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -70,7 +70,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-11-28T14:58:32+00:00",
+   "at": "2026-11-28T21:02:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -82,7 +82,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-11-28T14:58:38+00:00",
+   "at": "2026-11-28T21:02:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -238,7 +238,7 @@
   },
   {
    "url": "/x/apple-outage-november-17-2026",
-   "at": "2026-11-28T14:48:00+00:00",
+   "at": "2026-11-28T21:01:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -250,7 +250,7 @@
   },
   {
    "url": "/x/bay-area-waterspouts-tornado-warning",
-   "at": "2026-11-28T14:58:45+00:00",
+   "at": "2026-11-28T21:02:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -286,7 +286,7 @@
   },
   {
    "url": "/x/california-sues-openai",
-   "at": "2026-11-28T14:58:51+00:00",
+   "at": "2026-11-28T21:03:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -586,7 +586,7 @@
   },
   {
    "url": "/x/florida-flooding-november-18-2026",
-   "at": "2026-11-28T14:48:07+00:00",
+   "at": "2026-11-28T21:02:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -634,7 +634,7 @@
   },
   {
    "url": "/x/hakeem-jeffries-speaker-nomination",
-   "at": "2026-11-28T14:48:13+00:00",
+   "at": "2026-11-28T21:02:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -790,9 +790,9 @@
   },
   {
    "url": "/x/how-many-episodes-of-pride-and-prejudice-netflix",
-   "at": "2026-11-28T14:58:01+00:00",
+   "at": "2026-11-28T21:02:13+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -838,7 +838,7 @@
   },
   {
    "url": "/x/how-to-self-clean-a-washing-machine",
-   "at": "2026-11-28T14:58:08+00:00",
+   "at": "2026-11-28T21:02:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1090,7 +1090,7 @@
   },
   {
    "url": "/x/is-trinity-netflix-based-on-a-true-story",
-   "at": "2026-11-28T14:59:03+00:00",
+   "at": "2026-11-28T21:03:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1594,7 +1594,7 @@
   },
   {
    "url": "/x/robert-pattinson-james-bond",
-   "at": "2026-11-28T14:58:57+00:00",
+   "at": "2026-11-28T21:03:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2290,9 +2290,9 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-11-28T14:58:14+00:00",
+   "at": "2026-11-28T21:02:26+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2326,7 +2326,7 @@
   },
   {
    "url": "/x/what-is-the-pirate-shop-token-in-fortnite",
-   "at": "2026-11-28T14:58:20+00:00",
+   "at": "2026-11-28T21:02:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2938,7 +2938,7 @@
   },
   {
    "url": "/x/why-were-all-flights-grounded",
-   "at": "2026-11-28T14:47:48+00:00",
+   "at": "2026-11-28T21:01:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2986,7 +2986,7 @@
   },
   {
    "url": "/x/wta-tennis",
-   "at": "2026-11-28T14:47:54+00:00",
+   "at": "2026-11-28T21:01:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
