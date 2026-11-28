@@ -18385,7 +18385,7 @@
   ]
  },
  "crowdstrike-zscaler-acquisition": {
-  "time": "2026-11-27T17:18:34+00:00",
+  "time": "2026-11-28T17:18:39+00:00",
   "query": "crowdstrike zscaler",
   "in_suggest": true,
   "suggest": {
@@ -18393,8 +18393,8 @@
    "what is crowdstrike acquisition of zscaler": [],
    "crowdstrike zscaler": [
     "crowdstrike zscaler",
-    "crowdstrike zscaler integration",
     "crowdstrike zscaler acquisition",
+    "crowdstrike zscaler integration",
     "crowdstrike zscaler partnership",
     "crowdstrike zscaler okta",
     "zscaler crowdstrike integration guide",
@@ -18424,11 +18424,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "takata-airbag-recall-honda-toyota-november-2026": {
-  "time": "2026-11-27T17:18:37+00:00",
+  "time": "2026-11-28T17:18:42+00:00",
   "query": "takata airbag recall",
   "in_suggest": true,
   "suggest": {
@@ -18473,25 +18477,29 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "tarik-skubal-mets-contract": {
-  "time": "2026-11-27T17:18:38+00:00",
+  "time": "2026-11-28T17:18:43+00:00",
   "query": "tarik skubal mets contract",
   "in_suggest": true,
   "suggest": {
    "tarik skubal": [
     "tarik skubal",
     "tarik skubal contract",
-    "tarik skubal stats",
     "tarik skubal age",
-    "tarik skubal sued",
-    "tarik skubal lawsuit",
-    "tarik skubal ethnicity",
-    "tarik skubal mets",
+    "tarik skubal stats",
+    "tarik skubal dodgers",
+    "tarik skubal wife",
+    "tarik skubal high school",
     "tarik skubal trade",
-    "tarik skubal wife"
+    "tarik skubal arizona",
+    "tarik skubal sued"
    ],
    "what is tarik skubal": [
     "what is tarik skubal contract with the dodgers",
@@ -18529,6 +18537,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
@@ -19254,7 +19266,7 @@
   ]
  },
  "caribbean-princess-outbreak-november-2026": {
-  "time": "2026-11-27T17:18:33+00:00",
+  "time": "2026-11-28T17:18:38+00:00",
   "query": "caribbean princess outbreak",
   "in_suggest": true,
   "suggest": {
@@ -19285,22 +19297,21 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "huawei-verdict-trade-secrets-bank-fraud": {
-  "time": "2026-11-27T17:18:35+00:00",
+  "time": "2026-11-28T17:18:40+00:00",
   "query": "huawei verdict",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "huawei criminal trial verdict": [],
    "what is huawei criminal trial verdict": [],
-   "huawei verdict": [
-    "huawei verdict",
-    "did the uk ban huawei",
-    "why huawei banned in uk",
-    "huawei ban explained"
-   ]
+   "huawei verdict": []
   },
   "history": [
    [
@@ -19314,11 +19325,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    false
    ]
   ]
  },
  "pce-inflation-report-october-2026": {
-  "time": "2026-11-27T17:18:36+00:00",
+  "time": "2026-11-28T17:18:41+00:00",
   "query": "pce inflation report",
   "in_suggest": true,
   "suggest": {
@@ -19348,6 +19363,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
