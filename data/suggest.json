@@ -10368,21 +10368,21 @@
   ]
  },
  "dan-hicks-death": {
-  "time": "2026-11-27T18:48:43+00:00",
+  "time": "2026-11-28T18:49:03+00:00",
   "query": "dan hicks death",
   "in_suggest": true,
   "suggest": {
    "dan hicks": [
     "dan hicks",
-    "dan hicks funeral",
     "dan hicks sportscaster",
     "dan hicks nbc",
-    "dan hicks death cause",
     "dan hicks and the hot licks albums",
     "dan hicks and the hot licks songs",
     "dan hicks songs",
     "dan hicks musician",
-    "dan hicks actor"
+    "dan hicks actor",
+    "dan hicks wife",
+    "dan hicks net worth"
    ],
    "what is dan hicks": [
     "what is dan hicks acute illness",
@@ -10410,10 +10410,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-14",
-    true
-   ],
    [
     "2026-11-15",
     true
@@ -10465,11 +10461,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "did-scott-colom-win": {
-  "time": "2026-11-27T18:48:46+00:00",
+  "time": "2026-11-28T18:49:06+00:00",
   "query": "did scott colom win",
   "in_suggest": true,
   "suggest": {
@@ -10508,10 +10508,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    true
-   ],
-   [
     "2026-11-15",
     false
    ],
@@ -10561,6 +10557,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
@@ -12027,7 +12027,7 @@
   ]
  },
  "anthony-clark-death": {
-  "time": "2026-11-27T18:48:42+00:00",
+  "time": "2026-11-28T18:49:02+00:00",
   "query": "anthony clark death",
   "in_suggest": true,
   "suggest": {
@@ -12041,7 +12041,7 @@
     "anthony clark fifa",
     "anthony clark movies and tv shows",
     "anthony clark akron ohio",
-    "anthony clark what happened"
+    "anthony clark hacker"
    ],
    "what is anthony clark": [
     "what is anthony clark doing now",
@@ -12065,10 +12065,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-14",
-    true
-   ],
    [
     "2026-11-15",
     true
@@ -12120,11 +12116,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "hegseth-tomb-guard-medal": {
-  "time": "2026-11-27T18:48:47+00:00",
+  "time": "2026-11-28T18:49:07+00:00",
   "query": "hegseth tomb guard medal",
   "in_suggest": true,
   "suggest": {
@@ -12161,10 +12161,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    false
-   ],
-   [
     "2026-11-15",
     false
    ],
@@ -12215,11 +12211,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "iran-bahrain-radar-strike": {
-  "time": "2026-11-27T18:48:48+00:00",
+  "time": "2026-11-28T18:49:08+00:00",
   "query": "iran bahrain radar",
   "in_suggest": true,
   "suggest": {
@@ -12231,9 +12231,9 @@
     "iran war update",
     "iran us",
     "iran news today",
+    "iranian currency",
     "iran economy",
-    "iran flag",
-    "iran attacks"
+    "iran flag"
    ],
    "what is iran": [
     "what is iran's currency",
@@ -12257,10 +12257,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    true
-   ],
-   [
     "2026-11-15",
     true
    ],
@@ -12311,37 +12307,41 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "jensen-huang-resigns-nvidia": {
-  "time": "2026-11-27T18:48:50+00:00",
+  "time": "2026-11-28T18:49:10+00:00",
   "query": "why did jensen huang resign",
   "in_suggest": true,
   "suggest": {
    "jensen huang": [
     "jensen huang",
     "jensen huang wife",
-    "jensen huang affairs",
     "jensen huang net worth",
-    "jensen huang memes",
-    "jensen huang height",
+    "jensen huang affairs",
+    "jensen huang leather jacket",
     "jensen huang affairs women",
-    "jensen huang linkedin",
-    "jensen huang dennys",
-    "jensen huang leather jacket"
+    "jensen huang height",
+    "jensen huang memes",
+    "jensen huang reinstated",
+    "jensen huang kids"
    ],
    "what is jensen huang": [
+    "what is jensen huang's new title",
     "what is jensen huang net worth",
-    "what is jensen huang",
     "what is jensen huang's ethnicity",
     "what is jensen huang nationality",
     "what is jensen huang's wife's name",
     "what is jensen huang's religion",
     "what is jensen huang wife saying",
+    "what is jensen huang",
     "what is jensen huang accused of",
-    "what is jensen huang educational background",
-    "what is jensen huang's background"
+    "what is jensen huang educational background"
    ],
    "why did jensen huang resign": [
     "why did jensen huang resign so quickly",
@@ -12370,10 +12370,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    true
-   ],
-   [
     "2026-11-15",
     true
    ],
@@ -12423,6 +12419,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
@@ -13131,7 +13131,7 @@
   ]
  },
  "did-avril-lavigne-have-a-baby": {
-  "time": "2026-11-27T18:48:44+00:00",
+  "time": "2026-11-28T18:49:04+00:00",
   "query": "did avril lavigne have a baby",
   "in_suggest": true,
   "suggest": {
@@ -13140,10 +13140,10 @@
     "avril lavigne songs",
     "avril lavigne now",
     "avril lavigne complicated",
+    "avril lavigne i'm with you",
     "avril lavigne 2026",
     "avril lavigne sk8er boi",
     "avril lavigne age",
-    "avril lavigne i'm with you",
     "avril lavigne net worth",
     "avril lavigne costume"
    ],
@@ -13186,10 +13186,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    true
-   ],
-   [
     "2026-11-15",
     true
    ],
@@ -13240,11 +13236,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "new-orleans-cruise-ship-collision": {
-  "time": "2026-11-27T18:48:52+00:00",
+  "time": "2026-11-28T18:49:12+00:00",
   "query": "new orleans cruise ship collision",
   "in_suggest": true,
   "suggest": {
@@ -13267,10 +13267,6 @@
   },
   "history": [
    [
-    "2026-11-14",
-    true
-   ],
-   [
     "2026-11-15",
     true
    ],
@@ -13320,6 +13316,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
@@ -13892,7 +13892,7 @@
   ]
  },
  "miami-airport-plane-collision-copa-ups": {
-  "time": "2026-11-27T18:48:51+00:00",
+  "time": "2026-11-28T18:49:11+00:00",
   "query": "miami airport plane collision",
   "in_suggest": true,
   "suggest": {
@@ -13973,6 +13973,10 @@
    ],
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
