@@ -910,7 +910,7 @@
   },
   {
    "url": "/x/iran-bahrain-radar-strike",
-   "at": "2026-11-28T12:17:19+00:00",
+   "at": "2026-11-28T18:32:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1234,9 +1234,9 @@
   },
   {
    "url": "/x/macys-thanksgiving-parade-postponed-2026",
-   "at": "2026-11-28T12:16:59+00:00",
+   "at": "2026-11-28T18:31:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2686,7 +2686,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-11-28T12:17:06+00:00",
+   "at": "2026-11-28T18:31:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2878,7 +2878,7 @@
   },
   {
    "url": "/x/why-is-my-washing-machine-dripping-water-inside",
-   "at": "2026-11-28T12:17:12+00:00",
+   "at": "2026-11-28T18:32:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2997,7 +2997,7 @@
    "userCanonical": "https://trendrundown.com/x/wta-tennis"
   }
  ],
- "sm_at": "2026-11-28T12:16:53+00:00",
+ "sm_at": "2026-11-28T18:31:42+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -3006,8 +3006,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 166,
+  "URL is unknown to Google": 167,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 13
  }
 }
