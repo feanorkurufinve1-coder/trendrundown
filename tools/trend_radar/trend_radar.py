@@ -28,7 +28,11 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.5"
+VERSION = "1.6"
+# 1.6 (28.11.2026): меньше мусора в «ранних трендах» — Mastodon связывается с подсказкой только по фразе целиком (а не по двум
+# общим словам); термины из работы/спорта/финансов (overtime, cash app, mlb standings, last name) не ранние; сокращения из 2–4 букв
+# ранние только с другим подтверждением; то, про что на сайте уже есть страница, помечается covered=<адрес>; варианты одной
+# истории склеиваются (same_as); «prayers» и похожее — в запретах.
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "radar_state.json")
 LOG = os.path.join(HERE, "radar_log.txt")
@@ -108,7 +112,7 @@ TREND_WORDS = ("trend", "challenge", "meme", "tiktok", "filter", "dance", "sound
 BLOCK = re.compile(r"(?i)\b(sex|sexual|sexy|porn|nsfw|nude|naked|onlyfans|fetish|kink|boob|dick|cock|pussy|cum|horny|"
                    r"fuck|shit|bitch|slut|whore|hentai|milf|dildo|anal|blowjob|goon|gooning|thot|orgasm|penis|vagina|"
                    r"god|jesus|bible|biblical|christ|christian|church|islam|muslim|allah|quran|hindu|buddh\w*|jewish|judaism|"
-                   r"torah|prayer|pray|amen|hallelujah|pastor|pope|catholic|satan|demon|spiritually|spiritual|angel number|"
+                   r"torah|prayers?|pray|prays|praying|amen|hallelujah|pastor|pope|catholic|satan|demon|spiritually|spiritual|angel number|"
                    r"weed|cocaine|meth|fentanyl|heroin|xanax|percs?|lean drink|cartel|glock|suicide|kys|self harm|rape|"
                    r"nazi|hitler|kkk)\b")
 STOP_TERMS = set("tiktok trend trends meme memes slang youtube instagram snapchat facebook twitter discord reddit roblox fortnite "
@@ -118,6 +122,15 @@ HEALTH = re.compile(r"(?i)\b(blood|urine|symptoms?|disease|cancer|tumou?r|diagno
                     r"pain|ache|creatinine|eosinophils?|cholesterol|glucose|insulin|platelets?|lymphocytes?|hemoglobin|"
                     r"thyroid|liver|kidney|biopsy|mri|ct scan|x-?ray|ultrasound|test results?|lab results?|pregnan\w*|"
                     r"medication|dosage|mg|side effects?|mammograms?|vaccines?|used for|shoulder|surgery|therapy|vitamins?|rash|fever|covid|flu|std|hiv|adhd|autism|bipolar|depression|anxiety)\b")
+# 1.6 (28.11): рабочие, спортивные, финансовые и бытовые термины — люди их ищут, но это не интернет-тренд
+# («what does nq overtime hours mean», «pay over time on cash app», «xw l in mlb standings», «arnold schwarzenegger's last name»)
+JARGON = re.compile(r"(?i)\b(in (?:the )?(?:mlb|nba|nfl|nhl|wnba|ncaa|baseball|football|basketball|hockey|soccer|golf|tennis|"
+                    r"standings|box score|fantasy|stocks?|trading|crypto|finance|banking|real estate|insurance|court|law|legal|"
+                    r"military|army|navy|math|chemistry|physics|biology|accounting|payroll|construction|nursing|aviation|"
+                    r"cooking|recipes?|knitting|crochet|sewing|poker|chess)|"
+                    r"on (?:a |the |my )?(?:cash ?app|venmo|paypal|zelle|klarna|afterpay|paycheck|pay ?stub|check|receipt|car|"
+                    r"tires?|bill|w-?2|1099|taxes|lease|credit report|bank statement|transcript|resume|label|weather app)|"
+                    r"overtime|last name|first name|surname|middle name|stand for in)\b")
 LINK_STOP = set("what does mean meaning with that this they them their there about from have been being were will would could "
                 "should people everyone saying says said just like really when where which while going thing things meme memes "
                 "trend trends tiktok deal whats explain someone anyone know think today right water movie movies music video videos "
@@ -274,6 +287,36 @@ def clean_term(t):
 
 def term_key(t):
     return re.sub(r"[^a-z0-9]+", "", t.lower())
+
+
+def norm_text(t):
+    """Текст в виде «слово слово слово» — для поиска фразы целиком."""
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower().replace("'", "").replace("’", "")).strip()
+
+
+SIG_STOP = set("why who what whats how when where which does did do is are was were the a an to of in on for and or "
+               "people everyone everybody saying say says said mean means meaning trend trends meme memes tiktok "
+               "explained explain about this that it its new viral".split())
+
+
+def stem(w):
+    for suf in ("ing", "ed", "es", "s"):
+        if w.endswith(suf) and len(w) - len(suf) >= 3:
+            w = w[:-len(suf)]
+            break
+    if w.endswith("e") and len(w) > 4:
+        w = w[:-1]
+    return w
+
+
+def sig_words(t):
+    """Значимые слова фразы (с простой обрезкой окончаний): «be prepared for 90 days» -> {prepar, 90, day}."""
+    out = set()
+    for w in norm_text(t).split():
+        if w in SIG_STOP or w in GENERIC or (len(w) < 3 and not w.isdigit()):
+            continue
+        out.add(stem(w))
+    return out
 
 
 def good_term(t):
@@ -770,6 +813,9 @@ def build_candidates(st, extra):
         if not good_term(term):
             continue
         c = cand(term, kind)
+        c["n_sug"] = c.get("n_sug", 0) + 1
+        if JARGON.search(phrase):
+            c["n_jargon"] = c.get("n_jargon", 0) + 1
         yt = str(rec[4]).startswith("yt:")
         c["layers"].add("youtube" if yt else "google")
         fresh = phrase_is_fresh(rec)
@@ -810,9 +856,19 @@ def build_candidates(st, extra):
         tw = words_of(term)
         if not tw:
             continue
+        nterm = " " + norm_text(term) + " "
         for p, pw in posts:
-            common = tw & pw
-            if len(common) >= 2 or (len(tw) == 1 and common and len(next(iter(tw))) >= 5 and EXPLAIN_TITLE.search(p["t"])):
+            if p.get("net") == "mastodon":
+                # 1.6: Mastodon — обычные разговоры, а не вопросы «объясните». По двум общим словам их связывать нельзя
+                # (28.11 «pay over time» склеился с постом про плейлист «over seven hours», и шум стал «ранним трендом»).
+                # Связываем, только если вся фраза стоит в посте целиком.
+                if len(c["key"]) < 5 or nterm not in " " + norm_text(p["t"] + " " + p.get("snip", "")) + " ":
+                    continue
+                ok = True
+            else:
+                common = tw & pw
+                ok = len(common) >= 2 or (len(tw) == 1 and common and len(next(iter(tw))) >= 5 and EXPLAIN_TITLE.search(p["t"]))
+            if ok:
                 c["layers"].add(p.get("net", "reddit"))
                 c["reddit"].append({"t": p["t"][:200], "sub": p.get("sub", ""), "url": p["url"], "at": p.get("at", ""),
                                     "snip": p.get("snip", "")[:300], "linked": True})
@@ -935,7 +991,18 @@ def score(c, sweeps, baseline=""):
     solid = layers >= 2 or recent_posts >= 2 or c["fresh"] >= 2 or (ud and days_ago(ud["oldest"]) <= 120)
     if c["kind"] in ("slang", "quoted") and not solid and len(marks) < 1:
         just_born = False        # одиночное «what does X mean» без других подтверждений — обычно просто слово из словаря
-    c["early"] = bool(just_born and (c["fresh"] or recent_posts >= 2 or layers >= 2) and big_n <= 1
+    # 1.6: термин из работы, спорта, финансов («overtime hours», «pay over time on cash app», «xw l in mlb standings») — не тренд
+    jargon = c.get("n_sug", 0) > 0 and c.get("n_jargon", 0) >= c["n_sug"]
+    if jargon:
+        s -= 4
+        why.append("похоже на термин из работы/спорта/финансов, а не на интернет-тренд")
+    # 1.6: сокращение из 2–4 букв (ijs, ijk, wrd, ddd, hbic, tpms) почти всегда старый текстовый сленг или термин: Google просто
+    # начал показывать подсказку. Ранним считаем, только если есть другое подтверждение: Know Your Meme, свежие посты или новое
+    # определение в Urban Dictionary.
+    short_abbr = len(c["key"]) <= 4 and c["key"].isalpha()
+    if short_abbr and not ("kym" in c["layers"] or recent_posts >= 1 or (ud and days_ago(ud["oldest"]) <= 120)):
+        just_born = False
+    c["early"] = bool(just_born and (c["fresh"] or recent_posts >= 2 or layers >= 2) and big_n <= 1 and not jargon
                       and c["key"] not in STOP_TERMS and not (ud and days_ago(ud["oldest"]) > 365))
     if c["early"] and solid:
         s += 2
@@ -1008,6 +1075,67 @@ def enrich(cands, st, health):
         health.fail("reddit_comments", err)
 
 
+SITE_LIST = "https://trendrundown.com/llms.txt"
+NOT_EARLY_ANYMORE = ("РАННИЙ ТРЕНД", "подтверждён несколькими сигналами")
+
+
+def our_pages(health):
+    """1.6: страницы, которые уже есть на сайте (список llms.txt): [(slug, слова адреса, слова адреса+заголовка)].
+    Чтобы не предлагать снова то, про что мы уже написали. Не получилось — пустой список, радар работает как раньше."""
+    try:
+        txt = fetch(SITE_LIST + "?t=%d" % int(time.time()), tries=2, accept="text/plain")
+    except Exception as e:
+        health.fail("our_pages", "список страниц сайта не получен: %s" % str(e)[:80])
+        return []
+    out = []
+    for m in re.finditer(r"^- \[(.+?)\]\(https?://[^)\s]*/x/([a-z0-9-]+)(?:\.html)?\)", txt, re.M):
+        title, slug = m.group(1), m.group(2)
+        sw = sig_words(slug.replace("-", " "))
+        out.append((slug, sw, sw | sig_words(title)))
+    (health.ok("our_pages", len(out)) if out else health.fail("our_pages", "в списке нет страниц"))
+    return out
+
+
+def mark_covered_and_same(cands, pages):
+    """1.6: (1) про что уже есть наша страница — не «ранний тренд», а отметка covered=<адрес>;
+    (2) варианты одной истории («be prepared for 90 days», «prep for 90 days», «keep kids home tomorrow» и
+    «keep your kids home tomorrow») — ранним остаётся только лучший, у остальных same_as=<лучший>."""
+    for c in cands:
+        if not pages:
+            break
+        toks = norm_text(c["term"]).split()
+        tw = sig_words(c["term"])
+        for slug, sw, aw in pages:
+            # одно слово («huss») — только если оно целиком стоит в адресе страницы; фраза — если все её значимые слова
+            # (минимум 2) есть в адресе или заголовке. Иначе «to stock up» совпало бы с «snap stocking rules».
+            if (toks[0] in slug.split("-")) if len(toks) == 1 else (len(tw) >= 2 and tw <= aw):
+                c["covered"] = slug
+                c["score"] = round(c["score"] - 5, 1)
+                c["why"] = ["уже есть наша страница: /x/" + slug] + [x for x in c["why"] if not x.startswith(NOT_EARLY_ANYMORE)]
+                c["early"] = False
+                break
+    def same(w, sw):
+        return bool(w and sw and (len(w & sw) >= 2 or w <= sw or sw <= w))
+
+    # сначала — истории, про которые уже есть страница: их варианты («prep for 90 days») тоже не ранние
+    done = [(c["term"], sig_words(c["term"])) for c in cands if c.get("covered")]
+    seen = []
+    for c in cands:
+        if not c.get("early"):
+            continue
+        w = sig_words(c["term"])
+        cov = next((t for t, sw in done if same(w, sw)), None)
+        dup = cov or next((t for t, sw in seen if same(w, sw)), None)
+        if dup:
+            c["early"] = False
+            c["same_as"] = dup
+            c["score"] = round(c["score"] - 3, 1)
+            c["why"] = ["та же история, что «%s»%s" % (dup, " (про неё уже есть наша страница)" if cov else "")] + \
+                [x for x in c["why"] if not x.startswith(NOT_EARLY_ANYMORE)]
+        else:
+            seen.append((c["term"], w))
+
+
 def make_pack(st, health, started):
     extra = {"ud": ud_wotd(health), "kym": kym(health), "trends": google_trends(health), "bsky": bluesky(health)}
     cands = build_candidates(st, extra)
@@ -1020,6 +1148,8 @@ def make_pack(st, health, started):
     for c in cands:
         score(c, st["sweeps"], st.get("baseline_day", ""))
     cands.sort(key=lambda c: -c["score"])
+    mark_covered_and_same(cands, our_pages(health))
+    cands.sort(key=lambda c: -c["score"])
 
     def slim(c):
         sg = sorted(c["suggest"], key=lambda x: (not x["new"], x["first"]), reverse=False)
@@ -1031,7 +1161,7 @@ def make_pack(st, health, started):
             d["marks"] = sorted(c["marks"])
         if c.get("early"):
             d["early"] = True
-        for k in ("ud", "ud_wotd", "kym", "trends", "bluesky", "wiki", "serp", "big", "comments"):
+        for k in ("covered", "same_as", "ud", "ud_wotd", "kym", "trends", "bluesky", "wiki", "serp", "big", "comments"):
             if c.get(k):
                 d[k] = c[k]
         return d
