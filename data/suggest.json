@@ -19928,7 +19928,7 @@
   ]
  },
  "air-force-cloud-one-hack": {
-  "time": "2026-11-27T16:50:49+00:00",
+  "time": "2026-11-28T17:01:43+00:00",
   "query": "air force cloud one hack",
   "in_suggest": false,
   "suggest": {
@@ -19942,18 +19942,21 @@
    [
     "2026-11-27",
     false
+   ],
+   [
+    "2026-11-28",
+    false
    ]
   ]
  },
  "issaquah-tornado-warning-thanksgiving-2026": {
-  "time": "2026-11-27T16:50:50+00:00",
+  "time": "2026-11-28T17:01:44+00:00",
   "query": "tornado warning issaquah",
   "in_suggest": true,
   "suggest": {
    "thanksgiving tornado warning for issaquah, snoqualmie and north bend, washington": [],
    "what is thanksgiving tornado warning for issaquah, snoqualmie and north bend, washington": [],
    "tornado warning issaquah": [
-    "tornado warning issaquah",
     "tornado warning issaquah wa",
     "is there a tornado warning in washington",
     "is there a tornado warning in effect right now",
@@ -19966,11 +19969,15 @@
    [
     "2026-11-27",
     true
+   ],
+   [
+    "2026-11-28",
+    true
    ]
   ]
  },
  "kuwait-drone-attack-two-italians-killed": {
-  "time": "2026-11-27T16:50:51+00:00",
+  "time": "2026-11-28T17:01:45+00:00",
   "query": "kuwait drone attack",
   "in_suggest": true,
   "suggest": {
@@ -19992,6 +19999,10 @@
   "history": [
    [
     "2026-11-27",
+    true
+   ],
+   [
+    "2026-11-28",
     true
    ]
   ]
