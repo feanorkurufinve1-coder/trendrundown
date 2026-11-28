@@ -23,7 +23,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      # 28.11: всегда свежая main. Сборка из очереди (concurrency) иначе брала старый коммит события,
+      # её «data update» не ложился поверх соседней сборки, и нарисованные картинки терялись из репозитория.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
