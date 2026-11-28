@@ -20132,5 +20132,94 @@
     true
    ]
   ]
+ },
+ "canada-ends-remote-border-crossing-permit": {
+  "time": "2026-11-28T16:46:17+00:00",
+  "query": "canada remote area border crossing permit ending",
+  "in_suggest": false,
+  "suggest": {
+   "end of canada's remote area border crossing": [
+    "canada to end remote area border crossing",
+    "distance to canada border"
+   ],
+   "what is end of canada's remote area border crossing": [],
+   "canada remote area border crossing permit ending": []
+  },
+  "history": [
+   [
+    "2026-11-28",
+    false
+   ]
+  ]
+ },
+ "stocks-best-week-thanksgiving-2026": {
+  "time": "2026-11-28T16:46:18+00:00",
+  "query": "stock market best week",
+  "in_suggest": true,
+  "suggest": {
+   "u.s. stock market rally, thanksgiving week 2026": [],
+   "what is u.s. stock market rally, thanksgiving week 2026": [],
+   "stock market best week": [
+    "stock market best week",
+    "stock market best day of the week",
+    "best stock market weekly magazines india",
+    "stock market week in review"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-28",
+    true
+   ]
+  ]
+ },
+ "who-is-joe-milton-eagles-thanksgiving": {
+  "time": "2026-11-28T16:46:19+00:00",
+  "query": "who is joe milton",
+  "in_suggest": true,
+  "suggest": {
+   "joe milton": [
+    "joe milton",
+    "joe milton iii",
+    "joe milton college",
+    "joe milton stats",
+    "joe milton contract",
+    "joe milton age",
+    "joe milton wife",
+    "joe milton draft",
+    "joe milton 3",
+    "joe milton cowboys"
+   ],
+   "what is joe milton": [
+    "what is joe milton contract",
+    "what is joe milton's contract with the eagles",
+    "what is joe milton's net worth",
+    "what is joe milton doing now",
+    "what is joe milton known for",
+    "what is joe milton's 40 time",
+    "what is joe milton throw power in madden",
+    "what is joe milton's contract with the cowboys",
+    "what is joe milton's nickname",
+    "what is joe milton stats"
+   ],
+   "who is joe milton": [
+    "who is joe milton",
+    "who is joe milton iii",
+    "who is joe milton's girlfriend",
+    "who is joe milton playing for",
+    "who is joe milton playing for now",
+    "who is joe milton for the eagles",
+    "who is joe milton playing for in the nfl",
+    "who is joe milton for the cowboys",
+    "who is joe milton signed to",
+    "who is joe milton in the nfl"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-28",
+    true
+   ]
+  ]
  }
 }
