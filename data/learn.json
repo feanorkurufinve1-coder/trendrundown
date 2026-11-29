@@ -1,5 +1,5 @@
 {
- "made": "2026-11-29T06:03:34+00:00",
+ "made": "2026-11-29T06:17:23+00:00",
  "pages": 494,
  "summary": {
   "kind": {
@@ -12,7 +12,7 @@
    },
    "law": {
     "pages": 15,
-    "with_impr_%": 7,
+    "with_impr_%": 13,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -33,7 +33,7 @@
    },
    "person": {
     "pages": 64,
-    "with_impr_%": 27,
+    "with_impr_%": 23,
     "top3_%": 3,
     "clicks": 15,
     "clicks_per_page": 0.23
@@ -54,7 +54,7 @@
    },
    "term": {
     "pages": 193,
-    "with_impr_%": 11,
+    "with_impr_%": 12,
     "top3_%": 1,
     "clicks": 36,
     "clicks_per_page": 0.19
@@ -135,7 +135,7 @@
    },
    "none": {
     "pages": 63,
-    "with_impr_%": 5,
+    "with_impr_%": 6,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -163,7 +163,7 @@
    },
    "who": {
     "pages": 69,
-    "with_impr_%": 26,
+    "with_impr_%": 25,
     "top3_%": 1,
     "clicks": 6,
     "clicks_per_page": 0.09
@@ -185,18 +185,18 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 456,
+    "pages": 454,
     "with_impr_%": 7,
     "top3_%": 0,
     "clicks": 33,
     "clicks_per_page": 0.07
    },
    "True": {
-    "pages": 38,
+    "pages": 40,
     "with_impr_%": 100,
     "top3_%": 8,
     "clicks": 22,
-    "clicks_per_page": 0.58
+    "clicks_per_page": 0.55
    }
   }
  },
@@ -229,7 +229,7 @@
    "title_len": 59,
    "age_days": 23.5,
    "rival_exact": null,
-   "impr": 1573,
+   "impr": 1579,
    "clicks": 9,
    "best_pos": 2,
    "title_matches_top_query": true,
@@ -248,7 +248,7 @@
    "title_len": 65,
    "age_days": 22.4,
    "rival_exact": null,
-   "impr": 1246,
+   "impr": 951,
    "clicks": 6,
    "best_pos": 9,
    "title_matches_top_query": true,
@@ -286,7 +286,7 @@
    "title_len": 68,
    "age_days": 22.7,
    "rival_exact": null,
-   "impr": 26,
+   "impr": 27,
    "clicks": 2,
    "best_pos": 3.5,
    "title_matches_top_query": false,
@@ -324,9 +324,9 @@
    "title_len": 59,
    "age_days": 27.7,
    "rival_exact": null,
-   "impr": 157,
+   "impr": 165,
    "clicks": 1,
-   "best_pos": 5,
+   "best_pos": 4,
    "title_matches_top_query": true,
    "top_queries": [
     "gen z regelt",
@@ -349,25 +349,6 @@
    "title_matches_top_query": false,
    "top_queries": [
     "does the one about matthew perry focus on how matthew perry died?"
-   ]
-  },
-  {
-   "slug": "ligue-1",
-   "title": "What is Ligue 1? France's top soccer league, explained",
-   "kind": "organization",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 54,
-   "age_days": 15.6,
-   "rival_exact": null,
-   "impr": 309,
-   "clicks": 0,
-   "best_pos": 5.7,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "ligue 1",
-    "what is ligue 1",
-    "what's ligue 1"
    ]
   },
   {
@@ -398,7 +379,7 @@
    "title_len": 24,
    "age_days": 34.0,
    "rival_exact": null,
-   "impr": 178,
+   "impr": 142,
    "clicks": 0,
    "best_pos": 3.7,
    "title_matches_top_query": false,
@@ -417,7 +398,7 @@
    "title_len": 56,
    "age_days": 16.6,
    "rival_exact": null,
-   "impr": 146,
+   "impr": 136,
    "clicks": 0,
    "best_pos": 4.8,
    "title_matches_top_query": true,
@@ -436,7 +417,7 @@
    "title_len": 56,
    "age_days": 16.6,
    "rival_exact": null,
-   "impr": 129,
+   "impr": 127,
    "clicks": 0,
    "best_pos": 10,
    "title_matches_top_query": true,
@@ -466,6 +447,25 @@
    ]
   },
   {
+   "slug": "ligue-1",
+   "title": "What is Ligue 1? France's top soccer league, explained",
+   "kind": "organization",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 54,
+   "age_days": 15.6,
+   "rival_exact": null,
+   "impr": 86,
+   "clicks": 0,
+   "best_pos": 5.7,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "ligue 1",
+    "what is ligue 1",
+    "what's ligue 1"
+   ]
+  },
+  {
    "slug": "exhibition-game",
    "title": "What is an exhibition game in basketball? A tune-up that doesn't count",
    "kind": "term",
@@ -474,33 +474,14 @@
    "title_len": 70,
    "age_days": 16.6,
    "rival_exact": null,
-   "impr": 85,
+   "impr": 74,
    "clicks": 0,
-   "best_pos": 5.3,
+   "best_pos": 5,
    "title_matches_top_query": true,
    "top_queries": [
     "what is an exhibition game in basketball",
-    "exhibition game basketball",
-    "exhibition game basketball meaning"
-   ]
-  },
-  {
-   "slug": "ali-g",
-   "title": "Who is the Ali G character?",
-   "kind": "other",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 27,
-   "age_days": 31.9,
-   "rival_exact": null,
-   "impr": 50,
-   "clicks": 0,
-   "best_pos": 5,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "is ali g british",
-    "where is ali g from",
-    "when did ali g first appear on tv"
+    "exhibition game basketball meaning",
+    "exhibition game basketball"
    ]
   },
   {
@@ -550,14 +531,33 @@
    "title_len": 64,
    "age_days": 16.6,
    "rival_exact": null,
-   "impr": 34,
+   "impr": 37,
    "clicks": 0,
-   "best_pos": 8.7,
+   "best_pos": 6,
    "title_matches_top_query": true,
    "top_queries": [
     "game time decision",
     "game day decision meaning",
     "game time decision meaning"
+   ]
+  },
+  {
+   "slug": "ali-g",
+   "title": "Who is the Ali G character?",
+   "kind": "other",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 27,
+   "age_days": 31.9,
+   "rival_exact": null,
+   "impr": 30,
+   "clicks": 0,
+   "best_pos": 8,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "is ali g british",
+    "where is ali g from",
+    "when did ali g first appear on tv"
    ]
   },
   {
@@ -606,7 +606,7 @@
    "title_len": 23,
    "age_days": 30.6,
    "rival_exact": null,
-   "impr": 29,
+   "impr": 26,
    "clicks": 0,
    "best_pos": 1,
    "title_matches_top_query": true,
@@ -641,7 +641,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 38,
-   "age_days": 29.6,
+   "age_days": 29.7,
    "rival_exact": null,
    "impr": 22,
    "clicks": 0,
@@ -651,25 +651,6 @@
     "west texas interm",
     "wti wiki",
     "wti stands for"
-   ]
-  },
-  {
-   "slug": "senior-secured-debt",
-   "title": "What is senior secured debt?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 28,
-   "age_days": 31.4,
-   "rival_exact": null,
-   "impr": 21,
-   "clicks": 0,
-   "best_pos": 6,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "senior secured lending",
-    "senior secured loans",
-    "senior secured loan"
    ]
   },
   {
@@ -692,25 +673,6 @@
    ]
   },
   {
-   "slug": "aj-dybantsa",
-   "title": "Who is AJ Dybantsa?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 19,
-   "age_days": 33.3,
-   "rival_exact": null,
-   "impr": 18,
-   "clicks": 0,
-   "best_pos": 25.4,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "aj dybantsa",
-    "aj dybantsa age",
-    "aj dybansta"
-   ]
-  },
-  {
    "slug": "nasdaq-100",
    "title": "What is the Nasdaq 100? Index of 100 large non-financial firms",
    "kind": "term",
@@ -730,58 +692,60 @@
    ]
   },
   {
-   "slug": "philip-rivers",
-   "title": "Who is Philip Rivers?",
+   "slug": "aj-dybantsa",
+   "title": "Who is AJ Dybantsa?",
    "kind": "person",
    "source": "auto",
    "q_word": "who",
-   "title_len": 21,
-   "age_days": 31.9,
+   "title_len": 19,
+   "age_days": 33.3,
    "rival_exact": null,
-   "impr": 13,
+   "impr": 16,
    "clicks": 0,
-   "best_pos": 10.6,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "philip rivers nc state",
-    "philip rivers nc state coach"
-   ]
-  },
-  {
-   "slug": "manuel-pellegrini",
-   "title": "Who is Manuel Pellegrini?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 25,
-   "age_days": 34.7,
-   "rival_exact": null,
-   "impr": 8,
-   "clicks": 0,
-   "best_pos": 20.8,
+   "best_pos": 24.9,
    "title_matches_top_query": true,
    "top_queries": [
-    "manuel pellegrini",
-    "pelegrini"
+    "aj dybantsa",
+    "aj dybantsa age",
+    "aj dybansta"
    ]
   },
   {
-   "slug": "optical-networking",
-   "title": "What is optical networking?",
+   "slug": "senior-secured-debt",
+   "title": "What is senior secured debt?",
    "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 27,
-   "age_days": 32.7,
+   "title_len": 28,
+   "age_days": 31.4,
    "rival_exact": null,
-   "impr": 8,
+   "impr": 15,
    "clicks": 0,
-   "best_pos": 56.7,
+   "best_pos": 6,
    "title_matches_top_query": false,
    "top_queries": [
-    "optical networking market",
-    "optical network",
-    "optical networking"
+    "senior secured lending",
+    "senior secured loans",
+    "senior secured loan"
+   ]
+  },
+  {
+   "slug": "generic-congressional-ballot",
+   "title": "What is the generic congressional ballot: party preference poll for 2026",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 72,
+   "age_days": 27.0,
+   "rival_exact": null,
+   "impr": 11,
+   "clicks": 0,
+   "best_pos": 6,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "what is the generic ballot",
+    "what is a generic congressional ballot",
+    "generic congressional ballot"
    ]
   },
   {
@@ -791,7 +755,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 32,
-   "age_days": 30.4,
+   "age_days": 30.5,
    "rival_exact": null,
    "impr": 8,
    "clicks": 0,
@@ -804,23 +768,6 @@
    ]
   },
   {
-   "slug": "pro-and-tell-apple-event",
-   "title": "Pro and tell Apple event: Oct. 28, 2026 in Los Angeles, touchscreen MacBook Pro",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "none",
-   "title_len": 79,
-   "age_days": 25.0,
-   "rival_exact": null,
-   "impr": 7,
-   "clicks": 0,
-   "best_pos": 6.3,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "pro and tell"
-   ]
-  },
-  {
    "slug": "riverchase-galleria",
    "title": "What is the Riverchase Galleria?",
    "kind": "other",
@@ -829,7 +776,7 @@
    "title_len": 32,
    "age_days": 29.5,
    "rival_exact": null,
-   "impr": 7,
+   "impr": 8,
    "clicks": 0,
    "best_pos": 10,
    "title_matches_top_query": true,
@@ -837,6 +784,24 @@
     "riverchase galleria",
     "riverchase galleria",
     "riverchase"
+   ]
+  },
+  {
+   "slug": "manuel-pellegrini",
+   "title": "Who is Manuel Pellegrini?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 25,
+   "age_days": 34.7,
+   "rival_exact": null,
+   "impr": 7,
+   "clicks": 0,
+   "best_pos": 21.2,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "manuel pellegrini",
+    "pelegrini"
    ]
   },
   {
@@ -855,44 +820,6 @@
    "top_queries": [
     "katarzyna kawa",
     "kawa tennis"
-   ]
-  },
-  {
-   "slug": "james-reece",
-   "title": "Who is James Reece in The Terminal List?",
-   "kind": "other",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 40,
-   "age_days": 35.6,
-   "rival_exact": null,
-   "impr": 6,
-   "clicks": 0,
-   "best_pos": 13.5,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "terminal list reece",
-    "reece terminal list",
-    "james reece the terminal list"
-   ]
-  },
-  {
-   "slug": "cesc-fabregas",
-   "title": "Who is Cesc Fabregas's coach? Como's manager",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 44,
-   "age_days": 34.7,
-   "rival_exact": null,
-   "impr": 6,
-   "clicks": 0,
-   "best_pos": 7,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "como manager",
-    "como.manager",
-    "como's manager"
    ]
   },
   {
@@ -933,22 +860,22 @@
    ]
   },
   {
-   "slug": "generic-congressional-ballot",
-   "title": "What is the generic congressional ballot: party preference poll for 2026",
+   "slug": "consent-decree",
+   "title": "What is a consent decree? Meaning and recent DOJ cases",
    "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 72,
-   "age_days": 27.0,
+   "title_len": 54,
+   "age_days": 23.5,
    "rival_exact": null,
    "impr": 6,
    "clicks": 0,
-   "best_pos": 6,
-   "title_matches_top_query": true,
+   "best_pos": 38,
+   "title_matches_top_query": false,
    "top_queries": [
-    "what is the generic ballot",
-    "what is a generic congressional ballot",
-    "define generic ballot"
+    "what does consent decree mean",
+    "consent decree definition",
+    "federal consent decree meaning"
    ]
   },
   {
@@ -971,93 +898,59 @@
    ]
   },
   {
-   "slug": "wta-tennis",
-   "title": "What does WTA stand for in tennis? The women's tour explained",
-   "kind": "organization",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 61,
-   "age_days": 14.7,
-   "rival_exact": null,
-   "impr": 5,
-   "clicks": 0,
-   "best_pos": 60,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "wta tennis",
-    "tennis wta"
-   ]
-  },
-  {
-   "slug": "lask",
-   "title": "What is LASK football club?",
-   "kind": "organization",
+   "slug": "cesc-fabregas",
+   "title": "Who is Cesc Fabregas's coach? Como's manager",
+   "kind": "person",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 27,
-   "age_days": 34.7,
+   "q_word": "who",
+   "title_len": 44,
+   "age_days": 34.8,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
    "best_pos": 8.7,
    "title_matches_top_query": false,
    "top_queries": [
-    "lask country",
-    "lask what country"
+    "como manager",
+    "como.manager",
+    "como coach"
    ]
   },
   {
-   "slug": "wbc-super-middleweight-title",
-   "title": "What is the WBC super middleweight title?",
+   "slug": "optical-networking",
+   "title": "What is optical networking?",
    "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 41,
-   "age_days": 34.0,
-   "rival_exact": null,
-   "impr": 5,
-   "clicks": 0,
-   "best_pos": 9.3,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "wbc super middleweight title",
-    "super middleweight title"
-   ]
-  },
-  {
-   "slug": "hnry-stadium",
-   "title": "Where is Hnry Stadium in Wellington?",
-   "kind": "place",
-   "source": "auto",
-   "q_word": "where",
-   "title_len": 36,
+   "title_len": 27,
    "age_days": 32.8,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
-   "best_pos": 18.7,
-   "title_matches_top_query": true,
+   "best_pos": 56.7,
+   "title_matches_top_query": false,
    "top_queries": [
-    "hnry stadium, wellington",
-    "hnry stadium wellington"
+    "optical networking market",
+    "optical network"
    ]
   },
   {
-   "slug": "consent-decree",
-   "title": "What is a consent decree? Meaning and recent DOJ cases",
+   "slug": "designated-for-assignment",
+   "title": "What does designated for assignment mean? DFA in baseball",
    "kind": "term",
-   "source": "auto",
+   "source": "manual",
    "q_word": "what",
-   "title_len": 54,
+   "title_len": 57,
    "age_days": 23.5,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
-   "best_pos": 38,
-   "title_matches_top_query": false,
+   "best_pos": 11,
+   "title_matches_top_query": true,
    "top_queries": [
-    "what does consent decree mean",
-    "consent decree definition"
+    "what does designated for assignment in baseball mean",
+    "dfa mlb",
+    "dfa in baseball"
    ]
   },
   {
@@ -1077,6 +970,41 @@
     "what does non tender mean in baseball",
     "non-tender",
     "baseball non tender meaning"
+   ]
+  },
+  {
+   "slug": "pro-and-tell-apple-event",
+   "title": "Pro and tell Apple event: Oct. 28, 2026 in Los Angeles, touchscreen MacBook Pro",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "none",
+   "title_len": 79,
+   "age_days": 25.0,
+   "rival_exact": null,
+   "impr": 4,
+   "clicks": 0,
+   "best_pos": 3.8,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "pro and tell"
+   ]
+  },
+  {
+   "slug": "james-reece",
+   "title": "Who is James Reece in The Terminal List?",
+   "kind": "other",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 40,
+   "age_days": 35.6,
+   "rival_exact": null,
+   "impr": 4,
+   "clicks": 0,
+   "best_pos": 14,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "reece terminal list",
+    "james reece the terminal list"
    ]
   },
   {
@@ -1116,22 +1044,22 @@
    ]
   },
   {
-   "slug": "ali-g-in-da-house",
-   "title": "What is Ali G in Da House?",
-   "kind": "product",
+   "slug": "dfb-pokal",
+   "title": "What is the DFB-Pokal?",
+   "kind": "event",
    "source": "auto",
    "q_word": "what",
-   "title_len": 26,
-   "age_days": 31.9,
+   "title_len": 22,
+   "age_days": 32.5,
    "rival_exact": null,
    "impr": 4,
    "clicks": 0,
-   "best_pos": 4,
-   "title_matches_top_query": false,
+   "best_pos": 7,
+   "title_matches_top_query": true,
    "top_queries": [
-    "ali g in da usa",
-    "ali g in da house",
-    "ali g in da hood"
+    "dfb-pokal what is it",
+    "dfb-pokal",
+    "dfb pokal explained"
    ]
   },
   {
@@ -1169,6 +1097,25 @@
    ]
   },
   {
+   "slug": "dirk-kuyt",
+   "title": "Who is Dirk Kuyt? Former Liverpool star now leads Fenerbahçe",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 60,
+   "age_days": 24.5,
+   "rival_exact": null,
+   "impr": 4,
+   "clicks": 0,
+   "best_pos": 44,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "dirk kuyt liverpool",
+    "dirk kuyt holland",
+    "dirk kuyt footballer"
+   ]
+  },
+  {
    "slug": "cybercab",
    "title": "What is a Cybercab? Tesla's two-seat robotaxi, built in Austin, Texas",
    "kind": "product",
@@ -1203,20 +1150,20 @@
    ]
   },
   {
-   "slug": "nate-eaton",
-   "title": "Who is Nate Eaton?",
-   "kind": "person",
+   "slug": "hnry-stadium",
+   "title": "Where is Hnry Stadium in Wellington?",
+   "kind": "place",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 18,
-   "age_days": 30.5,
+   "q_word": "where",
+   "title_len": 36,
+   "age_days": 32.8,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
-   "best_pos": 22.3,
+   "best_pos": 18.7,
    "title_matches_top_query": true,
    "top_queries": [
-    "nate eaton"
+    "hnry stadium, wellington"
    ]
   },
   {
@@ -1255,37 +1202,37 @@
    ]
   },
   {
-   "slug": "tommy-carr",
-   "title": "Who is Tommy Carr, Michigan quarterback?",
-   "kind": "person",
+   "slug": "lask",
+   "title": "What is LASK football club?",
+   "kind": "organization",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 40,
-   "age_days": 33.8,
+   "q_word": "what",
+   "title_len": 27,
+   "age_days": 34.7,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 12,
-   "title_matches_top_query": true,
+   "best_pos": 8,
+   "title_matches_top_query": false,
    "top_queries": [
-    "tommy carr"
+    "lask country"
    ]
   },
   {
-   "slug": "fedex-cup",
-   "title": "What are the FedEx Cup standings?",
-   "kind": "other",
+   "slug": "wbc-super-middleweight-title",
+   "title": "What is the WBC super middleweight title?",
+   "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 33,
-   "age_days": 33.7,
+   "title_len": 41,
+   "age_days": 34.0,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 67.5,
+   "best_pos": 9.5,
    "title_matches_top_query": true,
    "top_queries": [
-    "fedex cup standings"
+    "super middleweight title"
    ]
   },
   {
@@ -1295,7 +1242,7 @@
    "source": "auto",
    "q_word": "where",
    "title_len": 26,
-   "age_days": 33.4,
+   "age_days": 33.5,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1306,21 +1253,20 @@
    ]
   },
   {
-   "slug": "dfb-pokal",
-   "title": "What is the DFB-Pokal?",
-   "kind": "event",
+   "slug": "nate-eaton",
+   "title": "Who is Nate Eaton?",
+   "kind": "person",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 22,
-   "age_days": 32.5,
+   "q_word": "who",
+   "title_len": 18,
+   "age_days": 30.5,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 70,
-   "title_matches_top_query": false,
+   "best_pos": 24.5,
+   "title_matches_top_query": true,
    "top_queries": [
-    "deutscher cup",
-    "bundesliga cup"
+    "nate eaton"
    ]
   },
   {
@@ -1330,7 +1276,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 66,
-   "age_days": 28.1,
+   "age_days": 28.2,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1339,23 +1285,6 @@
    "top_queries": [
     "darius acuff jr drip",
     "acuff"
-   ]
-  },
-  {
-   "slug": "designated-for-assignment",
-   "title": "What does designated for assignment mean? DFA in baseball",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 57,
-   "age_days": 23.5,
-   "rival_exact": null,
-   "impr": 2,
-   "clicks": 0,
-   "best_pos": 49.5,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what does designated for assignment in baseball mean"
    ]
   },
   {
@@ -1394,20 +1323,37 @@
    ]
   },
   {
-   "slug": "bryce-underwood",
-   "title": "Who is Bryce Underwood of Michigan?",
-   "kind": "person",
+   "slug": "fedex-cup",
+   "title": "What are the FedEx Cup standings?",
+   "kind": "other",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 35,
-   "age_days": 33.8,
+   "q_word": "what",
+   "title_len": 33,
+   "age_days": 33.7,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 10,
+   "best_pos": 31,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "fedex cup projected standings"
+   ]
+  },
+  {
+   "slug": "france-football",
+   "title": "Who runs France Football magazine?",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 34,
+   "age_days": 33.4,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 30,
    "title_matches_top_query": true,
    "top_queries": [
-    "bryce underwood"
+    "france football magazine"
    ]
   },
   {
@@ -1445,6 +1391,57 @@
    ]
   },
   {
+   "slug": "ali-g-in-da-house",
+   "title": "What is Ali G in Da House?",
+   "kind": "product",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 26,
+   "age_days": 31.9,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 10,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "ali g in da house"
+   ]
+  },
+  {
+   "slug": "nba-flopping-rule",
+   "title": "What is the NBA flopping rule?",
+   "kind": "law",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 30,
+   "age_days": 31.1,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "flopping technical foul"
+   ]
+  },
+  {
+   "slug": "tornado-watch-vs-warning",
+   "title": "Difference between tornado watch and tornado warning: watch means possible",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "none",
+   "title_len": 74,
+   "age_days": 25.5,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 20,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "difference between a tornado watch and tornado warning"
+   ]
+  },
+  {
    "slug": "alaska-ranked-choice-voting",
    "title": "How does Alaska ranked choice voting work? Peltola won outright",
    "kind": "law",
@@ -1460,6 +1457,38 @@
    "top_queries": [
     "alaska ranked choice"
    ]
+  },
+  {
+   "slug": "record-vs-song-of-the-year",
+   "title": "What is the difference between Record of the Year and Song of the Year?",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 71,
+   "age_days": 21.7,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 11,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "difference between song of the year and record"
+   ]
+  },
+  {
+   "slug": "wta-tennis",
+   "title": "What does WTA stand for in tennis? The women's tour explained",
+   "kind": "organization",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 61,
+   "age_days": 14.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
   },
   {
    "slug": "interstate-395-bridge",
@@ -1498,7 +1527,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 34,
-   "age_days": 36.4,
+   "age_days": 36.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1558,7 +1587,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 41,
-   "age_days": 36.2,
+   "age_days": 36.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1678,7 +1707,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 45,
-   "age_days": 34.7,
+   "age_days": 34.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1693,7 +1722,7 @@
    "source": "auto",
    "q_word": "how",
    "title_len": 42,
-   "age_days": 34.7,
+   "age_days": 34.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1708,7 +1737,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 18,
-   "age_days": 34.7,
+   "age_days": 34.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1723,7 +1752,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 36,
-   "age_days": 34.7,
+   "age_days": 34.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1828,7 +1857,37 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 33,
-   "age_days": 33.9,
+   "age_days": 34.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "tommy-carr",
+   "title": "Who is Tommy Carr, Michigan quarterback?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 40,
+   "age_days": 33.8,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "bryce-underwood",
+   "title": "Who is Bryce Underwood of Michigan?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 35,
+   "age_days": 33.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1859,21 +1918,6 @@
    "q_word": "what",
    "title_len": 60,
    "age_days": 27.5,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "france-football",
-   "title": "Who runs France Football magazine?",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 34,
-   "age_days": 33.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2002,6 +2046,21 @@
    "top_queries": []
   },
   {
+   "slug": "philip-rivers",
+   "title": "Who is Philip Rivers?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 21,
+   "age_days": 31.9,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "nyu-langone-health",
    "title": "What is NYU Langone Health's Kips Bay expansion?",
    "kind": "organization",
@@ -2062,21 +2121,6 @@
    "top_queries": []
   },
   {
-   "slug": "nba-flopping-rule",
-   "title": "What is the NBA flopping rule?",
-   "kind": "law",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 30,
-   "age_days": 31.1,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "keaton-wagler",
    "title": "What is Keaton Wagler?",
    "kind": "other",
@@ -2128,7 +2172,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 22,
-   "age_days": 30.4,
+   "age_days": 30.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2188,7 +2232,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 20,
-   "age_days": 29.6,
+   "age_days": 29.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2308,7 +2352,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 64,
-   "age_days": 28.5,
+   "age_days": 28.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2323,7 +2367,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 77,
-   "age_days": 28.5,
+   "age_days": 28.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2458,7 +2502,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 69,
-   "age_days": 27.3,
+   "age_days": 27.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2473,7 +2517,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 61,
-   "age_days": 27.2,
+   "age_days": 27.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2533,7 +2577,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 63,
-   "age_days": 26.5,
+   "age_days": 26.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2692,21 +2736,6 @@
    "top_queries": []
   },
   {
-   "slug": "tornado-watch-vs-warning",
-   "title": "Difference between tornado watch and tornado warning: watch means possible",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "none",
-   "title_len": 74,
-   "age_days": 25.5,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "bodo-glimt",
    "title": "What is Bodo Glimt: Norwegian club playing Lille on 3 Nov.",
    "kind": "other",
@@ -2803,7 +2832,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 66,
-   "age_days": 25.1,
+   "age_days": 25.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2924,21 +2953,6 @@
    "q_word": "who",
    "title_len": 71,
    "age_days": 24.6,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "dirk-kuyt",
-   "title": "Who is Dirk Kuyt? Former Liverpool star now leads Fenerbahçe",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 60,
-   "age_days": 24.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3163,7 +3177,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 59,
-   "age_days": 24.1,
+   "age_days": 24.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3223,7 +3237,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 55,
-   "age_days": 24.0,
+   "age_days": 24.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4063,7 +4077,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 62,
-   "age_days": 21.5,
+   "age_days": 21.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4108,7 +4122,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 78,
-   "age_days": 21.3,
+   "age_days": 21.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4123,7 +4137,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 61,
-   "age_days": 21.3,
+   "age_days": 21.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4228,7 +4242,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 21.0,
+   "age_days": 21.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4528,7 +4542,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 65,
-   "age_days": 19.1,
+   "age_days": 19.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4753,7 +4767,7 @@
    "source": "longtail",
    "q_word": "is",
    "title_len": 77,
-   "age_days": 18.5,
+   "age_days": 18.6,
    "rival_exact": 0,
    "impr": 0,
    "clicks": 0,
@@ -5068,7 +5082,7 @@
    "source": "manual",
    "q_word": "when",
    "title_len": 58,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5173,7 +5187,7 @@
    "source": "manual",
    "q_word": "did",
    "title_len": 62,
-   "age_days": 14.5,
+   "age_days": 14.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5383,7 +5397,7 @@
    "source": "manual",
    "q_word": "none",
    "title_len": 63,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5848,7 +5862,7 @@
    "source": "manual",
    "q_word": "is",
    "title_len": 63,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": 3,
    "impr": 0,
    "clicks": 0,
@@ -5923,7 +5937,7 @@
    "source": "manual",
    "q_word": "none",
    "title_len": 62,
-   "age_days": 4.5,
+   "age_days": 4.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5998,7 +6012,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 65,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6043,7 +6057,7 @@
    "source": "manual",
    "q_word": "when",
    "title_len": 70,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6133,7 +6147,7 @@
    "source": "manual",
    "q_word": "none",
    "title_len": 67,
-   "age_days": 14.5,
+   "age_days": 14.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6223,7 +6237,7 @@
    "source": "manual",
    "q_word": "is",
    "title_len": 65,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6239,21 +6253,6 @@
    "q_word": "what",
    "title_len": 68,
    "age_days": 23.5,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "record-vs-song-of-the-year",
-   "title": "What is the difference between Record of the Year and Song of the Year?",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 71,
-   "age_days": 21.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6493,7 +6492,7 @@
    "source": "manual",
    "q_word": "none",
    "title_len": 61,
-   "age_days": 4.5,
+   "age_days": 4.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6523,7 +6522,7 @@
    "source": "manual",
    "q_word": "none",
    "title_len": 68,
-   "age_days": 4.5,
+   "age_days": 4.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6553,7 +6552,7 @@
    "source": "manual",
    "q_word": "is",
    "title_len": 64,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6853,7 +6852,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -7213,7 +7212,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 18.6,
+   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -7798,7 +7797,7 @@
    "source": "manual",
    "q_word": "why",
    "title_len": 62,
-   "age_days": 14.5,
+   "age_days": 14.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
