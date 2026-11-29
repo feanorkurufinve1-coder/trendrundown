@@ -10566,7 +10566,7 @@
   ]
  },
  "october-2026-cpi-no-annual-rate": {
-  "time": "2026-11-28T19:18:09+00:00",
+  "time": "2026-11-29T19:31:58+00:00",
   "query": "why no annual inflation rate for october cpi",
   "in_suggest": false,
   "suggest": {
@@ -10574,13 +10574,13 @@
     "consumer price index",
     "consumer price index 2026",
     "consumer price index last 10 years",
-    "consumer price index calculator",
     "consumer price index definition",
     "consumer price index for all urban consumers",
     "consumer price index formula",
+    "consumer price index calculator",
     "consumer price index today",
-    "consumer price index september 2026",
-    "consumer price index (cpi)"
+    "consumer price index (cpi)",
+    "consumer price index september 2026"
    ],
    "what is consumer price index": [
     "what is consumer price index",
@@ -10598,10 +10598,6 @@
    "no annual inflation rate october cpi": []
   },
   "history": [
-   [
-    "2026-11-15",
-    false
-   ],
    [
     "2026-11-16",
     false
@@ -10653,11 +10649,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "sierra-winter-storm-warning": {
-  "time": "2026-11-28T19:18:10+00:00",
+  "time": "2026-11-29T19:31:59+00:00",
   "query": "sierra winter storm warning",
   "in_suggest": true,
   "suggest": {
@@ -10695,10 +10695,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10749,11 +10745,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "ss-united-states-sinking": {
-  "time": "2026-11-28T19:18:13+00:00",
+  "time": "2026-11-29T19:32:01+00:00",
   "query": "ss united states sinking",
   "in_suggest": true,
   "suggest": {
@@ -10765,9 +10765,9 @@
     "ss united states artificial reef",
     "ss united states interior",
     "ss united states top speed",
+    "ss united states oil",
     "ss united states will be scrapped",
-    "ss united states vs titanic",
-    "ss united states model"
+    "ss united states sinking location"
    ],
    "what is ss united states": [
     "what is ss united states",
@@ -10790,15 +10790,11 @@
     "ss united states sinking video",
     "ss united states sinking location map",
     "ss united states sinking date and location",
-    "ss united states sinking time",
-    "ss united states sinking why"
+    "ss united states sinking coordinates",
+    "ss united states sinking time"
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -10850,24 +10846,28 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "stacy-keach-death": {
-  "time": "2026-11-28T19:18:14+00:00",
+  "time": "2026-11-29T19:32:02+00:00",
   "query": "stacy keach death",
   "in_suggest": true,
   "suggest": {
    "stacy keach": [
     "stacy keach",
-    "stacy keach movies and tv shows",
     "stacy keach sr",
     "stacy keach net worth",
-    "stacy keach movies and shows",
     "stacy keach movies",
+    "stacy keach movies and shows",
     "stacy keach tv shows",
+    "stacy keach funeral",
     "stacy keach cleft lip",
-    "stacy keach imdb",
+    "stacy keach jr",
     "stacy keach mike hammer"
    ],
    "what is stacy keach": [
@@ -10897,10 +10897,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10951,28 +10947,32 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-time-does-gta-6-unlock": {
-  "time": "2026-11-28T19:18:16+00:00",
+  "time": "2026-11-29T19:32:04+00:00",
   "query": "what time does gta 6 unlock",
   "in_suggest": true,
   "suggest": {
    "grand theft auto vi": [
     "grand theft auto vi",
     "grand theft auto vice city",
-    "grand theft auto vi release date",
     "grand theft auto vi playstation 5 store",
+    "grand theft auto vi release date",
     "grand theft auto vi pc",
     "grand theft auto vi ultimate edition",
-    "grand theft auto vi ps5",
-    "grand theft auto vi xbox",
     "grand theft auto vi video game release news",
-    "grand theft auto vi reviews"
+    "grand theft auto vi ps5",
+    "grand theft auto vi reviews",
+    "grand theft auto vi xbox"
    ],
    "what is grand theft auto vi": [
-    "what is grand theft auto vi about",
+    "what is grand theft auto vi",
     "what is grand theft auto vi ultimate edition upgrade",
     "what is grand theft auto video game",
     "what is grand theft auto vi rated",
@@ -11006,10 +11006,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11059,6 +11055,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -12428,41 +12428,37 @@
   ]
  },
  "noreaster-first-snow-november-2026": {
-  "time": "2026-11-28T19:18:08+00:00",
+  "time": "2026-11-29T19:31:56+00:00",
   "query": "nor'easter first snow",
   "in_suggest": false,
   "suggest": {
    "nor'easter": [
     "nor'easter",
-    "nor'easter meaning",
     "nor'easter storm",
-    "nor'easters acapella",
+    "nor'easter meaning",
     "nor'easter vs hurricane",
-    "nor'easter 2026",
-    "nor'easter train",
     "nor'easter this weekend",
-    "nor'easter cocktail",
-    "nor'easter patriots jersey"
+    "nor'easter nj",
+    "nor'easter hockey",
+    "nor'easter 2026",
+    "nor'easter nick",
+    "nor'easter mountain coaster"
    ],
    "what is nor'easter": [
     "what is nor'easter",
     "what is nor'easter storm",
     "what is nor'easter mean",
+    "what is nor'easter short for",
     "what is nor'easter weather",
     "what is nor'easter season",
-    "what is nor'easter short for",
+    "what is nor'easter nyc",
     "what is nor'easter and why is it called that",
     "what is nor'easter 2026",
-    "what is nor'easter nyc",
     "what is a nor’easter"
    ],
    "nor'easter first snow": []
   },
   "history": [
-   [
-    "2026-11-15",
-    false
-   ],
    [
     "2026-11-16",
     false
@@ -12514,11 +12510,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "who-won-mvp-2026": {
-  "time": "2026-11-28T19:18:17+00:00",
+  "time": "2026-11-29T19:32:05+00:00",
   "query": "who won mvp 2026",
   "in_suggest": true,
   "suggest": {
@@ -12532,7 +12532,7 @@
     "2026 mlb mvp announcement",
     "2026 mlb mvp finalists",
     "2026 mlb mvp predictions",
-    "2026 mlb mvp awards"
+    "2026 mlb mvp voting"
    ],
    "what is 2026 mlb mvp": [],
    "who won mvp 2026": [
@@ -12562,10 +12562,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -12615,6 +12611,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -13325,21 +13325,21 @@
   ]
  },
  "why-were-all-flights-grounded": {
-  "time": "2026-11-28T19:18:20+00:00",
+  "time": "2026-11-29T19:32:08+00:00",
   "query": "why were all flights grounded",
   "in_suggest": true,
   "suggest": {
    "faa nationwide ground stop": [
     "faa nationwide ground stops history",
+    "faa nationwide ground stop hawaii flights",
+    "faa nationwide ground stop november 13",
     "faa nationwide ground stop what does that mean",
     "faa nationwide ground stop for flights",
+    "faa nationwide ground stop phoenix",
     "faa nationwide ground stop notam",
     "faa nationwide ground stop time",
     "faa nationwide ground stop duration",
-    "faa nationwide ground stop related to microsoft outage",
-    "faa nationwide ground stop why did it happen",
-    "faa nationwide ground stop what is it",
-    "faa nationwide ground stop november 13 2026 lifted"
+    "faa nationwide ground stop related to microsoft outage"
    ],
    "what is faa nationwide ground stop": [
     "what is faa nationwide ground stop today",
@@ -13364,6 +13364,7 @@
     "why were all flights grounded nationwide today"
    ],
    "all flights grounded": [
+    "all flights grounded today",
     "all flights grounded",
     "all flights grounded today usa",
     "all flights grounded what is going on",
@@ -13372,15 +13373,10 @@
     "all flights grounded today when did it start",
     "all flights grounded at what time",
     "all flights grounded in spanish",
-    "all flights grounded in the united states today",
-    "all flights grounded terrorist attack"
+    "all flights grounded in the united states today"
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -13431,6 +13427,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -13982,7 +13982,7 @@
   ]
  },
  "spacex-starship-caught-by-tower": {
-  "time": "2026-11-28T19:18:12+00:00",
+  "time": "2026-11-29T19:32:00+00:00",
   "query": "spacex starship catch",
   "in_suggest": true,
   "suggest": {
@@ -14017,17 +14017,13 @@
     "spacex starship catch location",
     "spacex starship catch plans",
     "spacex starship catch attempt",
+    "spacex starship catch video",
     "spacex starship catches booster",
     "spacex starship catch pins",
-    "spacex starship catch wallpaper",
-    "spacex starship catch replay"
+    "spacex starship catch wallpaper"
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -14079,11 +14075,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-is-bitcoin-down-november-2026": {
-  "time": "2026-11-28T19:18:19+00:00",
+  "time": "2026-11-29T19:32:06+00:00",
   "query": "why is bitcoin down",
   "in_suggest": true,
   "suggest": {
@@ -14131,14 +14131,10 @@
     "bitcoin down reddit",
     "bitcoin download apk",
     "bitcoin download app",
-    "bitcoin downfall"
+    "bitcoin downfall reason"
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -14189,6 +14185,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
