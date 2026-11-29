@@ -58,7 +58,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-11-28T21:02:38+00:00",
+   "at": "2026-11-29T03:17:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -70,7 +70,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-11-28T21:02:44+00:00",
+   "at": "2026-11-29T03:17:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -82,7 +82,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-11-28T21:02:50+00:00",
+   "at": "2026-11-29T03:17:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -238,7 +238,7 @@
   },
   {
    "url": "/x/apple-outage-november-17-2026",
-   "at": "2026-11-28T21:01:54+00:00",
+   "at": "2026-11-29T03:16:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -250,7 +250,7 @@
   },
   {
    "url": "/x/bay-area-waterspouts-tornado-warning",
-   "at": "2026-11-28T21:02:57+00:00",
+   "at": "2026-11-29T03:17:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -286,7 +286,7 @@
   },
   {
    "url": "/x/california-sues-openai",
-   "at": "2026-11-28T21:03:03+00:00",
+   "at": "2026-11-29T03:18:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -598,7 +598,7 @@
   },
   {
    "url": "/x/florida-flooding-november-18-2026",
-   "at": "2026-11-28T21:02:01+00:00",
+   "at": "2026-11-29T03:16:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -646,7 +646,7 @@
   },
   {
    "url": "/x/hakeem-jeffries-speaker-nomination",
-   "at": "2026-11-28T21:02:07+00:00",
+   "at": "2026-11-29T03:17:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -802,9 +802,9 @@
   },
   {
    "url": "/x/how-many-episodes-of-pride-and-prejudice-netflix",
-   "at": "2026-11-28T21:02:13+00:00",
+   "at": "2026-11-29T03:17:10+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -850,7 +850,7 @@
   },
   {
    "url": "/x/how-to-self-clean-a-washing-machine",
-   "at": "2026-11-28T21:02:20+00:00",
+   "at": "2026-11-29T03:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1102,7 +1102,7 @@
   },
   {
    "url": "/x/is-trinity-netflix-based-on-a-true-story",
-   "at": "2026-11-28T21:03:15+00:00",
+   "at": "2026-11-29T03:18:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1606,7 +1606,7 @@
   },
   {
    "url": "/x/robert-pattinson-james-bond",
-   "at": "2026-11-28T21:03:09+00:00",
+   "at": "2026-11-29T03:18:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2302,7 +2302,7 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-11-28T21:02:26+00:00",
+   "at": "2026-11-29T03:17:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2338,7 +2338,7 @@
   },
   {
    "url": "/x/what-is-the-pirate-shop-token-in-fortnite",
-   "at": "2026-11-28T21:02:32+00:00",
+   "at": "2026-11-29T03:17:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2998,7 +2998,7 @@
   },
   {
    "url": "/x/wta-tennis",
-   "at": "2026-11-28T21:01:48+00:00",
+   "at": "2026-11-29T03:16:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -3018,8 +3018,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 170,
+  "URL is unknown to Google": 169,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 11
+  "Discovered - currently not indexed": 12
  }
 }
