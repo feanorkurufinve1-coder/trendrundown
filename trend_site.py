@@ -4098,6 +4098,9 @@ p.dc::first-letter{float:left;font:400 64px/.82 "League Gothic","Oswald",Impact,
 .box{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:3px;padding:12px 16px;margin:8px 4px 14px}
 .answer{font:italic 20px/1.6 "Literata",Georgia,serif}
 .answer p{text-align:center!important;margin:0}
+.now{font:15px/1.55 "Literata",Georgia,serif;margin:-4px 4px 16px;padding:0 0 10px;border-bottom:1px solid var(--soft)}
+.now b{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin-right:4px}
+.now a{white-space:normal;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 .list{list-style:none;padding:0;margin:0}
 .list li{padding:8px 0;border-bottom:1px solid var(--soft);break-inside:avoid}
 .list .src{font:700 10.5px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em}
@@ -5019,6 +5022,7 @@ def build_explainer(x, topics):
 <p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
+{trending_now(x) if x.get("manual") else ""}
 {hero_x}
 {audio_player("x/" + x["slug"], ". ".join([x["title"], x["answer"], x.get("in_the_news", ""), x["body"]]))}
 {("<h2>" + ("Why people are talking about it" if x.get("trend") else "Why it's in the news") + "</h2><p>" + E(x["in_the_news"]) + "</p>") if x["in_the_news"].strip() else ""}
@@ -5102,6 +5106,21 @@ def radar_box(x):
 
 def page_kind(x):
     return "news" if x.get("news") else "trend" if x.get("trend") else "expl"
+
+
+def trending_now(x, k=3):
+    """29.11: строка «Trending now» сразу под коротким ответом — 3 самых свежих тренда. Люди из ChatGPT
+    смотрят страницу ~8 секунд и уходят (ответ они уже получили в чате) — даём им повод перейти дальше."""
+    items = sorted([y for y in EXPLAINERS.values() if y.get("manual") and y.get("trend") and y["slug"] != x["slug"]
+                    and not y["slug"].startswith(("internet-trends-this-week", "new-slang-"))],
+                   key=lambda y: y.get("first") or y.get("made") or "", reverse=True)[:k]
+    if not items:
+        return ""
+    def _q(t):
+        q = t.split("?")[0].strip()
+        return q + "?" if "?" in t else q
+    links = " · ".join(f'<a href="{E(y["slug"])}.html">{E(_q(y["title"]))}</a>' for y in items)
+    return f'<p class="now"><b>Trending now</b> {links}</p>'
 
 
 def more_pages(x, skip=(), k=6):
