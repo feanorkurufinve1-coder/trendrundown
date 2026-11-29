@@ -1,0 +1,53 @@
+{
+ "news": true,
+ "kind": "event",
+ "subject": "Manhattan Beach earthquake",
+ "query": "manhattan beach earthquake",
+ "title": "Manhattan Beach earthquake: How strong was it? Magnitude 5.0, no damage",
+ "answer": "The Manhattan Beach earthquake was a magnitude 5.0 quake (first reported as 4.7) that struck just off the coast of Los Angeles County at about 9:30 a.m. on Saturday, Nov. 28, 2026. It was felt across most of the L.A. basin, but fire officials found no significant damage or injuries.",
+ "in_the_news": "It was one of the strongest quakes centered in the Los Angeles area in more than a decade, and dozens of aftershocks — including a second quake of about 4.5 before noon — kept people searching \"earthquake near me\" through the weekend.",
+ "body": "The quake was centered roughly 3 to 4 miles west-southwest of Manhattan Beach, under Santa Monica Bay, at a depth of about 7.6 miles, according to U.S. Geological Survey data cited by Patch and KATU. Caltech's Southern California Seismic Network first put it at 4.7; the USGS event page later listed it at 5.0, the figure Los Angeles Mayor Karen Bass also used. The National Tsunami Warning Center said there was no tsunami threat.\n\nThe Los Angeles Fire Department switched to \"earthquake mode,\" a protocol in which crews from all 106 neighborhood fire stations survey their districts by ground, air and water. The department reported no structural damage or injuries in the city, and Manhattan Beach closed its pier as a precaution. Smaller quakes of magnitude 3.0, 3.5 and 3.8 followed within an hour, and KATU reported at least 40 aftershocks by midday plus a separate quake of about 4.5 offshore at 11:41 a.m.\n\nWhy a 5.0 felt so big: the quake was shallow and sat right next to millions of people, and seismologist Lucy Jones, quoted by the Westside Current, said it was \"clearly felt over most of the L.A. basin.\" She added that serious damage at this size was highly improbable — broken shelves and fallen objects typically start closer to magnitude 6. She said the motion was on a thrust fault, where one block of rock pushes up and over another, and that the Palos Verdes and Redondo Beach faults are candidates, though a quake this small and offshore may never be pinned to a single fault. Jones said the last time the L.A. metro area topped magnitude 5 was the La Habra earthquake in March 2014.\n\nWhat it means for you: aftershocks can keep coming for days, and Manhattan Beach officials told residents to stay prepared. The standard advice from the mayor and the city is to drop to the ground, take cover under a sturdy table and hold on until shaking stops — not to run outside. Many residents got a phone warning seconds before the shaking from ShakeAlert, the West Coast's early-warning system; Caltech's Allen Husker said it \"worked as designed.\" Californians who did not get an alert can check that emergency alerts are switched on in their phone settings or install the free MyShake app.",
+ "faq": [
+  {
+   "q": "Was the Manhattan Beach earthquake 4.7 or 5.0?",
+   "a": "Both numbers were reported. Caltech's first automatic estimate was 4.7, and the USGS event page later listed 5.0 after review. Early magnitudes are often revised in the first hours."
+  },
+  {
+   "q": "Was there a tsunami warning after the Los Angeles earthquake?",
+   "a": "No. The National Tsunami Warning Center said there was no danger of a tsunami from the Nov. 28 quake."
+  },
+  {
+   "q": "Is a bigger earthquake coming?",
+   "a": "Scientists cannot predict that. Most quakes are not followed by a larger one, but aftershocks are expected for days, so officials advise keeping emergency supplies ready."
+  },
+  {
+   "q": "Did anyone get hurt in the Manhattan Beach earthquake?",
+   "a": "The Los Angeles Fire Department and news reports said there were no injuries or significant damage."
+  }
+ ],
+ "links": [
+  [
+   "Patch",
+   "Dozens Of Aftershocks Rattle SoCal After One Of LA's Largest Quakes In Years",
+   "https://patch.com/california/los-angeles/large-earthquake-shakes-southern-california"
+  ],
+  [
+   "Westside Current",
+   "M4.7 Quake Near Manhattan Beach Triggers LAFD Earthquake Mode",
+   "https://www.westsidecurrent.com/4-7-quake-near-manhattan-beach-prompts-safety-checks-across-la/article_9ab94481-8340-4068-92aa-51c635a64cd6.html"
+  ],
+  [
+   "KATU / The National News Desk",
+   "Earthquake with magnitude of nearly 5.0 shakes California, USGS says",
+   "https://katu.com/news/nation-world/earthquake-with-50-magnitude-shakes-california-usgs-says-united-states-geological-survey-manhattan-beach-los-angeles-injuries-damage"
+  ],
+  [
+   "TheWrap",
+   "Magnitude 4.7 Earthquake Strikes Off Los Angeles Area",
+   "https://www.thewrap.com/culture-lifestyle/culture/los-angeles-earthquake-manhattan-beach-southern-california/"
+  ]
+ ],
+ "made": "2026-11-29T16:45:00Z",
+ "first": "2026-11-29T16:45:00Z",
+ "image_prompt": "A single old-fashioned brass seismometer instrument with a thin needle resting on a plain blank white paper drum, close-up on a dark wooden desk, soft side light, realistic photo style"
+}
