@@ -1,0 +1,60 @@
+{
+ "subject": "Refrigerator electricity use",
+ "kind": "other",
+ "query": "does a refrigerator use a lot of electricity",
+ "title": "Does a refrigerator use a lot of electricity? Less than you'd think",
+ "answer": "A modern refrigerator uses a moderate amount of electricity: usually about 300 to 700 kWh a year, or roughly $55 to $125 at 18 cents per kWh. That makes it one of the bigger appliances that run all day, but an old fridge or a second fridge in a hot garage can easily use twice as much.",
+ "body": "Why it adds up: a fridge never switches off. Its compressor cycles on and off around the clock to keep the inside near 37°F, so even a modest draw becomes a noticeable share of the bill. The yellow EnergyGuide label on a new fridge lists its estimated yearly use in kWh; multiply that by the price on your electric bill to get your own cost. Example: 450 kWh × $0.18 = about $81 a year, or under $7 a month.\n\nWhat makes one fridge use much more than another, roughly in order of impact: age (models from the 1990s and earlier often use 1,000 kWh or more a year, and Energy Star's \"Flip Your Fridge\" calculator shows how much an old unit costs to run); a second fridge or freezer, especially in a garage, where summer heat makes it work harder; size and style (big side-by-side models with through-the-door ice and water use more than top-freezer models of similar size); worn door seals that let cold air leak out; dusty condenser coils; and settings colder than needed.\n\nWhat you can check yourself: set the fridge to 37°F to 40°F and the freezer to 0°F; close a dollar bill in the door, and if it slides out easily, the gasket may need replacing; unplug the fridge and vacuum the coils at the back or bottom once or twice a year; leave a few inches of space behind it for air; and do not put it next to the oven or in direct sun. A plug-in electricity meter (around $20 to $30) shows exactly what your fridge uses over a week.\n\nWhen to call a technician or replace it: if the compressor runs almost nonstop, the outside gets unusually hot, frost keeps building up, or the fridge cannot hold its temperature, have a repair technician look at it, since a failing part can waste a lot of power. If the fridge is more than 15 to 20 years old, a new Energy Star model may pay back part of its price in lower bills, and many utilities offer rebates and free pickup for old units.",
+ "faq": [
+  {
+   "q": "How much does it cost to run a refrigerator per month?",
+   "a": "Usually about $4 to $10 a month for a modern model at 18 cents per kWh, and more for an old or very large one. Check your bill for your actual rate."
+  },
+  {
+   "q": "Does a fridge use more electricity than a TV?",
+   "a": "Usually yes over a year, because the fridge runs all day, every day, while a TV is on only part of the time."
+  },
+  {
+   "q": "Is it worth unplugging a second fridge?",
+   "a": "Often yes. An old spare fridge can cost $100 or more a year to run, so unplugging it when it is nearly empty can save real money."
+  },
+  {
+   "q": "Does a full fridge use less energy?",
+   "a": "A reasonably full fridge holds its temperature better when the door opens, but overstuffing it blocks airflow, so aim for full but not packed."
+  }
+ ],
+ "links": [
+  [
+   "ENERGY STAR",
+   "Flip Your Fridge: find out how much your old refrigerator costs to operate",
+   "https://www.energystar.gov/products/appliances/refrigerators/flip-your-fridge"
+  ],
+  [
+   "Penn State EGEE 102",
+   "Energy efficiency of a refrigerator",
+   "https://courses.ems.psu.edu/egee102/node/2403"
+  ],
+  [
+   "Direct Energy",
+   "How much electricity does my refrigerator use?",
+   "https://directenergy.com/learning-center/how-much-electricity-does-my-refrigerator-use"
+  ],
+  [
+   "Consumer Reports",
+   "Your second refrigerator is running up your utility bill",
+   "https://www.consumerreports.org/refrigerators/second-refrigerator-is-running-up-your-utility-bill"
+  ],
+  [
+   "U.S. Energy Information Administration",
+   "Average price of electricity to ultimate customers",
+   "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3"
+  ]
+ ],
+ "image_prompt": "A single white refrigerator standing alone in a bright empty kitchen corner, realistic photo style",
+ "topics": [
+  "home",
+  "appliances"
+ ],
+ "made": "2026-11-29T14:10:00Z",
+ "first": "2026-11-29T14:10:00Z"
+}
