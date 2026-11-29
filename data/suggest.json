@@ -14194,12 +14194,13 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-11-28T11:04:01+00:00",
+  "time": "2026-11-29T11:18:04+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
    "dinosaurs in mexico": [
     "dinosaurs in mexico",
+    "dinosaurs in mexico video",
     "dinosaurs in mexico pictures",
     "dinosaurs in mexico movie",
     "dinosaurs in mexico 2026 alive",
@@ -14207,8 +14208,7 @@
     "dinosaurs in mexico right now",
     "dinosaurs in mexico 2026 news",
     "dinosaurs in mexico real or fake",
-    "dinosaurs in mexico rn",
-    "dinosaurs in mexico reddit"
+    "dinosaurs in mexico rn"
    ],
    "what is dinosaurs in mexico": [
     "what dinosaurs lived in mexico",
@@ -14275,6 +14275,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
