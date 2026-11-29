@@ -1184,7 +1184,7 @@
   ]
  },
  "all-mlb-team": {
-  "time": "2026-11-28T16:31:43+00:00",
+  "time": "2026-11-29T16:31:50+00:00",
   "query": "what is the all-mlb team",
   "in_suggest": true,
   "suggest": {
@@ -1227,10 +1227,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1281,11 +1277,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "hank-aaron-award": {
-  "time": "2026-11-28T16:31:48+00:00",
+  "time": "2026-11-29T16:31:55+00:00",
   "query": "what is the hank aaron award",
   "in_suggest": true,
   "suggest": {
@@ -1293,13 +1293,13 @@
     "hank aaron award",
     "hank aaron award winners",
     "hank aaron award 2026",
-    "hank aaron award winner 2026",
-    "hank aaron award voting",
     "hank aaron award finalists 2026",
+    "hank aaron award winner 2026",
     "hank aaron award finalists",
+    "hank aaron award odds",
+    "hank aaron award voting",
     "hank aaron award meaning",
-    "hank aaron award nominees",
-    "hank aaron award odds"
+    "hank aaron award vs mvp"
    ],
    "what is hank aaron award": [
     "what is hank aaron award",
@@ -1326,10 +1326,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1380,11 +1376,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-cy-young-is-voted": {
-  "time": "2026-11-28T16:31:54+00:00",
+  "time": "2026-11-29T16:32:02+00:00",
   "query": "how is the cy young award voted",
   "in_suggest": true,
   "suggest": {
@@ -1428,10 +1428,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1482,11 +1478,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "maine-2nd-district-ranked-choice": {
-  "time": "2026-11-28T16:32:05+00:00",
+  "time": "2026-11-29T16:32:14+00:00",
   "query": "why is maine 2nd district going to ranked choice",
   "in_suggest": false,
   "suggest": {
@@ -1497,10 +1497,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -1551,11 +1547,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "mlb-manager-of-the-year-voting": {
-  "time": "2026-11-28T16:32:08+00:00",
+  "time": "2026-11-29T16:32:17+00:00",
   "query": "how is mlb manager of the year voted",
   "in_suggest": false,
   "suggest": {
@@ -1582,10 +1582,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -1636,11 +1632,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "mlb-rookie-eligibility": {
-  "time": "2026-11-28T16:32:11+00:00",
+  "time": "2026-11-29T16:32:19+00:00",
   "query": "what makes a player a rookie in mlb",
   "in_suggest": true,
   "suggest": {
@@ -1673,10 +1673,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1727,25 +1723,29 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "murder-in-galicia-true-story": {
-  "time": "2026-11-28T16:32:14+00:00",
+  "time": "2026-11-29T16:32:22+00:00",
   "query": "is murder in galicia a true story",
   "in_suggest": true,
   "suggest": {
    "murder in galicia": [
     "murder in galicia",
-    "murder in galicia netflix",
-    "murder in galicia netflix review",
     "murder in galicia judge",
-    "murder in galicia 2026",
     "murder in galicia review",
-    "murder in galicia series",
+    "murder in galicia (netflix",
     "murder in galicia imdb",
+    "murder in galicia series",
     "murder in galicia netflix cast",
-    "murder in galicia cast"
+    "murder in galicia movie",
+    "murder in galicia cast",
+    "murder in galicia location"
    ],
    "what is murder in galicia": [
     "what is murder in galicia about",
@@ -1769,10 +1769,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1823,11 +1819,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "relief-pitcher-of-the-year": {
-  "time": "2026-11-28T16:32:19+00:00",
+  "time": "2026-11-29T16:32:28+00:00",
   "query": "what is the relief pitcher of the year award",
   "in_suggest": true,
   "suggest": {
@@ -1846,10 +1846,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -1900,11 +1896,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "reminders-of-him-book": {
-  "time": "2026-11-28T16:32:20+00:00",
+  "time": "2026-11-29T16:32:29+00:00",
   "query": "is reminders of him based on a book",
   "in_suggest": true,
   "suggest": {
@@ -1950,10 +1950,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -2003,6 +1999,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -2109,7 +2109,7 @@
   ]
  },
  "alicias-law-the-good-wife": {
-  "time": "2026-11-28T16:31:42+00:00",
+  "time": "2026-11-29T16:31:49+00:00",
   "query": "is alicia's law based on the good wife",
   "in_suggest": true,
   "suggest": {
@@ -2118,12 +2118,12 @@
     "alicia's law",
     "alicia's law netflix cast",
     "alicia's law movie",
-    "alicia's law show",
+    "alicia's law netflix review",
     "alicia's law review",
-    "alicia's law netflix reviews",
+    "alicia's law show",
     "alicia's law netflix rating",
-    "alicia's law pa",
-    "alicia's law cast"
+    "alicia's law cast",
+    "alicia's law the good wife"
    ],
    "what is alicia's law": [
     "what is alicia's law",
@@ -2147,10 +2147,6 @@
    "alicia's law based good wife": []
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -2202,11 +2198,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "edgar-martinez-award": {
-  "time": "2026-11-28T16:31:46+00:00",
+  "time": "2026-11-29T16:31:54+00:00",
   "query": "what is the edgar martinez award",
   "in_suggest": true,
   "suggest": {
@@ -2240,10 +2240,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -2294,11 +2290,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-is-speaker-of-the-house-elected": {
-  "time": "2026-11-28T16:31:57+00:00",
+  "time": "2026-11-29T16:32:05+00:00",
   "query": "how is the speaker of the house elected",
   "in_suggest": true,
   "suggest": {
@@ -2343,10 +2343,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -2397,11 +2393,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "lame-duck-session": {
-  "time": "2026-11-28T16:32:03+00:00",
+  "time": "2026-11-29T16:32:11+00:00",
   "query": "what is a lame duck session",
   "in_suggest": true,
   "suggest": {
@@ -2436,17 +2436,13 @@
     "lame duck session agenda",
     "lame duck session congress meaning",
     "lame duck session dates",
-    "lame duck session illinois",
     "lame duck session priorities",
     "lame duck session nc",
-    "lame duck session news"
+    "lame duck session news",
+    "lame duck session bills"
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -2498,11 +2494,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "mlb-posting-system": {
-  "time": "2026-11-28T16:32:10+00:00",
+  "time": "2026-11-29T16:32:18+00:00",
   "query": "what is the posting system in mlb",
   "in_suggest": true,
   "suggest": {
@@ -2540,10 +2540,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -2594,11 +2590,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "record-vs-song-of-the-year": {
-  "time": "2026-11-28T16:32:18+00:00",
+  "time": "2026-11-29T16:32:26+00:00",
   "query": "what is the difference between record of the year and song of the year",
   "in_suggest": true,
   "suggest": {
@@ -2637,10 +2637,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -2690,6 +2686,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -3082,21 +3082,21 @@
   ]
  },
  "carter-faith": {
-  "time": "2026-11-28T16:31:44+00:00",
+  "time": "2026-11-29T16:31:51+00:00",
   "query": "who is carter faith",
   "in_suggest": true,
   "suggest": {
    "carter faith": [
     "carter faith",
-    "carter faith sails",
     "carter faith tour",
-    "carter faith music",
     "carter faith nothin’ better to do",
+    "carter faith music",
     "carter faith age",
-    "carter faith husband",
     "carter faith songs",
+    "carter faith nothin’ better to do lyrics",
     "carter faith setlist",
-    "carter faith marshals"
+    "carter faith top songs",
+    "carter faith height"
    ],
    "who is carter faith": [
     "who is carter faith",
@@ -3112,10 +3112,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -3167,11 +3163,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "harlem-park-three": {
-  "time": "2026-11-28T16:31:49+00:00",
+  "time": "2026-11-29T16:31:56+00:00",
   "query": "where are the harlem park three now",
   "in_suggest": false,
   "suggest": {
@@ -3191,10 +3191,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -3245,25 +3241,29 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "heartland-netflix-cast": {
-  "time": "2026-11-28T16:31:52+00:00",
+  "time": "2026-11-29T16:31:59+00:00",
   "query": "who is in the cast of heartland",
   "in_suggest": true,
   "suggest": {
    "heartland": [
     "heartland",
     "heartland cast",
+    "heartland movie",
     "heartland season 20",
     "heartland 2026",
-    "heartland movie",
     "heartland netflix",
+    "heartland 2026 cast",
     "heartland movie cast",
     "heartland movie 2026",
-    "heartland season 19",
-    "heartland cast 2026"
+    "heartland season 19"
    ],
    "what is heartland": [
     "what is heartland about",
@@ -3273,8 +3273,8 @@
     "what is heartland rated",
     "what is heartland rock",
     "what is heartland america",
-    "what is heartland payment systems",
     "what is heartland finances",
+    "what is heartland payment systems",
     "what is heartland season 20 on"
    ],
    "who is in the cast of heartland": [
@@ -3304,10 +3304,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3358,11 +3354,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-are-grammy-nominations-decided": {
-  "time": "2026-11-28T16:31:53+00:00",
+  "time": "2026-11-29T16:32:01+00:00",
   "query": "how are grammy nominations decided",
   "in_suggest": true,
   "suggest": {
@@ -3374,9 +3374,9 @@
     "grammy nominations predictions",
     "grammy nominations 2027 voting",
     "grammy nominations 2025",
-    "grammy nominations announcement",
+    "grammy nominations 2027 album of the year",
     "grammy nominations 2027 list",
-    "grammy nominations 2027 album of the year"
+    "grammy nominations announcement"
    ],
    "what is grammy nominations": [
     "what is grammy nominations",
@@ -3401,10 +3401,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3455,25 +3451,29 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-is-senate-majority-leader-chosen": {
-  "time": "2026-11-28T16:31:56+00:00",
+  "time": "2026-11-29T16:32:04+00:00",
   "query": "how is the senate majority leader chosen",
   "in_suggest": true,
   "suggest": {
    "senate majority leader": [
     "senate majority leader",
     "senate majority leader vote",
+    "senate majority leader candidates",
+    "senate majority leader role",
+    "senate majority leader polymarket",
     "senate majority leader andrea stewart-cousins",
-    "senate majority leader kalshi",
     "senate majority leader john thune",
     "senate majority leader 2026",
-    "senate majority leader role",
-    "senate majority leader democrat",
-    "senate majority leaders list",
-    "senate majority leader polymarket"
+    "senate majority leader chuck schumer",
+    "senate majority leaders list"
    ],
    "what is senate majority leader": [
     "what is senate majority leader",
@@ -3508,10 +3508,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3562,31 +3558,35 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "i-play-rocky-true-story": {
-  "time": "2026-11-28T16:31:59+00:00",
+  "time": "2026-11-29T16:32:06+00:00",
   "query": "is i play rocky a true story",
   "in_suggest": true,
   "suggest": {
    "i play rocky": [
     "i play rocky",
     "i play rocky cast",
-    "i play rocky showtimes",
     "i play rocky reviews",
-    "i play rocky trailer",
-    "i play rocky release date",
+    "i play rocky showtimes",
     "i play rocky rotten tomatoes",
-    "i play rocky box office",
+    "i play rocky trailer",
     "i play rocky streaming",
-    "i play rocky run time"
+    "i play rocky box office",
+    "i play rocky release date",
+    "i play rocky reddit"
    ],
    "what is i play rocky": [
     "what is i play rocky about",
-    "what is i play rocky all about",
     "what is i play rocky rated",
     "what is i play rocky based on",
+    "what is i play rocky all about",
     "what is i play rocky movie",
     "what is i play rocky streaming on",
     "what is i play rocky film about",
@@ -3618,10 +3618,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3672,11 +3668,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "is-leonida-a-real-place": {
-  "time": "2026-11-28T16:32:00+00:00",
+  "time": "2026-11-29T16:32:08+00:00",
   "query": "is leonida a real place",
   "in_suggest": true,
   "suggest": {
@@ -3686,17 +3686,17 @@
     "leonida carrier warehouse",
     "leonida map",
     "leonida black panther gta 6",
+    "leonidas chocolate",
     "leonida gta",
-    "leonida github",
     "leonida white tom",
-    "leonida map gta 6",
-    "leonida black panther"
+    "leonida black panther",
+    "leonida github"
    ],
    "what is leonida": [
     "what is leonida in gta 6",
-    "what is leonida",
-    "what is leonida wild white tom",
     "what is leonida based on",
+    "what is leonida wild white tom",
+    "what is leonida",
     "what is leonida gta",
     "what is leonidas known for",
     "what is leonidas last name",
@@ -3714,10 +3714,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3768,11 +3764,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "most-mvp-awards-mlb": {
-  "time": "2026-11-28T16:32:12+00:00",
+  "time": "2026-11-29T16:32:21+00:00",
   "query": "who has the most mvp awards in mlb history",
   "in_suggest": true,
   "suggest": {
@@ -3782,8 +3782,8 @@
     "mlb mvp award date",
     "mlb mvp award winners",
     "mlb mvp award announcement",
-    "mlb mvp awards by year",
     "mlb mvp award odds",
+    "mlb mvp awards by year",
     "mlb mvp award name",
     "mlb mvp award announcement date",
     "mlb mvp award ceremony"
@@ -3820,10 +3820,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -3873,6 +3869,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -6022,7 +6022,7 @@
   ]
  },
  "cma-awards-2026-date": {
-  "time": "2026-11-28T16:31:45+00:00",
+  "time": "2026-11-29T16:31:52+00:00",
   "query": "when are the cma awards 2026",
   "in_suggest": true,
   "suggest": {
@@ -6031,10 +6031,10 @@
     "cma awards 2026 tickets",
     "cma awards 2026 winners",
     "cma awards 2026 nominees",
-    "cma awards 2026 performers",
+    "cma awards 2026 where to watch",
     "cma awards 2026 nominations",
     "cma awards 2026 date",
-    "cma awards 2026 red carpet",
+    "cma awards 2026 performers",
     "cma awards 2026 host",
     "cma awards 2026 voting"
    ],
@@ -6063,10 +6063,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -6117,11 +6113,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "has-a-defense-secretary-been-impeached": {
-  "time": "2026-11-28T16:31:50+00:00",
+  "time": "2026-11-29T16:31:58+00:00",
   "query": "has a defense secretary ever been impeached",
   "in_suggest": true,
   "suggest": {
@@ -6148,10 +6148,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -6202,11 +6198,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "is-thomas-massie-a-republican": {
-  "time": "2026-11-28T16:32:01+00:00",
+  "time": "2026-11-29T16:32:09+00:00",
   "query": "is thomas massie a republican or democrat",
   "in_suggest": true,
   "suggest": {
@@ -6214,13 +6214,13 @@
     "thomas massie",
     "thomas massie political views",
     "thomas massie net worth",
-    "thomas massie trump",
-    "thomas massie x",
-    "thomas massie wife",
     "thomas massie election",
+    "thomas massie trump",
+    "thomas massie wife",
     "thomas massie policies",
     "thomas massie election 2026",
-    "thomas massie district"
+    "thomas massie x",
+    "thomas massie election results"
    ],
    "who is thomas massie": [
     "who is thomas massie",
@@ -6254,10 +6254,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -6308,11 +6304,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "latin-grammys-vs-grammys": {
-  "time": "2026-11-28T16:32:04+00:00",
+  "time": "2026-11-29T16:32:12+00:00",
   "query": "what is the difference between the latin grammys and the grammys",
   "in_suggest": false,
   "suggest": {
@@ -6320,13 +6320,13 @@
     "latin grammy awards 2026",
     "latin grammy awards",
     "latin grammy awards 2026 tickets",
-    "latin grammy awards 2026 where to watch",
-    "latin grammy awards tickets",
     "latin grammy awards 2026 date",
+    "latin grammy awards 2026 where to watch",
     "latin grammy awards 2025",
+    "latin grammy awards tickets",
     "latin grammy awards 2026 performers",
-    "latin grammy awards performers",
-    "latin grammy awards nominees"
+    "latin grammy awards nominees",
+    "latin grammy awards where to watch"
    ],
    "what is latin grammy awards": [
     "what is latin grammy awards",
@@ -6343,10 +6343,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -6397,25 +6393,29 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "medicaid-work-requirements-start-date": {
-  "time": "2026-11-28T16:32:07+00:00",
+  "time": "2026-11-29T16:32:15+00:00",
   "query": "when do medicaid work requirements start",
   "in_suggest": true,
   "suggest": {
    "medicaid work requirements": [
     "medicaid work requirements",
     "medicaid work requirements 2027",
+    "medicaid work requirements california",
     "medicaid work requirements by state",
     "medicaid work requirements 2026",
-    "medicaid work requirements pa",
-    "medicaid work requirements illinois",
+    "medicaid work requirements exemptions",
     "medicaid work requirements reddit",
-    "medicaid work requirements ohio",
-    "medicaid work requirements michigan",
-    "medicaid work requirements washington state"
+    "medicaid work requirements lawsuit",
+    "medicaid work requirements self employed",
+    "medicaid work requirements final rule"
    ],
    "what is medicaid work requirements": [
     "what is medicaid work requirements",
@@ -6456,10 +6456,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -6510,11 +6506,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "national-book-awards-2026": {
-  "time": "2026-11-28T16:32:15+00:00",
+  "time": "2026-11-29T16:32:24+00:00",
   "query": "when are the national book awards 2026",
   "in_suggest": true,
   "suggest": {
@@ -6523,12 +6523,12 @@
     "national book awards 2026 longlist",
     "national book awards 2026 finalists",
     "national book awards 2026 fiction",
-    "national book awards 2026 nonfiction",
     "national book awards 2026 poetry",
     "national book awards 2026 fiction longlist",
     "national book awards 2026 dates",
     "national book awards 2026 nominees",
-    "national book awards 2026 host"
+    "national book awards 2026 nonfiction",
+    "national book awards 2026 shortlist"
    ],
    "what is national book awards 2026": [
     "national book awards 2026",
@@ -6548,10 +6548,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -6602,11 +6598,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "planet-alignment-november-2026": {
-  "time": "2026-11-28T16:32:16+00:00",
+  "time": "2026-11-29T16:32:25+00:00",
   "query": "is there a planet alignment in november 2026",
   "in_suggest": false,
   "suggest": {
@@ -6623,10 +6623,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -6676,6 +6672,10 @@
    ],
    [
     "2026-11-28",
+    false
+   ],
+   [
+    "2026-11-29",
     false
    ]
   ]
