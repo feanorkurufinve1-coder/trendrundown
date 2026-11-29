@@ -46,13 +46,13 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-11-29T16:47:13+00:00",
+   "at": "2026-11-29T23:02:12+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-11-27T23:56:19Z",
+   "lastCrawlTime": "2026-11-29T20:22:46Z",
    "googleCanonical": "https://trendrundown.com/",
    "userCanonical": "https://trendrundown.com/"
   },
@@ -118,7 +118,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-11-29T16:47:00+00:00",
+   "at": "2026-11-29T23:01:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -130,7 +130,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-11-29T16:47:06+00:00",
+   "at": "2026-11-29T23:02:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -142,7 +142,7 @@
   },
   {
    "url": "/x/40-man-roster",
-   "at": "2026-11-29T16:47:19+00:00",
+   "at": "2026-11-29T23:02:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -178,7 +178,7 @@
   },
   {
    "url": "/x/alaska-ranked-choice-voting",
-   "at": "2026-11-29T16:47:25+00:00",
+   "at": "2026-11-29T23:02:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -190,7 +190,7 @@
   },
   {
    "url": "/x/alicias-law-the-good-wife",
-   "at": "2026-11-29T16:47:32+00:00",
+   "at": "2026-11-29T23:02:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -202,7 +202,7 @@
   },
   {
    "url": "/x/all-mlb-team",
-   "at": "2026-11-29T16:47:38+00:00",
+   "at": "2026-11-29T23:02:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -226,7 +226,7 @@
   },
   {
    "url": "/x/anthony-clark-death",
-   "at": "2026-11-29T16:47:44+00:00",
+   "at": "2026-11-29T23:02:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -262,7 +262,7 @@
   },
   {
    "url": "/x/bright-star-eastern-sky-morning",
-   "at": "2026-11-29T16:47:51+00:00",
+   "at": "2026-11-29T23:02:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -298,7 +298,7 @@
   },
   {
    "url": "/x/camp-flog-gnaw-livestream",
-   "at": "2026-11-29T16:47:57+00:00",
+   "at": "2026-11-29T23:02:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -346,7 +346,7 @@
   },
   {
    "url": "/x/carter-faith",
-   "at": "2026-11-29T16:48:03+00:00",
+   "at": "2026-11-29T23:03:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -358,7 +358,7 @@
   },
   {
    "url": "/x/cliff-booth-release-date",
-   "at": "2026-11-29T16:48:10+00:00",
+   "at": "2026-11-29T23:03:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -370,7 +370,7 @@
   },
   {
    "url": "/x/cma-awards-2026-date",
-   "at": "2026-11-29T16:48:16+00:00",
+   "at": "2026-11-29T23:03:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -394,7 +394,7 @@
   },
   {
    "url": "/x/coachella-2027-tickets-on-sale",
-   "at": "2026-11-29T16:48:22+00:00",
+   "at": "2026-11-29T23:03:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -430,7 +430,7 @@
   },
   {
    "url": "/x/dan-hicks-death",
-   "at": "2026-11-29T16:48:29+00:00",
+   "at": "2026-11-29T23:03:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2470,7 +2470,7 @@
   },
   {
    "url": "/x/what-temperature-should-a-refrigerator-be",
-   "at": "2026-11-29T16:48:35+00:00",
+   "at": "2026-11-29T23:03:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2518,9 +2518,9 @@
   },
   {
    "url": "/x/when-does-the-boy-who-stole-billions-come-out",
-   "at": "2026-11-29T16:48:41+00:00",
+   "at": "2026-11-29T23:03:41+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2578,7 +2578,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-11-29T16:48:48+00:00",
+   "at": "2026-11-29T23:03:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3114,8 +3114,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 177,
+  "URL is unknown to Google": 178,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 12
+  "Discovered - currently not indexed": 11
  }
 }
