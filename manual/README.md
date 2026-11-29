@@ -3,6 +3,11 @@
 Одна страница = один файл `<slug>.json`. Сайт публикует их по адресу `/x/<slug>`.
 Автоматика (trend_site.py) эти страницы не переписывает; при совпадении slug ручная страница главнее.
 
+**Перед новой страницей — проверь, нет ли уже страницы на ту же тему** (29.11 вышел дубль: `is-trinity-netflix-a-true-story`
+при уже существующей `is-trinity-netflix-based-on-a-true-story`): `grep -ril "<главное слово темы>" manual/*.json`
+(например `grep -ril trinity manual/*.json`). Нашлась страница на тот же вопрос — новую не пиши: дополни старую
+(новые факты, источники, поле `updated`).
+
 Поля:
 - `subject` — о ком/о чём (имя, термин)
 - `kind` — person | event | term | law | product | organization | other
