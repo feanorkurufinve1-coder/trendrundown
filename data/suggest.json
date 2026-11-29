@@ -9826,15 +9826,15 @@
   ]
  },
  "exhibition-game": {
-  "time": "2026-11-28T18:32:08+00:00",
+  "time": "2026-11-29T18:42:04+00:00",
   "query": "what is an exhibition game in basketball",
   "in_suggest": true,
   "suggest": {
    "exhibition game": [
     "exhibition game",
     "exhibition game meaning",
-    "exhibition games today",
     "exhibition game basketball",
+    "exhibition games today",
     "exhibition games college basketball",
     "exhibition game basketball meaning",
     "exhibition games tonight",
@@ -9877,10 +9877,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -9932,11 +9928,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "game-time-decision": {
-  "time": "2026-11-28T18:32:12+00:00",
+  "time": "2026-11-29T18:42:08+00:00",
   "query": "game time decision meaning",
   "in_suggest": true,
   "suggest": {
@@ -9991,10 +9991,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10045,11 +10041,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "mutual-option": {
-  "time": "2026-11-28T18:32:18+00:00",
+  "time": "2026-11-29T18:42:15+00:00",
   "query": "what is a mutual option in baseball",
   "in_suggest": true,
   "suggest": {
@@ -10060,10 +10060,10 @@
     "mutual option baseball",
     "mutual option mlb meaning",
     "mutual option meaning",
-    "mutual option declined",
-    "mutual option declined by player meaning",
     "mutual option nba contract",
-    "mutual option nba meaning"
+    "mutual option declined by player meaning",
+    "mutual option nba meaning",
+    "mutual option declined"
    ],
    "what is mutual option": [
     "what is mutual option in mlb",
@@ -10097,10 +10097,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10151,11 +10147,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "nba-draft": {
-  "time": "2026-11-28T18:32:19+00:00",
+  "time": "2026-11-29T18:42:17+00:00",
   "query": "what is the nba draft",
   "in_suggest": true,
   "suggest": {
@@ -10167,9 +10167,9 @@
     "nba draft 2025",
     "nba draft results",
     "nba draft 2024",
-    "nba draft order",
     "nba draft order 2026",
-    "nba draft 2020"
+    "nba draft order",
+    "nba draft 1993"
    ],
    "what is nba draft": [
     "what is nba draft",
@@ -10198,10 +10198,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10252,11 +10248,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "tri-series-cricket": {
-  "time": "2026-11-28T18:32:25+00:00",
+  "time": "2026-11-29T18:42:23+00:00",
   "query": "what is a tri series in cricket",
   "in_suggest": true,
   "suggest": {
@@ -10310,10 +10310,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -10363,6 +10359,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -11064,7 +11064,7 @@
   ]
  },
  "first-black-senator-from-mississippi": {
-  "time": "2026-11-28T18:32:10+00:00",
+  "time": "2026-11-29T18:42:05+00:00",
   "query": "who was the first black senator from mississippi",
   "in_suggest": true,
   "suggest": {
@@ -11097,10 +11097,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    false
-   ],
    [
     "2026-11-16",
     false
@@ -11152,11 +11148,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-much-tax-refund-per-child-2026": {
-  "time": "2026-11-28T18:32:15+00:00",
+  "time": "2026-11-29T18:42:11+00:00",
   "query": "how much tax refund per child 2026",
   "in_suggest": true,
   "suggest": {
@@ -11165,12 +11165,12 @@
     "child tax credit",
     "child tax credit 2027",
     "child tax credit 2025",
+    "child tax credit 2026 income limit",
+    "child tax credit amount",
+    "child tax credit iowa",
     "child tax credit phase out",
     "child tax credit age limit",
-    "child tax credit income limit",
-    "child tax credit 2025 income limit",
-    "child tax credit phase out 2026",
-    "child tax credit 2024"
+    "child tax credit income limit"
    ],
    "what is child tax credit": [
     "what is child tax credit",
@@ -11211,10 +11211,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11265,25 +11261,29 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "is-the-law-of-beasts-a-true-story": {
-  "time": "2026-11-28T18:32:16+00:00",
+  "time": "2026-11-29T18:42:13+00:00",
   "query": "is the law of beasts a true story",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "the law of beasts": [
     "the law of beasts",
-    "the law of beasts true story",
     "the law of beasts netflix",
-    "the law of beasts cast",
-    "the law of beasts ending explained",
-    "the law of beasts rotten tomatoes",
-    "the law of beasts review",
+    "the law of beasts series",
+    "the law of beasts netflix review",
+    "the law of beasts trailer",
+    "the law of beasts imdb",
     "the law of beasts real life",
-    "the law of beasts worth watching",
-    "the law of beasts netflix review"
+    "the law of beasts reviews",
+    "the law of beasts netflix cast",
+    "the law of beasts netflix imdb"
    ],
    "what is the law of beasts": [
     "what is the law of animals",
@@ -11298,10 +11298,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -11352,25 +11348,29 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "ligue-1": {
-  "time": "2026-11-28T18:32:17+00:00",
+  "time": "2026-11-29T18:42:14+00:00",
   "query": "what is ligue 1",
   "in_suggest": true,
   "suggest": {
    "ligue 1": [
     "ligue 1",
     "ligue 1 standings",
-    "ligue 1 schedule",
     "ligue 1 stats",
+    "ligue 1 schedule",
     "ligue 1 table",
     "ligue 1 players",
-    "ligue 1 fixtures",
-    "ligue 1 france",
+    "ligue 1 scores",
     "ligue 1 teams",
-    "ligue 1 mobilis"
+    "ligue 1 predictions",
+    "ligue 1 matches"
    ],
    "what is ligue 1": [
     "what is ligue 1",
@@ -11387,10 +11387,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11441,11 +11437,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "phishing-test": {
-  "time": "2026-11-28T18:32:20+00:00",
+  "time": "2026-11-29T18:42:18+00:00",
   "query": "what is a phishing test",
   "in_suggest": true,
   "suggest": {
@@ -11457,9 +11457,9 @@
     "phishing test at work",
     "phishing test free",
     "phishing test link",
+    "phishing tester",
     "phishing test definition",
-    "phishing test meme",
-    "phishing test google"
+    "phishing test meme"
    ],
    "what is phishing test": [
     "what is phishing test",
@@ -11488,10 +11488,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11542,11 +11538,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "rock-hall-of-fame-2026-ceremony-air-date": {
-  "time": "2026-11-28T18:32:24+00:00",
+  "time": "2026-11-29T18:42:22+00:00",
   "query": "when will the rock and roll hall of fame 2026 ceremony air",
   "in_suggest": false,
   "suggest": {
@@ -11568,10 +11568,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    false
-   ],
-   [
     "2026-11-16",
     false
    ],
@@ -11622,11 +11618,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "what-does-refrigerator-coolant-smell-like": {
-  "time": "2026-11-28T18:32:29+00:00",
+  "time": "2026-11-29T18:42:27+00:00",
   "query": "what does refrigerator coolant smell like",
   "in_suggest": true,
   "suggest": {
@@ -11676,10 +11676,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11730,37 +11726,41 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-a-safety-in-football": {
-  "time": "2026-11-28T18:32:30+00:00",
+  "time": "2026-11-29T18:42:29+00:00",
   "query": "what is a safety in football",
   "in_suggest": true,
   "suggest": {
    "safety": [
     "safety pins",
-    "safety in football",
     "safety",
     "safety glasses",
-    "safety insurance",
     "safety razor",
-    "safety coordinator jobs",
+    "safety kleen",
+    "safety in football",
     "safety movie",
+    "safety not guaranteed",
     "safety first car seat",
-    "safety vest"
+    "safety data sheet"
    ],
    "what is safety": [
     "what is safety in football",
+    "what is safety flaring",
     "what is safety",
     "what is safety stock",
-    "what is safety culture",
     "what is safety position in football",
+    "what is safety culture",
     "what is safety data sheet",
     "what is safety glass",
     "what is safety net",
-    "what is safety net by ariana grande about",
-    "what is safety filter iphone"
+    "what is safety by j cole about"
    ],
    "what is a safety in football": [
     "what is a safety in football",
@@ -11789,10 +11789,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11843,11 +11839,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-broad-based-categorical-eligibility": {
-  "time": "2026-11-28T18:32:31+00:00",
+  "time": "2026-11-29T18:42:30+00:00",
   "query": "what is broad-based categorical eligibility",
   "in_suggest": true,
   "suggest": {
@@ -11878,10 +11878,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -11932,11 +11928,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-is-wifi-not-working-on-my-phone": {
-  "time": "2026-11-28T18:32:32+00:00",
+  "time": "2026-11-29T18:42:32+00:00",
   "query": "why is wifi not working on my phone",
   "in_suggest": true,
   "suggest": {
@@ -11969,10 +11969,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -12022,6 +12018,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -15285,21 +15285,21 @@
   ]
  },
  "robert-pattinson-james-bond": {
-  "time": "2026-11-28T18:32:23+00:00",
+  "time": "2026-11-29T18:42:20+00:00",
   "query": "robert pattinson james bond",
   "in_suggest": true,
   "suggest": {
    "robert pattinson as james bond": [
     "robert pattinson as james bond",
     "robert pattinson as james bond and batman",
-    "robert pattinson as james bond yuck",
     "robert pattinson as james bond comments",
     "robert pattinson as james bond reviews",
-    "robert pattinson as james bond image",
     "robert pattinson as james bond meme",
     "robert pattinson as james bond ai",
     "robert pattinson as james bond reddit",
-    "robert pattinson as james bond reactions"
+    "robert pattinson as james bond reaction",
+    "robert pattinson as james bond trailer",
+    "robert pattinson as james bond why"
    ],
    "what is robert pattinson as james bond": [
     "robert pattinson as james bond",
@@ -15310,14 +15310,14 @@
    "robert pattinson james bond": [
     "robert pattinson james bond",
     "robert pattinson james bond casting",
-    "robert pattinson james bond trailer",
     "robert pattinson james bond body",
-    "robert pattinson james bond watch",
-    "robert pattinson james bond ai",
     "robert pattinson james bond reddit",
     "robert pattinson james bond when is it coming out",
+    "robert pattinson james bond pic",
+    "robert pattinson james bond rule",
     "robert pattinson james bond screen test",
-    "robert pattinson james bond pic"
+    "robert pattinson james bond who else was considered",
+    "robert pattinson james bond breaks rule"
    ]
   },
   "history": [
@@ -15367,6 +15367,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -15894,7 +15898,7 @@
   ]
  },
  "florida-flooding-november-18-2026": {
-  "time": "2026-11-28T18:32:11+00:00",
+  "time": "2026-11-29T18:42:06+00:00",
   "query": "florida flooding",
   "in_suggest": true,
   "suggest": {
@@ -15919,15 +15923,15 @@
    ],
    "florida flooding": [
     "florida flooding",
-    "florida flooding map",
     "florida flooding 2026",
-    "florida flooding news",
-    "florida flooding now",
     "florida flooding today",
-    "florida flooding this week",
-    "florida flooding map today",
-    "florida flooding videos",
-    "florida flooding fort lauderdale"
+    "florida flooding map",
+    "florida flooding right now",
+    "florida flooding today map",
+    "florida flooding fort lauderdale",
+    "florida flooding november 2026",
+    "florida flooding last week",
+    "florida flooding orlando"
    ]
   },
   "history": [
@@ -15974,11 +15978,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "hakeem-jeffries-speaker-nomination": {
-  "time": "2026-11-28T18:32:13+00:00",
+  "time": "2026-11-29T18:42:10+00:00",
   "query": "is hakeem jeffries speaker",
   "in_suggest": true,
   "suggest": {
@@ -16041,6 +16049,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -16592,7 +16604,7 @@
   ]
  },
  "trump-xi-putin-meeting-declaration": {
-  "time": "2026-11-28T18:32:26+00:00",
+  "time": "2026-11-29T18:42:25+00:00",
   "query": "trump xi putin meeting",
   "in_suggest": true,
   "suggest": {
@@ -16656,11 +16668,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "walmart-earnings-q3-2026": {
-  "time": "2026-11-28T18:32:27+00:00",
+  "time": "2026-11-29T18:42:26+00:00",
   "query": "walmart earnings",
   "in_suggest": true,
   "suggest": {
@@ -16676,10 +16692,10 @@
     "walmart earnings date",
     "walmart earnings report",
     "walmart earnings call",
-    "walmart earnings release",
-    "walmart earnings q3",
     "walmart earnings 2026",
     "walmart earnings 2025",
+    "walmart earnings q3",
+    "walmart earnings release",
     "walmart earnings and consumer spending",
     "walmart earnings release date"
    ]
@@ -16723,6 +16739,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -17204,7 +17224,7 @@
   ]
  },
  "rikers-island-closure-plan-2032": {
-  "time": "2026-11-28T18:32:22+00:00",
+  "time": "2026-11-29T18:42:19+00:00",
   "query": "rikers island closing",
   "in_suggest": true,
   "suggest": {
@@ -17220,15 +17240,15 @@
    ],
    "rikers island closing": [
     "rikers island closing",
-    "rikers island closing plan",
     "rikers island closing why",
     "rikers island closing date",
     "rikers island closing in 2026",
     "rikers island closing down",
     "rikers island closing reddit",
     "rikers island closing mamdani",
+    "rikers island closing plan",
     "rikers island closing 2027",
-    "rikers island closure plan"
+    "rikers island shut down"
    ]
   },
   "history": [
@@ -17266,6 +17286,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -21025,6 +21049,64 @@
     "will wizards fire brian keefe",
     "did the wizards fire brian keefe",
     "summon fire keeper or link the first flame"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "did-mike-love-die": {
+  "time": "2026-11-29T18:42:02+00:00",
+  "query": "did mike love die",
+  "in_suggest": true,
+  "suggest": {
+   "mike love": [
+    "mike love",
+    "mike love beach boys",
+    "mike love cause of death",
+    "mike love net worth",
+    "mike love children",
+    "mike love death",
+    "mike love controversy",
+    "mike love wiki",
+    "mike love songs",
+    "mike love wife"
+   ],
+   "who is mike love": [
+    "who is mike love",
+    "who is mike love to john stamos",
+    "who is mike love of the beach boys",
+    "who is mike love related to",
+    "who is mike loves daughter",
+    "who is mike love's son",
+    "who is mike loves wife",
+    "who is mike love married to",
+    "who is mike love reggae",
+    "who is mike's love interest in stranger things"
+   ],
+   "did mike love die": [
+    "did mike love die",
+    "did mike love died today",
+    "did mike love die from the beach boys",
+    "did mike love die of covid",
+    "did mike love die recently",
+    "did mike love die in real life",
+    "how did mike die love island",
+    "did mike from love after lockup die",
+    "what happened to mike love"
+   ],
+   "mike love die": [
+    "mike love dies",
+    "mike love dies at 85",
+    "mike love died yesterday",
+    "mike love diet",
+    "did mike love die",
+    "mike love san diego",
+    "mike tan love die repeat",
+    "how did mike die love island"
    ]
   },
   "history": [
