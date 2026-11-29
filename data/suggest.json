@@ -8869,7 +8869,7 @@
   ]
  },
  "why-is-my-washing-machine-leaking-from-the-bottom": {
-  "time": "2026-11-28T16:49:14+00:00",
+  "time": "2026-11-29T16:52:54+00:00",
   "query": "why is my washing machine leaking from the bottom",
   "in_suggest": true,
   "suggest": {
@@ -8924,10 +8924,6 @@
   },
   "history": [
    [
-    "2026-11-15",
-    true
-   ],
-   [
     "2026-11-16",
     true
    ],
@@ -8977,6 +8973,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -13023,18 +13023,18 @@
   ]
  },
  "wta-tennis": {
-  "time": "2026-11-28T16:49:16+00:00",
+  "time": "2026-11-29T16:52:56+00:00",
   "query": "what does wta stand for in tennis",
   "in_suggest": true,
   "suggest": {
    "wta": [
-    "wtae",
     "wta",
+    "wtae",
     "wta rankings",
     "wta live rankings",
     "wta finals",
-    "wtap",
     "wta finals 2026",
+    "wtap",
     "wtae news",
     "wtam 1100",
     "wtae weather"
@@ -13072,10 +13072,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-15",
-    true
-   ],
    [
     "2026-11-16",
     true
@@ -13126,6 +13122,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -15702,7 +15702,7 @@
   ]
  },
  "why-is-my-phone-charging-slow": {
-  "time": "2026-11-28T16:49:13+00:00",
+  "time": "2026-11-29T16:52:52+00:00",
   "query": "why is my phone charging slow",
   "in_suggest": true,
   "suggest": {
@@ -15795,6 +15795,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -20868,6 +20872,81 @@
    [
     "2026-11-29",
     false
+   ]
+  ]
+ },
+ "manhattan-beach-earthquake-november-2026": {
+  "time": "2026-11-29T16:52:50+00:00",
+  "query": "manhattan beach earthquake",
+  "in_suggest": true,
+  "suggest": {
+   "manhattan beach earthquake": [
+    "manhattan beach earthquake",
+    "manhattan beach earthquake today",
+    "manhattan beach earthquake damage",
+    "manhattan beach earthquake and aftershocks",
+    "manhattan beach earthquake fire",
+    "manhattan beach earthquake now",
+    "manhattan beach earthquake fault line",
+    "manhattan beach earthquake fault",
+    "manhattan beach earthquake map",
+    "manhattan beach earthquake reddit"
+   ],
+   "what is manhattan beach earthquake": []
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "thanksgiving-box-office-2026": {
+  "time": "2026-11-29T16:52:51+00:00",
+  "query": "thanksgiving box office 2026",
+  "in_suggest": true,
+  "suggest": {
+   "thanksgiving box office 2026": [
+    "thanksgiving box office 2026"
+   ],
+   "what is thanksgiving box office 2026": []
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "wizards-fire-brian-keefe": {
+  "time": "2026-11-29T16:52:55+00:00",
+  "query": "wizards fire brian keefe",
+  "in_suggest": true,
+  "suggest": {
+   "brian keefe": [
+    "brian keefe",
+    "brian keefe wizards",
+    "brian keefe fired",
+    "brian keefe contract",
+    "brian keefe salary",
+    "brian keefe coaching history",
+    "brian keefe wife",
+    "brian keefe record",
+    "brian keefe stats",
+    "brian keefe player"
+   ],
+   "what is brian keefe": [],
+   "wizards fire brian keefe": [
+    "wizards fire brian keefe",
+    "will wizards fire brian keefe",
+    "did the wizards fire brian keefe",
+    "summon fire keeper or link the first flame"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
    ]
   ]
  }

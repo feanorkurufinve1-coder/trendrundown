@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-11-29T16:17:56+00:00",
+ "checked": "2026-11-29T16:52:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -442,7 +442,7 @@
   },
   {
    "url": "/x/delta-flights-delays-atlanta-november-22-2026",
-   "at": "2026-11-29T10:47:08+00:00",
+   "at": "2026-11-29T16:52:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -622,7 +622,7 @@
   },
   {
    "url": "/x/florida-tornado-warnings-kings-point-delray-beach",
-   "at": "2026-11-29T10:47:15+00:00",
+   "at": "2026-11-29T16:52:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1305,6 +1305,18 @@
    "userCanonical": "https://trendrundown.com/x/maine-2nd-district-ranked-choice"
   },
   {
+   "url": "/x/manhattan-beach-earthquake-november-2026",
+   "at": "2026-11-29T16:52:13+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/medicaid-work-requirements-start-date",
    "at": "2026-11-29T14:01:52+00:00",
    "verdict": "NEUTRAL",
@@ -1807,6 +1819,18 @@
    "lastCrawlTime": "2026-11-07T15:33:08Z",
    "googleCanonical": "https://trendrundown.com/x/teruaki-sato",
    "userCanonical": "https://trendrundown.com/x/teruaki-sato"
+  },
+  {
+   "url": "/x/thanksgiving-box-office-2026",
+   "at": "2026-11-29T16:52:19+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/thanksgiving-storm-travel-forecast-2026",
@@ -2662,7 +2686,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-11-29T10:46:56+00:00",
+   "at": "2026-11-29T16:52:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2674,7 +2698,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-11-29T10:47:02+00:00",
+   "at": "2026-11-29T16:52:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3045,6 +3069,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/wizards-fire-brian-keefe",
+   "at": "2026-11-29T16:52:25+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/wta-tennis",
    "at": "2026-11-29T15:37:33+00:00",
    "verdict": "NEUTRAL",
@@ -3066,7 +3102,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 174,
+  "URL is unknown to Google": 177,
   "Crawled - currently not indexed": 65,
   "Discovered - currently not indexed": 11
  }
