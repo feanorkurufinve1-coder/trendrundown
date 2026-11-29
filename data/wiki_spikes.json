@@ -1,280 +1,322 @@
 {
- "made": "2026-11-28T23:33:34+00:00",
- "day": "2026-11-27",
+ "made": "2026-11-29T05:48:17+00:00",
+ "day": "2026-11-28",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Joe Milton",
-   "views": 385182,
-   "before": 75672,
-   "ratio": 5.1,
-   "url": "https://en.wikipedia.org/wiki/Joe_Milton"
-  },
-  {
-   "article": "Marc Márquez",
-   "views": 86276,
-   "before": 11414,
-   "ratio": 7.6,
-   "url": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
-  },
-  {
-   "article": "Alice Walker",
-   "views": 84827,
-   "before": 8553,
-   "ratio": 9.9,
-   "url": "https://en.wikipedia.org/wiki/Alice_Walker"
-  },
-  {
-   "article": "Skeleton",
-   "views": 79571,
+   "article": "Bronson Reed",
+   "views": 705423,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Skeleton"
+   "url": "https://en.wikipedia.org/wiki/Bronson_Reed"
   },
   {
-   "article": "Drishyam: The Conclusion",
-   "views": 71627,
-   "before": 16184,
-   "ratio": 4.4,
-   "url": "https://en.wikipedia.org/wiki/Drishyam%3A_The_Conclusion"
-  },
-  {
-   "article": "Google",
-   "views": 71241,
-   "before": 18650,
-   "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/Google"
-  },
-  {
-   "article": "P. J. Gallagher (comedian)",
-   "views": 62769,
+   "article": "Archaic smile",
+   "views": 262694,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_%28comedian%29"
+   "url": "https://en.wikipedia.org/wiki/Archaic_smile"
   },
   {
-   "article": "Josh Allen",
-   "views": 61088,
-   "before": 11762,
-   "ratio": 5.2,
-   "url": "https://en.wikipedia.org/wiki/Josh_Allen"
+   "article": "Survivor Series: WarGames (2026)",
+   "views": 142922,
+   "before": 33297,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_%282026%29"
   },
   {
-   "article": "Aadarsha Kutumbam House No: 47 - AK47",
-   "views": 50305,
-   "before": 9165,
-   "ratio": 5.5,
-   "url": "https://en.wikipedia.org/wiki/Aadarsha_Kutumbam_House_No%3A_47_-_AK47"
+   "article": "Jess Wilson",
+   "views": 140649,
+   "before": 16794,
+   "ratio": 8.4,
+   "url": "https://en.wikipedia.org/wiki/Jess_Wilson"
   },
   {
-   "article": "Goo Goo Dolls",
-   "views": 49220,
+   "article": "2026 Victorian state election",
+   "views": 106115,
+   "before": 12040,
+   "ratio": 8.8,
+   "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election"
+  },
+  {
+   "article": "The Feeling of Power",
+   "views": 104480,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Goo_Goo_Dolls"
+   "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power"
   },
   {
-   "article": "Adéla",
-   "views": 47489,
+   "article": "Delta Goodrem",
+   "views": 89864,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ad%C3%A9la"
+   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
   },
   {
-   "article": "Elkie Brooks",
-   "views": 46937,
+   "article": "XHamster",
+   "views": 85122,
+   "before": 10409,
+   "ratio": 8.2,
+   "url": "https://en.wikipedia.org/wiki/XHamster"
+  },
+  {
+   "article": "Teddy Swims",
+   "views": 65068,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Elkie_Brooks"
+   "url": "https://en.wikipedia.org/wiki/Teddy_Swims"
   },
   {
-   "article": "Jennifer Lopez",
-   "views": 46607,
-   "before": 13432,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Jennifer_Lopez"
-  },
-  {
-   "article": "John Rzeznik",
-   "views": 45059,
+   "article": "Medical complications",
+   "views": 55985,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Rzeznik"
+   "url": "https://en.wikipedia.org/wiki/Medical_complications"
   },
   {
-   "article": "Gunmaaster G9",
-   "views": 41151,
-   "before": 8212,
-   "ratio": 5.0,
-   "url": "https://en.wikipedia.org/wiki/Gunmaaster_G9"
-  },
-  {
-   "article": "Neem Karoli Baba",
-   "views": 38193,
+   "article": "Michigan–Ohio State football rivalry",
+   "views": 54041,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Neem_Karoli_Baba"
+   "url": "https://en.wikipedia.org/wiki/Michigan%E2%80%93Ohio_State_football_rivalry"
   },
   {
-   "article": "Andy Reid",
-   "views": 37936,
+   "article": "Steve Harwell",
+   "views": 50040,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andy_Reid"
+   "url": "https://en.wikipedia.org/wiki/Steve_Harwell"
   },
   {
-   "article": "Cris Collinsworth",
-   "views": 36755,
-   "before": 9036,
-   "ratio": 4.1,
-   "url": "https://en.wikipedia.org/wiki/Cris_Collinsworth"
-  },
-  {
-   "article": "Dick Van Dyke",
-   "views": 36068,
-   "before": 7296,
-   "ratio": 4.9,
-   "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
-  },
-  {
-   "article": "Foreskin",
-   "views": 34595,
+   "article": "Smash Mouth",
+   "views": 41622,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Foreskin"
+   "url": "https://en.wikipedia.org/wiki/Smash_Mouth"
   },
   {
-   "article": "Julie Andrews",
-   "views": 33058,
+   "article": "Chaka Khan",
+   "views": 37498,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Julie_Andrews"
+   "url": "https://en.wikipedia.org/wiki/Chaka_Khan"
   },
   {
-   "article": "2026 New Zealand general election",
-   "views": 32424,
+   "article": "Callum Wilson",
+   "views": 35016,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+   "url": "https://en.wikipedia.org/wiki/Callum_Wilson"
   },
   {
-   "article": "1909 Chinese provincial elections",
-   "views": 32329,
+   "article": "Black-and-tan faction",
+   "views": 33870,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/1909_Chinese_provincial_elections"
+   "url": "https://en.wikipedia.org/wiki/Black-and-tan_faction"
   },
   {
-   "article": "Patrick Mahomes",
-   "views": 31061,
+   "article": "Doina Bumbea",
+   "views": 33761,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes"
+   "url": "https://en.wikipedia.org/wiki/Doina_Bumbea"
   },
   {
-   "article": "Andrea Stewart-Cousins",
-   "views": 31058,
+   "article": "John Stamos",
+   "views": 32776,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andrea_Stewart-Cousins"
+   "url": "https://en.wikipedia.org/wiki/John_Stamos"
   },
   {
-   "article": "Jerry Jones",
-   "views": 31023,
+   "article": "Raye",
+   "views": 32305,
+   "before": 9437,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Raye"
+  },
+  {
+   "article": "1994 Northridge earthquake",
+   "views": 31973,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jerry_Jones"
+   "url": "https://en.wikipedia.org/wiki/1994_Northridge_earthquake"
   },
   {
-   "article": "Travis Kelce",
-   "views": 27874,
+   "article": "Ben Carroll",
+   "views": 31877,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Travis_Kelce"
+   "url": "https://en.wikipedia.org/wiki/Ben_Carroll"
   },
   {
-   "article": "Justin Timberlake",
-   "views": 27551,
-   "before": 8836,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
-  },
-  {
-   "article": "Willem Dafoe",
-   "views": 25738,
+   "article": "Dishwasher salmon",
+   "views": 30960,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Willem_Dafoe"
+   "url": "https://en.wikipedia.org/wiki/Dishwasher_salmon"
   },
   {
-   "article": "Emmanuel Emegha",
-   "views": 24204,
+   "article": "James Joseph Dresnok",
+   "views": 30855,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Emmanuel_Emegha"
+   "url": "https://en.wikipedia.org/wiki/James_Joseph_Dresnok"
   },
   {
-   "article": "Brian Schottenheimer",
-   "views": 23977,
+   "article": "Natalie Merchant",
+   "views": 30623,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brian_Schottenheimer"
+   "url": "https://en.wikipedia.org/wiki/Natalie_Merchant"
   },
   {
-   "article": "Jack Lowden",
-   "views": 23400,
+   "article": "Arch Manning",
+   "views": 30521,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jack_Lowden"
+   "url": "https://en.wikipedia.org/wiki/Arch_Manning"
   },
   {
-   "article": "Jake Elliott",
-   "views": 23396,
+   "article": "Jeremiah Smith (American football)",
+   "views": 28164,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jake_Elliott"
+   "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_%28American_football%29"
   },
   {
-   "article": "Valentino Rossi",
-   "views": 22388,
+   "article": "Strictly Come Dancing series 24",
+   "views": 27843,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Valentino_Rossi"
+   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
   },
   {
-   "article": "Mary Poppins (film)",
-   "views": 22299,
+   "article": "Focker In-Law",
+   "views": 27493,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mary_Poppins_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Focker_In-Law"
   },
   {
-   "article": "2026 Players Championship Finals",
-   "views": 21990,
+   "article": "Indiana-class battleship",
+   "views": 27216,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Players_Championship_Finals"
+   "url": "https://en.wikipedia.org/wiki/Indiana-class_battleship"
   },
   {
-   "article": "2026 MotoGP World Championship",
-   "views": 21367,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_MotoGP_World_Championship"
+   "article": "Angie Martinez",
+   "views": 26741,
+   "before": 8335,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Angie_Martinez"
   },
   {
-   "article": "Joe Brady",
-   "views": 21000,
+   "article": "Indigo Girls",
+   "views": 25794,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joe_Brady"
+   "url": "https://en.wikipedia.org/wiki/Indigo_Girls"
   },
   {
-   "article": "Harrison Butker",
-   "views": 20427,
+   "article": "The Vision (professional wrestling)",
+   "views": 25609,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Harrison_Butker"
+   "url": "https://en.wikipedia.org/wiki/The_Vision_%28professional_wrestling%29"
+  },
+  {
+   "article": "A Bridge Too Far (film)",
+   "views": 25602,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/A_Bridge_Too_Far_%28film%29"
+  },
+  {
+   "article": "JoJo (singer)",
+   "views": 25357,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/JoJo_%28singer%29"
+  },
+  {
+   "article": "Crown Jewel (2026)",
+   "views": 25105,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Crown_Jewel_%282026%29"
+  },
+  {
+   "article": "Tom Rosenthal (actor)",
+   "views": 24564,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tom_Rosenthal_%28actor%29"
+  },
+  {
+   "article": "Ron Wilson (Australian politician)",
+   "views": 23907,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ron_Wilson_%28Australian_politician%29"
+  },
+  {
+   "article": "Gloria Gaynor",
+   "views": 23044,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gloria_Gaynor"
+  },
+  {
+   "article": "Queen Latifah",
+   "views": 22902,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Queen_Latifah"
+  },
+  {
+   "article": "Al Roker",
+   "views": 21999,
+   "before": 7290,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Al_Roker"
+  },
+  {
+   "article": "2026 Taiwanese local elections",
+   "views": 21801,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
+  },
+  {
+   "article": "Keke Palmer",
+   "views": 21623,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Keke_Palmer"
+  },
+  {
+   "article": "Lacey Turner",
+   "views": 20803,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Lacey_Turner"
+  },
+  {
+   "article": "2022 Victorian state election",
+   "views": 20761,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2022_Victorian_state_election"
+  },
+  {
+   "article": "Devo",
+   "views": 20425,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Devo"
   }
  ]
 }
