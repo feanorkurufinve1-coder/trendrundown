@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-11-29T12:32:29+00:00",
+ "checked": "2026-11-29T13:03:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -154,7 +154,7 @@
   },
   {
    "url": "/x/aaron-rodgers-released-steelers",
-   "at": "2026-11-29T06:47:18+00:00",
+   "at": "2026-11-29T13:03:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -214,7 +214,7 @@
   },
   {
    "url": "/x/andy-taylor-duran-duran-dies",
-   "at": "2026-11-29T06:47:25+00:00",
+   "at": "2026-11-29T13:03:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -898,7 +898,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-15",
-   "at": "2026-11-29T06:46:53+00:00",
+   "at": "2026-11-29T13:02:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -922,7 +922,7 @@
   },
   {
    "url": "/x/iran-bahrain-radar-strike",
-   "at": "2026-11-29T07:01:58+00:00",
+   "at": "2026-11-29T13:03:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -934,7 +934,7 @@
   },
   {
    "url": "/x/is-amanda-nunes-retired",
-   "at": "2026-11-29T07:02:04+00:00",
+   "at": "2026-11-29T13:03:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1006,7 +1006,7 @@
   },
   {
    "url": "/x/is-melania-the-series-the-same-as-the-movie",
-   "at": "2026-11-29T06:46:59+00:00",
+   "at": "2026-11-29T13:02:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1246,9 +1246,9 @@
   },
   {
    "url": "/x/macys-thanksgiving-parade-postponed-2026",
-   "at": "2026-11-29T06:47:31+00:00",
+   "at": "2026-11-29T13:03:23+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2290,7 +2290,7 @@
   },
   {
    "url": "/x/what-is-the-i-got-so-mad-meme",
-   "at": "2026-11-29T06:47:06+00:00",
+   "at": "2026-11-29T13:02:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2602,7 +2602,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-11-29T06:47:12+00:00",
+   "at": "2026-11-29T13:03:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2698,7 +2698,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-11-29T07:01:45+00:00",
+   "at": "2026-11-29T13:03:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2890,7 +2890,7 @@
   },
   {
    "url": "/x/why-is-my-washing-machine-dripping-water-inside",
-   "at": "2026-11-29T07:01:52+00:00",
+   "at": "2026-11-29T13:03:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3018,8 +3018,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 168,
+  "URL is unknown to Google": 169,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 13
+  "Discovered - currently not indexed": 12
  }
 }
