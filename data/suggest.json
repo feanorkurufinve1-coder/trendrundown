@@ -19467,7 +19467,7 @@
   ]
  },
  "what-temperature-should-a-refrigerator-be": {
-  "time": "2026-11-28T14:04:05+00:00",
+  "time": "2026-11-29T14:08:40+00:00",
   "query": "what temperature should a refrigerator be",
   "in_suggest": true,
   "suggest": {
@@ -19532,27 +19532,28 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "when-does-the-boy-who-stole-billions-come-out": {
-  "time": "2026-11-28T14:04:06+00:00",
+  "time": "2026-11-29T14:08:42+00:00",
   "query": "when does the boy who stole billions come out",
   "in_suggest": false,
   "suggest": {
    "the boy who stole billions?": [
-    "the boy who stole billions streaming",
-    "the boy who stole billions where to watch",
     "the boy who stole billions review",
-    "the boy who stole billions prime video",
+    "the boy who stole billions where to watch",
+    "the boy who stole billions trailer",
     "the boy who stole billions movie",
     "the boy who stole billions (2026)",
-    "the boy who stole billions trailer",
     "the boy who stole billions imdb"
    ],
    "what is the boy who stole billions?": [
     "the boy who stole billions",
-    "the boy who stole billions prime video",
     "the boy who stole billions trailer",
     "the boy who stole billions 2026",
     "the boy who stole billions imdb",
@@ -19573,11 +19574,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-11-28T14:04:08+00:00",
+  "time": "2026-11-29T14:08:43+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -19619,11 +19624,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-11-28T14:04:10+00:00",
+  "time": "2026-11-29T14:08:48+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -19650,11 +19659,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-11-28T14:04:12+00:00",
+  "time": "2026-11-29T14:08:49+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -19682,6 +19695,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -19818,21 +19835,21 @@
   ]
  },
  "how-many-episodes-of-pride-and-prejudice-netflix": {
-  "time": "2026-11-28T14:03:58+00:00",
+  "time": "2026-11-29T14:08:30+00:00",
   "query": "how many episodes of pride and prejudice netflix",
   "in_suggest": true,
   "suggest": {
    "pride and prejudice": [
     "pride and prejudice",
-    "pride and prejudice 2026",
     "pride and prejudice 2005",
+    "pride and prejudice 2026",
+    "pride and prejudice and zombies",
     "pride and prejudice cast",
     "pride and prejudice 1995",
     "pride and prejudice and zombies cast",
     "pride and prejudice where to watch",
-    "pride and prejudice movie 1995",
-    "pride and prejudice and zombies",
-    "pride and prejudice book"
+    "pride and prejudice book",
+    "pride and prejudice movie 1995"
    ],
    "what is pride and prejudice": [
     "what is pride and prejudice about",
@@ -19865,11 +19882,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "how-to-self-clean-a-washing-machine": {
-  "time": "2026-11-28T14:04:00+00:00",
+  "time": "2026-11-29T14:08:32+00:00",
   "query": "how to self clean a washing machine",
   "in_suggest": true,
   "suggest": {
@@ -19930,11 +19951,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-11-28T14:04:02+00:00",
+  "time": "2026-11-29T14:08:37+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -19973,11 +19998,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-pirate-shop-token-in-fortnite": {
-  "time": "2026-11-28T14:04:03+00:00",
+  "time": "2026-11-29T14:08:39+00:00",
   "query": "what is the pirate shop token in fortnite",
   "in_suggest": true,
   "suggest": {
@@ -20037,6 +20066,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -20122,7 +20155,7 @@
   ]
  },
  "can-you-wash-shoes-in-the-washing-machine": {
-  "time": "2026-11-28T14:03:57+00:00",
+  "time": "2026-11-29T14:08:27+00:00",
   "query": "can you wash shoes in the washing machine",
   "in_suggest": true,
   "suggest": {
@@ -20179,11 +20212,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-11-28T14:04:01+00:00",
+  "time": "2026-11-29T14:08:36+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -20201,11 +20238,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-11-28T14:04:09+00:00",
+  "time": "2026-11-29T14:08:46+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": true,
   "suggest": {
@@ -20236,11 +20277,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "will-there-be-an-mlb-lockout": {
-  "time": "2026-11-28T14:04:13+00:00",
+  "time": "2026-11-29T14:08:52+00:00",
   "query": "will there be an mlb lockout",
   "in_suggest": true,
   "suggest": {
@@ -20266,8 +20311,8 @@
    ],
    "will there be an mlb lockout": [
     "will there be an mlb lockout",
-    "will there be an mlb lockout next year",
     "will there be an mlb lockout in 2027",
+    "will there be an mlb lockout next year",
     "will there be an mlb lockout in 2026",
     "will there be an mlb lockout this year",
     "will there be an mlb lockout kalshi",
@@ -20277,8 +20322,8 @@
     "will there be an mlb strike in 2027"
    ],
    "will there be mlb lockout": [
-    "will there be mlb lockout",
     "will there be mlb lockout in 2027",
+    "will there be mlb lockout",
     "will there be mlb lockout next year",
     "will there be mlb strike",
     "will there be mlb strike in 2027",
@@ -20292,6 +20337,10 @@
   "history": [
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -20443,6 +20492,165 @@
    [
     "2026-11-29",
     true
+   ]
+  ]
+ },
+ "does-a-refrigerator-use-a-lot-of-electricity": {
+  "time": "2026-11-29T14:08:29+00:00",
+  "query": "does a refrigerator use a lot of electricity",
+  "in_suggest": true,
+  "suggest": {
+   "refrigerator electricity use": [
+    "refrigerator electricity use",
+    "refrigerator power use",
+    "refrigerator energy use",
+    "fridge electricity use",
+    "refrigerator energy use per day",
+    "fridge electricity use per day",
+    "appliance electricity use calculator",
+    "freezer electricity use",
+    "appliance electricity use",
+    "refrigerator electricity usage per month"
+   ],
+   "what is refrigerator electricity use": [
+    "what is refrigerator power usage",
+    "what refrigerator uses the least electricity"
+   ],
+   "does a refrigerator use a lot of electricity": [
+    "does a refrigerator use a lot of electricity",
+    "does a freezer use a lot of electricity",
+    "does a cooler use a lot of electricity",
+    "does a mini refrigerator use a lot of electricity",
+    "does a small refrigerator use a lot of electricity",
+    "does a refrigerator use a lot of power",
+    "does a refrigerator use a lot of energy",
+    "does a deep freezer use a lot of electricity",
+    "does a chest freezer use a lot of electricity",
+    "does a swamp cooler use a lot of electricity"
+   ],
+   "refrigerator use lot electricity": [
+    "does fridge use lot electricity",
+    "does refrigerator use a lot of electricity",
+    "do refrigerator use a lot of electricity",
+    "how much electricity does an old fridge use",
+    "how much electricity does a fridge use"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "internet-trends-this-week-2026-11-29": {
+  "time": "2026-11-29T14:08:34+00:00",
+  "query": "what's trending on the internet this week",
+  "in_suggest": false,
+  "suggest": {
+   "internet trends, nov. 23–29, 2026": [],
+   "what is internet trends, nov. 23–29, 2026": [],
+   "what's trending on the internet this week": [
+    "trending on the internet this week",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "whats trending right now"
+   ],
+   "what's trending internet this week": [
+    "what is trending online this week",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "what's trending on tv right now"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-29",
+    false
+   ]
+  ]
+ },
+ "is-trinity-netflix-a-true-story": {
+  "time": "2026-11-29T14:08:35+00:00",
+  "query": "is trinity netflix a true story",
+  "in_suggest": false,
+  "suggest": {
+   "trinity": [
+    "trinity rodman",
+    "trinity health",
+    "trinity",
+    "trinity football",
+    "trinity college",
+    "trinity college football",
+    "trinity meds",
+    "trinity high school",
+    "trinity university",
+    "trinity rodman mom"
+   ],
+   "what is trinity": [
+    "what is trinity",
+    "what is trinity health",
+    "what is trinity in cooking",
+    "what is trinity in the bible",
+    "what is trinity rodman's net worth",
+    "what is trinity college known for",
+    "what is trinity sunday",
+    "what is trinity university known for",
+    "what is trinity food",
+    "what is trinity college dublin known for"
+   ],
+   "is trinity netflix a true story": [],
+   "trinity netflix true story": []
+  },
+  "history": [
+   [
+    "2026-11-29",
+    false
+   ]
+  ]
+ },
+ "why-are-people-going-bald-for-ibella": {
+  "time": "2026-11-29T14:08:45+00:00",
+  "query": "why are people going bald for ibella",
+  "in_suggest": true,
+  "suggest": {
+   "bald avatars for ibella": [],
+   "what is bald avatars for ibella": [],
+   "why are people going bald for ibella": [
+    "why are people going bald for ibella",
+    "is going bald attractive",
+    "does being bald make you less attractive",
+    "why is balding a thing",
+    "why are so many guys bald"
+   ],
+   "people going bald ibella": []
+  },
+  "history": [
+   [
+    "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "why-is-everyone-mad-at-lululemon": {
+  "time": "2026-11-29T14:08:51+00:00",
+  "query": "why is everyone mad at lululemon",
+  "in_suggest": false,
+  "suggest": {
+   "chip wilson remarks and lululemon backlash": [],
+   "what is chip wilson remarks and lululemon backlash": [],
+   "why is everyone mad at lululemon": [
+    "why are people mad at lululemon",
+    "why is lululemon a bad company",
+    "why is lululemon so overpriced",
+    "is lululemon overrated"
+   ],
+   "everyone mad at lululemon": []
+  },
+  "history": [
+   [
+    "2026-11-29",
+    false
    ]
   ]
  }

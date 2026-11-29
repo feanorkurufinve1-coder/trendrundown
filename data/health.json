@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-11-29T14:03:14+00:00",
+ "checked": "2026-11-29T14:08:26+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -525,6 +525,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/does-a-refrigerator-use-a-lot-of-electricity",
+   "at": "2026-11-29T14:08:00+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/does-mlb-have-a-salary-cap",
    "at": "2026-11-29T12:02:34+00:00",
    "verdict": "NEUTRAL",
@@ -921,6 +933,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/internet-trends-this-week-2026-11-29",
+   "at": "2026-11-29T14:08:07+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/iran-bahrain-radar-strike",
    "at": "2026-11-29T13:03:43+00:00",
    "verdict": "NEUTRAL",
@@ -1091,6 +1115,18 @@
   {
    "url": "/x/is-toos-a-true-story",
    "at": "2026-11-29T11:17:30+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/is-trinity-netflix-a-true-story",
+   "at": "2026-11-29T14:08:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2529,6 +2565,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/why-are-people-going-bald-for-ibella",
+   "at": "2026-11-29T14:08:19+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/why-are-people-heading-to-cinemas-in-cat-ears",
    "at": "2026-11-29T13:32:50+00:00",
    "verdict": "NEUTRAL",
@@ -2853,6 +2901,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/why-is-everyone-mad-at-lululemon",
+   "at": "2026-11-29T14:08:26+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/why-is-my-check-engine-light-on",
    "at": "2026-11-29T09:28:50+00:00",
    "verdict": "NEUTRAL",
@@ -3018,7 +3078,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 169,
+  "URL is unknown to Google": 174,
   "Crawled - currently not indexed": 65,
   "Discovered - currently not indexed": 12
  }
