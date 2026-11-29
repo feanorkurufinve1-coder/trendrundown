@@ -1,59 +1,7 @@
 {
- "made": "2026-11-28T22:33:06+00:00",
+ "made": "2026-11-29T10:34:16+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-11-28",
-   "show": "Salish's 12 Games of Christmas",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "Netflix",
-   "premiered": "2026-11-28",
-   "summary": "In this epic competition, Salish Matter and her friends compete for a mountain of presents while trying to keep an imposter from stealing all the gifts.",
-   "url": "https://www.tvmaze.com/shows/95533/salishs-12-games-of-christmas",
-   "official": "https://www.netflix.com/title/82723082 "
-  },
-  {
-   "date": "2026-11-28",
-   "show": "Macy's Thanksgiving Day Parade",
-   "season": 2026,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [],
-   "network": "NBC",
-   "premiered": "1948-11-25",
-   "summary": "Macy's Thanksgiving Day Parade is an annual parade presented by the U.S.-based department store chain Macy's. Locations: Central Park to Macy's Herald Square, New York City, New York, USA.",
-   "url": "https://www.tvmaze.com/shows/22447/macys-thanksgiving-day-parade",
-   "official": "https://www.nbc.com/macys-thanksgiving-day-parade"
-  },
-  {
-   "date": "2026-11-28",
-   "show": "Storage Wars: Back to the Locker",
-   "season": 4,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "A&E",
-   "premiered": "2025-06-07",
-   "summary": "Storage Wars: Back to the Locker refers to a series of episodes within the larger \"Storage Wars\" series, where the focus is on the competitive bidding and treasure hunting within abandoned storage units. These episodes continue the main show's premise of professional buyers vying to acquire the contents of storage lockers, often with the hope of finding valuable items among the discarded belonging",
-   "url": "https://www.tvmaze.com/shows/85784/storage-wars-back-to-the-locker",
-   "official": null
-  },
-  {
-   "date": "2026-11-28",
-   "show": "Storage Wars",
-   "season": 19,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "A&E",
-   "premiered": "2010-12-01",
-   "summary": "Storage Wars follows professional buyers and their teams as they scour repossessed storage units in search of hidden treasure. Part gamblers, part detectives, these auction pros have found everything from coffins to the world's most valuable comic book collection, paying as little as ten dollars for items valued in the millions.Each episode of Storage Wars follows a group of bidders as they get a ",
-   "url": "https://www.tvmaze.com/shows/860/storage-wars",
-   "official": "http://www.aetv.com/shows/storage-wars"
-  },
   {
    "date": "2026-11-29",
    "show": "Miss Scarlet",
@@ -517,6 +465,32 @@
    "summary": "The College Football Awards began with the inaugural presentation on 7 December 1991. In this annual event winners of several major NCAA college football awards are announced. There is a total of 11 awards that are present each year during this live telecast: Maxwell Award (most outstanding player), Chuck Bednarik Award (defensive player of the year), Biletnikoff Award (most outstanding wide recei",
    "url": "https://www.tvmaze.com/shows/9883/college-football-awards",
    "official": "http://espn.go.com/college-football/awards"
+  },
+  {
+   "date": "2026-12-13",
+   "show": "White House Christmas",
+   "season": 2026,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "HGTV",
+   "premiered": "1998-12-20",
+   "summary": "White House Christmas is an HGTV original annual special that began airing in 1998. The host since 2009 has been HGTV's own Genevieve Gorder who gives us a behind-the-scenes look at the White House as its staff prepares the residence for the upcoming holiday season. The host takes a tour of the President's home, while meeting with the First Lady and interviewing decorators, artisans, pastry chefs,",
+   "url": "https://www.tvmaze.com/shows/10095/white-house-christmas",
+   "official": "http://www.hgtv.com/shows/white-house-christmas-2014/a-spectacular-white-house-christmas-pictures"
+  },
+  {
+   "date": "2026-12-13",
+   "show": "Late Night Law",
+   "season": 4,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "A&E",
+   "premiered": "2026-06-01",
+   "summary": "Ride along as officers face the dangers and decisions that define the night shift.",
+   "url": "https://www.tvmaze.com/shows/92484/late-night-law",
+   "official": "https://play.aetv.com/shows/late-night-law"
   }
  ]
 }
