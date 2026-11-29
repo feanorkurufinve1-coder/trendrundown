@@ -17668,7 +17668,7 @@
   ]
  },
  "how-long-does-a-washing-machine-last": {
-  "time": "2026-11-28T14:18:36+00:00",
+  "time": "2026-11-29T14:33:31+00:00",
   "query": "how long does a washing machine last",
   "in_suggest": true,
   "suggest": {
@@ -17743,11 +17743,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-22": {
-  "time": "2026-11-28T14:18:38+00:00",
+  "time": "2026-11-29T14:33:32+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -17794,11 +17798,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "is-sam-bankman-fried-still-in-prison": {
-  "time": "2026-11-28T14:18:40+00:00",
+  "time": "2026-11-29T14:33:35+00:00",
   "query": "is sam bankman-fried still in prison",
   "in_suggest": true,
   "suggest": {
@@ -17806,13 +17814,13 @@
     "sam bankman-fried",
     "sam bankman-fried girlfriend",
     "sam bankman-fried and caroline ellison",
+    "sam bankman-fried net worth",
     "sam bankman-fried parents",
     "sam bankman-fried wife",
-    "sam bankman-fried net worth",
     "sam bankman-fried sentence",
-    "sam bankman-fried interview",
     "sam bankman-fried documentary",
-    "sam bankman-fried age"
+    "sam bankman-fried interview",
+    "sam bankman-fried now"
    ],
    "who is sam bankman-fried": [
     "who is sam bankman-fried",
@@ -17878,11 +17886,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-are-people-saying-lucia-cheats-on-jason": {
-  "time": "2026-11-28T14:18:53+00:00",
+  "time": "2026-11-29T14:33:48+00:00",
   "query": "why are people saying lucia cheats on jason",
   "in_suggest": false,
   "suggest": {
@@ -17929,11 +17941,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "why-are-people-throwing-mustard-at-lsu": {
-  "time": "2026-11-28T14:18:54+00:00",
+  "time": "2026-11-29T14:33:49+00:00",
   "query": "why are people throwing mustard at lsu",
   "in_suggest": false,
   "suggest": {
@@ -17969,6 +17985,10 @@
    ],
    [
     "2026-11-28",
+    false
+   ],
+   [
+    "2026-11-29",
     false
    ]
   ]
@@ -18164,7 +18184,7 @@
   ]
  },
  "is-mr-irrelevant-a-true-story": {
-  "time": "2026-11-28T14:18:39+00:00",
+  "time": "2026-11-29T14:33:34+00:00",
   "query": "is mr irrelevant a true story",
   "in_suggest": true,
   "suggest": {
@@ -18228,11 +18248,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-2011-jupiter-incident": {
-  "time": "2026-11-28T14:18:47+00:00",
+  "time": "2026-11-29T14:33:41+00:00",
   "query": "what is the 2011 jupiter incident",
   "in_suggest": true,
   "suggest": {
@@ -18240,13 +18264,13 @@
     "2011 jupiter incident meme",
     "2011 jupiter incident wikipedia",
     "2011 jupiter incident wiki",
-    "2011 jupiter incident kies",
     "2011 jupiter incident meme is it real",
-    "2011 jupiter incident caseoh",
-    "2011 jupiter incident meme keys",
+    "2011 jupiter incident kies",
     "2011 jupiter incident keis",
-    "2011 jupiter incident audio",
-    "2011 jupiter incident song"
+    "2011 jupiter incident game",
+    "2011 jupiter incident caseoh",
+    "2011 jupiter incident keys",
+    "2011 jupiter incident audio"
    ],
    "what is 2011 jupiter incident": [
     "what is 2011 jupiter incident",
@@ -18286,11 +18310,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-are-people-heading-to-cinemas-in-cat-ears": {
-  "time": "2026-11-28T14:18:52+00:00",
+  "time": "2026-11-29T14:33:46+00:00",
   "query": "why are people heading to cinemas in cat ears",
   "in_suggest": false,
   "suggest": {
@@ -18301,10 +18329,10 @@
     "catvideofest 2025",
     "catvideofest 2026 schedule near me",
     "catvideofest 2026 trailer",
+    "catvideofest 2026 nyc",
     "catvideofest 2026 near me",
     "catvideofest 2026 review",
-    "catvideofest near me",
-    "catvideofest 2026 showtimes"
+    "catvideofest 2026 san diego"
    ],
    "what is catvideofest": [
     "what is catvideofest",
@@ -18339,11 +18367,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "why-is-everyone-mad-at-kroger": {
-  "time": "2026-11-28T14:18:58+00:00",
+  "time": "2026-11-29T14:33:53+00:00",
   "query": "why is everyone mad at kroger",
   "in_suggest": true,
   "suggest": {
@@ -18399,11 +18431,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-is-there-a-d-in-fridge": {
-  "time": "2026-11-28T14:19:00+00:00",
+  "time": "2026-11-29T14:33:55+00:00",
   "query": "why does refrigerator not have a d",
   "in_suggest": true,
   "suggest": {
@@ -18463,6 +18499,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -18629,7 +18669,7 @@
   ]
  },
  "what-does-to-me-my-x-men-mean": {
-  "time": "2026-11-28T14:18:44+00:00",
+  "time": "2026-11-29T14:33:39+00:00",
   "query": "what does to me my x-men mean",
   "in_suggest": true,
   "suggest": {
@@ -18695,25 +18735,29 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-focker-in-law-about": {
-  "time": "2026-11-28T14:18:46+00:00",
+  "time": "2026-11-29T14:33:40+00:00",
   "query": "what is focker in law about",
   "in_suggest": true,
   "suggest": {
    "focker-in-law": [
-    "focker-in-law where to watch",
+    "focker-in-law movie cast",
     "focker-in-law cast",
     "focker-in-law showtimes",
     "focker-in-law release date",
     "focker-in-law cast 2026",
     "focker-in-law trailer",
-    "focker-in-law cast release date",
     "focker-in-law rating",
-    "focker-in-law where to watch netflix",
-    "focker-in-law in theaters"
+    "focker-in-law cast release date",
+    "focker-in-law in theaters",
+    "focker-in-law reviews"
    ],
    "what is focker-in-law": [
     "what is focker-in-law about",
@@ -18766,11 +18810,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-needoh-lava-lamp": {
-  "time": "2026-11-28T14:18:48+00:00",
+  "time": "2026-11-29T14:33:42+00:00",
   "query": "what is the needoh lava lamp",
   "in_suggest": true,
   "suggest": {
@@ -18778,13 +18826,13 @@
     "needoh lava lamp",
     "needoh lava lamp target",
     "needoh lava lamp spencers",
-    "needoh lava lamp walmart",
     "needoh lava lamp near me",
-    "needoh lava lamp squishy",
-    "needoh lava lamp where to buy",
+    "needoh lava lamp walmart",
     "needoh lava lamp target pink",
-    "needoh lava lamp retail price",
-    "needoh lava lamp pink"
+    "needoh lava lamp pink",
+    "needoh lava lamp where to buy",
+    "needoh lava lamp msrp",
+    "needoh lava lamp for sale"
    ],
    "what is needoh lava lamp": [
     "what is needoh lava lamp",
@@ -18823,11 +18871,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "what-is-the-odinforce": {
-  "time": "2026-11-28T14:18:49+00:00",
+  "time": "2026-11-29T14:33:43+00:00",
   "query": "what is the odinforce",
   "in_suggest": true,
   "suggest": {
@@ -18836,7 +18888,7 @@
     "odinforce thor",
     "odinforce thor vs doom",
     "odinforce ultron",
-    "odinforce thor vs rune king thor",
+    "odinforce thor vs dr doom",
     "odinforce marvel",
     "odinforce ultron vs infinity ultron",
     "odinforce ultron comics",
@@ -18888,11 +18940,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-does-my-tax-refund-take-so-long": {
-  "time": "2026-11-28T14:18:57+00:00",
+  "time": "2026-11-29T14:33:52+00:00",
   "query": "why does tax refund take so long",
   "in_suggest": true,
   "suggest": {
@@ -18961,6 +19017,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
@@ -19106,14 +19166,13 @@
   ]
  },
  "is-toos-a-true-story": {
-  "time": "2026-11-28T14:18:42+00:00",
+  "time": "2026-11-29T14:33:36+00:00",
   "query": "is toos a true story",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "toos: the van der valk kidnapping": [
-    "toos the van der valk kidnapping netflix review",
+    "toss the van der valk kidnapping",
     "toss the van der valk kidnapping netflix",
-    "toss the van der valk kidnapping cast",
     "toos the van der valk kidnapping"
    ],
    "what is toos: the van der valk kidnapping": [
@@ -19121,6 +19180,7 @@
     "toss the van der valk kidnapping netflix"
    ],
    "is toos a true story": [
+    "is toos a true story",
     "is too much a true story",
     "is too close a true story",
     "is all is true a true story"
@@ -19147,11 +19207,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "viral-couple-arguing-at-football-game": {
-  "time": "2026-11-28T14:18:43+00:00",
+  "time": "2026-11-29T14:33:38+00:00",
   "query": "viral couple arguing at football game",
   "in_suggest": false,
   "suggest": {
@@ -19175,11 +19239,15 @@
    [
     "2026-11-28",
     false
+   ],
+   [
+    "2026-11-29",
+    false
    ]
   ]
  },
  "what-was-general-grant-doing-on-the-thermostat": {
-  "time": "2026-11-28T14:18:50+00:00",
+  "time": "2026-11-29T14:33:45+00:00",
   "query": "what was general grant doing on the thermostat",
   "in_suggest": true,
   "suggest": {
@@ -19233,11 +19301,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-does-my-phone-battery-drain-so-fast": {
-  "time": "2026-11-28T14:18:56+00:00",
+  "time": "2026-11-29T14:33:50+00:00",
   "query": "why does my phone battery drain so fast",
   "in_suggest": true,
   "suggest": {
@@ -19246,9 +19318,9 @@
     "phone battery draining fast after update",
     "phone battery draining fast all of a sudden",
     "phone battery draining fast iphone",
+    "phone battery draining faster",
     "phone battery draining faster after update",
     "phone battery draining fast samsung",
-    "phone battery draining faster",
     "phone battery draining fast when not in use",
     "phone battery draining fast while charging",
     "phone battery draining fast and charging slow"
@@ -19306,11 +19378,15 @@
    [
     "2026-11-28",
     true
+   ],
+   [
+    "2026-11-29",
+    true
    ]
   ]
  },
  "why-is-tiktok-not-working-outage-november-24-2026": {
-  "time": "2026-11-28T14:19:01+00:00",
+  "time": "2026-11-29T14:33:56+00:00",
   "query": "why is tiktok not working",
   "in_suggest": true,
   "suggest": {
@@ -19356,6 +19432,10 @@
    ],
    [
     "2026-11-28",
+    true
+   ],
+   [
+    "2026-11-29",
     true
    ]
   ]
