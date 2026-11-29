@@ -1,5 +1,5 @@
 {
- "made": "2026-11-29T10:34:16+00:00",
+ "made": "2026-11-29T22:47:21+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -342,6 +342,23 @@
    "summary": "The Elite: Army Rangers follows a class from Day 1 at Fort Benning to the moment each candidate earns the Tab or goes home. Embedded with instructors and students in the field, the series captures the physical demands, mental fatigue and moral clarity forged under extreme conditions. For the first time ever, viewers will witness the intense deliberations that decide each candidate's fate. For many",
    "url": "https://www.tvmaze.com/shows/95544/the-elite-army-rangers",
    "official": null
+  },
+  {
+   "date": "2026-12-08",
+   "show": "The Loud House",
+   "season": 11,
+   "new_series": false,
+   "type": "Animation",
+   "genres": [
+    "Comedy",
+    "Children",
+    "Family"
+   ],
+   "network": "Nickelodeon",
+   "premiered": "2016-05-02",
+   "summary": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn't change it for the world!",
+   "url": "https://www.tvmaze.com/shows/6405/the-loud-house",
+   "official": "http://www.nick.com/loud-house/"
   },
   {
    "date": "2026-12-08",
