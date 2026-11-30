@@ -5,19 +5,19 @@
   {
    "path": "https://trendrundown.com/sitemap.xml",
    "lastSubmitted": "2026-11-26T05:16:40.259Z",
-   "lastDownloaded": "2026-11-28T08:31:15.837Z",
+   "lastDownloaded": "2026-11-30T14:36:01.186Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "239",
+     "submitted": "259",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "235",
+     "submitted": "255",
      "indexed": "0"
     }
    ]
@@ -670,7 +670,7 @@
   },
   {
    "url": "/x/guarding-stars-book",
-   "at": "2026-11-30T13:02:06+00:00",
+   "at": "2026-11-30T19:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -694,7 +694,7 @@
   },
   {
    "url": "/x/hank-aaron-award",
-   "at": "2026-11-30T13:02:12+00:00",
+   "at": "2026-11-30T19:17:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -706,7 +706,7 @@
   },
   {
    "url": "/x/harlem-park-three",
-   "at": "2026-11-30T13:02:19+00:00",
+   "at": "2026-11-30T19:17:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -718,7 +718,7 @@
   },
   {
    "url": "/x/has-a-defense-secretary-been-impeached",
-   "at": "2026-11-30T13:02:25+00:00",
+   "at": "2026-11-30T19:17:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -730,7 +730,7 @@
   },
   {
    "url": "/x/heartland-netflix-cast",
-   "at": "2026-11-30T13:02:32+00:00",
+   "at": "2026-11-30T19:17:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -742,7 +742,7 @@
   },
   {
    "url": "/x/hegseth-tomb-guard-medal",
-   "at": "2026-11-30T13:02:38+00:00",
+   "at": "2026-11-30T19:17:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -754,7 +754,7 @@
   },
   {
    "url": "/x/how-are-cma-awards-voted",
-   "at": "2026-11-30T13:02:44+00:00",
+   "at": "2026-11-30T19:17:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -766,7 +766,7 @@
   },
   {
    "url": "/x/how-are-game-awards-nominees-chosen",
-   "at": "2026-11-30T13:02:51+00:00",
+   "at": "2026-11-30T19:18:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -778,7 +778,7 @@
   },
   {
    "url": "/x/how-are-grammy-nominations-decided",
-   "at": "2026-11-30T13:02:57+00:00",
+   "at": "2026-11-30T19:18:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -790,7 +790,7 @@
   },
   {
    "url": "/x/how-cy-young-is-voted",
-   "at": "2026-11-30T13:03:04+00:00",
+   "at": "2026-11-30T19:18:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -802,7 +802,7 @@
   },
   {
    "url": "/x/how-is-senate-majority-leader-chosen",
-   "at": "2026-11-30T13:03:10+00:00",
+   "at": "2026-11-30T19:18:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -814,7 +814,7 @@
   },
   {
    "url": "/x/how-is-speaker-of-the-house-elected",
-   "at": "2026-11-30T13:03:17+00:00",
+   "at": "2026-11-30T19:18:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -850,7 +850,7 @@
   },
   {
    "url": "/x/how-mlb-mvp-is-voted",
-   "at": "2026-11-30T13:03:23+00:00",
+   "at": "2026-11-30T19:18:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -862,7 +862,7 @@
   },
   {
    "url": "/x/how-much-tax-refund-per-child-2026",
-   "at": "2026-11-30T13:03:30+00:00",
+   "at": "2026-11-30T19:18:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2434,7 +2434,7 @@
   },
   {
    "url": "/x/what-is-the-needoh-lava-lamp",
-   "at": "2026-11-30T13:01:46+00:00",
+   "at": "2026-11-30T19:16:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2446,7 +2446,7 @@
   },
   {
    "url": "/x/what-is-the-odinforce",
-   "at": "2026-11-30T13:01:53+00:00",
+   "at": "2026-11-30T19:17:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2914,7 +2914,7 @@
   },
   {
    "url": "/x/why-does-my-tax-refund-take-so-long",
-   "at": "2026-11-30T13:01:59+00:00",
+   "at": "2026-11-30T19:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3189,7 +3189,7 @@
    "userCanonical": "https://trendrundown.com/x/wta-tennis"
   }
  ],
- "sm_at": "2026-11-30T13:16:51+00:00",
+ "sm_at": "2026-11-30T19:16:51+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
