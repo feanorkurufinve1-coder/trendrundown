@@ -21,7 +21,10 @@
 1. Радар трендов — папка trend_radar на рабочем столе, запуск start_radar.bat, окно cmd.exe.
    Каждые 4 часа (около 02:55, 06:55, 10:55, 14:50, 18:56, 23:15) отправляет laptop/radar.json.
    Код — tools/trend_radar/trend_radar.py в репозитории; САМ обновляется из репозитория (поднимай VERSION).
-   1.6 — фильтр мусора в ранних трендах, covered/same_as; 1.7 — question_groups (группы одинаковых вопросов из latest.json).
+   1.6 — фильтр мусора в ранних трендах, covered/same_as; 1.7 — question_groups (группы одинаковых вопросов из latest.json);
+   1.8 (01.12) — stories (сюжеты): новые подсказки по одному предмету с оценкой high/medium/low (варианты, прирост за сутки,
+   разные виды запросов), список hot. Проверка на 92 старых выгрузках: Jupiter Incident был бы №1 с первого часа
+   (в 1.7 — №28 через полтора дня). Состояние сюжетов — radar_state.json → stories.
 2. Сборщик Google Trends — папка trends_collector, окно py.exe. Каждые 3 часа отправляет laptop/latest.json
    (rising, new_rising, new_sugg). Кода в репозитории НЕТ (только на ноутбуке).
 3. text_collector — Рабочий стол\text_collector\text_collector\library\: texts\ (скачанные чужие статьи по вечным вопросам,
