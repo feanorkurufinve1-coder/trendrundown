@@ -1,0 +1,53 @@
+{
+ "news": true,
+ "kind": "event",
+ "subject": "Southern California storm, Dec. 1, 2026",
+ "query": "los angeles flash flood warning",
+ "title": "Los Angeles flash flood warning: How bad is Tuesday's storm? Level 4 of 4",
+ "answer": "A powerful Pacific storm is set to hit Los Angeles and much of Southern California on Tuesday, Dec. 1, 2026, and the National Weather Service has put the LA metro area under a rare High Risk of flash flooding, the top level of four. Flood watches run from late Monday, Nov. 30, through Tuesday evening.",
+ "in_the_news": "Evacuation warnings start at 6 p.m. Monday for neighborhoods below the Palisades, Sunset, Hurst and Franklin fire burn scars, and Mayor Karen Bass has asked Angelenos to stay home and off the roads on Tuesday.",
+ "body": "The heaviest rain is expected to arrive during the Tuesday morning commute and last six to 12 hours in most places, The Washington Post reported, with conditions improving by midmorning Wednesday. Forecasts differ by outlet: ABC7 Los Angeles put coast and valley totals at half an inch to 2.5 inches and foothills and mountains at 2.5 to 5 inches, while the Post cited 3 to 5 inches for downtown Los Angeles and 5 to 10 inches for the mountains north of the city. Rain could fall at up to an inch an hour, a few thunderstorms may turn strong, and an isolated tornado cannot be ruled out. A high wind watch covers the San Gabriel Mountains, the Antelope Valley foothills and the I-5 corridor, with gusts to 60 mph.\n\nThe flood watch covers much of Los Angeles and Orange counties, Ventura and Santa Barbara counties, Catalina and the Channel Islands, and a separate watch covers the Riverside County mountains and valleys. The National Weather Service warned of rockslides, mudslides and debris flows near recent burn scars. The city of Los Angeles issued an evacuation warning from 6 p.m. Monday to 8 a.m. Wednesday for areas affected by the Palisades, Sunset and Hurst fires, and Malibu did the same for parts of the Palisades and Franklin fire burn areas. Bass activated the city's Emergency Operations Center.\n\nWhat a \"High Risk\" means for you: the flood outlook has four levels: marginal, slight, moderate and high. High is used only on a small number of days, when forecasters expect widespread, possibly life-threatening flash flooding rather than scattered street ponding. An evacuation warning is not yet an order: it means be ready to leave quickly, with medicine, documents and pets packed; police may go door to door with orders for the highest-risk homes. Free sand and sandbags are usually available at Los Angeles County fire stations, and Orange, San Bernardino and Riverside counties list their own pickup sites. Never drive into a flooded street; a foot of moving water can float a car.\n\nThe same system moves east after Tuesday. Fox Weather said Las Vegas and Phoenix face a Level 2 flash flood risk, the Southern Plains and Deep South could see severe storms on Thursday, Dec. 3, and rain should reach the East Coast by Saturday, Dec. 5. Forecasters have linked the wet pattern to the strong El Niño now underway, which tends to steer storms across the southern United States.",
+ "faq": [
+  {
+   "q": "When will the rain be heaviest in Los Angeles?",
+   "a": "Tuesday, Dec. 1, starting around the morning commute and lasting six to 12 hours in most areas. Light rain may begin Monday night, and conditions should improve by midmorning Wednesday."
+  },
+  {
+   "q": "Which areas are under evacuation warnings?",
+   "a": "Neighborhoods near the Palisades, Sunset and Hurst burn scars in the city of Los Angeles, and parts of the Palisades and Franklin burn areas in Malibu, from 6 p.m. Monday, Nov. 30, to 8 a.m. Wednesday, Dec. 2."
+  },
+  {
+   "q": "How much rain will Los Angeles get?",
+   "a": "Forecasts range from about half an inch to 2.5 inches on the coast and in the valleys, up to 3 to 5 inches downtown in some forecasts, and 5 inches or more in the mountains north of the city."
+  },
+  {
+   "q": "Should I go to work on Tuesday?",
+   "a": "Mayor Karen Bass asked people to work from home if they can and stay off the roads on Tuesday, when the storm is expected to peak."
+  }
+ ],
+ "links": [
+  [
+   "ABC7 Los Angeles",
+   "Live updates: Powerful storm expected to hit SoCal; evacuation warning issued for LA burn areas",
+   "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/"
+  ],
+  [
+   "NBC Los Angeles",
+   "Incoming storm prompts evacuation warning for burn scar areas",
+   "https://www.nbclosangeles.com/weather-news/weather-rain-evacuation-warning-burn-scars/3976165/"
+  ],
+  [
+   "The Washington Post (via Yahoo News)",
+   "Los Angeles area braces for 'life-threatening' rain and flooding",
+   "https://www.yahoo.com/news/weather-news/articles/los-angeles-area-braces-life-161123806.html"
+  ],
+  [
+   "Fox Weather",
+   "December kicks off with massive cross-country storm fueled by Super El Niño, threatening more than 30 million",
+   "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
+  ]
+ ],
+ "image_prompt": "A single burlap sandbag resting on a wet gray concrete curb during heavy rain, rainwater streaming past it, close-up, overcast light, photorealistic",
+ "made": "2026-11-30T16:43:37Z",
+ "first": "2026-11-30T16:43:37Z"
+}
