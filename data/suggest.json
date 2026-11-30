@@ -19764,7 +19764,7 @@
   ]
  },
  "what-temperature-should-a-refrigerator-be": {
-  "time": "2026-11-29T14:08:40+00:00",
+  "time": "2026-11-30T14:14:42+00:00",
   "query": "what temperature should a refrigerator be",
   "in_suggest": true,
   "suggest": {
@@ -19833,25 +19833,30 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "when-does-the-boy-who-stole-billions-come-out": {
-  "time": "2026-11-29T14:08:42+00:00",
+  "time": "2026-11-30T14:14:44+00:00",
   "query": "when does the boy who stole billions come out",
   "in_suggest": false,
   "suggest": {
    "the boy who stole billions?": [
     "the boy who stole billions review",
-    "the boy who stole billions where to watch",
-    "the boy who stole billions trailer",
-    "the boy who stole billions movie",
     "the boy who stole billions (2026)",
-    "the boy who stole billions imdb"
+    "the boy who stole billions trailer",
+    "the boy who stole billions release date",
+    "the boy who stole billions imdb",
+    "the boy who stole billions where to watch"
    ],
    "what is the boy who stole billions?": [
     "the boy who stole billions",
     "the boy who stole billions trailer",
+    "the boy who stole billions release date",
     "the boy who stole billions 2026",
     "the boy who stole billions imdb",
     "how much money did billy the kid steal"
@@ -19875,11 +19880,15 @@
    [
     "2026-11-29",
     false
+   ],
+   [
+    "2026-11-30",
+    false
    ]
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-11-29T14:08:43+00:00",
+  "time": "2026-11-30T14:14:45+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -19925,11 +19934,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-11-29T14:08:48+00:00",
+  "time": "2026-11-30T14:14:51+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -19960,11 +19973,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-11-29T14:08:49+00:00",
+  "time": "2026-11-30T14:14:52+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -19996,6 +20013,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -20144,21 +20165,21 @@
   ]
  },
  "how-many-episodes-of-pride-and-prejudice-netflix": {
-  "time": "2026-11-29T14:08:30+00:00",
+  "time": "2026-11-30T14:14:32+00:00",
   "query": "how many episodes of pride and prejudice netflix",
   "in_suggest": true,
   "suggest": {
    "pride and prejudice": [
+    "pride and prejudice 2026",
     "pride and prejudice",
     "pride and prejudice 2005",
-    "pride and prejudice 2026",
-    "pride and prejudice and zombies",
     "pride and prejudice cast",
     "pride and prejudice 1995",
     "pride and prejudice and zombies cast",
-    "pride and prejudice where to watch",
+    "pride and prejudice and zombies",
     "pride and prejudice book",
-    "pride and prejudice movie 1995"
+    "pride and prejudice where to watch",
+    "pride and prejudice 2005 cast"
    ],
    "what is pride and prejudice": [
     "what is pride and prejudice about",
@@ -20195,11 +20216,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "how-to-self-clean-a-washing-machine": {
-  "time": "2026-11-29T14:08:32+00:00",
+  "time": "2026-11-30T14:14:34+00:00",
   "query": "how to self clean a washing machine",
   "in_suggest": true,
   "suggest": {
@@ -20264,11 +20289,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-11-29T14:08:37+00:00",
+  "time": "2026-11-30T14:14:40+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -20311,19 +20340,23 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "what-is-the-pirate-shop-token-in-fortnite": {
-  "time": "2026-11-29T14:08:39+00:00",
+  "time": "2026-11-30T14:14:41+00:00",
   "query": "what is the pirate shop token in fortnite",
   "in_suggest": true,
   "suggest": {
    "fortnite pirate shop token": [
     "fortnite pirate shop token chance",
-    "fortnite pirate shop token",
     "fortnite pirate shop token odds",
     "fortnite pirate ship token",
+    "fortnite pirate shop tokens",
     "fortnite pirate shop token is it real",
     "fortnite pirate shop token drop rate",
     "fortnite pirate shop token explained",
@@ -20379,6 +20412,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -20469,7 +20506,7 @@
   ]
  },
  "can-you-wash-shoes-in-the-washing-machine": {
-  "time": "2026-11-29T14:08:27+00:00",
+  "time": "2026-11-30T14:14:29+00:00",
   "query": "can you wash shoes in the washing machine",
   "in_suggest": true,
   "suggest": {
@@ -20530,11 +20567,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-11-29T14:08:36+00:00",
+  "time": "2026-11-30T14:14:38+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -20556,11 +20597,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-11-29T14:08:46+00:00",
+  "time": "2026-11-30T14:14:48+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": true,
   "suggest": {
@@ -20595,11 +20640,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "will-there-be-an-mlb-lockout": {
-  "time": "2026-11-29T14:08:52+00:00",
+  "time": "2026-11-30T14:14:56+00:00",
   "query": "will there be an mlb lockout",
   "in_suggest": true,
   "suggest": {
@@ -20627,17 +20676,17 @@
     "will there be an mlb lockout",
     "will there be an mlb lockout in 2027",
     "will there be an mlb lockout next year",
-    "will there be an mlb lockout in 2026",
     "will there be an mlb lockout this year",
     "will there be an mlb lockout kalshi",
+    "will there be an mlb lockout in 2026",
     "will there be an mlb lockout polymarket",
     "will there actually be an mlb lockout",
     "will there still be an mlb lockout",
     "will there be an mlb strike in 2027"
    ],
    "will there be mlb lockout": [
-    "will there be mlb lockout in 2027",
     "will there be mlb lockout",
+    "will there be mlb lockout in 2027",
     "will there be mlb lockout next year",
     "will there be mlb strike",
     "will there be mlb strike in 2027",
@@ -20655,6 +20704,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -20825,7 +20878,7 @@
   ]
  },
  "does-a-refrigerator-use-a-lot-of-electricity": {
-  "time": "2026-11-29T14:08:29+00:00",
+  "time": "2026-11-30T14:14:31+00:00",
   "query": "does a refrigerator use a lot of electricity",
   "in_suggest": true,
   "suggest": {
@@ -20869,11 +20922,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-11-29T14:08:34+00:00",
+  "time": "2026-11-30T14:14:35+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -20895,6 +20952,10 @@
   "history": [
    [
     "2026-11-29",
+    false
+   ],
+   [
+    "2026-11-30",
     false
    ]
   ]
@@ -20939,7 +21000,7 @@
   ]
  },
  "why-are-people-going-bald-for-ibella": {
-  "time": "2026-11-29T14:08:45+00:00",
+  "time": "2026-11-30T14:14:47+00:00",
   "query": "why are people going bald for ibella",
   "in_suggest": true,
   "suggest": {
@@ -20958,11 +21019,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-is-everyone-mad-at-lululemon": {
-  "time": "2026-11-29T14:08:51+00:00",
+  "time": "2026-11-30T14:14:54+00:00",
   "query": "why is everyone mad at lululemon",
   "in_suggest": false,
   "suggest": {
@@ -20979,6 +21044,10 @@
   "history": [
    [
     "2026-11-29",
+    false
+   ],
+   [
+    "2026-11-30",
     false
    ]
   ]
@@ -21112,6 +21181,151 @@
   "history": [
    [
     "2026-11-29",
+    true
+   ]
+  ]
+ },
+ "is-bad-monkey-season-2-based-on-a-book": {
+  "time": "2026-11-30T14:14:36+00:00",
+  "query": "is bad monkey season 2 based on a book",
+  "in_suggest": true,
+  "suggest": {
+   "bad monkey season 2": [
+    "bad monkey season 2",
+    "bad monkey season 2 cast",
+    "bad monkey season 2 trailer",
+    "bad monkey season 2 review",
+    "bad monkey season 2 dax shepard",
+    "bad monkey season 2 episodes",
+    "bad monkey season 2 plot",
+    "bad monkey season 2 based on book",
+    "bad monkey season 2 book",
+    "bad monkey season 2 filming locations"
+   ],
+   "what is bad monkey season 2": [
+    "what is bad monkey season 2 based on",
+    "what is bad monkey season 2 about",
+    "what will bad monkey season 2 be about",
+    "what happened to bad monkey season 2",
+    "is bad monkey season 2 out",
+    "is bad monkey season 2 coming out",
+    "is bad monkey season 2 filming",
+    "is bad monkey season 2 coming",
+    "is bad monkey season 2 based on razor girl",
+    "when is bad monkey season 2 release date"
+   ],
+   "is bad monkey season 2 based on a book": [
+    "bad monkey season 2 based on book"
+   ],
+   "bad monkey season 2 based book": [
+    "bad monkey season 2 based on book",
+    "bad monkey season 2 book"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-30",
+    true
+   ]
+  ]
+ },
+ "new-slang-november-2026": {
+  "time": "2026-11-30T14:14:37+00:00",
+  "query": "new slang november 2026",
+  "in_suggest": false,
+  "suggest": {
+   "new slang, november 2026": [],
+   "what is new slang, november 2026": [],
+   "new slang november 2026": []
+  },
+  "history": [
+   [
+    "2026-11-30",
+    false
+   ]
+  ]
+ },
+ "why-are-people-saying-fortnite-is-ending": {
+  "time": "2026-11-30T14:14:49+00:00",
+  "query": "why are people saying fortnite is ending",
+  "in_suggest": true,
+  "suggest": {
+   "fortnite \"out of time\" chapter 7 finale": [],
+   "what is fortnite \"out of time\" chapter 7 finale": [],
+   "why are people saying fortnite is ending": [
+    "why are people saying fortnite is ending",
+    "why is fortnite not fun anymore",
+    "why is fortnite not popular anymore",
+    "why is fortnite not good anymore"
+   ],
+   "people saying fortnite ending": [
+    "why are people saying fortnite is ending",
+    "is fortnite ending forever",
+    "is fortnite really ending",
+    "is fortnite actually ending",
+    "is fortnite ending"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-30",
+    true
+   ]
+  ]
+ },
+ "why-is-my-phone-screen-turning-yellow": {
+  "time": "2026-11-30T14:14:55+00:00",
+  "query": "why is my phone screen turning yellow",
+  "in_suggest": true,
+  "suggest": {
+   "yellow phone screen": [
+    "yellow phone screen",
+    "yellow phone screen iphone",
+    "yellow phone screen wallpaper",
+    "yellow phone screen protector",
+    "yellowish phone screen",
+    "phone yellow screen of death",
+    "yellow light phone screen",
+    "yellow line phone screen",
+    "yellow tint phone screen",
+    "yellow spot phone screen"
+   ],
+   "what is yellow phone screen": [
+    "what is yellow spot on phone screen",
+    "what does a yellow phone screen mean",
+    "what is the yellow dot on my phone screen",
+    "what is the meaning of yellow dot in phone screen",
+    "phone screen is yellow",
+    "why phone screen turn yellow"
+   ],
+   "why is my phone screen turning yellow": [
+    "why is my phone screen turning yellow",
+    "why is my samsung phone screen turning yellow",
+    "why did my phone screen turn yellow iphone",
+    "why has my phone screen turned yellow",
+    "why does my phone screen turn yellow at night",
+    "why is my screen turning yellow iphone",
+    "why is my screen turning yellow",
+    "why is my screen turning yellowish",
+    "why does my phone screen keep turning yellow",
+    "why is my mac screen turning yellow"
+   ],
+   "my phone screen turning yellow": [
+    "my phone screen turning yellow",
+    "my phone screen turned yellow how do i fix it",
+    "my phone screen turned yellow",
+    "my phone screen keeps turning yellow",
+    "my phone screen suddenly turned yellow",
+    "why my phone screen become yellow",
+    "why did my phone screen turn yellow iphone",
+    "why does my phone screen turn yellow at night",
+    "why did my phone screen turn yellowish",
+    "my screen turned yellow how do i fix it"
+   ]
+  },
+  "history": [
+   [
+    "2026-11-30",
     true
    ]
   ]
