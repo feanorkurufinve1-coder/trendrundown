@@ -31,7 +31,9 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.8"
+VERSION = "1.8.1"
+# 1.8.1 (01.12.2026): первый проход 1.8 на ноутбуке — в ранних трендах «deepam controversy» (религиозный праздник),
+# в сильных сюжетах — талисманы и счёт команд («what is wake forest mascot», «what is the bills record»): отсеиваем.
 # 1.8 (01.12.2026): СЮЖЕТЫ (stories) — новые поисковые подсказки, сгруппированные по предмету, с оценкой «потенциала».
 # Разбор истории радара: Jupiter Incident (66 читателей из ChatGPT за неделю) с первого часа был виден в ДВУХ видах
 # запросов сразу («tiktok jupiter incident» + «what is the jupiter incident»), потом вариантов стало 12; слух про 17 ноября
@@ -131,6 +133,8 @@ BLOCK = re.compile(r"(?i)\b(sex|sexual|sexy|porn|nsfw|nude|naked|onlyfans|fetish
                    r"buddh\w*|jews?|jewish|judaism|religions?|religious|mosques?|synagogues?|ramadan|hanukk?ah|diwali|passover|"
                    r"yom kippur|rosh hashanah|nativity|rosary|psalms?|gospel|advent(?! calendars?)|mormons?|mormonism|"
                    r"latter-day|scientology|amish|evangelicals?|vatican|rabbis?|imams?|sermons?|baptism|exorcism|priests?|nuns?|"
+                   r"deepam|karthigai|puja|pooja|navratri|kumbh|hajj|umrah|ash wednesday|good friday|palm sunday|bar mitzvah|"
+                   r"bat mitzvah|ganesh chaturthi|durga|"
                    r"gay|lesbian|bisexual|queer|lgbtq?|transgender|"
                    r"torah|prayers?|pray|prays|praying|amen|hallelujah|pastors?|pope|catholics?|catholicism|satan\w*|demons?|spiritually|"
                    r"spiritual|spirituality|angel numbers?|"
@@ -1311,7 +1315,8 @@ STORY_SKIP = re.compile(r"(?i)\b(weather|forecast|score|odds|spread|tickets?|pri
                         r"full moon|moon tonight|moon called|beaver moon|eclipse|daylight saving|holiday|veterans day|"
                         r"memorial day|labor day|super bowl|dating|divorce|net worth|wife|husband|girlfriend|boyfriend|"
                         r"difference between|how much|how many|how long|how to|zodiac|horoscope|"
-                        r"in line|lining up|lined up|camping at|camping out|line at|lines at)\b|"
+                        r"in line|lining up|lined up|camping at|camping out|line at|lines at|mascots?|standings|roster|"
+                        r"depth chart)\b|(?<!world )\brecord$|"
                         r"^what(?: is|'s) (?:the )?.{2,40} on$")          # «what is dwts on» — где смотреть, а не тренд
 FAM_NAME = {"slang": "what does …", "trend": "what is …", "saying": "why is everyone …", "tiktok": "tiktok …",
             "real": "is the … real", "seed": "самое короткое начало", "youtube": "YouTube"}
