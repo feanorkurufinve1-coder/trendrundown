@@ -2604,6 +2604,14 @@ def ga_fetch(store):
         except Exception as e:
             log(f"GA события: {e}")
         try:
+            # 30.11: идут ли люди дальше первой страницы (строка «Trending now» с 29.11):
+            # просмотры по дням и каналам (просмотры / сеансы = страниц за визит) и куда переходят со страницы входа
+            ga["views_day_channel"] = run(["date", "sessionDefaultChannelGroup"], ["screenPageViews"], 30, 2000)
+            ga["next_pages_7d"] = [r for r in run(["landingPage", "pagePath", "sessionDefaultChannelGroup"], ["screenPageViews"],
+                                                  7, 1000, "screenPageViews") if r[0] != r[1]][:200]
+        except Exception as e:
+            log(f"GA переходы: {e}")
+        try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
         except Exception:
