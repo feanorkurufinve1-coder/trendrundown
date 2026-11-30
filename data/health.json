@@ -322,9 +322,9 @@
   },
   {
    "url": "/x/canada-ends-remote-border-crossing-permit",
-   "at": "2026-11-30T12:01:51+00:00",
+   "at": "2026-11-30T18:16:52+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -3198,8 +3198,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 177,
+  "URL is unknown to Google": 176,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 19
+  "Discovered - currently not indexed": 20
  }
 }
