@@ -10570,7 +10570,7 @@
   ]
  },
  "october-2026-cpi-no-annual-rate": {
-  "time": "2026-11-29T19:31:58+00:00",
+  "time": "2026-11-30T19:32:40+00:00",
   "query": "why no annual inflation rate for october cpi",
   "in_suggest": false,
   "suggest": {
@@ -10602,10 +10602,6 @@
    "no annual inflation rate october cpi": []
   },
   "history": [
-   [
-    "2026-11-16",
-    false
-   ],
    [
     "2026-11-17",
     false
@@ -10657,11 +10653,15 @@
    [
     "2026-11-29",
     false
+   ],
+   [
+    "2026-11-30",
+    false
    ]
   ]
  },
  "sierra-winter-storm-warning": {
-  "time": "2026-11-29T19:31:59+00:00",
+  "time": "2026-11-30T19:32:41+00:00",
   "query": "sierra winter storm warning",
   "in_suggest": true,
   "suggest": {
@@ -10699,10 +10699,6 @@
   },
   "history": [
    [
-    "2026-11-16",
-    true
-   ],
-   [
     "2026-11-17",
     true
    ],
@@ -10753,11 +10749,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "ss-united-states-sinking": {
-  "time": "2026-11-29T19:32:01+00:00",
+  "time": "2026-11-30T19:32:43+00:00",
   "query": "ss united states sinking",
   "in_suggest": true,
   "suggest": {
@@ -10766,12 +10766,12 @@
     "ss united states sinking",
     "ss united states sinking date",
     "ss united states ship",
-    "ss united states artificial reef",
     "ss united states interior",
+    "ss united states reef",
+    "ss united states dive",
     "ss united states top speed",
-    "ss united states oil",
     "ss united states will be scrapped",
-    "ss united states sinking location"
+    "ss united states oil"
    ],
    "what is ss united states": [
     "what is ss united states",
@@ -10794,15 +10794,11 @@
     "ss united states sinking video",
     "ss united states sinking location map",
     "ss united states sinking date and location",
-    "ss united states sinking coordinates",
-    "ss united states sinking time"
+    "ss united states sinking on purpose",
+    "ss united states sinking coordinates"
    ]
   },
   "history": [
-   [
-    "2026-11-16",
-    true
-   ],
    [
     "2026-11-17",
     true
@@ -10854,22 +10850,26 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "stacy-keach-death": {
-  "time": "2026-11-29T19:32:02+00:00",
+  "time": "2026-11-30T19:32:44+00:00",
   "query": "stacy keach death",
   "in_suggest": true,
   "suggest": {
    "stacy keach": [
     "stacy keach",
+    "stacy keach movies and tv shows",
     "stacy keach sr",
     "stacy keach net worth",
     "stacy keach movies",
     "stacy keach movies and shows",
     "stacy keach tv shows",
-    "stacy keach funeral",
     "stacy keach cleft lip",
     "stacy keach jr",
     "stacy keach mike hammer"
@@ -10901,10 +10901,6 @@
   },
   "history": [
    [
-    "2026-11-16",
-    true
-   ],
-   [
     "2026-11-17",
     true
    ],
@@ -10955,25 +10951,29 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "what-time-does-gta-6-unlock": {
-  "time": "2026-11-29T19:32:04+00:00",
+  "time": "2026-11-30T19:32:45+00:00",
   "query": "what time does gta 6 unlock",
   "in_suggest": true,
   "suggest": {
    "grand theft auto vi": [
     "grand theft auto vi",
     "grand theft auto vice city",
-    "grand theft auto vi playstation 5 store",
+    "grand theft auto vi the album",
     "grand theft auto vi release date",
     "grand theft auto vi pc",
-    "grand theft auto vi ultimate edition",
     "grand theft auto vi video game release news",
-    "grand theft auto vi ps5",
+    "grand theft auto vi soundtrack",
+    "grand theft auto vi xbox",
     "grand theft auto vi reviews",
-    "grand theft auto vi xbox"
+    "grand theft auto vi ultimate edition"
    ],
    "what is grand theft auto vi": [
     "what is grand theft auto vi",
@@ -11010,10 +11010,6 @@
   },
   "history": [
    [
-    "2026-11-16",
-    true
-   ],
-   [
     "2026-11-17",
     true
    ],
@@ -11063,6 +11059,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -12433,14 +12433,14 @@
   ]
  },
  "noreaster-first-snow-november-2026": {
-  "time": "2026-11-29T19:31:56+00:00",
+  "time": "2026-11-30T19:32:39+00:00",
   "query": "nor'easter first snow",
   "in_suggest": false,
   "suggest": {
    "nor'easter": [
     "nor'easter",
-    "nor'easter storm",
     "nor'easter meaning",
+    "nor'easter storm",
     "nor'easter vs hurricane",
     "nor'easter this weekend",
     "nor'easter nj",
@@ -12464,10 +12464,6 @@
    "nor'easter first snow": []
   },
   "history": [
-   [
-    "2026-11-16",
-    false
-   ],
    [
     "2026-11-17",
     false
@@ -12519,11 +12515,15 @@
    [
     "2026-11-29",
     false
+   ],
+   [
+    "2026-11-30",
+    false
    ]
   ]
  },
  "who-won-mvp-2026": {
-  "time": "2026-11-29T19:32:05+00:00",
+  "time": "2026-11-30T19:32:47+00:00",
   "query": "who won mvp 2026",
   "in_suggest": true,
   "suggest": {
@@ -12567,10 +12567,6 @@
   },
   "history": [
    [
-    "2026-11-16",
-    true
-   ],
-   [
     "2026-11-17",
     true
    ],
@@ -12620,6 +12616,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -13330,7 +13330,7 @@
   ]
  },
  "why-were-all-flights-grounded": {
-  "time": "2026-11-29T19:32:08+00:00",
+  "time": "2026-11-30T19:32:50+00:00",
   "query": "why were all flights grounded",
   "in_suggest": true,
   "suggest": {
@@ -13369,8 +13369,8 @@
     "why were all flights grounded nationwide today"
    ],
    "all flights grounded": [
-    "all flights grounded today",
     "all flights grounded",
+    "all flights grounded today",
     "all flights grounded today usa",
     "all flights grounded what is going on",
     "all flights grounded today time",
@@ -13382,10 +13382,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-16",
-    true
-   ],
    [
     "2026-11-17",
     true
@@ -13436,6 +13432,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -13987,7 +13987,7 @@
   ]
  },
  "spacex-starship-caught-by-tower": {
-  "time": "2026-11-29T19:32:00+00:00",
+  "time": "2026-11-30T19:32:42+00:00",
   "query": "spacex starship catch",
   "in_suggest": true,
   "suggest": {
@@ -14029,10 +14029,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-16",
-    true
-   ],
    [
     "2026-11-17",
     true
@@ -14084,11 +14080,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-is-bitcoin-down-november-2026": {
-  "time": "2026-11-29T19:32:06+00:00",
+  "time": "2026-11-30T19:32:48+00:00",
   "query": "why is bitcoin down",
   "in_suggest": true,
   "suggest": {
@@ -14141,10 +14141,6 @@
   },
   "history": [
    [
-    "2026-11-16",
-    true
-   ],
-   [
     "2026-11-17",
     true
    ],
@@ -14194,6 +14190,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
