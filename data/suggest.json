@@ -4925,21 +4925,21 @@
   ]
  },
  "what-is-pico-park": {
-  "time": "2026-11-29T16:17:57+00:00",
+  "time": "2026-11-30T16:18:35+00:00",
   "query": "what is pico park",
   "in_suggest": true,
   "suggest": {
    "pico park": [
     "pico park",
     "pico park 2",
-    "pico park 3",
     "pico park sonic",
     "pico park switch",
-    "pico park pico rivera",
+    "pico park 3",
     "pico park game",
-    "pico park 2 switch",
+    "pico park free",
     "pico park ps5",
-    "pico park free"
+    "pico park 2 switch",
+    "pico park classic edition"
    ],
    "what is pico park": [
     "what is pico park",
@@ -4955,10 +4955,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-16",
-    true
-   ],
    [
     "2026-11-17",
     true
@@ -5009,6 +5005,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -14805,7 +14805,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-11-29T16:17:58+00:00",
+  "time": "2026-11-30T16:18:36+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -14882,11 +14882,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-11-29T16:17:59+00:00",
+  "time": "2026-11-30T16:18:38+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -14975,11 +14979,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-11-29T16:18:01+00:00",
+  "time": "2026-11-30T16:18:39+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15045,11 +15053,15 @@
    [
     "2026-11-29",
     true
+   ],
+   [
+    "2026-11-30",
+    true
    ]
   ]
  },
  "why-is-my-washing-machine-dripping-water-inside": {
-  "time": "2026-11-29T16:18:02+00:00",
+  "time": "2026-11-30T16:18:41+00:00",
   "query": "why is my washing machine dripping water inside",
   "in_suggest": true,
   "suggest": {
@@ -15153,6 +15165,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
