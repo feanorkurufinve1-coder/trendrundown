@@ -1,24 +1,7 @@
 {
- "made": "2026-11-29T22:47:21+00:00",
+ "made": "2026-11-30T10:48:09+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-11-29",
-   "show": "Miss Scarlet",
-   "season": 7,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mystery"
-   ],
-   "network": "PBS Passport",
-   "premiered": "2020-03-31",
-   "summary": "When Eliza's father dies, he leaves her penniless in a time where marriage is the only option for financial security. But the headstrong Eliza has an ace up her bonnet - her father's business, a detective agency. But it's Victorian London and, to operate in this man's world, she needs a partner.Step forward consummate rogue Detective Inspector William Wellington of Scotland Yard, aka \"The Duke\".El",
-   "url": "https://www.tvmaze.com/shows/41532/miss-scarlet",
-   "official": "https://www.pbs.org/wgbh/masterpiece/shows/miss-scarlet-and-the-duke/"
-  },
   {
    "date": "2026-11-30",
    "show": "The Boy Who Stole Billions?",
@@ -30,7 +13,7 @@
    "premiered": "2026-11-30",
    "summary": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
    "url": "https://www.tvmaze.com/shows/94942/the-boy-who-stole-billions",
-   "official": null
+   "official": "https://www.primevideo.com/detail/0FTEHMI8RK34G5BFPA1NRSM4TC"
   },
   {
    "date": "2026-11-30",
@@ -61,21 +44,6 @@
    "summary": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense, only to discover he may be at the heart of a dangerous conspiracy.",
    "url": "https://www.tvmaze.com/shows/85583/trinity",
    "official": "https://www.netflix.com/title/81696435"
-  },
-  {
-   "date": "2026-12-01",
-   "show": "Collect & Praise",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Comedy"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-01",
-   "summary": "",
-   "url": "https://www.tvmaze.com/shows/95345/collect-praise",
-   "official": "https://www.netflix.com/title/83243041"
   },
   {
    "date": "2026-12-01",
@@ -508,6 +476,34 @@
    "summary": "Ride along as officers face the dangers and decisions that define the night shift.",
    "url": "https://www.tvmaze.com/shows/92484/late-night-law",
    "official": "https://play.aetv.com/shows/late-night-law"
+  },
+  {
+   "date": "2026-12-14",
+   "show": "90 Day: Florida",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [],
+   "network": "TLC",
+   "premiered": "2026-12-14",
+   "summary": "Loren built her life in Florida with Alexei and their three children, while Darcey and Stacey headed south as their children grew older and went off to college. Jovi and Yara followed as Yara searched for a place to truly call home, while Jasmine traded the cold of Michigan for a lifestyle closer to her Panamanian roots and Cortney was already living in Florida with her parents when she met Philli",
+   "url": "https://www.tvmaze.com/shows/95539/90-day-florida",
+   "official": null
+  },
+  {
+   "date": "2026-12-14",
+   "show": "Here Come the Irish",
+   "season": 3,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Sports"
+   ],
+   "network": "Peacock",
+   "premiered": "2024-08-29",
+   "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
+   "url": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
+   "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112"
   }
  ]
 }
