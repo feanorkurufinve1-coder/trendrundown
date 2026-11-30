@@ -16,6 +16,9 @@
   7. Bluesky           — темы, которые сейчас обсуждают.
   8. Википедия и поиск — есть ли уже хорошее объяснение (конкуренция).
 
+СЮЖЕТЫ (1.8): все новые подсказки группирует по предмету и оценивает, выстрелит ли тема: сколько вариантов запроса,
+сколько прибавилось за сутки, в скольких разных видах запросов она есть. Лучшие — в начале списка «stories» (high).
+
 Потом оценивает каждого кандидата (сколько этажей подтвердили, насколько он новый, растёт ли, есть ли уже
 сильные объяснения), собирает по лучшим контекст (что пишут на Reddit) и отправляет на сайт: laptop/radar.json.
 Страницы по ним пишет Claude в ежедневной задаче.
@@ -28,7 +31,16 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.7"
+VERSION = "1.8"
+# 1.8 (01.12.2026): СЮЖЕТЫ (stories) — новые поисковые подсказки, сгруппированные по предмету, с оценкой «потенциала».
+# Разбор истории радара: Jupiter Incident (66 читателей из ChatGPT за неделю) с первого часа был виден в ДВУХ видах
+# запросов сразу («tiktok jupiter incident» + «what is the jupiter incident»), потом вариантов стало 12; слух про 17 ноября
+# за сутки вырос с 1 до 13 вариантов. Угасшие тренды почти все начинались с одного варианта одного вида и не росли.
+# Но радар 1.7 дробил Jupiter на 4 слабых кандидата («jupiter», «jupiter 2011», «jupiter incident»…) и полтора дня не
+# показывал его в кандидатах вовсе (слово «incident» не считалось трендом). Теперь: сюжеты с ростом и разными видами запросов
+# наверху (potential high), подсказки «what is the X incident/lore/story…» разбираются, новое начало
+# «is the …» (вымышленные истории проверяют вопросом «is the X real»), запреты дополнены множественным числом
+# («muslims», «christians») и религиозными праздниками.
 # 1.7 (28.11.2026): question_groups — группы одинаковых вопросов из растущих запросов Google Trends (второй сборщик присылает
 # laptop/latest.json): «did bronson reed die» ×24, «is bo jackson from ohio state related to bo jackson» ×12. Радар только
 # находит и считает; решает и пишет Claude («он должен искать, а ты решать и писать» — владелец, 28.11).
@@ -84,6 +96,7 @@ def build_prefixes():
         p.append(("new tiktok trend " + c, "tiktok"))
         p.append(("viral " + c, "tiktok"))
         p.append(("what does it mean when someone says " + c, "saying"))
+        p.append(("is the " + c, "real"))                # 1.8: «is the jupiter incident real» — так проверяют выдуманные истории
     for s in ("what does", "what is the", "why is everyone saying", "why is everyone", "why are people saying",
               "tiktok trend", "new trend", "new slang", "gen z slang", "gen alpha slang", "brainrot words",
               "what does the", "meaning of the", "viral trend", "new meme", "what is the new"):
@@ -114,8 +127,13 @@ TREND_WORDS = ("trend", "challenge", "meme", "tiktok", "filter", "dance", "sound
 # ---------- что пропускаем (запреты владельца сайта: пошлое, религия, незаконное, опасное) ----------
 BLOCK = re.compile(r"(?i)\b(sex|sexual|sexy|porn|nsfw|nude|naked|onlyfans|fetish|kink|boob|dick|cock|pussy|cum|horny|"
                    r"fuck|shit|bitch|slut|whore|hentai|milf|dildo|anal|blowjob|goon|gooning|thot|orgasm|penis|vagina|"
-                   r"god|jesus|bible|biblical|christ|christian|church|islam|muslim|allah|quran|hindu|buddh\w*|jewish|judaism|"
-                   r"torah|prayers?|pray|prays|praying|amen|hallelujah|pastor|pope|catholic|satan|demon|spiritually|spiritual|angel number|"
+                   r"gods?|jesus|bibles?|biblical|christ|christians?|christianity|church(?:es)?|islam\w*|muslims?|allah|quran|hindus?|hinduism|"
+                   r"buddh\w*|jews?|jewish|judaism|religions?|religious|mosques?|synagogues?|ramadan|hanukk?ah|diwali|passover|"
+                   r"yom kippur|rosh hashanah|nativity|rosary|psalms?|gospel|advent(?! calendars?)|mormons?|mormonism|"
+                   r"latter-day|scientology|amish|evangelicals?|vatican|rabbis?|imams?|sermons?|baptism|exorcism|priests?|nuns?|"
+                   r"gay|lesbian|bisexual|queer|lgbtq?|transgender|"
+                   r"torah|prayers?|pray|prays|praying|amen|hallelujah|pastors?|pope|catholics?|catholicism|satan\w*|demons?|spiritually|"
+                   r"spiritual|spirituality|angel numbers?|"
                    r"weed|cocaine|meth|fentanyl|heroin|xanax|percs?|lean drink|cartel|glock|suicide|kys|self harm|rape|"
                    r"nazi|hitler|kkk)\b")
 STOP_TERMS = set("tiktok trend trends meme memes slang youtube instagram snapchat facebook twitter discord reddit roblox fortnite "
@@ -195,6 +213,7 @@ def load_state():
     st.setdefault("sweeps", 0)
     st.setdefault("cursor", 0)          # с какого начала продолжать обход, если прервали
     st.setdefault("clusters_first", {})  # 1.7: ключ группы вопросов -> день, когда её впервые увидели
+    st.setdefault("stories", {})         # 1.8: главное слово сюжета -> {first, hist: [[время, вариантов], ...]}
     return st
 
 
@@ -304,19 +323,33 @@ SIG_STOP = set("why who what whats how when where which does did do is are was w
 
 
 def stem(w):
-    for suf in ("ing", "ed", "es", "s"):
-        if w.endswith(suf) and len(w) - len(suf) >= 3:
-            w = w[:-len(suf)]
-            break
+    # 1.8: «tides» и «tide» дают одно и то же (раньше «tid» и «tide» — варианты одного сюжета не сходились); «huss» не режем
+    if len(w) > 5 and w.endswith("ing"):
+        w = w[:-3]
+    elif len(w) > 4 and w.endswith("ed"):
+        w = w[:-2]
+    elif len(w) > 4 and re.search(r"(ss|x|z|ch|sh)es$", w):
+        w = w[:-2]
+    elif len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")):
+        w = w[:-1]
     if w.endswith("e") and len(w) > 4:
         w = w[:-1]
     return w
 
 
+MONTH_ABBR = {"jan": "january", "feb": "february", "mar": "march", "apr": "april", "jun": "june", "jul": "july",
+              "aug": "august", "sep": "september", "sept": "september", "oct": "october", "nov": "november", "dec": "december"}
+
+
 def sig_words(t):
-    """Значимые слова фразы (с простой обрезкой окончаний): «be prepared for 90 days» -> {prepar, 90, day}."""
+    """Значимые слова фразы (с простой обрезкой окончаний): «be prepared for 90 days» -> {prepar, 90, day}.
+    1.8: «nov 17th» и «november 17» дают одно и то же: {november, 17}."""
     out = set()
     for w in norm_text(t).split():
+        w = MONTH_ABBR.get(w, w)
+        m = re.match(r"^(\d+)(?:st|nd|rd|th)$", w)
+        if m:
+            w = m.group(1)
         if w in SIG_STOP or w in GENERIC or (len(w) < 3 and not w.isdigit()):
             continue
         out.add(stem(w))
@@ -348,11 +381,16 @@ P_TREND = re.compile(r"(?i)^what(?: is|'s|s) (?:the |this |that |a |an )?(.+?) (
 P_TREND_ANY = re.compile(r"(?i)what(?: is|'s|s) (?!up with|going on|the deal|happening)(?:the |this |that |a |an )?[\"“']?(.+?)[\"”']? (trend|challenge|meme|filter|"
                          r"dance|thing|joke|sound|theory)\b")
 P_SAYING = re.compile(r"(?i)why (?:is|are) (?:everyone|everybody|people|kids|teens|students|gen ?z|gen ?alpha|my students|my kids)"
-                      r" (?:saying|talking about|posting|doing|obsessed with|calling|using|commenting|spamming) (.+?)\??$")
+                      r" (?:saying|talking about|posting about|posting|doing|obsessed with|calling|using|commenting|spamming|joking about|"
+                      r"freaking out about|panicking about|afraid of|mad at|upset with|angry at|boycotting|hating on) (.+?)\??$")
 P_DEAL = re.compile(r"(?i)what(?:'s| is|s) (?:the deal|up|going on|happening) with (?:the |this |that |all the |all these |these )?"
                     r"(.+?)(?: (?:trend|trends|meme|memes|thing|joke|jokes|videos|posts|craze|stuff|sound|challenge)\b.*)?\??$")
 P_QUOTED = re.compile(r"[\"“]([^\"“”]{2,40})[\"”]")
 P_TIKTOK = re.compile(r"(?i)^(?:new )?tiktok (?:trend )?(.+) (trend|challenge|meaning|filter|dance|sound)(?: (?:explained|meaning|tiktok|20\d\d))?$")
+# 1.8: выдуманные истории и сюжеты — «what is the jupiter incident», «what is the backrooms lore»: слово остаётся в термине
+STORY_WORDS = ("incident", "lore", "story", "conspiracy", "mystery", "experiment", "tape", "tapes", "footage", "hoax", "rumor",
+               "blackout", "boycott", "drama", "controversy", "glitch", "copypasta", "audio")
+P_STORY = re.compile(r"(?i)^what(?: is|'s|s) (?:the |this |that |a |an )?(.+? (?:%s))\b" % "|".join(STORY_WORDS))
 
 
 def parse_suggest(phrase):
@@ -375,6 +413,9 @@ def parse_suggest(phrase):
     m = P_TIKTOK.match(q)
     if m:
         return clean_term(m.group(1)), m.group(2).lower()
+    m = P_STORY.match(q)
+    if m:
+        return clean_term(m.group(1)), "story"
     m = re.match(r"(?i)^(?:viral|new) (.+?) (trend|challenge|meme|dance)\b", q)
     if m:
         return clean_term(m.group(1)), m.group(2).lower()
@@ -429,7 +470,7 @@ def suggest(prefix, yt=False):
     return out
 
 
-FAST_FAMILIES = ("trend", "saying", "tiktok", "seed", "yt")
+FAST_FAMILIES = ("trend", "saying", "tiktok", "seed", "yt", "real")
 
 
 def sweep_suggest(st, health, fast=False):
@@ -1051,8 +1092,13 @@ def enrich(cands, st, health):
 
     n = 0
     for c in top[:3 if QUICK else SERP_TOP]:
-        q = ("what does %s mean" % c["term"]) if c["kind"] in ("slang", "saying", "quoted") else ("what is the %s %s" % (
-            c["term"], c["kind"] if c["kind"] in ("trend", "challenge", "meme", "filter", "dance", "sound") else "trend"))
+        if c["kind"] in ("slang", "saying", "quoted"):
+            q = "what does %s mean" % c["term"]
+        elif c["kind"] in ("story", "tiktok"):
+            q = "what is the %s" % c["term"]                 # 1.8: «what is the jupiter incident»
+        else:
+            q = "what is the %s %s" % (c["term"], c["kind"] if c["kind"] in ("trend", "challenge", "meme", "filter", "dance", "sound")
+                                       else "trend")
         res = serp(q)
         if res is None:
             health.fail("search", "поиск просит подождать после %d запросов" % n, n)
@@ -1112,7 +1158,8 @@ def mark_covered_and_same(cands, pages):
         for slug, sw, aw in pages:
             # одно слово («huss») — только если оно целиком стоит в адресе страницы; фраза — если все её значимые слова
             # (минимум 2) есть в адресе или заголовке. Иначе «to stock up» совпало бы с «snap stocking rules».
-            if (toks[0] in slug.split("-")) if len(toks) == 1 else (len(tw) >= 2 and tw <= aw):
+            # 1.8: «huss huss huss» — одно значимое слово, хоть и повторено: ищем его в адресе страницы
+            if (toks[0] in slug.split("-")) if len(toks) == 1 else ((len(tw) == 1 and tw <= sw) or (len(tw) >= 2 and tw <= aw)):
                 c["covered"] = slug
                 c["score"] = round(c["score"] - 5, 1)
                 c["why"] = ["уже есть наша страница: /x/" + slug] + [x for x in c["why"] if not x.startswith(NOT_EARLY_ANYMORE)]
@@ -1236,6 +1283,224 @@ def question_clusters(st, health, pages):
     return out[:25]
 
 
+# =====================================================================================================
+#  1.8: СЮЖЕТЫ — новые подсказки, сгруппированные по предмету, с оценкой «выстрелит ли»
+# =====================================================================================================
+STORY_TOP = 20
+STORY_ANCHOR_MAX = 150    # слово годится в ключ сюжета, если во всей базе подсказок (60 дней) встречается не чаще
+STORY_STOP = set("talk talking post posting doing calling going wear wearing mad upset angry afraid scared panic panicking freak "
+                 "freaking worried joke joking hate hating complain complaining disappointed obsessed boycott boycotting quit "
+                 "quitting leaving delete deleting buy buying real true fake happen happening happened deal thing things call "
+                 "called name video videos song songs youtube today tonight tomorrow yesterday week now still again anymore back "
+                 "really actually even after before right wrong good bad best worst first last next big little "
+                 "incident story stories lore theory conspiracy mystery explained explanation "
+                 # сбои и служебное приложений: «tiktok broken», «tiktok server status», «tiktok shop online» — не сюжет
+                 "down broken error errors issue issues crash crashing outage server status working shop login app download "
+                 "account live followers coins ban banned online downloader profile picture pfp username bio password stand "
+                 "january february march april may june july august september october november december 2025 2026 2027".split())
+STORY_STOP |= {stem(x) for x in STORY_STOP}
+# прохождение игр: «what is the last mission of chapter 3», «what is the gta 6 update» — вопросы игроков, а не тренд
+GAME_HOWTO = re.compile(r"(?i)\b(missions?|chapter \d+|level \d+|bosse?s?|walkthrough|cheats?|cheat codes?|updates?|patch|patch notes|"
+                        r"dlc|achievements?|trophy|trophies|unlock\w*|save file|true ending|secret ending|good ending|bad ending|"
+                        r"easter eggs?|side quests?|quests?|weapons?|fastest way|best way|how to get|money in|safe codes?|codes?|"
+                        r"combination|heart rate|blood pressure|bmi|resting)\b")
+# сезонное, бытовое и личное — люди ищут, но это не интернет-тренд (иначе «what is the full moon tonight called» — 13 вариантов)
+STORY_SKIP = re.compile(r"(?i)\b(weather|forecast|score|odds|spread|tickets?|price|stock price|stock market|near me|open today|"
+                        r"open on|open now|closed today|closed on|hours today|store hours|recipes?|"
+                        r"calories|thanksgiving|black friday|cyber monday|christmas|xmas|halloween|new years?|easter|valentine\w*|"
+                        r"full moon|moon tonight|moon called|beaver moon|eclipse|daylight saving|holiday|veterans day|"
+                        r"memorial day|labor day|super bowl|dating|divorce|net worth|wife|husband|girlfriend|boyfriend|"
+                        r"difference between|how much|how many|how long|how to|zodiac|horoscope|"
+                        r"in line|lining up|lined up|camping at|camping out|line at|lines at)\b|"
+                        r"^what(?: is|'s) (?:the )?.{2,40} on$")          # «what is dwts on» — где смотреть, а не тренд
+FAM_NAME = {"slang": "what does …", "trend": "what is …", "saying": "why is everyone …", "tiktok": "tiktok …",
+            "real": "is the … real", "seed": "самое короткое начало", "youtube": "YouTube"}
+
+
+def prefix_family():
+    d = {p: f for p, f in build_prefixes()}
+    return d
+
+
+def story_clusters(st, health, pages, extra, qgroups):
+    """1.8: «Сам ищет, Claude решает и пишет». Все НОВЫЕ подсказки (появились за неделю и держатся) группирует по предмету —
+    по общему редкому слову («jupiter») или двум общим словам («fortnite … ending»). У сюжета считает: сколько вариантов,
+    сколько прибавилось за сутки, в скольких видах запросов он есть (what is / why is everyone / tiktok / YouTube / is the … real),
+    были ли такие запросы раньше. Так выглядел Jupiter Incident в первые часы: два вида запросов сразу, потом 12 вариантов."""
+    fam_of = prefix_family()
+    STORY_INFO.clear()
+    fresh = []
+    for q, r in st["phrases"].items():
+        if not (phrase_is_fresh(r) and days_ago(r[1]) <= 2):
+            continue
+        if BLOCK.search(q) or HEALTH.search(q) or STORY_SKIP.search(q) or JARGON.search(q) or Q_SKIP.search(q) or GAME_HOWTO.search(q):
+            continue
+        w = {x for x in sig_words(q) if x not in STORY_STOP}
+        if w:
+            fresh.append((q, r, w))
+    if not fresh:
+        health.ok("stories", 0, "новых подсказок нет")
+        return []
+    fresh_q = set(q for q, r, w in fresh)
+    df, old_ix = {}, {}
+    for i, q in enumerate(st["phrases"]):
+        ws = sig_words(q)
+        for x in ws:
+            df[x] = df.get(x, 0) + 1
+            if q not in fresh_q:
+                old_ix.setdefault(x, set()).add(i)
+    # Каждая фраза — к своему самому РЕДКОМУ слову («jupiter»): варианты одного сюжета сходятся, а частые слова («world»,
+    # «oldest») не склеивают всё подряд. Если и самое редкое слово частое — ключ из двух самых редких слов.
+    groups = {}
+    for q, r, w in fresh:
+        ws = sorted([x for x in w if not x.isdigit()], key=lambda x: (df.get(x, 0), -len(x))) or sorted(w)
+        key = ws[0] if (len(ws) == 1 or df.get(ws[0], 0) <= STORY_ANCHOR_MAX) else " ".join(sorted(ws[:2]))
+        groups.setdefault(key, []).append((q, r, w))
+    # «what is the november 17 blackout» (ключ blackout) и «why is everyone afraid of nov 17» (ключ 17) — один сюжет:
+    # группу, где КАЖДАЯ фраза содержит ключ большей группы, вливаем в неё
+    for k in sorted(groups, key=lambda k: len(groups[k])):
+        items = groups.get(k)
+        if not items:
+            continue
+        best = None
+        for k2, items2 in groups.items():
+            if k2 == k or " " in k2 or len(items2) < len(items) or df.get(k2, 0) > STORY_ANCHOR_MAX:
+                continue
+            if all(k2 in w for q, r, w in items) and (best is None or len(items2) > len(groups[best])):
+                best = k2
+        if best:
+            groups[best].extend(groups.pop(k))
+
+    now = now_utc()
+    day_ago = (now - timedelta(hours=20)).isoformat(timespec="seconds")
+    kym_titles = [(u, sig_words(t)) for u, t in (extra.get("kym") or {}).items()]
+    out = []
+    for gkey, items in groups.items():
+        cnt = {}
+        for q, r, w in items:
+            for x in w:
+                cnt[x] = cnt.get(x, 0) + 1
+        core = sorted([x for x, c in cnt.items() if c * 2 >= len(items)], key=lambda x: (df.get(x, 0), -len(x)))
+        if not core:
+            core = sorted(cnt, key=lambda x: (-cnt[x], df.get(x, 0)))[:1]
+        anchor = gkey.split()[0] if " " not in gkey else sorted(gkey.split(), key=lambda x: df.get(x, 0))[0]
+        core2 = set(gkey.split()) if " " in gkey else ({anchor} | set(x for x in core[:2] if x != anchor))
+        nv = len(items)
+        first = min(r[0] for q, r, w in items)
+        fams = set()
+        for q, r, w in items:
+            pk = str(r[4])
+            fams.add("youtube" if pk.startswith("yt:") else fam_of.get(pk, "trend"))
+        # были ли такие запросы раньше (за 60 дней): «what is jupiter» про планету — да, «jupiter incident» — нет
+        olds = None
+        for x in core2:
+            s_ = old_ix.get(x, set())
+            olds = set(s_) if olds is None else olds & s_
+        old_n = len(olds or ())
+        novelty = nv / float(nv + old_n)
+        # рост: сколько вариантов было сутки назад (по прошлым проходам радара)
+        h = st["stories"].get(gkey)
+        if h is None:
+            h = st["stories"][gkey] = {"first": now_iso(), "hist": []}
+        prev = None
+        for t, k in h["hist"]:
+            if t <= day_ago:
+                prev = k
+        growth = (nv - prev) if prev is not None else sum(1 for q, r, w in items if days_ago(r[0]) <= 1)
+        h["hist"] = (h["hist"] + [[now_iso(), nv]])[-14:]
+        h["last"] = now_iso()
+
+        pts, why = 1.5 * min(nv, 15), ["вариантов запроса: %d" % nv]
+        if growth >= 2:
+            pts += 2 * min(growth, 8)
+            why.append("за сутки +%d" % growth)
+        if len(fams) >= 2:
+            pts += 4 * min(len(fams) - 1, 3)
+            why.append("в разных видах запросов: " + ", ".join(FAM_NAME.get(f, f) for f in sorted(fams)))
+        if "seed" in fams:
+            pts += 5
+            why.append("в подсказках на самое короткое начало — запросов очень много")
+        if "tiktok" in fams:
+            pts += 3
+            why.append("ищут вместе с TikTok")
+        if "youtube" in fams:
+            pts += 2
+            why.append("есть в подсказках YouTube")
+        if "real" in fams:
+            pts += 2
+            why.append("проверяют, правда ли это («is the … real»)")
+        if old_n == 0:
+            pts += 2
+            why.append("раньше таких запросов не было")
+        elif novelty < 0.3:
+            pts -= 6
+            why.append("тема давняя: старых запросов %d" % old_n)
+        if days_ago(first) >= 4 and growth <= 0:
+            pts -= 3
+            why.append("не растёт")
+        d = {"subject": "", "key": gkey, "core": core[:3], "n": nv, "growth": growth, "families": sorted(fams),
+             "first_seen": first, "fresh": days_ago(first) <= 2, "old_queries": old_n}
+        for g in qgroups or []:
+            gw = set(g.get("key", "").split()) | sig_words(g.get("subject", ""))
+            if anchor in gw:
+                pts += 5
+                why.append("растёт и в Google Trends: «%s» ×%d" % (g.get("subject", ""), g.get("n", 0)))
+                d["trends"] = g.get("subject", "")
+                break
+        for u, tw in kym_titles:
+            if anchor in tw and (len(core2) == 1 or core2 <= tw):
+                d["kym"] = u
+                why.append("уже есть в Know Your Meme")
+                break
+        for slug, sw, aw in pages or []:
+            if anchor in sw and (len(core2) == 1 or core2 <= aw):
+                d["covered"] = slug
+                why.insert(0, "уже есть наша страница: /x/" + slug)
+                break
+        # high — только если сюжет растёт прямо сейчас (прибавились варианты за сутки или он появился вчера-сегодня сразу в
+        # нескольких вариантах): иначе это просто давно известная тема с новыми формулировками
+        rising = growth >= 2 or (days_ago(first) <= 1 and nv >= 2)
+        d["potential"] = "high" if pts >= 14 and novelty >= 0.3 and rising else ("medium" if pts >= 8 else "low")
+        d["points"] = round(pts, 1)
+        d["why"] = why
+        ex = sorted(items, key=lambda z: (z[1][0], -len(z[0])), reverse=True)
+        full = [q for q, r, w in items if core2 <= w] or [q for q, r, w in items]
+        d["subject"] = sorted(full, key=lambda q: (not re.match(r"(?i)(what|why|is|who|how|did)\b", q), len(q)))[0]
+        STORY_INFO[gkey] = {"anchor": anchor, "core": set(core2), "vocab": set().union(*(sig_words(q) for q, r, w in items))}
+        d["examples"] = [q for q, r, w in ex[:8]]
+        out.append(d)
+    cut = (now - timedelta(days=10)).isoformat(timespec="seconds")
+    st["stories"] = {k: v for k, v in st["stories"].items() if v.get("last", v.get("first", "")) >= cut}
+    rank = {"high": 0, "medium": 1, "low": 2}
+    out.sort(key=lambda d: (rank[d["potential"]], bool(d.get("covered")), -d["points"]))
+    hi = sum(1 for d in out if d["potential"] == "high")
+    health.ok("stories", len(out), "из %d новых подсказок; сильных (high): %d" % (len(fresh), hi))
+    return out[:STORY_TOP]
+
+
+STORY_INFO = {}
+
+
+def link_stories(cands, stories):
+    """1.8: кандидат — часть сильного сюжета («jupiter 2011», «jupiter incident» -> сюжет «jupiter»): отмечаем и поднимаем.
+    Кандидат из одного слова («kings») к сюжету из двух («king tides») не цепляем; остальные слова кандидата должны быть в сюжете."""
+    strong = [s for s in stories if s["potential"] in ("high", "medium")]
+    for c in cands:
+        tw = sig_words(c["term"])
+        for s in strong:
+            info = STORY_INFO.get(s["key"])
+            if not info or info["anchor"] not in tw:
+                continue
+            rest = tw - {info["anchor"]}
+            if (not rest and len(info["core"]) > 1) or not rest <= info["vocab"]:
+                continue
+            c["story"] = s["subject"]
+            if s["potential"] == "high":
+                c["score"] = round(c["score"] + 3, 1)
+                c["why"] = ["часть растущего сюжета «%s» (вариантов %d)" % (s["subject"], s["n"])] + c["why"]
+            break
+
+
 def make_pack(st, health, started):
     extra = {"ud": ud_wotd(health), "kym": kym(health), "trends": google_trends(health), "bsky": bluesky(health)}
     cands = build_candidates(st, extra)
@@ -1255,6 +1520,13 @@ def make_pack(st, health, started):
     except Exception as e:                      # новая часть не должна ронять весь проход
         health.fail("question_groups", "ошибка: %s" % str(e)[:120])
         qgroups = []
+    try:
+        stories = story_clusters(st, health, pages, extra, qgroups)
+        link_stories(cands, stories)
+    except Exception as e:                      # 1.8: новая часть не должна ронять весь проход
+        health.fail("stories", "ошибка: %s" % str(e)[:120])
+        log(traceback.format_exc()[-600:])
+        stories = []
     cands.sort(key=lambda c: -c["score"])
 
     def slim(c):
@@ -1267,7 +1539,7 @@ def make_pack(st, health, started):
             d["marks"] = sorted(c["marks"])
         if c.get("early"):
             d["early"] = True
-        for k in ("covered", "same_as", "ud", "ud_wotd", "kym", "trends", "bluesky", "wiki", "serp", "big", "comments"):
+        for k in ("covered", "same_as", "story", "ud", "ud_wotd", "kym", "trends", "bluesky", "wiki", "serp", "big", "comments"):
             if c.get(k):
                 d[k] = c[k]
         return d
@@ -1278,6 +1550,7 @@ def make_pack(st, health, started):
     newp = [(q, r) for q, r in st["phrases"].items() if phrase_is_fresh(r) and days_ago(r[1]) <= 2 and not BLOCK.search(q)
             and not HEALTH.search(q) and not re.search(r"(?i)\b(score|net worth|weather|price of|stock price|in math|zodiac)\b", q)]
     newp.sort(key=lambda z: (z[1][0], z[1][2]), reverse=True)
+    fam_of = prefix_family()
     return {"made": now_iso(), "version": VERSION,
             "run": {"started": started, "minutes": round((time.time() - T0[0]) / 60, 1), "sweeps": st["sweeps"],
                     "last_sweep": st["last_sweep"], "phrases_known": len(st["phrases"]), "posts_known": len(st["posts"]),
@@ -1286,10 +1559,13 @@ def make_pack(st, health, started):
                              if st["sweeps"] < 2 else "")},
             "health": dict(health),
             "early": [c["term"] for c in cands if c.get("early")][:15],
+            "hot": [s["subject"] for s in stories if s["potential"] == "high" and not s.get("covered")][:10],
+            "stories": stories,
             "question_groups": qgroups,
             "candidates": [slim(c) for c in cands[:MAX_CANDIDATES]],
             "reddit_questions": [{"t": p["t"][:200], "sub": p.get("sub", ""), "url": p["url"], "at": p.get("at", "")} for p in loose[:120]],
-            "new_phrases": [{"q": q, "first": r[0], "days": r[2]} for q, r in newp[:250]]}
+            "new_phrases": [{"q": q, "first": r[0], "days": r[2],
+                             "fam": "youtube" if str(r[4]).startswith("yt:") else fam_of.get(str(r[4]), "")} for q, r in newp[:250]]}
 
 
 T0 = [time.time()]
@@ -1299,6 +1575,13 @@ def write_top(pack):
     try:
         with open(TOP_TXT, "w", encoding="utf-8") as f:
             f.write("Радар трендов %s — лучшие кандидаты (%s)\n\n" % (VERSION, pack["made"][:16].replace("T", " ")))
+            if pack.get("stories"):
+                f.write("Сюжеты (новые запросы по одному предмету; high — похоже, выстрелит):\n")
+                for s in pack["stories"][:12]:
+                    f.write("  %-6s %-40s вариантов %2d, за сутки %+d%s\n" % (
+                        s["potential"], s["subject"][:40], s["n"], s["growth"],
+                        ("  уже есть: " + s["covered"]) if s.get("covered") else ""))
+                f.write("\n")
             for i, c in enumerate(pack["candidates"][:40], 1):
                 f.write("%2d. %-28s оценка %5.1f  [%s]\n      %s\n" % (i, c["term"], c["score"], c["kind"], "; ".join(c["why"])))
             if pack.get("question_groups"):
