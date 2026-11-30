@@ -15172,7 +15172,7 @@
   ]
  },
  "bay-area-waterspouts-tornado-warning": {
-  "time": "2026-11-29T18:29:13+00:00",
+  "time": "2026-11-30T18:32:56+00:00",
   "query": "bay area waterspouts tornado warning",
   "in_suggest": false,
   "suggest": {
@@ -15232,11 +15232,15 @@
    [
     "2026-11-29",
     false
+   ],
+   [
+    "2026-11-30",
+    false
    ]
   ]
  },
  "california-sues-openai": {
-  "time": "2026-11-29T18:29:15+00:00",
+  "time": "2026-11-30T18:32:59+00:00",
   "query": "california sues openai",
   "in_suggest": false,
   "suggest": {
@@ -15295,6 +15299,10 @@
    ],
    [
     "2026-11-29",
+    false
+   ],
+   [
+    "2026-11-30",
     false
    ]
   ]
@@ -15851,7 +15859,7 @@
   ]
  },
  "apple-outage-november-17-2026": {
-  "time": "2026-11-29T18:29:12+00:00",
+  "time": "2026-11-30T18:32:55+00:00",
   "query": "apple outage",
   "in_suggest": true,
   "suggest": {
@@ -15928,6 +15936,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -16574,7 +16586,7 @@
   ]
  },
  "cma-awards-2026-winners": {
-  "time": "2026-11-29T18:29:16+00:00",
+  "time": "2026-11-30T18:33:00+00:00",
   "query": "cma awards 2026 winners",
   "in_suggest": true,
   "suggest": {
@@ -16654,6 +16666,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
@@ -17230,7 +17246,7 @@
   ]
  },
  "california-earthquake-pinnacles-november-2026": {
-  "time": "2026-11-29T18:29:14+00:00",
+  "time": "2026-11-30T18:32:58+00:00",
   "query": "earthquake california",
   "in_suggest": true,
   "suggest": {
@@ -17245,14 +17261,14 @@
    "earthquake california": [
     "earthquake california",
     "earthquake california today",
-    "earthquake california today just now",
+    "earthquake california yesterday",
+    "earthquake california damage",
+    "earthquake california 11 28 26",
+    "earthquake california manhattan beach",
     "earthquake california now",
     "earthquake california just now",
-    "earthquake california manhattan beach",
-    "earthquake california news",
-    "earthquake california map",
-    "earthquake california aftershock",
-    "earthquake california yesterday"
+    "earthquake california deaths",
+    "earthquake california plane"
    ]
   },
   "history": [
@@ -17294,6 +17310,10 @@
    ],
    [
     "2026-11-29",
+    true
+   ],
+   [
+    "2026-11-30",
     true
    ]
   ]
