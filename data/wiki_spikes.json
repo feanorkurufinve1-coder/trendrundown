@@ -1,322 +1,329 @@
 {
- "made": "2026-11-29T18:09:45+00:00",
- "day": "2026-11-28",
+ "made": "2026-11-30T03:18:30+00:00",
+ "day": "2026-11-29",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Bronson Reed",
-   "views": 705423,
+   "article": "Mike Love",
+   "views": 428230,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bronson_Reed"
+   "url": "https://en.wikipedia.org/wiki/Mike_Love"
   },
   {
-   "article": "Archaic smile",
-   "views": 262694,
+   "article": "2026 Spanish general election",
+   "views": 275039,
+   "before": 33992,
+   "ratio": 8.1,
+   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+  },
+  {
+   "article": "The Beach Boys",
+   "views": 216312,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Archaic_smile"
+   "url": "https://en.wikipedia.org/wiki/The_Beach_Boys"
   },
   {
-   "article": "Survivor Series: WarGames (2026)",
-   "views": 142922,
-   "before": 33297,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Survivor_Series%3A_WarGames_%282026%29"
-  },
-  {
-   "article": "Jess Wilson",
-   "views": 140649,
-   "before": 16794,
-   "ratio": 8.4,
-   "url": "https://en.wikipedia.org/wiki/Jess_Wilson"
-  },
-  {
-   "article": "2026 Victorian state election",
-   "views": 106115,
-   "before": 12040,
-   "ratio": 8.8,
-   "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election"
-  },
-  {
-   "article": "The Feeling of Power",
-   "views": 104480,
+   "article": "Al Jardine",
+   "views": 141007,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power"
+   "url": "https://en.wikipedia.org/wiki/Al_Jardine"
   },
   {
-   "article": "Delta Goodrem",
-   "views": 89864,
+   "article": "Brian Wilson",
+   "views": 130253,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+   "url": "https://en.wikipedia.org/wiki/Brian_Wilson"
   },
   {
-   "article": "XHamster",
-   "views": 85122,
-   "before": 10409,
-   "ratio": 8.2,
-   "url": "https://en.wikipedia.org/wiki/XHamster"
-  },
-  {
-   "article": "Teddy Swims",
-   "views": 65068,
+   "article": "Dennis Wilson",
+   "views": 117092,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Teddy_Swims"
+   "url": "https://en.wikipedia.org/wiki/Dennis_Wilson"
   },
   {
-   "article": "Medical complications",
-   "views": 55985,
+   "article": "Carl Wilson",
+   "views": 97576,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Medical_complications"
+   "url": "https://en.wikipedia.org/wiki/Carl_Wilson"
   },
   {
-   "article": "Michigan–Ohio State football rivalry",
-   "views": 54041,
+   "article": "Rideau Street McDonald's",
+   "views": 78917,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michigan%E2%80%93Ohio_State_football_rivalry"
+   "url": "https://en.wikipedia.org/wiki/Rideau_Street_McDonald%27s"
   },
   {
-   "article": "Steve Harwell",
-   "views": 50040,
+   "article": "Santa Muerte",
+   "views": 76503,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Steve_Harwell"
+   "url": "https://en.wikipedia.org/wiki/Santa_Muerte"
   },
   {
-   "article": "Smash Mouth",
-   "views": 41622,
+   "article": "Alex Golesh",
+   "views": 64198,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Smash_Mouth"
+   "url": "https://en.wikipedia.org/wiki/Alex_Golesh"
   },
   {
-   "article": "Chaka Khan",
-   "views": 37498,
+   "article": "People's Party (Spain)",
+   "views": 55947,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chaka_Khan"
+   "url": "https://en.wikipedia.org/wiki/People%27s_Party_%28Spain%29"
   },
   {
-   "article": "Callum Wilson",
-   "views": 35016,
+   "article": "Alberto Núñez Feijóo",
+   "views": 55238,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Callum_Wilson"
+   "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
   },
   {
-   "article": "Black-and-tan faction",
-   "views": 33870,
+   "article": "2023 Spanish general election",
+   "views": 54777,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Black-and-tan_faction"
+   "url": "https://en.wikipedia.org/wiki/2023_Spanish_general_election"
   },
   {
-   "article": "Doina Bumbea",
-   "views": 33761,
+   "article": "Cynthia Plaster Caster",
+   "views": 53250,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Doina_Bumbea"
+   "url": "https://en.wikipedia.org/wiki/Cynthia_Plaster_Caster"
   },
   {
-   "article": "John Stamos",
-   "views": 32776,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Stamos"
+   "article": "Dwayne Johnson",
+   "views": 51541,
+   "before": 11304,
+   "ratio": 4.6,
+   "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson"
   },
   {
-   "article": "Raye",
-   "views": 32305,
-   "before": 9437,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Raye"
+   "article": "Vox (political party)",
+   "views": 50070,
+   "before": 8252,
+   "ratio": 6.1,
+   "url": "https://en.wikipedia.org/wiki/Vox_%28political_party%29"
   },
   {
-   "article": "1994 Northridge earthquake",
-   "views": 31973,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/1994_Northridge_earthquake"
-  },
-  {
-   "article": "Ben Carroll",
-   "views": 31877,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ben_Carroll"
-  },
-  {
-   "article": "Dishwasher salmon",
-   "views": 30960,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dishwasher_salmon"
-  },
-  {
-   "article": "James Joseph Dresnok",
-   "views": 30855,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Joseph_Dresnok"
-  },
-  {
-   "article": "Natalie Merchant",
-   "views": 30623,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Natalie_Merchant"
-  },
-  {
-   "article": "Arch Manning",
-   "views": 30521,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Arch_Manning"
-  },
-  {
-   "article": "Jeremiah Smith (American football)",
-   "views": 28164,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_%28American_football%29"
-  },
-  {
-   "article": "Strictly Come Dancing series 24",
-   "views": 27843,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
-  },
-  {
-   "article": "Focker In-Law",
-   "views": 27493,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Focker_In-Law"
-  },
-  {
-   "article": "Indiana-class battleship",
-   "views": 27216,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Indiana-class_battleship"
-  },
-  {
-   "article": "Angie Martinez",
-   "views": 26741,
-   "before": 8335,
+   "article": "Chitrangada Singh",
+   "views": 46588,
+   "before": 14705,
    "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Angie_Martinez"
+   "url": "https://en.wikipedia.org/wiki/Chitrangada_Singh"
   },
   {
-   "article": "Indigo Girls",
-   "views": 25794,
+   "article": "G-spot",
+   "views": 45942,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Indigo_Girls"
+   "url": "https://en.wikipedia.org/wiki/G-spot"
   },
   {
-   "article": "The Vision (professional wrestling)",
-   "views": 25609,
+   "article": "Mac Jones",
+   "views": 44174,
+   "before": 8184,
+   "ratio": 5.4,
+   "url": "https://en.wikipedia.org/wiki/Mac_Jones"
+  },
+  {
+   "article": "Ambergris",
+   "views": 43349,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Vision_%28professional_wrestling%29"
+   "url": "https://en.wikipedia.org/wiki/Ambergris"
   },
   {
-   "article": "A Bridge Too Far (film)",
-   "views": 25602,
+   "article": "Bruce Johnston",
+   "views": 40257,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A_Bridge_Too_Far_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Bruce_Johnston"
   },
   {
-   "article": "JoJo (singer)",
-   "views": 25357,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/JoJo_%28singer%29"
-  },
-  {
-   "article": "Crown Jewel (2026)",
-   "views": 25105,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Crown_Jewel_%282026%29"
-  },
-  {
-   "article": "Tom Rosenthal (actor)",
-   "views": 24564,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tom_Rosenthal_%28actor%29"
-  },
-  {
-   "article": "Ron Wilson (Australian politician)",
-   "views": 23907,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ron_Wilson_%28Australian_politician%29"
-  },
-  {
-   "article": "Gloria Gaynor",
-   "views": 23044,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gloria_Gaynor"
-  },
-  {
-   "article": "Queen Latifah",
-   "views": 22902,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Queen_Latifah"
-  },
-  {
-   "article": "Al Roker",
-   "views": 21999,
-   "before": 7290,
+   "article": "2026 Formula One World Championship",
+   "views": 40093,
+   "before": 13243,
    "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Al_Roker"
+   "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
   },
   {
-   "article": "2026 Taiwanese local elections",
-   "views": 21801,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"
+   "article": "Pedro Sánchez",
+   "views": 38459,
+   "before": 7635,
+   "ratio": 5.0,
+   "url": "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
   },
   {
-   "article": "Keke Palmer",
-   "views": 21623,
+   "article": "Jules Maincave",
+   "views": 36690,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Keke_Palmer"
+   "url": "https://en.wikipedia.org/wiki/Jules_Maincave"
   },
   {
-   "article": "Lacey Turner",
-   "views": 20803,
+   "article": "2024 South Korean martial law crisis",
+   "views": 35130,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lacey_Turner"
+   "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
   },
   {
-   "article": "2022 Victorian state election",
-   "views": 20761,
+   "article": "David Marks",
+   "views": 34575,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2022_Victorian_state_election"
+   "url": "https://en.wikipedia.org/wiki/David_Marks"
   },
   {
-   "article": "Devo",
-   "views": 20425,
+   "article": "Rey Mysterio",
+   "views": 34271,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Devo"
+   "url": "https://en.wikipedia.org/wiki/Rey_Mysterio"
+  },
+  {
+   "article": "Iron Bowl",
+   "views": 33334,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Iron_Bowl"
+  },
+  {
+   "article": "Broad Front (Spain)",
+   "views": 32549,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Broad_Front_%28Spain%29"
+  },
+  {
+   "article": "Heretic (film)",
+   "views": 32398,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Heretic_%28film%29"
+  },
+  {
+   "article": "Kalen DeBoer",
+   "views": 28861,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kalen_DeBoer"
+  },
+  {
+   "article": "Tommy DeVito (American football)",
+   "views": 26107,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
+  },
+  {
+   "article": "Lacey Chabert",
+   "views": 24875,
+   "before": 8246,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Lacey_Chabert"
+  },
+  {
+   "article": "Santiago Abascal",
+   "views": 24572,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Santiago_Abascal"
+  },
+  {
+   "article": "Kirk Cousins",
+   "views": 23920,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
+  },
+  {
+   "article": "Kevin Love",
+   "views": 23761,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kevin_Love"
+  },
+  {
+   "article": "Pierre-Emerick Aubameyang",
+   "views": 23393,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang"
+  },
+  {
+   "article": "Republican Left of Catalonia",
+   "views": 23304,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Republican_Left_of_Catalonia"
+  },
+  {
+   "article": "Stan Love (basketball)",
+   "views": 23260,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Stan_Love_%28basketball%29"
+  },
+  {
+   "article": "Second Delimitation Bill, 2026",
+   "views": 22967,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Second_Delimitation_Bill%2C_2026"
+  },
+  {
+   "article": "Nils Olav",
+   "views": 22008,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Nils_Olav"
+  },
+  {
+   "article": "Piyush Mishra",
+   "views": 21441,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Piyush_Mishra"
+  },
+  {
+   "article": "1927 World Snooker Championship",
+   "views": 21409,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/1927_World_Snooker_Championship"
+  },
+  {
+   "article": "Netflix",
+   "views": 20510,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Netflix"
+  },
+  {
+   "article": "J. Robert Oppenheimer",
+   "views": 20399,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+  },
+  {
+   "article": "Spanish Socialist Workers' Party",
+   "views": 20145,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Spanish_Socialist_Workers%27_Party"
   }
  ]
 }
