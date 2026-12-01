@@ -26,11 +26,23 @@
   }
  ],
  "links": [
-  ["NPR via LAist", "College Board says hackers likely used AI to access student accounts", "https://laist.com/news/education/college-board-says-hackers-likely-used-ai-to-access-student-accounts"],
-  ["Associated Press via PBS NewsHour", "Nonprofit that runs SAT says some student accounts were hacked", "https://www.pbs.org/newshour/amp/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked"],
-  ["University Herald", "SAT Administrator College Board Hit by AI-Assisted Cyberattack Affecting Student Accounts", "https://www.universityherald.com/articles/80735/20261201/sat-administrator-college-board-hit-ai-assisted-cyberattack-affecting-student-accounts.htm"]
+  [
+   "NPR via LAist",
+   "College Board says hackers likely used AI to access student accounts",
+   "https://laist.com/news/education/college-board-says-hackers-likely-used-ai-to-access-student-accounts"
+  ],
+  [
+   "Associated Press via PBS NewsHour",
+   "Nonprofit that runs SAT says some student accounts were hacked",
+   "https://www.pbs.org/newshour/amp/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked"
+  ],
+  [
+   "University Herald",
+   "SAT Administrator College Board Hit by AI-Assisted Cyberattack Affecting Student Accounts",
+   "https://www.universityherald.com/articles/80735/20261201/sat-administrator-college-board-hit-ai-assisted-cyberattack-affecting-student-accounts.htm"
+  ]
  ],
- "image_prompt": "A single yellow wooden pencil lying diagonally on a plain light gray desk, soft window light, shallow depth of field, minimalist photograph, clean empty background",
+ "image_prompt": "A single classic yellow wooden pencil with a pink rubber eraser on one end and a sharpened graphite tip on the other end, lying on a plain light gray desk, soft window light, minimalist photograph",
  "made": "2026-12-01T16:45:27+00:00",
  "first": "2026-12-01T16:45:27+00:00"
 }

@@ -26,12 +26,28 @@
   }
  ],
  "links": [
-  ["CBS News Chicago", "Former United Fidelity Bank branches reopen as First Citizens banks after failure", "https://www.cbsnews.com/chicago/news/former-united-fidelity-bank-branches-reopen-first-citizens/"],
-  ["Moneywise via Yahoo Finance", "United Fidelity Bank's $5.9B collapse costs the FDIC $1.83B — the 7th US bank failure of 2026", "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html"],
-  ["IBTimes UK", "Largest US Bank Collapse Since 2024 Ends as First Citizens Reopen Former United Fidelity Branches", "https://www.ibtimes.co.uk/first-citizens-united-fidelity-bank-takeover-1835783"],
-  ["FDIC", "Failed Bank Information for United Fidelity Bank, fsb, Evansville, IN", "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"]
+  [
+   "CBS News Chicago",
+   "Former United Fidelity Bank branches reopen as First Citizens banks after failure",
+   "https://www.cbsnews.com/chicago/news/former-united-fidelity-bank-branches-reopen-first-citizens/"
+  ],
+  [
+   "Moneywise via Yahoo Finance",
+   "United Fidelity Bank's $5.9B collapse costs the FDIC $1.83B — the 7th US bank failure of 2026",
+   "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html"
+  ],
+  [
+   "IBTimes UK",
+   "Largest US Bank Collapse Since 2024 Ends as First Citizens Reopen Former United Fidelity Branches",
+   "https://www.ibtimes.co.uk/first-citizens-united-fidelity-bank-takeover-1835783"
+  ],
+  [
+   "FDIC",
+   "Failed Bank Information for United Fidelity Bank, fsb, Evansville, IN",
+   "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+  ]
  ],
- "image_prompt": "A single old brass key lying on a dark wooden table, soft warm side light, shallow depth of field, minimalist still life photograph, plain background",
+ "image_prompt": "A single plain pink ceramic piggy bank standing on a dark wooden table, smooth unmarked surface, soft warm side light, shallow depth of field, minimalist still life photograph",
  "made": "2026-12-01T16:45:27+00:00",
  "first": "2026-12-01T16:45:27+00:00"
 }
