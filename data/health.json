@@ -454,7 +454,7 @@
   },
   {
    "url": "/x/delta-flights-delays-atlanta-november-22-2026",
-   "at": "2026-12-01T06:32:32+00:00",
+   "at": "2026-12-01T12:47:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -646,7 +646,7 @@
   },
   {
    "url": "/x/florida-tornado-warnings-kings-point-delray-beach",
-   "at": "2026-12-01T06:32:38+00:00",
+   "at": "2026-12-01T12:47:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1366,9 +1366,9 @@
   },
   {
    "url": "/x/manhattan-beach-earthquake-november-2026",
-   "at": "2026-12-01T06:32:00+00:00",
+   "at": "2026-12-01T12:46:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1887,9 +1887,9 @@
   },
   {
    "url": "/x/thanksgiving-box-office-2026",
-   "at": "2026-12-01T06:32:06+00:00",
+   "at": "2026-12-01T12:47:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2763,7 +2763,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-01T06:32:19+00:00",
+   "at": "2026-12-01T12:47:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2775,9 +2775,9 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-01T06:32:25+00:00",
+   "at": "2026-12-01T12:47:20+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -3159,9 +3159,9 @@
   },
   {
    "url": "/x/wizards-fire-brian-keefe",
-   "at": "2026-12-01T06:32:13+00:00",
+   "at": "2026-12-01T12:47:08+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -3191,9 +3191,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 169,
+  "URL is unknown to Google": 165,
   "Crawled - currently not indexed": 64,
-  "Discovered - currently not indexed": 27,
+  "Discovered - currently not indexed": 31,
   "error": 1
  }
 }
