@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-01T15:33:35+00:00",
+ "checked": "2026-12-01T16:18:46+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -334,7 +334,7 @@
   },
   {
    "url": "/x/caribbean-princess-outbreak-november-2026",
-   "at": "2026-12-01T10:03:06+00:00",
+   "at": "2026-12-01T16:18:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -922,7 +922,7 @@
   },
   {
    "url": "/x/huawei-verdict-trade-secrets-bank-fraud",
-   "at": "2026-12-01T10:03:13+00:00",
+   "at": "2026-12-01T16:18:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1606,7 +1606,7 @@
   },
   {
    "url": "/x/pce-inflation-report-october-2026",
-   "at": "2026-12-01T10:03:19+00:00",
+   "at": "2026-12-01T16:18:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1630,7 +1630,7 @@
   },
   {
    "url": "/x/planet-alignment-november-2026",
-   "at": "2026-12-01T10:01:45+00:00",
+   "at": "2026-12-01T16:17:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1642,7 +1642,7 @@
   },
   {
    "url": "/x/qualifying-offer",
-   "at": "2026-12-01T10:01:51+00:00",
+   "at": "2026-12-01T16:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1654,7 +1654,7 @@
   },
   {
    "url": "/x/record-vs-song-of-the-year",
-   "at": "2026-12-01T10:01:57+00:00",
+   "at": "2026-12-01T16:17:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1666,7 +1666,7 @@
   },
   {
    "url": "/x/red-cup-day-2026",
-   "at": "2026-12-01T10:02:04+00:00",
+   "at": "2026-12-01T16:17:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1678,12 +1678,19 @@
   },
   {
    "url": "/x/relief-pitcher-of-the-year",
-   "at": "2026-12-01T10:02:10+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-01T16:17:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-06T15:53:29Z",
+   "googleCanonical": "https://trendrundown.com/x/relief-pitcher-of-the-year",
+   "userCanonical": "https://trendrundown.com/x/relief-pitcher-of-the-year"
   },
   {
    "url": "/x/reminders-of-him-book",
-   "at": "2026-12-01T10:02:16+00:00",
+   "at": "2026-12-01T16:17:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1695,7 +1702,7 @@
   },
   {
    "url": "/x/richard-avedon",
-   "at": "2026-12-01T10:02:22+00:00",
+   "at": "2026-12-01T16:17:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1743,7 +1750,7 @@
   },
   {
    "url": "/x/rock-hall-of-fame-2026-ceremony-air-date",
-   "at": "2026-12-01T10:02:29+00:00",
+   "at": "2026-12-01T16:17:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1755,7 +1762,7 @@
   },
   {
    "url": "/x/rookie-cy-young-winner",
-   "at": "2026-12-01T10:02:35+00:00",
+   "at": "2026-12-01T16:17:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1767,7 +1774,7 @@
   },
   {
    "url": "/x/rule-5-draft",
-   "at": "2026-12-01T10:02:41+00:00",
+   "at": "2026-12-01T16:18:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1779,7 +1786,7 @@
   },
   {
    "url": "/x/scott-colom",
-   "at": "2026-12-01T10:02:48+00:00",
+   "at": "2026-12-01T16:18:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1791,7 +1798,7 @@
   },
   {
    "url": "/x/sierra-winter-storm-warning",
-   "at": "2026-12-01T10:02:54+00:00",
+   "at": "2026-12-01T16:18:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1803,7 +1810,7 @@
   },
   {
    "url": "/x/silver-slugger-award",
-   "at": "2026-12-01T10:03:00+00:00",
+   "at": "2026-12-01T16:18:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1815,7 +1822,7 @@
   },
   {
    "url": "/x/spacex-starship-caught-by-tower",
-   "at": "2026-12-01T10:03:25+00:00",
+   "at": "2026-12-01T16:18:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3240,8 +3247,7 @@
  "summary": {
   "Submitted and indexed": 1,
   "URL is unknown to Google": 171,
-  "Crawled - currently not indexed": 64,
-  "Discovered - currently not indexed": 29,
-  "error": 1
+  "Crawled - currently not indexed": 65,
+  "Discovered - currently not indexed": 29
  }
 }

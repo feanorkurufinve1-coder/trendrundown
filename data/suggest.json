@@ -4944,7 +4944,7 @@
   ]
  },
  "what-is-pico-park": {
-  "time": "2026-11-30T16:18:35+00:00",
+  "time": "2026-12-01T16:18:47+00:00",
   "query": "what is pico park",
   "in_suggest": true,
   "suggest": {
@@ -4952,13 +4952,13 @@
     "pico park",
     "pico park 2",
     "pico park sonic",
-    "pico park switch",
     "pico park 3",
+    "pico park switch",
     "pico park game",
     "pico park free",
-    "pico park ps5",
     "pico park 2 switch",
-    "pico park classic edition"
+    "pico park ps5",
+    "pico park steam"
    ],
    "what is pico park": [
     "what is pico park",
@@ -4974,10 +4974,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -5028,6 +5024,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -14903,36 +14903,48 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-11-30T16:18:36+00:00",
+  "time": "2026-12-01T16:18:48+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
    "i got so mad meme": [
     "i got so mad meme",
-    "i got so mad meme ideas",
     "i got so mad meme picture",
     "i got so mad meme image",
-    "i got so mad meme original",
-    "i got so mad meme tiktok",
     "i got so mad meme skeleton",
     "i got so mad meme photo",
-    "i got so mad meme gif",
-    "i got so mad meme youtube"
+    "i got so mad meme pic",
+    "i got so mad meme tiktok",
+    "i got so mad meme funny",
+    "i got so mad meme original",
+    "i got so mad meme examples"
    ],
    "what is i got so mad meme": [
-    "i got so mad meme",
-    "why is mad max mad"
+    "what is the i got so mad meme",
+    "what is the best i got so mad meme",
+    "i got so mad meme ideas",
+    "i got so mad meme picture",
+    "i got so mad meme gif",
+    "i got so mad meme skeleton",
+    "i got so mad meme tiktok",
+    "i got so mad meme youtube",
+    "i got so mad meme photo",
+    "i got so mad meme quotes"
    ],
    "what is the i got so mad meme": [
     "what is the i got so mad meme",
-    "why is mad max mad"
+    "what is the best i got so mad meme",
+    "i got so mad meme ideas",
+    "i got so mad meme picture",
+    "i got so mad meme gif",
+    "i got so mad meme skeleton",
+    "i got so mad meme tiktok",
+    "i got so mad meme youtube",
+    "i got so mad meme photo",
+    "i got so mad meme quotes"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -14984,11 +14996,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-11-30T16:18:38+00:00",
+  "time": "2026-12-01T16:18:50+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15027,10 +15043,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -15081,11 +15093,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-11-30T16:18:39+00:00",
+  "time": "2026-12-01T16:18:51+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15095,15 +15111,21 @@
     "why are people trying to move the bean",
     "why are people trying to move the bean in chicago",
     "why are people trying to move the bean 7 inches",
-    "why do beans float to the top"
+    "why are we trying to. move the bean",
+    "why are people wanting to move the bean in chicago",
+    "why are people trying to move the chicago bean 7 inches",
+    "why were people trying to move the bean in chicago today",
+    "why did people try to move the bean in chicago",
+    "why did people try to move the bean",
+    "why did people try to move the bean 7 inches"
    ],
-   "people trying move bean": []
+   "people trying move bean": [
+    "people trying to move bean",
+    "people tried moving the bean",
+    "people trying to move the bean in chicago"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     false
@@ -15155,11 +15177,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-my-washing-machine-dripping-water-inside": {
-  "time": "2026-11-30T16:18:41+00:00",
+  "time": "2026-12-01T16:18:53+00:00",
   "query": "why is my washing machine dripping water inside",
   "in_suggest": true,
   "suggest": {
@@ -15214,10 +15240,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -15267,6 +15289,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
