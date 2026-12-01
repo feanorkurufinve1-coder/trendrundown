@@ -18058,7 +18058,7 @@
   ]
  },
  "how-long-does-a-washing-machine-last": {
-  "time": "2026-11-30T14:47:13+00:00",
+  "time": "2026-12-01T14:48:03+00:00",
   "query": "how long does a washing machine last",
   "in_suggest": true,
   "suggest": {
@@ -18082,8 +18082,8 @@
    ],
    "how long does a washing machine last": [
     "how long does a washing machine last",
-    "how long does a washing machine last cycle",
     "how long does a washing machine last on average",
+    "how long does a washing machine last cycle",
     "how long does a washing machine last per cycle",
     "how long does a washing machine last uk",
     "how long does a washing machine last with bad bearings",
@@ -18141,11 +18141,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-22": {
-  "time": "2026-11-30T14:47:15+00:00",
+  "time": "2026-12-01T14:48:04+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -18153,13 +18157,11 @@
    "what is internet trends, nov. 16–22, 2026": [],
    "what's trending on the internet this week": [
     "trending on the internet this week",
-    "what's trending on the internet",
     "what is trending in the market right now",
     "whats trending right now"
    ],
    "what's trending internet this week": [
     "what is trending online this week",
-    "what's trending on the internet",
     "what is trending in the market right now",
     "what's trending on tv right now"
    ]
@@ -18200,11 +18202,15 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "is-sam-bankman-fried-still-in-prison": {
-  "time": "2026-11-30T14:47:18+00:00",
+  "time": "2026-12-01T14:48:07+00:00",
   "query": "is sam bankman-fried still in prison",
   "in_suggest": true,
   "suggest": {
@@ -18214,15 +18220,15 @@
     "sam bankman-fried and caroline ellison",
     "sam bankman-fried net worth",
     "sam bankman-fried parents",
-    "sam bankman-fried sentence",
     "sam bankman-fried documentary",
+    "sam bankman-fried sentence",
     "sam bankman-fried wife",
     "sam bankman-fried interview",
-    "sam bankman-fried age"
+    "sam bankman-fried movie"
    ],
    "who is sam bankman-fried": [
     "who is sam bankman-fried",
-    "who is sam bankman fried girlfriend",
+    "who is sam bankman-fried's girlfriend",
     "who is sam bankman fried in jail with",
     "who is sam bankman friedman",
     "what is sam bankman fried doing now",
@@ -18292,27 +18298,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-are-people-saying-lucia-cheats-on-jason": {
-  "time": "2026-11-30T14:47:31+00:00",
+  "time": "2026-12-01T14:48:21+00:00",
   "query": "why are people saying lucia cheats on jason",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "lucia and jason in grand theft auto vi": [
-    "jason and lucia from grand theft auto vi",
-    "what role do jason and lucia play in grand theft auto vi"
+    "jason and lucia from grand theft auto vi"
    ],
-   "what is lucia and jason in grand theft auto vi": [
-    "what role do jason and lucia play in grand theft auto vi",
-    "grand theft auto review",
-    "who is gta series videos",
-    "grand theft auto vi rating",
-    "grand theft auto 3 reviews",
-    "grand theft auto highest grossing"
+   "what is lucia and jason in grand theft auto vi": [],
+   "why are people saying lucia cheats on jason": [
+    "why are people saying lucia cheats on jason",
+    "why are people saying lucia cheats on jason in gta 6",
+    "what's wrong with jason voorhees",
+    "how to unlock all jasons in friday the 13th"
    ],
-   "why are people saying lucia cheats on jason": [],
    "people saying lucia cheats jason": []
   },
   "history": [
@@ -18351,17 +18358,26 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-are-people-throwing-mustard-at-lsu": {
-  "time": "2026-11-30T14:47:32+00:00",
+  "time": "2026-12-01T14:48:22+00:00",
   "query": "why are people throwing mustard at lsu",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "mustard thrown at lsu and lane kiffin in knoxville": [],
    "what is mustard thrown at lsu and lane kiffin in knoxville": [],
-   "why are people throwing mustard at lsu": [],
+   "why are people throwing mustard at lsu": [
+    "why are people throwing mustard at lsu",
+    "why is mustard so nasty",
+    "why do athletes eat mustard",
+    "why does mustard mean good"
+   ],
    "people throwing mustard at lsu": []
   },
   "history": [
@@ -18400,6 +18416,10 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
@@ -18618,21 +18638,21 @@
   ]
  },
  "is-mr-irrelevant-a-true-story": {
-  "time": "2026-11-30T14:47:16+00:00",
+  "time": "2026-12-01T14:48:06+00:00",
   "query": "is mr irrelevant a true story",
   "in_suggest": true,
   "suggest": {
    "mr. irrelevant: the john tuggle story": [
     "mr. irrelevant the john tuggle story",
     "mr. irrelevant the john tuggle story trailer",
-    "mr. irrelevant the john tuggle story 2026",
     "mr. irrelevant the john tuggle story cast",
+    "mr. irrelevant the john tuggle story 2026",
     "mr. irrelevant the john tuggle story videos",
     "mr. irrelevant the john tuggle story streaming",
-    "mr. irrelevant the john tuggle story where to watch",
     "mr. irrelevant the john tuggle story rating",
+    "mr. irrelevant the john tuggle story where to watch",
     "mr. irrelevant the john tuggle story rating age",
-    "mr. irrelevant the john tuggle story wiki"
+    "mr. irrelevant the john tuggle story reviews"
    ],
    "what is mr. irrelevant: the john tuggle story": [
     "mr irrelevant the john tuggle story",
@@ -18690,35 +18710,44 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-the-2011-jupiter-incident": {
-  "time": "2026-11-30T14:47:24+00:00",
+  "time": "2026-12-01T14:48:14+00:00",
   "query": "what is the 2011 jupiter incident",
   "in_suggest": true,
   "suggest": {
    "2011 jupiter incident": [
+    "2011 jupiter incident",
     "2011 jupiter incident wiki",
     "2011 jupiter incident meme",
-    "2011 jupiter incident wikipedia",
-    "2011 jupiter incident meme is it real",
     "2011 jupiter incident keys",
+    "2011 jupiter incident wikipedia",
+    "2011 jupiter incident song",
     "2011 jupiter incident kies",
     "2011 jupiter incident keis",
-    "2011 jupiter incident game",
-    "2011 jupiter incident song",
-    "2011 jupiter incident meme song"
+    "2011 jupiter incident song lyrics",
+    "2011 jupiter incident game"
    ],
    "what is 2011 jupiter incident": [
     "what is 2011 jupiter incident",
+    "what is 2011 jupiter incident meme",
     "what happened in the 2011",
     "what happened on april 11 2011",
     "what happened may 11 2011"
    ],
    "what is the 2011 jupiter incident": [
-    "what is the 2011 jupiter incident",
     "what is the 2011 jupiter incident meme",
+    "what is the 2011 jupiter incident",
+    "what is the 2011 jupiter incident on tiktok",
+    "what is the 2011 jupiter incident based on",
+    "what is the 2011 jupiter incident youtube",
+    "what happened on may 3 2011",
     "what happened on april 29 2011",
     "what happened may 11 2011",
     "what happened on april 11 2011"
@@ -18756,25 +18785,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-are-people-heading-to-cinemas-in-cat-ears": {
-  "time": "2026-11-30T14:47:29+00:00",
+  "time": "2026-12-01T14:48:19+00:00",
   "query": "why are people heading to cinemas in cat ears",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "catvideofest": [
     "catvideofest 2026",
     "catvideofest",
-    "catvideofest 2026 schedule",
     "catvideofest 2025",
+    "catvideofest 2026 schedule",
+    "catvideofest 2027",
     "catvideofest 2026 schedule near me",
     "catvideofest 2026 trailer",
     "catvideofest 2026 near me",
-    "catvideofest 2026 review",
-    "catvideofest near me",
-    "catvideofest 2026 showtimes"
+    "catvideofest 2026 location",
+    "catvideofest near me"
    ],
    "what is catvideofest": [
     "what is catvideofest",
@@ -18782,7 +18815,12 @@
     "what is fsdp",
     "what is 36psi"
    ],
-   "why are people heading to cinemas in cat ears": [],
+   "why are people heading to cinemas in cat ears": [
+    "why are people heading to cinemas in cat ears",
+    "what does cold ears on a cat mean",
+    "why are cats ears on top of their head",
+    "why does my cat flick his ears"
+   ],
    "people heading cinemas cat ears": []
   },
   "history": [
@@ -18817,19 +18855,24 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-everyone-mad-at-kroger": {
-  "time": "2026-11-30T14:47:37+00:00",
+  "time": "2026-12-01T14:48:26+00:00",
   "query": "why is everyone mad at kroger",
   "in_suggest": true,
   "suggest": {
    "kroger hurts families campaign": [
-    "kroger hurts families campaign",
+    "kroger hurts families campaign ads",
     "who is behind the kroger hurts families campaign",
     "how much does kroger pay in kentucky",
     "change kroger employee password",
+    "kroger thanksgiving dinner reviews",
     "how to change kroger password",
     "is kroger safe"
    ],
@@ -18885,25 +18928,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-there-a-d-in-fridge": {
-  "time": "2026-11-30T14:47:38+00:00",
+  "time": "2026-12-01T14:48:28+00:00",
   "query": "why does refrigerator not have a d",
   "in_suggest": true,
   "suggest": {
    "fridge spelling": [
     "fridge spelling",
     "fridge spelling in english",
+    "fridge spelling is correct",
     "fridge spelling in hindi",
     "fridge spelling in telugu",
     "fridge spelling kya hai",
     "fridge spelling please",
     "fridge spelling in punjabi",
     "fridge spelling ki",
-    "fridge spelling in bengali",
-    "fridge spelling in tamil"
+    "fridge spelling in bengali"
    ],
    "what is fridge spelling": [
     "what is fridge spelling",
@@ -18957,6 +19004,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -19146,23 +19197,24 @@
   ]
  },
  "what-does-to-me-my-x-men-mean": {
-  "time": "2026-11-30T14:47:22+00:00",
+  "time": "2026-12-01T14:48:11+00:00",
   "query": "what does to me my x-men mean",
   "in_suggest": true,
   "suggest": {
    "\"to me, my x-men\"": [
     "to me my x-men meaning",
-    "to me my x-men gif",
     "to me my x-men cyclops",
-    "to me my x-men quote",
-    "to me my x-men meme",
+    "to me my x-men gif",
+    "to me my x-men movie",
+    "to me my x-men in comics",
     "to me my x-men who says it",
     "to me my x-men origin",
-    "to me my x-men patrick stewart",
-    "to me my x-men movie",
-    "to me my x-men comic"
+    "to me my x-men james marsden",
+    "to me my x-men the rock",
+    "to me my x-men video"
    ],
    "what is \"to me, my x-men\"": [
+    "what is to me my x-men from",
     "what is to me my x men",
     "what does to me my x men mean",
     "who says to me my x men",
@@ -19171,16 +19223,15 @@
     "to me my x men cyclops",
     "to me my x men gif",
     "to me my x men meme",
-    "to me my x men marvel rivals",
-    "to me my x men vs avengers assemble"
+    "to me my x men marvel rivals"
    ],
    "what does to me my x-men mean": [
-    "what does to me my x men mean",
+    "what does to me my x-men mean",
     "what does mr x mean",
     "my x meaning"
    ],
    "me my x-men": [
-    "me my x men",
+    "me my x-men",
     "to me my x men meaning",
     "to me my x men cyclops",
     "to me my x men gif",
@@ -19220,24 +19271,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-focker-in-law-about": {
-  "time": "2026-11-30T14:47:23+00:00",
+  "time": "2026-12-01T14:48:13+00:00",
   "query": "what is focker in law about",
   "in_suggest": true,
   "suggest": {
    "focker-in-law": [
-    "focker-in-law movie cast",
     "focker-in-law cast",
     "focker-in-law showtimes",
-    "focker-in-law where to watch",
+    "focker-in-law cast release date",
     "focker-in-law release date",
+    "focker-in-law where to watch",
     "focker-in-law cast 2026",
     "focker-in-law trailer",
-    "focker-in-law cast release date",
     "focker-in-law rating",
+    "focker-in-law reviews",
     "focker-in-law in theaters"
    ],
    "what is focker-in-law": [
@@ -19246,23 +19301,23 @@
     "what is focker in law going to be about",
     "what is focker in law a sequel to",
     "what is focker in law streaming on",
-    "what is focker in law cast",
     "what is focker in law movie about",
-    "what age is focker in law",
-    "what studio is focker in law",
-    "what age rating is focker in law"
+    "what is focker in law cast",
+    "what is focker in law about summary",
+    "what is fokker in law about",
+    "what age is focker in law"
    ],
    "what is focker in law about": [
     "what is focker in law about",
     "what is focker in law about summary",
+    "what is fokker in law about",
     "what is the film focker in law about",
     "what is focker in law going to be about",
     "what is the new movie focker in law about",
     "what is focker in law streaming on",
     "what age is focker in law for",
     "what is the coogan law",
-    "what is davis's law",
-    "what is a 1051a in family court"
+    "what is davis's law"
    ],
    "focker law about": [
     "focker in law about",
@@ -19299,11 +19354,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-the-needoh-lava-lamp": {
-  "time": "2026-11-30T14:47:25+00:00",
+  "time": "2026-12-01T14:48:15+00:00",
   "query": "what is the needoh lava lamp",
   "in_suggest": true,
   "suggest": {
@@ -19311,29 +19370,34 @@
     "needoh lava lamp",
     "needoh lava lamp target",
     "needoh lava lamp spencers",
-    "needoh lava lamp near me",
-    "needoh lava lamp walmart",
-    "needoh lava lamp squishy",
     "needoh lava lamp target link",
+    "needoh lava lamp squishy",
+    "needoh lava lamp upc",
     "needoh lava lamp for sale",
-    "needoh lava lamp cyber monday",
-    "needoh lava lamp price"
+    "needoh lava lamp near me",
+    "needoh lava lamp retail price",
+    "needoh lava lamp barcode"
    ],
    "what is needoh lava lamp": [
     "what is needoh lava lamp",
+    "what does needoh lava lamp look like",
+    "what do the needoh lava lamps look like",
+    "what stores sell needoh lava lamps",
     "what is a lava lamp good for",
     "how does a homemade lava lamp work",
     "lava lamp not doing anything"
    ],
    "what is the needoh lava lamp": [
     "what is the needoh lava lamp",
-    "is the needoh lava lamp rare",
+    "what does the needoh lava lamp look like",
+    "what do the needoh lava lamps look like",
     "is the needoh lava lamp real",
+    "is the needoh lava lamp rare",
+    "is the needoh lava lamp a squishy",
+    "is the needoh lava lamp only sold at target",
+    "what stores sell needoh lava lamps",
     "lava lamp not doing anything",
-    "why is my new lava lamp not working",
-    "how long do lava lamps last",
-    "can you touch a lava lamp",
-    "how does a homemade lava lamp work"
+    "why is my new lava lamp not working"
    ]
   },
   "history": [
@@ -19364,11 +19428,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-the-odinforce": {
-  "time": "2026-11-30T14:47:26+00:00",
+  "time": "2026-12-01T14:48:16+00:00",
   "query": "what is the odinforce",
   "in_suggest": true,
   "suggest": {
@@ -19377,17 +19445,17 @@
     "odinforce thor",
     "odinforce ultron",
     "odinforce thor vs doom",
-    "odinforce thor vs rune king thor",
+    "odinforce vs doom",
     "odinforce marvel",
+    "odinforce thor vs rune king thor",
     "odinforce ultron vs infinity ultron",
-    "odinforce ultron comics",
     "odinforce vs phoenix force",
-    "odinforce mcu"
+    "odinforce ultron comics"
    ],
    "what is odinforce": [
     "what is odinforce",
     "what is odinforce thor",
-    "what is odinforce marvel",
+    "what is odinforce in marvel",
     "what is odinforce mcu",
     "what is odinforce ultron",
     "what does odinforce do",
@@ -19399,14 +19467,14 @@
    "what is the odinforce": [
     "what is the odinforce",
     "what is the odinforce marvel",
+    "what is the odinforce for thor",
     "what is the odinforce ability",
     "what does the odinforce do",
     "what exactly is the odinforce",
     "what color is the odinforce",
     "what is the odin force mcu",
     "what is the odin force thor",
-    "what is the odin force in marvel comics",
-    "what is odinsleep"
+    "what is the odin force in marvel comics"
    ]
   },
   "history": [
@@ -19437,11 +19505,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-does-my-tax-refund-take-so-long": {
-  "time": "2026-11-30T14:47:35+00:00",
+  "time": "2026-12-01T14:48:25+00:00",
   "query": "why does tax refund take so long",
   "in_suggest": true,
   "suggest": {
@@ -19518,6 +19590,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -19687,30 +19763,32 @@
   ]
  },
  "is-toos-a-true-story": {
-  "time": "2026-11-30T14:47:19+00:00",
+  "time": "2026-12-01T14:48:09+00:00",
   "query": "is toos a true story",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "toos: the van der valk kidnapping": [
-    "toos the van der valk kidnapping netflix",
     "toss the van der valk kidnapping",
-    "toos the van der valk kidnapping cast",
+    "toss the van der valk kidnapping netflix",
     "toss the van der valk kidnapping reviews",
-    "toos the van der valk kidnapping"
+    "toos the van der valk kidnapping review",
+    "toos the van der valk kidnapping",
+    "toos the van der valk kidnapping netflix"
    ],
    "what is toos: the van der valk kidnapping": [
     "toss the van der valk kidnapping",
-    "toss the van der valk kidnapping netflix"
+    "toos the van der valk kidnapping netflix"
    ],
    "is toos a true story": [
-    "is toos a true story",
     "is too much a true story",
     "is too close a true story",
-    "is all is true a true story"
+    "is all is true a true story",
+    "who is tops owned by"
    ],
    "toos true story": [
     "too true story movies",
     "how true is the machine story",
+    "is the saratov approach a true story",
     "is tommy based on a true story"
    ]
   },
@@ -19738,17 +19816,23 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "viral-couple-arguing-at-football-game": {
-  "time": "2026-11-30T14:47:20+00:00",
+  "time": "2026-12-01T14:48:10+00:00",
   "query": "viral couple arguing at football game",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "viral couple at the wake forest–georgia tech game": [],
    "what is viral couple at the wake forest–georgia tech game": [],
-   "viral couple arguing at football game": []
+   "viral couple arguing at football game": [
+    "viral couple arguing at football game"
+   ]
   },
   "history": [
    [
@@ -19774,44 +19858,50 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-was-general-grant-doing-on-the-thermostat": {
-  "time": "2026-11-30T14:47:28+00:00",
+  "time": "2026-12-01T14:48:18+00:00",
   "query": "what was general grant doing on the thermostat",
   "in_suggest": true,
   "suggest": {
    "what was general grant doing on the thermostat?": [
-    "what was general grant doing on the thermostat meme",
     "what was general grant doing on the thermostat gif",
+    "what was general grant doing on the thermostat meme",
+    "what was general grant doing on the thermostat download",
+    "what was general grant doing on the thermostat movie",
     "what was general grant doing on the thermostat",
     "what was general grant doing on the thermostat reddit",
-    "what was general grant doing on the thermostat movie",
     "what was general grant on the thermostat"
    ],
    "what is what was general grant doing on the thermostat?": [
-    "what was general grant doing on the thermostat",
+    "what is general grant doing on the thermostat",
     "what is general grant doing on the thermostat movie",
     "what was general grant doing on the thermostat reddit",
-    "what was general grant doing on the thermostat meme",
     "what was general grant doing on the thermostat gif",
+    "what was general grant doing on the thermostat meme",
     "what was general grant on the thermostat"
    ],
    "what was general grant doing on the thermostat": [
     "what was general grant doing on the thermostat",
-    "what was general grant doing on the thermostat meme",
     "what was general grant doing on the thermostat gif",
-    "what was general grant doing on the thermostat reddit",
+    "what was general grant doing on the thermostat meme",
+    "what was general grant doing on the thermostat download",
     "what was general grant doing on the thermostat movie",
+    "what was general grant doing on the thermostat reddit",
     "what was general grant on the thermostat"
    ],
    "general grant doing thermostat": [
     "general grant doing on the thermostat",
     "what is general grant doing on the thermostat movie",
     "what was general grant doing on the thermostat reddit",
-    "what was general grant doing on the thermostat meme",
     "what was general grant doing on the thermostat gif",
+    "what was general grant doing on the thermostat meme",
     "why is general grant on the thermostat",
     "grant thermostat instructions"
    ]
@@ -19840,11 +19930,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-does-my-phone-battery-drain-so-fast": {
-  "time": "2026-11-30T14:47:34+00:00",
+  "time": "2026-12-01T14:48:23+00:00",
   "query": "why does my phone battery drain so fast",
   "in_suggest": true,
   "suggest": {
@@ -19854,8 +19948,8 @@
     "phone battery draining fast all of a sudden",
     "phone battery draining fast iphone",
     "phone battery draining faster after update",
-    "phone battery draining fast samsung",
     "phone battery draining faster",
+    "phone battery draining fast samsung",
     "phone battery draining fast when not in use",
     "phone battery draining fast while charging",
     "phone battery draining fast and charging slow"
@@ -19877,12 +19971,12 @@
     "why does my phone battery drain so fast overnight",
     "why does my phone battery drain so fast iphone",
     "why does my phone battery drain so fast all of a sudden",
+    "why does my phone battery drain so fast android",
     "why does my phone battery drain so fast at night",
     "why does my phone battery drain so fast when not in use",
     "why does my phone battery drain so fast when i travel",
-    "why does my phone battery drain so fast samsung",
     "why does my phone battery drain so fast when playing games",
-    "why does my phone battery drain so fast android"
+    "why does my phone battery drain so fast samsung"
    ],
    "my phone battery drain so fast": [
     "my phone battery drain so fast even when it's not in use",
@@ -19921,11 +20015,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-tiktok-not-working-outage-november-24-2026": {
-  "time": "2026-11-30T14:47:40+00:00",
+  "time": "2026-12-01T14:48:29+00:00",
   "query": "why is tiktok not working",
   "in_suggest": true,
   "suggest": {
@@ -19935,25 +20033,25 @@
     "why is tiktok not working",
     "why is tiktok not working today",
     "why is tiktok not working on airplay",
-    "why is tiktok not working right now",
-    "why is tiktok not working on pc",
-    "why is tiktok not working on my phone",
     "why is tiktok not working on my laptop",
+    "why is tiktok not working on pc",
+    "why is tiktok not working right now",
     "why is tiktok not working on my ipad",
     "why is tiktok not working on screen mirroring",
-    "why is tiktok not working for me"
+    "why is tiktok not working on my phone",
+    "why is tiktok not working on my chromebook"
    ],
    "tiktok not working": [
     "tiktok not working",
     "tiktok not working on airplay",
     "tiktok not working today",
     "tiktok not working in usa",
+    "tiktok not working no internet connection",
     "tiktok not working on screen mirroring",
     "tiktok not working on wifi",
-    "tiktok not working no internet connection",
     "tiktok not working after ios update",
-    "tiktok not working on iphone",
-    "tiktok not working after update"
+    "tiktok not working reddit",
+    "tiktok not working on iphone"
    ]
   },
   "history": [
@@ -19979,6 +20077,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
