@@ -1,35 +1,7 @@
 {
- "made": "2026-11-30T22:49:12+00:00",
+ "made": "2026-12-01T11:04:10+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-11-30",
-   "show": "The Boy Who Stole Billions?",
-   "season": 1,
-   "new_series": true,
-   "type": "Documentary",
-   "genres": [],
-   "network": "Prime Video",
-   "premiered": "2026-11-30",
-   "summary": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
-   "url": "https://www.tvmaze.com/shows/94942/the-boy-who-stole-billions",
-   "official": "https://www.primevideo.com/detail/0FTEHMI8RK34G5BFPA1NRSM4TC"
-  },
-  {
-   "date": "2026-11-30",
-   "show": "The Wonderful World of Disney: Holiday Spectacular",
-   "season": 2026,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [
-    "Music"
-   ],
-   "network": "ABC",
-   "premiered": "2016-11-24",
-   "summary": "This yearly event kicks off the holiday season in a way only Disney can, showcasing extraordinary music performances, special appearances and some unforgettable Disney magic moments.",
-   "url": "https://www.tvmaze.com/shows/33712/the-wonderful-world-of-disney-holiday-spectacular",
-   "official": null
-  },
   {
    "date": "2026-12-01",
    "show": "Trinity",
@@ -37,6 +9,7 @@
    "new_series": true,
    "type": "Scripted",
    "genres": [
+    "Drama",
     "Thriller"
    ],
    "network": "Netflix",
@@ -74,6 +47,22 @@
    "summary": "Each edition of FBI True focuses on dynamic insider conversations between agents when they meet at the FBI's favorite bar, the Arts &amp; Crafts Beer Parlor, just down the block from their New York headquarters. It's a hallowed place where law enforcement colleagues talk frankly about the triumphs, tragedies and real truths of their jobs. In this relaxed setting, they share hair-raising stories of",
    "url": "https://www.tvmaze.com/shows/67172/fbi-true",
    "official": "https://www.paramountplus.com/shows/fbi-true/"
+  },
+  {
+   "date": "2026-12-02",
+   "show": "World War II: Behind Enemy Lines",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [
+    "War",
+    "History"
+   ],
+   "network": "Netflix",
+   "premiered": "2026-12-02",
+   "summary": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
+   "url": "https://www.tvmaze.com/shows/96176/world-war-ii-behind-enemy-lines",
+   "official": "https://www.netflix.com/title/81958050"
   },
   {
    "date": "2026-12-02",
