@@ -9926,26 +9926,26 @@
   ]
  },
  "exhibition-game": {
-  "time": "2026-11-30T18:48:58+00:00",
+  "time": "2026-12-01T19:02:25+00:00",
   "query": "what is an exhibition game in basketball",
   "in_suggest": true,
   "suggest": {
    "exhibition game": [
     "exhibition game",
     "exhibition game meaning",
-    "exhibition game basketball",
     "exhibition games today",
+    "exhibition game basketball",
     "exhibition games college basketball",
     "exhibition game basketball meaning",
     "exhibition games tonight",
     "exhibition games today basketball",
     "exhibition games ncaa basketball",
-    "exhibition game football"
+    "exhibition games college basketball today"
    ],
    "what is exhibition game": [
     "what is exhibition game",
-    "what is exhibition game in basketball",
     "what is exhibition game in hockey",
+    "what is exhibition game in basketball",
     "what is exhibition game baseball",
     "what is exhibition game in retro bowl",
     "what is exhibition game on jeopardy",
@@ -9977,10 +9977,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10032,11 +10028,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "game-time-decision": {
-  "time": "2026-11-30T18:49:02+00:00",
+  "time": "2026-12-01T19:02:29+00:00",
   "query": "game time decision meaning",
   "in_suggest": true,
   "suggest": {
@@ -10050,7 +10050,7 @@
     "game time decision meaning slang",
     "game time decision nfl",
     "game time decision gif",
-    "abbreviation for game time decision"
+    "game time decision abbreviation"
    ],
    "what is game-time decision": [
     "what is game time decision",
@@ -10085,15 +10085,11 @@
     "game time decision nfl",
     "game time decision synonym",
     "game time decision gif",
-    "game time decision nba",
-    "game time decision fantasy"
+    "game time decision fantasy football",
+    "game time decision nba"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10145,11 +10141,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "mutual-option": {
-  "time": "2026-11-30T18:49:09+00:00",
+  "time": "2026-12-01T19:02:35+00:00",
   "query": "what is a mutual option in baseball",
   "in_suggest": true,
   "suggest": {
@@ -10160,10 +10160,10 @@
     "mutual option baseball",
     "mutual option mlb meaning",
     "mutual option meaning",
-    "mutual option nba contract",
+    "mutual option declined",
     "mutual option declined by player meaning",
-    "mutual option nba meaning",
-    "mutual option declined"
+    "mutual option nba contract",
+    "mutual option nba meaning"
    ],
    "what is mutual option": [
     "what is mutual option in mlb",
@@ -10190,16 +10190,13 @@
     "mutual option mlb",
     "mutual option mlb meaning",
     "mutual option mlb contract",
+    "how do mlb player options work",
     "what are options in mlb",
     "mlb options rules",
     "mlb contract options"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10251,11 +10248,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "nba-draft": {
-  "time": "2026-11-30T18:49:10+00:00",
+  "time": "2026-12-01T19:02:36+00:00",
   "query": "what is the nba draft",
   "in_suggest": true,
   "suggest": {
@@ -10274,8 +10275,8 @@
    "what is nba draft": [
     "what is nba draft",
     "what is nba draft lottery",
-    "what is nba draft combine",
     "what is nba draft pick",
+    "what is nba draft combine",
     "what is nba draft order",
     "what is nba draft streaming on",
     "what is nba draft order 2026",
@@ -10298,10 +10299,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -10352,11 +10349,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "tri-series-cricket": {
-  "time": "2026-11-30T18:49:16+00:00",
+  "time": "2026-12-01T19:02:42+00:00",
   "query": "what is a tri series in cricket",
   "in_suggest": true,
   "suggest": {
@@ -10365,8 +10366,8 @@
     "tri-series",
     "tri-series 2026",
     "tri-series match",
-    "tri-series final",
     "tri-series pakistan",
+    "tri-series final",
     "tri-series schedule",
     "tri-series final match",
     "tri-series odi",
@@ -10402,17 +10403,13 @@
     "tri series cricket 2026",
     "tri series cricket schedule today",
     "tri series cricket schedule india",
-    "tri series cricket south africa",
     "tri series cricket schedule pakistan",
+    "tri series cricket south africa",
     "tri series cricket points table",
-    "tri series cricket matches"
+    "tri series cricket match"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10463,6 +10460,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -11173,7 +11174,7 @@
   ]
  },
  "first-black-senator-from-mississippi": {
-  "time": "2026-11-30T18:49:00+00:00",
+  "time": "2026-12-01T19:02:26+00:00",
   "query": "who was the first black senator from mississippi",
   "in_suggest": true,
   "suggest": {
@@ -11189,27 +11190,30 @@
    ],
    "who was the first black senator from mississippi": [
     "who was the first black senator from mississippi",
-    "who was the first black senator from massachusetts",
-    "who was the first african american senator",
-    "who's the first black senator"
+    "who was the 1st black senator from mississippi",
+    "who was the first black senator from ms",
+    "who was the first black us senator from mississippi",
+    "who was the first black senator in mississippi history",
+    "who was the first african american senator from mississippi",
+    "who was the first black senator from the state of mississippi",
+    "who was the first black senator elected in mississippi",
+    "what year was the first black senator in mississippi",
+    "first black senator from mississippi during reconstruction"
    ],
    "first black senator from mississippi": [
     "first black senator from mississippi",
-    "first black senator from mississippi since reconstruction",
     "first black senator from mississippi since",
+    "first black senator from mississippi during reconstruction",
     "first black senator from mississippi state",
-    "first black senator in mississippi history",
-    "first black senator ms",
-    "first black politician in mississippi",
-    "first black representative in mississippi",
-    "1st black senator in mississippi"
+    "1st black senator from mississippi",
+    "first black senator from ms",
+    "first black us senator from mississippi",
+    "colom first black senator from mississippi",
+    "first black senator mississippi reconstruction",
+    "1st black senator from ms"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     true
@@ -11261,24 +11265,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "how-much-tax-refund-per-child-2026": {
-  "time": "2026-11-30T18:49:05+00:00",
+  "time": "2026-12-01T19:02:32+00:00",
   "query": "how much tax refund per child 2026",
   "in_suggest": true,
   "suggest": {
    "child tax credit": [
     "child tax credit 2026",
     "child tax credit",
-    "child tax credit 2025",
     "child tax credit 2027",
+    "child tax credit 2025",
     "child tax credit 2026 income limit",
-    "child tax credit washington state",
     "child tax credit phase out",
     "child tax credit age limit",
     "child tax credit income limit",
+    "child tax credit phase out 2026",
     "child tax credit 2025 income limit"
    ],
    "what is child tax credit": [
@@ -11291,7 +11299,7 @@
     "what is child tax credit amount",
     "what is child tax credit program",
     "what is child tax credit uk",
-    "what is child tax credit in canada"
+    "what is child tax credit scotland"
    ],
    "how much tax refund per child 2026": [
     "how much tax refund per child 2026",
@@ -11320,10 +11328,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -11374,27 +11378,35 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "is-the-law-of-beasts-a-true-story": {
-  "time": "2026-11-30T18:49:07+00:00",
+  "time": "2026-12-01T19:02:33+00:00",
   "query": "is the law of beasts a true story",
   "in_suggest": true,
   "suggest": {
    "the law of beasts": [
     "the law of beasts",
-    "the law of beasts netflix",
-    "the law of beasts true story",
-    "the law of beasts real life",
+    "the law of beasts on netflix",
     "the law of beasts netflix review",
-    "the law of beasts trailer",
-    "the law of beasts imdb",
+    "the law of beasts netflix worth watching",
+    "the law of beasts tv show",
+    "the law of beasts true story review",
     "the law of beasts reviews",
-    "the law of beasts netflix cast",
-    "the law of beasts netflix imdb"
+    "the law of beasts netflix series cast",
+    "the law of beasts stream or skip",
+    "the law of beasts location"
    ],
    "what is the law of beasts": [
+    "what is the law of beasts on netflix about",
+    "what is the law of beasts about",
+    "what is the law of beasts based on",
+    "what is the law of beasts in poland",
     "what is the law of animals",
     "what are the beasts in the bible",
     "what are beasts powers",
@@ -11402,14 +11414,16 @@
     "what is beasts",
     "what are the 4 beasts in the bible"
    ],
-   "is the law of beasts a true story": [],
-   "law beasts true story": []
+   "is the law of beasts a true story": [
+    "is the law of beasts a true story",
+    "does the beast stay a beast"
+   ],
+   "law beasts true story": [
+    "the law of beasts true story",
+    "is there romance in lawless lawyer"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -11461,25 +11475,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "ligue-1": {
-  "time": "2026-11-30T18:49:07+00:00",
+  "time": "2026-12-01T19:02:34+00:00",
   "query": "what is ligue 1",
   "in_suggest": true,
   "suggest": {
    "ligue 1": [
-    "ligue 1",
     "ligue 1 standings",
+    "ligue 1",
     "ligue 1 stats",
-    "ligue 1 schedule",
     "ligue 1 table",
-    "ligue 1 champions by year",
-    "ligue 1 games",
+    "ligue 1 schedule",
     "ligue 1 teams",
-    "ligue 1 table 2022 23",
-    "ligue 1 winners"
+    "ligue 1 games",
+    "ligue 1 france",
+    "ligue 1 winners",
+    "ligue 1 french"
    ],
    "what is ligue 1": [
     "what is ligue 1",
@@ -11490,15 +11508,11 @@
     "what is ligue 1 player",
     "what is ligue 1 player in fc mobile",
     "what is ligue 1 known for",
-    "what is ligue 1 plus",
-    "how does ligue 1 work"
+    "how does ligue 1 work",
+    "is ligue 1 a good league"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -11550,11 +11564,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "phishing-test": {
-  "time": "2026-11-30T18:49:11+00:00",
+  "time": "2026-12-01T19:02:37+00:00",
   "query": "what is a phishing test",
   "in_suggest": true,
   "suggest": {
@@ -11565,9 +11583,9 @@
     "phishing test email",
     "phishing test at work",
     "phishing test free",
+    "phishing test definition",
     "phishing test link",
     "phishing tester",
-    "phishing test definition",
     "phishing test meme"
    ],
    "what is phishing test": [
@@ -11592,14 +11610,10 @@
     "what is a company phishing test",
     "what is a failed phishing test",
     "what is a company email phishing test",
-    "what does phishing test mean"
+    "what is a company wide phishing test"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -11651,11 +11665,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "rock-hall-of-fame-2026-ceremony-air-date": {
-  "time": "2026-11-30T18:49:15+00:00",
+  "time": "2026-12-01T19:02:41+00:00",
   "query": "when will the rock and roll hall of fame 2026 ceremony air",
   "in_suggest": false,
   "suggest": {
@@ -11677,10 +11695,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    false
-   ],
-   [
     "2026-11-18",
     false
    ],
@@ -11731,11 +11745,15 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "what-does-refrigerator-coolant-smell-like": {
-  "time": "2026-11-30T18:49:20+00:00",
+  "time": "2026-12-01T19:02:46+00:00",
   "query": "what does refrigerator coolant smell like",
   "in_suggest": true,
   "suggest": {
@@ -11747,9 +11765,9 @@
     "refrigerator coolant smell",
     "refrigerator coolant color",
     "refrigerator coolant leak repair cost",
-    "refrigerator coolant toxic",
     "refrigerator coolant replacement",
-    "refrigerator coolant price"
+    "refrigerator coolant price",
+    "refrigerator coolant name"
    ],
    "what is refrigerator coolant": [
     "what is refrigerator coolant",
@@ -11785,10 +11803,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -11839,49 +11853,53 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-a-safety-in-football": {
-  "time": "2026-11-30T18:49:21+00:00",
+  "time": "2026-12-01T19:02:48+00:00",
   "query": "what is a safety in football",
   "in_suggest": true,
   "suggest": {
    "safety": [
     "safety pins",
-    "safety glasses",
     "safety",
+    "safety glasses",
+    "safety insurance",
     "safety razor",
-    "safety coordinator jobs",
-    "safety topics",
     "safety movie",
-    "safety glasses prescription",
     "safety in football",
-    "safety first car seat"
+    "safety coordinator jobs",
+    "safety first car seat",
+    "safety vest"
    ],
    "what is safety": [
     "what is safety in football",
     "what is safety",
     "what is safety stock",
-    "what is safety position in football",
     "what is safety culture",
+    "what is safety position in football",
     "what is safety data sheet",
     "what is safety glass",
+    "what is safety connect toyota",
     "what is safety net",
-    "what is safety by j cole about",
-    "what is safety net by ariana grande about"
+    "what is safety filter iphone"
    ],
    "what is a safety in football": [
     "what is a safety in football",
     "what is a safety in football scoring",
     "what is a safety in football position",
     "what is a safety in football rules",
-    "what is a safety in football defense",
     "what is a safety in football and how many points",
+    "what is a safety in football defense",
     "what is a safety in football 2 point score",
     "what is a safety in football nfl",
-    "what is a safety in football player",
-    "what is a safety in football simple"
+    "what is a safety in football and how many points is it worth",
+    "what is a safety in football player"
    ],
    "safety football": [
     "safety football",
@@ -11898,10 +11916,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -11952,11 +11966,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "what-is-broad-based-categorical-eligibility": {
-  "time": "2026-11-30T18:49:22+00:00",
+  "time": "2026-12-01T19:02:49+00:00",
   "query": "what is broad-based categorical eligibility",
   "in_suggest": true,
   "suggest": {
@@ -11976,20 +11994,16 @@
     "what is broad-based categorical eligibility",
     "what is broad based categorical eligibility for snap",
     "what is broad based categorical eligibility bbce",
+    "what does broad based categorical eligibility mean",
     "broad based categorical eligibility louisiana",
     "broad based categorical eligibility tennessee",
     "broad based categorical eligibility ohio",
     "broad based categorical eligibility california",
     "broad based categorical eligibility policy",
-    "broad based categorical eligibility states",
-    "broad based categorical eligibility policy and snap participation"
+    "broad based categorical eligibility states"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -12041,11 +12055,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-wifi-not-working-on-my-phone": {
-  "time": "2026-11-30T18:49:23+00:00",
+  "time": "2026-12-01T19:02:50+00:00",
   "query": "why is wifi not working on my phone",
   "in_suggest": true,
   "suggest": {
@@ -12054,14 +12072,14 @@
    "why is wifi not working on my phone": [
     "why is wifi not working on my phone",
     "why is wifi not working on my phone but working on other devices",
+    "why is wifi not working on my phone only",
     "why is internet not working on my phone",
     "why is wifi not connecting on my phone",
     "why is wifi not showing on my phone",
     "why is wifi not turning on on my phone",
     "why is internet not working on my phone iphone",
     "why is wifi not working on my mobile",
-    "why is wifi calling not working on my phone",
-    "why is internet not connecting on my phone"
+    "why is wifi calling not working on my phone"
    ],
    "wifi not working my phone": [
     "wifi not working my phone",
@@ -12078,10 +12096,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -12131,6 +12145,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -15510,46 +15528,48 @@
   ]
  },
  "robert-pattinson-james-bond": {
-  "time": "2026-11-30T18:49:13+00:00",
+  "time": "2026-12-01T19:02:40+00:00",
   "query": "robert pattinson james bond",
   "in_suggest": true,
   "suggest": {
    "robert pattinson as james bond": [
     "robert pattinson as james bond",
-    "robert pattinson as james bond and batman",
-    "robert pattinson as james bond comments",
-    "robert pattinson as james bond reviews",
-    "robert pattinson as james bond meme",
-    "robert pattinson as james bond ai",
     "robert pattinson as james bond reddit",
-    "robert pattinson as james bond reaction",
+    "robert pattinson as james bond reactions",
+    "robert pattinson as james bond memes",
+    "robert pattinson as james bond and batman",
+    "robert pattinson as james bond picture",
+    "robert pattinson as james bond reviews",
     "robert pattinson as james bond trailer",
-    "robert pattinson as james bond why"
+    "robert pattinson as james bond screen test",
+    "robert pattinson as james bond ai"
    ],
    "what is robert pattinson as james bond": [
-    "robert pattinson as james bond",
-    "robert pattinson as james bond reddit",
-    "is robert pattinson the new james bond",
-    "how to pronounce robert pattinson"
+    "who is robert pattinson as james bond",
+    "what is the reaction to robert pattinson as james bond",
+    "what gun is robert pattinson holding as james bond",
+    "who is robert pattinson as the new james bond",
+    "who chose robert pattinson as james bond",
+    "who cast robert pattinson as james bond",
+    "who is robert pattinson next james bond",
+    "who announced robert pattinson as james bond",
+    "who selected robert pattinson as james bond",
+    "who picked robert pattinson as james bond"
    ],
    "robert pattinson james bond": [
     "robert pattinson james bond",
     "robert pattinson james bond trailer",
     "robert pattinson james bond reddit",
-    "robert pattinson james bond when is it coming out",
-    "robert pattinson james bond pic",
-    "robert pattinson james bond rule",
+    "robert pattinson james bond audition",
+    "robert pattinson james bond movie",
+    "robert pattinson james bond meme",
+    "robert pattinson james bond bond girl",
+    "robert pattinson james bond contract",
     "robert pattinson james bond screen test",
-    "robert pattinson james bond who else was considered",
-    "robert pattinson james bond breaks rule",
-    "robert pattinson james bond odds"
+    "robert pattinson james bond villain"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -15600,6 +15620,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -16183,13 +16207,15 @@
   ]
  },
  "florida-flooding-november-18-2026": {
-  "time": "2026-11-30T18:49:01+00:00",
+  "time": "2026-12-01T19:02:27+00:00",
   "query": "florida flooding",
   "in_suggest": true,
   "suggest": {
    "florida east coast flooding": [
     "florida east coast flooding",
     "florida east coast flooding today",
+    "florida east coast flooding map",
+    "florida east coast flooding pictures",
     "what makes florida's east coast prone to flooding from heavy rain",
     "why does florida's east coast experience localized flooding",
     "what parts of florida are flooded",
@@ -16210,12 +16236,12 @@
     "florida flooding",
     "florida flooding today",
     "florida flooding 2026",
-    "florida flooding now",
     "florida flooding map",
-    "florida flooding 2026 today",
-    "florida flooding today map",
-    "florida flooding fort lauderdale",
+    "florida flooding right now",
     "florida flooding november 2026",
+    "florida flooding this week",
+    "florida flooding map today",
+    "florida flooding locations",
     "florida flooding news"
    ]
   },
@@ -16271,34 +16297,39 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "hakeem-jeffries-speaker-nomination": {
-  "time": "2026-11-30T18:49:04+00:00",
+  "time": "2026-12-01T19:02:30+00:00",
   "query": "is hakeem jeffries speaker",
   "in_suggest": true,
   "suggest": {
-   "hakeem jeffries speaker nomination": [],
+   "hakeem jeffries speaker nomination": [
+    "hakeem jeffries speaker nomination vote"
+   ],
    "what is hakeem jeffries speaker nomination": [],
    "is hakeem jeffries speaker": [
     "is hakeem jeffries speaker of the house",
     "is hakeem jeffries speaker",
+    "is hakeem jeffries speaker yet",
     "will hakeem jeffries be speaker of the house",
-    "will hakeem jeffries be speaker",
-    "was hakeem jeffries ever speaker of the house"
+    "will hakeem jeffries be speaker"
    ],
    "hakeem jeffries speaker": [
     "hakeem jeffries speaker",
     "hakeem jeffries speaker of the house",
     "hakeem jeffries speaker reddit",
-    "hakeem jeffries speaker kalshi",
+    "hakeem jeffries speaker controversy",
     "hakeem jeffries speaker race",
     "hakeem jeffries speaker opposition",
     "hakeem jeffries speaker change",
-    "hakeem jeffries speaker alternative",
-    "hakeem jeffries speaker of the house controversy",
-    "hakeem jeffries speaker opponent"
+    "hakeem jeffries speaker opponent",
+    "hakeem jeffries speaker agenda"
    ]
   },
   "history": [
@@ -16352,6 +16383,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -16966,28 +17001,35 @@
   ]
  },
  "trump-xi-putin-meeting-declaration": {
-  "time": "2026-11-30T18:49:17+00:00",
+  "time": "2026-12-01T19:02:44+00:00",
   "query": "trump xi putin meeting",
   "in_suggest": true,
   "suggest": {
    "trump-xi-putin trilateral meeting": [
     "trump-xi-putin trilateral meeting at apec what to expect",
+    "trump xi putin trilateral meeting",
+    "putin trump xi trilateral meeting shenzhen",
     "chinese president before xi jinping",
     "china president before xi jinping",
     "president before xi jinping"
    ],
-   "what is trump-xi-putin trilateral meeting": [],
+   "what is trump-xi-putin trilateral meeting": [
+    "trump xi putin trilateral meeting",
+    "who is the president before xi jinping",
+    "chinese president before xi jinping",
+    "china president before xi jinping"
+   ],
    "trump xi putin meeting": [
     "trump xi putin meeting",
     "trump xi putin meeting date",
+    "trump xi putin meeting location",
+    "trump xi putin meeting video",
+    "trump xi putin meeting summary",
     "trump xi putin meeting reddit",
-    "trump putin china meeting",
-    "trump xi jinping putin meeting",
-    "chinese president before xi jinping",
-    "china president before xi jinping",
-    "how long will xi jinping be president",
-    "china president before xi",
-    "chinese president before xi"
+    "trump xi putin meeting in china",
+    "trump xi putin meeting today",
+    "trump xi putin meeting statement",
+    "trump xi putin meeting wiki"
    ]
   },
   "history": [
@@ -17038,11 +17080,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "walmart-earnings-q3-2026": {
-  "time": "2026-11-30T18:49:18+00:00",
+  "time": "2026-12-01T19:02:45+00:00",
   "query": "walmart earnings",
   "in_suggest": true,
   "suggest": {
@@ -17058,12 +17104,12 @@
     "walmart earnings date",
     "walmart earnings report",
     "walmart earnings call",
-    "walmart earnings 2026",
-    "walmart earnings 2025",
-    "walmart earnings q3",
     "walmart earnings release",
-    "walmart earnings and consumer spending",
-    "walmart earnings release date"
+    "walmart earnings expectations",
+    "walmart earnings q3",
+    "walmart earnings 2025",
+    "walmart earnings call transcript",
+    "walmart earnings 2026"
    ]
   },
   "history": [
@@ -17113,6 +17159,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -17651,7 +17701,7 @@
   ]
  },
  "rikers-island-closure-plan-2032": {
-  "time": "2026-11-30T18:49:12+00:00",
+  "time": "2026-12-01T19:02:39+00:00",
   "query": "rikers island closing",
   "in_suggest": true,
   "suggest": {
@@ -17662,20 +17712,21 @@
    ],
    "what is rikers island closure plan": [
     "rikers island closure plan",
+    "why did rikers island close",
     "is rikers island open today",
     "is rikers island closed"
    ],
    "rikers island closing": [
     "rikers island closing",
-    "rikers island closing 2027",
-    "rikers island closing why",
-    "rikers island closing date",
-    "rikers island closing in 2026",
-    "rikers island closing down",
-    "rikers island closing reddit",
-    "rikers island closing mamdani",
     "rikers island closing plan",
-    "rikers island shut down"
+    "rikers island closing down",
+    "rikers island closing video",
+    "rikers island closing where will prisoners go",
+    "rikers island closing mamdani",
+    "rikers island closing reason",
+    "rikers island closing 2027",
+    "rikers island closing date",
+    "rikers island closing why"
    ]
   },
   "history": [
@@ -17721,6 +17772,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -22129,56 +22184,51 @@
   ]
  },
  "did-mike-love-die": {
-  "time": "2026-11-30T18:48:57+00:00",
+  "time": "2026-12-01T19:02:23+00:00",
   "query": "did mike love die",
   "in_suggest": true,
   "suggest": {
    "mike love": [
     "mike love",
-    "mike love cause of death",
-    "mike love beach boys",
     "mike love net worth",
+    "mike love beach boys",
+    "mike love cause of death",
     "mike love children",
     "mike love controversy",
     "mike love death",
     "mike love wife",
     "mike love wiki",
-    "mike love songs"
+    "mike love hall of fame speech"
    ],
    "who is mike love": [
     "who is mike love",
-    "who is mike love to john stamos",
-    "who is mike loves daughter",
+    "who is mike love of the beach boys",
+    "who is mike loves wife",
     "who is mike love married to",
     "who is mike love's son",
-    "who is mike loves wife",
-    "who is mike love of the beach boys",
-    "who is mike love that just passed away",
     "who is mike love reggae",
-    "who is mike's love interest in stranger things"
+    "who is mike's love interest in stranger things",
+    "who is mike's love interest in mayor of kingstown",
+    "who is mike's love interest in suits",
+    "who is mike's love interest in better call saul"
    ],
    "did mike love die": [
     "did mike love die",
     "did mike love die today",
-    "did mike love died from the beach boys",
-    "did mike love die of covid",
-    "did mike love die recently",
-    "did mike love die of natural causes",
     "did mike love die in real life",
     "how did mike die love island",
+    "did mike love of the beach boys die",
     "did mike from love after lockup die",
     "what happened to mike love"
    ],
    "mike love die": [
     "mike love died",
-    "mike love dies at 85",
-    "mike love died yesterday",
-    "mike love dies reddit",
     "mike love diet",
     "did mike love die",
     "mike love san diego",
     "mike tan love die repeat",
-    "how did mike die love island"
+    "how did mike die love island",
+    "is mike love dead"
    ]
   },
   "history": [
@@ -22188,6 +22238,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
