@@ -10469,52 +10469,48 @@
   ]
  },
  "dan-hicks-death": {
-  "time": "2026-11-30T19:18:40+00:00",
+  "time": "2026-12-01T19:32:53+00:00",
   "query": "dan hicks death",
   "in_suggest": true,
   "suggest": {
    "dan hicks": [
     "dan hicks",
-    "dan hicks sportscaster",
+    "dan hicks cause of death",
+    "dan hicks death",
+    "dan hicks nbc cause of death",
     "dan hicks nbc",
-    "dan hicks and the hot licks albums",
-    "dan hicks and the hot licks songs",
-    "dan hicks songs",
-    "dan hicks musician",
-    "dan hicks actor",
+    "dan hicks funeral",
     "dan hicks wife",
-    "dan hicks net worth"
+    "dan hicks (sportscaster)",
+    "dan hicks net worth",
+    "dan hicks musician"
    ],
    "what is dan hicks": [
-    "what is dan hicks acute illness",
     "what is dan hicks net worth",
+    "what is dan hicks acute illness",
     "what is dan hicks famous for",
-    "what is dan hicks cause of death",
     "what is dan hicks die of",
+    "what is dan hicks cause of death",
     "what is dan hicks known for",
     "what is dan hicks salary",
-    "what is dan hicks handicap",
+    "who is dan hicks",
     "who is dan hicks married to",
-    "who is dan hicks"
+    "who is dan hicks wife"
    ],
    "dan hicks death": [
     "dan hicks death",
-    "dan hicks death cause of death",
+    "dan hicks death cause",
     "dan hicks death illness",
-    "dan hicks death rumors",
     "dan hicks death craig melvin",
     "dan hicks death tmz",
+    "dan hicks death details",
     "dan hicks death today",
+    "dan hicks death age",
     "dan hicks death what acute illness",
-    "dan hicks death date",
-    "dan hicks death sports"
+    "dan hicks death date"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10566,11 +10562,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "did-scott-colom-win": {
-  "time": "2026-11-30T19:18:43+00:00",
+  "time": "2026-12-01T19:32:56+00:00",
   "query": "did scott colom win",
   "in_suggest": true,
   "suggest": {
@@ -10579,16 +10579,19 @@
     "2026 mississippi senate election results",
     "2026 mississippi senate election wiki",
     "2026 mississippi senate election in alaska",
-    "2026 ms senate election results",
+    "2026 mississippi senate election update",
+    "2026 mississippi senatorial election",
     "2026 mississippi senate race",
-    "2026 mississippi senate race results",
-    "2026 mississippi senate race polls",
+    "2026 mississippi senate race update",
     "2026 mississippi senate race reddit",
-    "2026 mississippi senate race kalshi"
+    "2026 mississippi senate race nyt"
    ],
    "what is 2026 mississippi senate election": [
     "2026 mississippi senate election",
     "2026 mississippi senate election results",
+    "2026 mississippi senate election in alaska",
+    "2026 mississippi senate election wiki",
+    "2026 mississippi senate election update",
     "mississippi senate election results 2020",
     "who is running for the senate in mississippi"
    ],
@@ -10596,31 +10599,22 @@
     "did scott colom win",
     "did scott colom win in mississippi",
     "did scott colom win the senate seat in mississippi",
+    "did scott colom win the senate seat",
     "did scott colom win the election",
     "did scott colom win yet",
     "did scott colom win in mississippi yet",
     "did scott colom win madison county",
     "did scott colom win against cindy hyde smith",
-    "did scott colom win his seat in mississippi",
-    "did scott colom win forrest county"
+    "did scott colom win his seat in mississippi"
    ],
    "scott colom win": [
     "scott colom winner",
-    "scott colom win yet",
-    "scott colom wins reddit",
     "scott colom win or not",
-    "scott colom wins by how many votes",
     "scott colom win margin",
-    "scott colom winns mississippi",
-    "scott colom wins ms senate race",
-    "scott colom wins seat"
+    "scott colom wins by how many votes"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -10672,11 +10666,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "october-2026-cpi-no-annual-rate": {
-  "time": "2026-11-30T19:32:40+00:00",
+  "time": "2026-12-01T19:33:05+00:00",
   "query": "why no annual inflation rate for october cpi",
   "in_suggest": false,
   "suggest": {
@@ -10695,12 +10693,12 @@
    "what is consumer price index": [
     "what is consumer price index",
     "what is consumer price index for 2026",
-    "what is consumer price index in economics",
     "what is consumer price index in simple words",
+    "what is consumer price index in economics",
     "what is consumer price index (cpi)",
     "what is consumer price index mean",
-    "what is consumer price index today",
     "what is consumer price index and how is it calculated",
+    "what is consumer price index today",
     "what is consumer price index simple definition",
     "what is consumer price index india"
    ],
@@ -10708,10 +10706,6 @@
    "no annual inflation rate october cpi": []
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -10763,11 +10757,15 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "sierra-winter-storm-warning": {
-  "time": "2026-11-30T19:32:41+00:00",
+  "time": "2026-12-01T19:33:06+00:00",
   "query": "sierra winter storm warning",
   "in_suggest": true,
   "suggest": {
@@ -10805,10 +10803,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -10859,11 +10853,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "ss-united-states-sinking": {
-  "time": "2026-11-30T19:32:43+00:00",
+  "time": "2026-12-01T19:33:08+00:00",
   "query": "ss united states sinking",
   "in_suggest": true,
   "suggest": {
@@ -10872,43 +10870,39 @@
     "ss united states sinking",
     "ss united states sinking date",
     "ss united states ship",
+    "ss united states artificial reef",
     "ss united states interior",
-    "ss united states reef",
-    "ss united states dive",
     "ss united states top speed",
+    "ss united states wreck",
     "ss united states will be scrapped",
-    "ss united states oil"
+    "ss united states model"
    ],
    "what is ss united states": [
     "what is ss united states",
     "what is ss united states ship",
-    "what is ss united states sinking",
+    "what is the ss united states known for",
     "what is the ss united states made of",
-    "what is happening to ss united states",
-    "what was ss united states top speed",
-    "what was ss united states used for",
-    "what is the status of the ss united states",
-    "what day is the ss united states being sunk",
-    "what is the history of the ss united states"
+    "what is the ss united states boat",
+    "what is the ss united states ship used for",
+    "what time is ss united states",
+    "what is the ss united states used for",
+    "what depth is ss united states",
+    "what is the ss united states reef"
    ],
    "ss united states sinking": [
     "ss united states sinking",
     "ss united states sinking date",
     "ss united states sinking location",
-    "ss united states sinking depth",
-    "ss united states sinking livestream",
     "ss united states sinking video",
+    "ss united states sinking livestream",
+    "ss united states sinking depth",
     "ss united states sinking location map",
-    "ss united states sinking date and location",
-    "ss united states sinking on purpose",
-    "ss united states sinking coordinates"
+    "ss united states sinking update",
+    "ss united states sinking time",
+    "ss united states sinking date and location"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -10960,11 +10954,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "stacy-keach-death": {
-  "time": "2026-11-30T19:32:44+00:00",
+  "time": "2026-12-01T19:33:10+00:00",
   "query": "stacy keach death",
   "in_suggest": true,
   "suggest": {
@@ -10973,22 +10971,22 @@
     "stacy keach movies and tv shows",
     "stacy keach sr",
     "stacy keach net worth",
-    "stacy keach movies",
+    "stacy keach cause of death",
     "stacy keach movies and shows",
+    "stacy keach movies",
     "stacy keach tv shows",
-    "stacy keach cleft lip",
-    "stacy keach jr",
+    "stacy keach wife",
     "stacy keach mike hammer"
    ],
    "what is stacy keach": [
     "what is stacy keach doing now",
-    "what is stacy keach known for",
     "what is stacy keach's brother's name",
+    "what is stacy keach known for",
     "what is stacy keach best known for",
     "what is stacy keach die of",
+    "what is stacy keach most famous for",
     "what is stacy keach's cause of death",
     "what is stacy keach's real name",
-    "what is stacy keach most famous for",
     "what is stacy keach's net worth",
     "is stacy keach"
    ],
@@ -10999,17 +10997,13 @@
     "stacy keach death reason",
     "stacy keach death cause",
     "stacy keach death tributes",
-    "stacy keach dead or alive",
-    "stacy keach bored to death",
-    "stacy keach sr age at death",
-    "stacy keach sr cause of death"
+    "stacy keach death date",
+    "stacy keach dies at 85",
+    "stacy keach dead at 85",
+    "stacy keach dead or alive"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -11060,65 +11054,69 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
  },
  "what-time-does-gta-6-unlock": {
-  "time": "2026-11-30T19:32:45+00:00",
+  "time": "2026-12-01T19:33:11+00:00",
   "query": "what time does gta 6 unlock",
   "in_suggest": true,
   "suggest": {
    "grand theft auto vi": [
     "grand theft auto vi",
+    "grand theft auto vi playstation 5 store",
     "grand theft auto vice city",
-    "grand theft auto vi the album",
     "grand theft auto vi release date",
     "grand theft auto vi pc",
+    "grand theft auto vi the album",
+    "grand theft auto vi update",
     "grand theft auto vi video game release news",
-    "grand theft auto vi soundtrack",
-    "grand theft auto vi xbox",
-    "grand theft auto vi reviews",
-    "grand theft auto vi ultimate edition"
+    "grand theft auto vi ultimate edition",
+    "grand theft auto vi bug fixes"
    ],
    "what is grand theft auto vi": [
     "what is grand theft auto vi",
     "what is grand theft auto vi ultimate edition upgrade",
-    "what is grand theft auto video game",
+    "what is grand theft auto video game about",
+    "what is grand theft auto vi ultimate edition",
     "what is grand theft auto vi rated",
     "what is grand theft auto vice city",
-    "what is grand theft auto vi ultimate edition",
-    "what is grand theft auto vice city stories",
+    "what is grand theft auto vi vintage vice city pack",
     "what is grand theft auto vi release date",
-    "what is grand theft auto vi an extended look",
-    "what is grand theft auto vi vintage vice city pack"
+    "what is grand theft auto vice city stories",
+    "what is grand theft auto video"
    ],
    "what time does gta 6 unlock": [
     "what time does gta 6 unlock",
     "what time does gta 6 unlock on ps5",
-    "what time does gta 6 unlock est",
     "what time does gta 6 unlock in new zealand",
-    "what time does gta 6 unlock for me",
+    "what time does gta 6 unlock est",
     "what time does gta 6 unlock on xbox",
-    "what time does gta 6 unlock in california",
+    "what time does gta 6 unlock in chicago",
+    "what time does gta 6 unlock cst",
     "what time does gta 6 unlock eastern time",
-    "what time does gta 6 unlock uk",
-    "what time does gta 6 unlock in australia"
+    "what time does gta 6 unlock pst",
+    "what time does gta 6 unlock in arizona"
    ],
    "time gta 6 unlock": [
-    "gta 6 unlock time",
+    "time gta 6 unlocks",
+    "what time does gta 6 unlock",
     "gta 6 unlock time uk",
-    "what time does gta reset",
-    "how long will gta 6 take to make",
-    "are they working on gta 6",
-    "how long until gta 6 is released"
+    "gta 6 unlock time india",
+    "what time does gta 6 unlock in new zealand",
+    "gta 6 unlock time australia",
+    "gta 6 unlock time pst",
+    "gta 6 new zealand unblock time",
+    "gta 6 unlock time est",
+    "what time does gta 6 unlock in california"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -11169,6 +11167,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -12154,49 +12156,45 @@
   ]
  },
  "anthony-clark-death": {
-  "time": "2026-11-30T19:18:39+00:00",
+  "time": "2026-12-01T19:32:52+00:00",
   "query": "anthony clark death",
   "in_suggest": true,
   "suggest": {
    "anthony clark": [
-    "anthony clark cause of death",
     "anthony clark",
-    "anthony clark barbershop",
+    "anthony clark cause of death",
     "anthony clark comedian",
+    "anthony clark partner",
     "anthony clark net worth",
-    "anthony clark barbershop 3",
-    "anthony clark fifa",
+    "anthony clark barbershop",
     "anthony clark movies and tv shows",
-    "anthony clark akron ohio",
-    "anthony clark hacker"
+    "anthony clark wife",
+    "anthony clark death",
+    "anthony clark children"
    ],
    "what is anthony clark": [
     "what is anthony clark doing now",
     "what is anthony clark cause of death",
-    "who is anthony clark in barbershop",
     "who is anthony clark",
-    "what is tony clark accused of",
-    "what is tony clark being investigated for",
+    "who is anthony clark in barbershop",
+    "who is anthony clark comedian",
     "who is anthony clark pierce",
     "what is tony clark's sister in law's name",
     "who is anthony clarkson",
-    "who is anthony clark in barbershop the next cut"
+    "who is anthony clark the actor",
+    "who is anthony clark that died"
    ],
    "anthony clark death": [
-    "anthony clark death reason",
     "anthony clark death",
-    "anthony clark death reddit",
-    "anthony clark death reaction",
     "anthony clark death cause",
-    "anthony clark died",
-    "anthony clark hacker death"
+    "anthony clark death reason",
+    "anthony clark death location",
+    "anthony clark death reaction",
+    "anthony clark net worth",
+    "william clark death cause"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -12248,11 +12246,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "hegseth-tomb-guard-medal": {
-  "time": "2026-11-30T19:18:44+00:00",
+  "time": "2026-12-01T19:32:57+00:00",
   "query": "hegseth tomb guard medal",
   "in_suggest": true,
   "suggest": {
@@ -12264,9 +12266,9 @@
     "tomb of the unknown soldier guard requirements",
     "tomb of the unknown soldier arlington photos",
     "tomb of the unknown soldier philadelphia",
-    "tomb of the unknown soldier athens",
-    "tomb of the unknown soldier washington dc",
-    "tomb of the unknown soldier facts"
+    "tomb of the unknown soldier guards salary",
+    "tomb of the unknown soldier facts",
+    "tomb of the unknown soldier live cam"
    ],
    "what is tomb of the unknown soldier": [
     "what is tomb of the unknown soldier",
@@ -12277,21 +12279,20 @@
     "what is the tomb of the unknown soldier mean",
     "what is the tomb of the unknown soldier australia",
     "what is the tomb of the unknown soldier canada",
-    "what branch is tomb of the unknown soldier",
-    "what is the tomb of the unknown soldier athens"
+    "what is the tomb of the unknown soldier athens",
+    "what is the tomb of the unknown soldier guarded"
    ],
    "hegseth tomb guard medal": [
     "hegseth tomb guard medal",
+    "hegseth gives medal to tomb guard",
+    "hegseth awards medal to tomb guard",
+    "did hegseth give tomb guard a medal",
     "how to become a tomb guard",
     "tomb guard qualifications",
     "how do you become a tomb guard sentinel"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -12343,11 +12344,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "iran-bahrain-radar-strike": {
-  "time": "2026-11-30T19:18:45+00:00",
+  "time": "2026-12-01T19:32:58+00:00",
   "query": "iran bahrain radar",
   "in_suggest": true,
   "suggest": {
@@ -12359,25 +12364,28 @@
     "iran war update",
     "iran news today",
     "iran us",
-    "iran economy",
     "iran flag",
-    "iran starlink"
+    "iran economy",
+    "iran currency"
    ],
    "what is iran": [
     "what is iranian money called",
     "what is iran doing now",
     "what is iran",
     "what is iran saying about the war",
+    "what is iran's population",
     "what is iran's religion",
-    "what is iran's inflation rate today",
     "what is iran doing",
-    "what is iran money called",
+    "what is iran threatening to do now",
     "what is iran's inflation rate",
-    "what is iran currency"
+    "what is iran's inflation rate today"
    ],
    "iran bahrain radar": [
     "iran bahrain radar",
     "iran hit bahrain radar",
+    "iran attack bahrain radar",
+    "iran bahrain us radar",
+    "did iran hit bahrain radar",
     "bahrain to iran distance",
     "is bahrain allies with iran",
     "iran internet restrictions"
@@ -12385,10 +12393,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -12439,68 +12443,68 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "jensen-huang-resigns-nvidia": {
-  "time": "2026-11-30T19:18:46+00:00",
+  "time": "2026-12-01T19:33:00+00:00",
   "query": "why did jensen huang resign",
   "in_suggest": true,
   "suggest": {
    "jensen huang": [
     "jensen huang",
     "jensen huang wife",
-    "jensen huang net worth",
-    "jensen huang affairs",
     "jensen huang testimony",
-    "jensen huang nvidia",
+    "jensen huang net worth",
     "jensen huang hearing",
     "jensen huang congress",
-    "jensen huang affairs women",
-    "jensen huang leather jacket"
+    "jensen huang kids",
+    "jensen huang news",
+    "jensen huang affairs",
+    "jensen huang age"
    ],
    "what is jensen huang": [
     "what is jensen huang net worth",
-    "what is jensen huang's ethnicity",
-    "what is jensen huang nationality",
-    "what is jensen huang's wife's name",
-    "what is jensen huang's religion",
-    "what is jensen huang wife saying",
-    "what is jensen huang",
     "what is jensen huang accused of",
-    "what is jensen huang educational background",
-    "what is jensen huang's background"
+    "what is jensen huang's wife doing now",
+    "what is jensen huang testifying for",
+    "what is jensen huang nationality",
+    "what is jensen huang's ethnicity",
+    "what is jensen huang's background",
+    "what is jensen huangs wife saying",
+    "what is jensen huang's wife's name",
+    "what is jensen huang's real name"
    ],
    "why did jensen huang resign": [
-    "why did jensen huang resign so quickly",
+    "why did jensen huang resign",
+    "why did jensen huang resign from nvidia",
     "why did jensen huang resign reddit",
+    "why did jensen huang resign as ceo",
+    "why did jensen huang resign so quickly",
     "why did jensen huang resign as ceo of nvidia",
     "why did jensen huang resign so fast",
-    "why did jensen huang resign as ceo",
-    "why did jensen huang resign",
     "why did jensen huang resign from nvidia and who is colette kress",
-    "why did jensen huang resign from nvidia",
     "why did jensen huang resign from his own company",
-    "why did jensen huang resign over an affair"
+    "why did jensen huang resign and come back"
    ],
    "jensen huang resign": [
-    "jensen huang resign",
-    "jensen huang resign polymarket",
-    "jensen huang resign or fired",
-    "jensen huang resignation kalshi",
-    "jensen huang resignation odds",
+    "jensen huang resigns",
     "jensen huang resignation date",
-    "jensen huang resignation letter to board",
+    "jensen huang resignation letter",
+    "jensen huang resigns as ceo",
+    "jensen huang resign polymarket",
+    "jensen huang resigned or fired",
+    "jensen huang resigns from nvidia",
+    "jensen huang resignation kalshi",
     "jensen huang resigns why",
-    "jensen huang resigning from nvidia",
-    "jensen huang resignation letter"
+    "jensen huang resignation statement"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -12552,11 +12556,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "noreaster-first-snow-november-2026": {
-  "time": "2026-11-30T19:32:39+00:00",
+  "time": "2026-12-01T19:33:03+00:00",
   "query": "nor'easter first snow",
   "in_suggest": false,
   "suggest": {
@@ -12564,13 +12572,13 @@
     "nor'easter",
     "nor'easter meaning",
     "nor'easter storm",
-    "nor'easter vs hurricane",
     "nor'easter this weekend",
     "nor'easter nj",
-    "nor'easter hockey",
     "nor'easter 2026",
-    "nor'easter nick",
-    "nor'easter mountain coaster"
+    "nor'easter vs hurricane",
+    "nor'easter hockey",
+    "nor'easter mountain coaster",
+    "nor'easter boston"
    ],
    "what is nor'easter": [
     "what is nor'easter",
@@ -12579,18 +12587,14 @@
     "what is nor'easter short for",
     "what is nor'easter weather",
     "what is nor'easter season",
-    "what is nor'easter nyc",
     "what is nor'easter and why is it called that",
+    "what is nor'easter nyc",
     "what is nor'easter 2026",
     "what is a nor’easter"
    ],
    "nor'easter first snow": []
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -12642,11 +12646,15 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "who-won-mvp-2026": {
-  "time": "2026-11-30T19:32:47+00:00",
+  "time": "2026-12-01T19:33:13+00:00",
   "query": "who won mvp 2026",
   "in_suggest": true,
   "suggest": {
@@ -12654,13 +12662,13 @@
     "2026 mlb mvp",
     "2026 mlb mvp odds",
     "2026 mlb mvp race",
-    "2026 mlb mvp candidates",
     "2026 mlb mvp favorites",
+    "2026 mlb mvp candidates",
     "2026 mlb mvp winners",
     "2026 mlb mvp announcement",
+    "2026 mlb mvp voting",
     "2026 mlb mvp finalists",
-    "2026 mlb mvp predictions",
-    "2026 mlb mvp voting"
+    "2026 mlb mvp predictions"
    ],
    "what is 2026 mlb mvp": [],
    "who won mvp 2026": [
@@ -12681,18 +12689,14 @@
     "who won mvp 2026 nfl",
     "who won mvp 2026 super bowl",
     "who won mvp 2026 wnba",
-    "who won mvp 2026 mlb",
     "who won mvp 2026 all star game",
     "who won mvp 2026 basketball",
+    "who won mvp 2026 mlb",
     "who won mvp 2026 world cup",
     "who won mvp 2026 football"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -12743,6 +12747,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -13262,64 +13270,60 @@
   ]
  },
  "did-avril-lavigne-have-a-baby": {
-  "time": "2026-11-30T19:18:41+00:00",
+  "time": "2026-12-01T19:32:55+00:00",
   "query": "did avril lavigne have a baby",
   "in_suggest": true,
   "suggest": {
    "avril lavigne": [
     "avril lavigne",
     "avril lavigne songs",
-    "avril lavigne i'm with you",
     "avril lavigne now",
+    "avril lavigne i'm with you",
     "avril lavigne complicated",
     "avril lavigne 2026",
-    "avril lavigne sk8er boi",
     "avril lavigne age",
-    "avril lavigne kids",
-    "avril lavigne costume"
+    "avril lavigne sk8er boi",
+    "avril lavigne husband",
+    "avril lavigne net worth"
    ],
    "what is avril lavigne": [
     "what is avril lavigne doing now",
     "what is avril lavigne's real name",
-    "what is avril lavigne's most popular song",
     "what is avril lavigne's net worth",
+    "what is avril lavigne's most popular song",
+    "what is avril lavigne's baby name",
     "what is avril lavigne",
     "what is avril lavigne's natural hair color",
-    "what is avril lavigne up to these days",
-    "what is avril lavigne music genre",
     "what is avril lavigne im with you about",
-    "what is avril lavigne up to"
+    "what is avril lavigne music genre",
+    "what is avril lavigne style called"
    ],
    "did avril lavigne have a baby": [
     "did avril lavigne have a baby",
+    "did avril lavigne have a baby naturally",
     "did avril lavigne have a baby with tyga",
+    "did avril lavigne have a baby by surrogate",
     "did avril lavigne have a baby herself",
-    "did avril lavigne have a baby at 42",
     "did avril lavigne have a baby recently",
     "did avril lavigne have a baby or did she adopt",
     "did avril lavigne have a baby via surrogate",
     "did avril lavigne have a baby through surrogate",
-    "did avril lavigne have a baby and who is the father",
-    "did avril lavigne have a baby today"
+    "did avril lavigne have a baby and who is the father"
    ],
    "avril lavigne have baby": [
     "avril lavigne have baby",
+    "avril lavigne have baby naturally",
+    "avril lavigne has baby",
+    "avril lavigne had baby",
+    "avril lavigne has baby girl",
     "avril lavigne have children",
     "avril lavigne have child",
-    "avril lavigne as a baby",
-    "avril lavigne holding a baby",
-    "does avril lavigne have babies",
-    "did avril lavigne have children",
-    "does avril lavigne have child",
-    "will avril lavigne have children",
-    "did avril lavigne have a baby"
+    "did avril lavigne have baby",
+    "did avril.lavigne have baby via surrogate",
+    "avril lavigne have a baby girl"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -13371,18 +13375,32 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "new-orleans-cruise-ship-collision": {
-  "time": "2026-11-30T19:18:48+00:00",
+  "time": "2026-12-01T19:33:02+00:00",
   "query": "new orleans cruise ship collision",
   "in_suggest": true,
   "suggest": {
    "american heritage riverboat collision": [
-    "american heritage riverboat collision"
+    "american heritage riverboat collision",
+    "american heritage river boat crash",
+    "american heritage river boat accident",
+    "american heritage riverboat accident today",
+    "american heritage riverboat cruise crash"
    ],
-   "what is american heritage riverboat collision": [],
+   "what is american heritage riverboat collision": [
+    "american heritage riverboat collision",
+    "is american a heritage",
+    "what is american heritage insurance",
+    "directions to american heritage",
+    "what is the heritage trail in arkansas"
+   ],
    "new orleans cruise ship collision": [
     "new orleans cruise ship collision death",
     "new orleans cruise ship collision on the mississippi",
@@ -13393,14 +13411,10 @@
     "new orleans cruise ship collision wikipedia",
     "new orleans cruise ship collision casualties",
     "new orleans cruise ship collision today",
-    "new orleans cruise ship collision cause"
+    "new orleans cruise ship collision video"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -13452,67 +13466,69 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-were-all-flights-grounded": {
-  "time": "2026-11-30T19:32:50+00:00",
+  "time": "2026-12-01T19:33:16+00:00",
   "query": "why were all flights grounded",
   "in_suggest": true,
   "suggest": {
    "faa nationwide ground stop": [
-    "faa nationwide ground stops history",
+    "faa nationwide ground stop",
+    "faa nationwide ground stop causes",
     "faa nationwide ground stop hawaii flights",
-    "faa nationwide ground stop november 13",
-    "faa nationwide ground stop what does that mean",
     "faa nationwide ground stop for flights",
     "faa nationwide ground stop phoenix",
-    "faa nationwide ground stop notam",
     "faa nationwide ground stop time",
     "faa nationwide ground stop duration",
-    "faa nationwide ground stop related to microsoft outage"
+    "faa nationwide ground stop november 13 2026 lifted",
+    "faa nationwide ground stop in 2023",
+    "faa nationwide ground stop what happened"
    ],
    "what is faa nationwide ground stop": [
     "what is faa nationwide ground stop today",
     "what is faa nationwide ground stop mean",
     "what is faa nationwide ground stop",
-    "what is a ground stop faa",
-    "ground stop airlines",
-    "current faa ground stops",
-    "airport ground stop status",
-    "what causes a ground stop at an airport"
+    "what is faa national ground stop",
+    "what is faa national ground stop today",
+    "what does faa nationwide ground stop mean",
+    "what is going on with faa nationwide ground stop",
+    "what is happening with the faa nationwide ground stop",
+    "what is. causing the faa national ground stop",
+    "is faa nationwide ground stop over"
    ],
    "why were all flights grounded": [
-    "why were all flights grounded today in the united states",
-    "why were all flights grounded by the faa",
+    "why were all flights grounded",
+    "why were all flights grounded recently",
     "why were all flights grounded on friday",
     "why were all flights grounded in 2023",
-    "why were all flights grounded today cyber attack",
+    "why were all flights grounded the other day",
+    "why were all flights grounded today in the united states",
+    "why were all flights grounded in the united states",
     "why were all flights grounded right now",
     "why were all flights grounded in the us today",
-    "why were all flights grounded last week",
-    "why were all flights grounded january 2023",
-    "why were all flights grounded nationwide today"
+    "why were all flights grounded last week"
    ],
    "all flights grounded": [
     "all flights grounded",
     "all flights grounded today",
-    "all flights grounded today usa",
+    "all flights grounded again",
     "all flights grounded what is going on",
     "all flights grounded today time",
     "all flights grounded when did it start",
     "all flights grounded today when did it start",
-    "all flights grounded at what time",
+    "all flights grounded today related to microsoft",
     "all flights grounded in spanish",
     "all flights grounded in the united states today"
    ]
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -13562,6 +13578,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -14040,12 +14060,13 @@
   ]
  },
  "miami-airport-plane-collision-copa-ups": {
-  "time": "2026-11-30T19:18:47+00:00",
+  "time": "2026-12-01T19:33:01+00:00",
   "query": "miami airport plane collision",
   "in_suggest": true,
   "suggest": {
    "miami international airport plane collision": [
     "miami international airport plane collision",
+    "miami international airport planes collide",
     "miami international airport plane crash",
     "miami international airport plane crash today",
     "miami international airport plane crash emergency resources",
@@ -14053,28 +14074,29 @@
     "miami international airport cargo plane crash",
     "what airlines fly to miami international airport",
     "how many flights per day in miami international airport",
+    "who flys to miami international airport"
+   ],
+   "what is miami international airport plane collision": [
+    "miami international airport plane collision",
+    "what airlines fly to miami international airport",
+    "how many flights per day in miami international airport",
     "who flys to miami international airport",
     "how many runways does miami international airport have"
    ],
-   "what is miami international airport plane collision": [],
    "miami airport plane collision": [
     "miami airport plane collision",
+    "miami airport airplane collision",
+    "miami airport aircraft collision",
+    "miami airport plane collide",
     "miami airport plane crash",
     "miami airport plane crash today",
     "miami airport plane accident",
     "miami airport plane crash video",
     "miami airport plane crash update",
-    "miami airport plane crash deaths",
-    "miami airport plane crash amazon",
-    "miami airport plane accident today",
-    "miami airport plane crash location"
+    "miami airport plane crash deaths"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -14126,11 +14148,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "spacex-starship-caught-by-tower": {
-  "time": "2026-11-30T19:32:42+00:00",
+  "time": "2026-12-01T19:33:07+00:00",
   "query": "spacex starship catch",
   "in_suggest": true,
   "suggest": {
@@ -14139,43 +14165,39 @@
     "spacex starship flight 15 launch date",
     "spacex starship flight 15 date",
     "spacex starship flight 15 test",
-    "spacex starship flight 15 launch time",
     "spacex starship flight 15 launch",
+    "spacex starship flight 15 launch time",
     "spacex starship flight 15 news",
     "spacex starship flight 15 reddit",
     "spacex starship flight 15 return time",
-    "spacex starship flight 15 reentry"
+    "spacex starship flight 15 booster"
    ],
    "what is spacex starship flight 15": [
     "what is spacex starship flight 15",
-    "spacex starship flight 15 test",
-    "spacex starship flight 15 launch date",
-    "spacex starship.flight 15 date",
-    "spacex starship flight 15 reddit",
-    "spacex starship flight 15 news",
-    "spacex starship flight 15 objectives",
     "spacex starship flight 15 launch",
-    "what is spacex starship used for",
-    "spacex starship flight schedule"
+    "spacex starship flight 15 dual catch",
+    "spacex starship flight 15 launch date",
+    "spacex starship flight 15 updates",
+    "spacex starship flight 15 test",
+    "spacex starship flight 15 date",
+    "spacex starship flight 15 news",
+    "spacex starship flight 15 live",
+    "spacex starship flight 15 catch"
    ],
    "spacex starship catch": [
     "spacex starship catch",
+    "spacex starship catch video",
     "spacex starship catch animation",
     "spacex starship catch date",
-    "spacex starship catch location",
+    "spacex starship catch gif",
     "spacex starship catch plans",
-    "spacex starship catch attempt",
-    "spacex starship catch video",
-    "spacex starship catches booster",
     "spacex starship catch pins",
+    "spacex starship catch location",
+    "spacex starship catch attempt",
     "spacex starship catch wallpaper"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -14227,25 +14249,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "why-is-bitcoin-down-november-2026": {
-  "time": "2026-11-30T19:32:48+00:00",
+  "time": "2026-12-01T19:33:14+00:00",
   "query": "why is bitcoin down",
   "in_suggest": true,
   "suggest": {
    "bitcoin price drop": [
     "bitcoin price drop",
     "bitcoin price drop today",
-    "bitcoin price drops after jobs report",
+    "bitcoin price drops below 57000",
     "bitcoin price dropping why",
+    "bitcoin price drops after jobs report",
+    "bitcoin price drops below 59000",
     "bitcoin price drops below 85000",
     "bitcoin price drops below 87000",
-    "bitcoin price drops below $83000",
-    "bitcoin price drops below $81 000",
-    "bitcoin price drop reason",
-    "bitcoin price drops below $76 000"
+    "bitcoin price drop anthropic ipo",
+    "bitcoin price drop prediction"
    ],
    "what is bitcoin price drop": [
     "what is bitcoin price dropping",
@@ -14254,39 +14280,34 @@
     "what caused btc price drop",
     "what is the cause of bitcoin price drop today",
     "what is the reason for bitcoin price drop",
-    "is crypto price dropping",
-    "why did bitcoin prices drop"
+    "is crypto price dropping"
    ],
    "why is bitcoin down": [
-    "why is bitcoin down today",
     "why is bitcoin down",
+    "why is bitcoin down today",
     "why is bitcoin down so much",
     "why is bitcoin down right now",
     "why is bitcoin down so much today",
     "why is bitcoin down this morning",
-    "why is bitcoin down now",
     "why is bitcoin down again",
-    "why is bitcoin down today reddit",
-    "why is bitcoin down so much right now"
+    "why is bitcoin down now",
+    "why is bitcoin down so much right now",
+    "why is bitcoin down today reddit"
    ],
    "bitcoin down": [
     "bitcoin down",
     "bitcoin down today",
-    "bitcoin download",
     "bitcoin down why",
+    "bitcoin download",
     "bitcoin down today why",
-    "bitcoin down again",
     "bitcoin down reddit",
-    "bitcoin download apk",
-    "bitcoin download app",
-    "bitcoin downfall reason"
+    "bitcoin down again",
+    "bitcoin down now",
+    "bitcoin downsides",
+    "bitcoin download for android"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -14337,6 +14358,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
