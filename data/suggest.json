@@ -14234,41 +14234,52 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-11-30T11:33:28+00:00",
+  "time": "2026-12-01T11:33:36+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
    "dinosaurs in mexico": [
     "dinosaurs in mexico",
-    "dinosaurs in mexico pictures",
-    "dinosaurs in mexico movie",
-    "dinosaurs in mexico 2026 alive",
-    "dinosaurs in mexico recent",
+    "dinosaurs in mexico meme",
     "dinosaurs in mexico right now",
-    "dinosaurs in mexico 2026 news",
-    "dinosaurs in mexico real or fake",
-    "dinosaurs in mexico rn",
-    "dinosaurs in mexico reddit"
+    "dinosaurs in mexico video",
+    "dinosaurs in mexico recent",
+    "dinosaurs in mexico sighting",
+    "dinosaurs in mexico pictures",
+    "dinosaurs in mexico news",
+    "dinosaurs in mexico flying",
+    "dinosaurs in mexico movie"
    ],
    "what is dinosaurs in mexico": [
+    "what is dinosaurs in mexico",
+    "what is the dinosaurs in mexico meme",
+    "what is happening with dinosaurs in mexico",
+    "what's up with dinosaurs in mexico",
+    "what is the flying dinosaur in mexico",
+    "what is going on with dinosaurs in mexico",
+    "what is this thing about dinosaurs in mexico",
+    "what is the news about dinosaurs in mexico",
     "what dinosaurs lived in mexico",
-    "what dinosaurs were found in mexico",
-    "were there dinosaurs in mexico"
+    "what are the dinosaurs in mexico right now"
    ],
    "why are people saying dinosaurs in mexico": [
     "why are people saying dinosaurs in mexico",
+    "why are people saying there's dinosaurs in mexico",
+    "why are people saying there's dinosaurs in mexico right now",
+    "why do people say there are dinosaurs in mexico",
     "were there dinosaurs in mexico",
     "what dinosaurs were found in mexico",
     "what dinosaurs lived in mexico",
     "was mexico ever safe"
    ],
-   "people saying dinosaurs mexico": []
+   "people saying dinosaurs mexico": [
+    "why are people saying dinosaurs in mexico",
+    "what dinosaurs were found in mexico",
+    "what dinosaurs lived in mexico",
+    "were there dinosaurs in mexico"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     false
@@ -14319,6 +14330,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
