@@ -382,7 +382,7 @@
   },
   {
    "url": "/x/cma-awards-2026-winners",
-   "at": "2026-12-01T11:02:31+00:00",
+   "at": "2026-12-01T17:17:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -502,9 +502,9 @@
   },
   {
    "url": "/x/did-bronson-reed-die",
-   "at": "2026-12-01T11:01:53+00:00",
+   "at": "2026-12-01T17:16:52+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2026,7 +2026,7 @@
   },
   {
    "url": "/x/trump-xi-putin-meeting-declaration",
-   "at": "2026-12-01T11:02:37+00:00",
+   "at": "2026-12-01T17:17:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2098,7 +2098,7 @@
   },
   {
    "url": "/x/walmart-earnings-q3-2026",
-   "at": "2026-12-01T11:02:43+00:00",
+   "at": "2026-12-01T17:17:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2326,7 +2326,7 @@
   },
   {
    "url": "/x/what-is-a-sudden-stratospheric-warming",
-   "at": "2026-12-01T11:01:59+00:00",
+   "at": "2026-12-01T17:16:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2338,7 +2338,7 @@
   },
   {
    "url": "/x/what-is-a-super-el-nino",
-   "at": "2026-12-01T11:02:06+00:00",
+   "at": "2026-12-01T17:17:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2350,7 +2350,7 @@
   },
   {
    "url": "/x/what-is-apple-homeview",
-   "at": "2026-12-01T11:02:12+00:00",
+   "at": "2026-12-01T17:17:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2374,7 +2374,7 @@
   },
   {
    "url": "/x/what-is-broad-based-categorical-eligibility",
-   "at": "2026-12-01T11:02:18+00:00",
+   "at": "2026-12-01T17:17:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2386,7 +2386,7 @@
   },
   {
    "url": "/x/what-is-dandori-academy",
-   "at": "2026-12-01T11:02:25+00:00",
+   "at": "2026-12-01T17:17:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2410,7 +2410,7 @@
   },
   {
    "url": "/x/what-is-pico-park",
-   "at": "2026-12-01T11:02:50+00:00",
+   "at": "2026-12-01T17:17:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2446,15 +2446,8 @@
   },
   {
    "url": "/x/what-is-the-bearista-cup",
-   "at": "2026-12-01T11:02:56+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-01T17:18:20+00:00",
+   "error": "The read operation timed out"
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
@@ -2542,7 +2535,7 @@
   },
   {
    "url": "/x/what-is-the-ram-altman-meme",
-   "at": "2026-12-01T11:03:02+00:00",
+   "at": "2026-12-01T17:18:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2578,7 +2571,7 @@
   },
   {
    "url": "/x/what-is-tsa-confirmid",
-   "at": "2026-12-01T11:03:08+00:00",
+   "at": "2026-12-01T17:18:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2590,15 +2583,8 @@
   },
   {
    "url": "/x/what-is-win-the-mall",
-   "at": "2026-12-01T11:03:15+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-01T17:19:03+00:00",
+   "error": "The read operation timed out"
   },
   {
    "url": "/x/what-temperature-should-a-refrigerator-be",
@@ -3282,8 +3268,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 173,
+  "URL is unknown to Google": 170,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 30
+  "Discovered - currently not indexed": 31,
+  "error": 2
  }
 }
