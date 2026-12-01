@@ -310,7 +310,7 @@
   },
   {
    "url": "/x/can-you-wash-shoes-in-the-washing-machine",
-   "at": "2026-12-01T10:46:57+00:00",
+   "at": "2026-12-01T16:51:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -403,6 +403,18 @@
    "lastCrawlTime": "2026-11-12T15:38:20Z",
    "googleCanonical": "https://trendrundown.com/x/coachella-2027-tickets-on-sale",
    "userCanonical": "https://trendrundown.com/x/coachella-2027-tickets-on-sale"
+  },
+  {
+   "url": "/x/college-board-hack-student-accounts",
+   "at": "2026-12-01T16:51:27+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/colts-release-daniel-jones",
@@ -538,7 +550,7 @@
   },
   {
    "url": "/x/does-a-refrigerator-need-its-own-circuit",
-   "at": "2026-12-01T10:47:22+00:00",
+   "at": "2026-12-01T16:52:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1785,6 +1797,18 @@
    "userCanonical": "https://trendrundown.com/x/rule-5-draft"
   },
   {
+   "url": "/x/schumer-reelected-senate-democratic-leader",
+   "at": "2026-12-01T16:51:33+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/scott-colom",
    "at": "2026-12-01T16:18:08+00:00",
    "verdict": "NEUTRAL",
@@ -2037,6 +2061,18 @@
    "userCanonical": "https://trendrundown.com/x/under-siege-netflix-true-story"
   },
   {
+   "url": "/x/united-fidelity-bank-failure-first-citizens",
+   "at": "2026-12-01T16:51:39+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/vienna-game-true-story",
    "at": "2026-12-01T16:48:24+00:00",
    "verdict": "NEUTRAL",
@@ -2110,7 +2146,7 @@
   },
   {
    "url": "/x/what-does-maxxing-mean",
-   "at": "2026-12-01T10:47:28+00:00",
+   "at": "2026-12-01T16:52:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2122,7 +2158,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-01T10:47:34+00:00",
+   "at": "2026-12-01T16:52:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2134,7 +2170,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-01T10:47:40+00:00",
+   "at": "2026-12-01T16:52:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2146,7 +2182,7 @@
   },
   {
    "url": "/x/what-does-refrigerator-coolant-smell-like",
-   "at": "2026-12-01T10:47:47+00:00",
+   "at": "2026-12-01T16:52:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2182,7 +2218,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-01T10:47:53+00:00",
+   "at": "2026-12-01T16:52:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2194,7 +2230,7 @@
   },
   {
    "url": "/x/what-is-a-ground-stop",
-   "at": "2026-12-01T10:47:59+00:00",
+   "at": "2026-12-01T16:52:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2206,7 +2242,7 @@
   },
   {
    "url": "/x/what-is-a-hip-pointer",
-   "at": "2026-12-01T10:48:05+00:00",
+   "at": "2026-12-01T16:52:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2218,7 +2254,7 @@
   },
   {
    "url": "/x/what-is-a-motion-to-refer",
-   "at": "2026-12-01T10:48:11+00:00",
+   "at": "2026-12-01T16:53:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2230,7 +2266,7 @@
   },
   {
    "url": "/x/what-is-a-motion-to-table",
-   "at": "2026-12-01T10:48:17+00:00",
+   "at": "2026-12-01T16:53:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2242,7 +2278,7 @@
   },
   {
    "url": "/x/what-is-a-privileged-resolution",
-   "at": "2026-12-01T10:48:23+00:00",
+   "at": "2026-12-01T16:53:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2422,9 +2458,9 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-01T10:47:03+00:00",
+   "at": "2026-12-01T16:51:52+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2722,7 +2758,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-01T10:47:10+00:00",
+   "at": "2026-12-01T16:51:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3202,7 +3238,7 @@
   },
   {
    "url": "/x/will-there-be-an-mlb-lockout",
-   "at": "2026-12-01T10:47:16+00:00",
+   "at": "2026-12-01T16:52:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3246,8 +3282,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 171,
+  "URL is unknown to Google": 173,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 29
+  "Discovered - currently not indexed": 30
  }
 }
