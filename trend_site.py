@@ -3557,102 +3557,149 @@ def _pin_wrap(draw, text, font, width):
     return lines
 
 
-def pin_image(x):
-    """15.11: вертикальная картинка-пин для Pinterest (1000x1500): крупный вопрос НАШИМ текстом + короткий ответ + адрес сайта.
-    Фон — наша иллюстрация (своя или нарисованная нейросетью) с затемнением; если её нет (или фото с Commons, у которых
-    лицензия требует подписи автора) — фирменный цветной фон. Файлы pins/<slug>.jpg не хранятся в git, собираются заново."""
+PIN_ACCENT = (255, 214, 64)       # жёлтый: ключевые слова и кнопка
+PIN_HOT = (236, 38, 96)            # розово-красный ярлык TRENDING NOW
+PIN_PANEL = {"trend": (38, 12, 80), "home": (86, 34, 8), "money": (6, 50, 36), "default": (10, 32, 60)}
+PIN_SKIP_HL = {"the", "and", "for", "what", "why", "how", "does", "did", "mean", "meaning", "trend", "meme", "tiktok", "with",
+               "from", "about", "this", "that", "who", "are", "was", "is", "people", "everyone", "saying"}
+
+
+def _pin_words(s):
+    return [w for w in s.split() if w]
+
+
+def pin_image(x, variant=1):
+    """1.12 (01.12): пин для Pinterest 1000x1500, крупнее и заметнее (решение владельца).
+    Сверху картинка страницы целиком и без затемнения; ярлык TRENDING NOW и месяц; снизу сплошная цветная плашка с огромным
+    вопросом, главные слова (поле subject) — жёлтым; внизу адрес сайта и жёлтая кнопка «Read more». variant=2 — «свежий пин»
+    для лучших страниц: плашка сверху, жёлтая, текст чёрный, картинка снизу (Pinterest любит новые картинки к тем же страницам).
+    Фото с Commons не берём (лицензия требует подписи) — вместо них яркий фон с большим «?».
+    Файлы pins/<slug>.jpg (и pins/<slug>-2.jpg) не хранятся в git, собираются заново."""
     if not HAS_PIL:
         return None
-    from PIL import Image, ImageDraw, ImageFilter
+    from PIL import Image, ImageDraw
     title = re.sub(r"\s+", " ", x.get("title") or "").strip()
     if not title:
         return None
     q, mark, tail = title.partition("?")
-    q = (q.strip() + "?") if mark else title
+    if mark:
+        q = q.strip() + "?"
+    elif ":" in title:                                   # «New slang November 2026: 13 words …» -> заголовок до двоеточия
+        q, _, tail = title.partition(":")
+    else:
+        q, tail = title, ""
     tail = tail.strip(" :;—–-")
     im_info = x.get("img") or {}
     if x.get("trend"):
-        theme = PIN_THEMES["trend"]
+        kind = "trend"
     elif PIN_MONEY.search(title):
-        theme = PIN_THEMES["money"]
+        kind = "money"
     elif PIN_HOME.search(title):
-        theme = PIN_THEMES["home"]
+        kind = "home"
     else:
-        theme = PIN_THEMES["default"]
-    bg = None
+        kind = "default"
+    c1, c2 = PIN_THEMES[kind]
+    panel = PIN_PANEL[kind]
+    IMG_H = 800
+    # --- картинка
+    art = None
     if im_info.get("own") or im_info.get("ai"):
         try:
             src = Image.open(os.path.join(OUT, im_info["file"])).convert("RGB")
-            sc = max(PIN_W / src.width, PIN_H / src.height)
+            sc = max(PIN_W / src.width, IMG_H / src.height)
             src = src.resize((int(src.width * sc) + 1, int(src.height * sc) + 1), Image.LANCZOS)
-            l, t = (src.width - PIN_W) // 2, (src.height - PIN_H) // 2
-            bg = src.crop((l, t, l + PIN_W, t + PIN_H))
+            l, t = (src.width - PIN_W) // 2, (src.height - IMG_H) // 2
+            art = src.crop((l, t, l + PIN_W, t + IMG_H))
         except Exception:
-            bg = None
-    if bg is None:
-        bg = Image.new("RGB", (PIN_W, PIN_H))
-        c1, c2 = theme
-        px = bg.load()
-        for yy in range(PIN_H):
+            art = None
+    if art is None:
+        art = Image.new("RGB", (PIN_W, IMG_H))
+        px = art.load()
+        for yy in range(IMG_H):
             for xx in range(0, PIN_W, 4):
-                k = (yy / PIN_H) * 0.75 + (xx / PIN_W) * 0.25
+                k = (yy / IMG_H) * 0.6 + (xx / PIN_W) * 0.4
                 col = tuple(int(c1[i] + (c2[i] - c1[i]) * k) for i in range(3))
-                for d in range(4):
-                    if xx + d < PIN_W:
-                        px[xx + d, yy] = col
-        deco = Image.new("L", (PIN_W, PIN_H), 0)
-        ImageDraw.Draw(deco).text((PIN_W - 520, PIN_H - 980), "?", font=_pin_font(True, 900), fill=38)
-        bg = Image.composite(Image.new("RGB", (PIN_W, PIN_H), (255, 255, 255)), bg, deco)
-        has_photo = False
+                for dd in range(4):
+                    if xx + dd < PIN_W:
+                        px[xx + dd, yy] = col
+        deco = Image.new("L", (PIN_W, IMG_H), 0)
+        ImageDraw.Draw(deco).text((PIN_W // 2 - 230, -40), "?", font=_pin_font(True, 820), fill=70)
+        art = Image.composite(Image.new("RGB", (PIN_W, IMG_H), (255, 255, 255)), art, deco)
+    canvas = Image.new("RGB", (PIN_W, PIN_H), panel if variant == 1 else PIN_ACCENT)
+    FOOT = 120
+    if variant == 1:
+        img_y, panel_top, panel_bottom = 0, IMG_H + 14, PIN_H - FOOT
+        canvas.paste(art, (0, 0))
+        ImageDraw.Draw(canvas).rectangle([0, IMG_H, PIN_W, IMG_H + 14], fill=PIN_ACCENT)
+        text_col, hl_col, tail_col = (255, 255, 255), PIN_ACCENT, (226, 220, 245)
     else:
-        has_photo = True
-    # затемнение под текстом
-    shade = Image.new("L", (PIN_W, PIN_H), 0)
-    sd = ImageDraw.Draw(shade)
-    top = 0 if not has_photo else int(PIN_H * 0.30)
-    for yy in range(top, PIN_H):
-        a = (yy - top) / max(1, PIN_H - top)
-        sd.line([(0, yy), (PIN_W, yy)], fill=int((60 if not has_photo else 40) + (150 if has_photo else 40) * min(1, a * 1.4)))
-    bg = Image.composite(Image.new("RGB", (PIN_W, PIN_H), (0, 0, 0)), bg, shade)
-    d = ImageDraw.Draw(bg)
-    margin, width = 70, PIN_W - 140
-    # ярлык раздела
-    label = "INTERNET TRENDS" if x.get("trend") else "EXPLAINED"
-    lf = _pin_font(True, 34)
+        img_h2 = 640
+        art2 = art.crop((0, (IMG_H - img_h2) // 2, PIN_W, (IMG_H - img_h2) // 2 + img_h2))
+        panel_top, panel_bottom = 0, PIN_H - FOOT - img_h2 - 14
+        canvas.paste(art2, (0, PIN_H - FOOT - img_h2))
+        ImageDraw.Draw(canvas).rectangle([0, PIN_H - FOOT - img_h2 - 14, PIN_W, PIN_H - FOOT - img_h2], fill=(20, 20, 24))
+        text_col, hl_col, tail_col = (20, 20, 24), PIN_HOT, (60, 50, 30)
+    d = ImageDraw.Draw(canvas)
+    margin, width = 60, PIN_W - 120
+    # --- ярлыки: раздел и месяц
+    label = "TRENDING NOW" if x.get("trend") else "EXPLAINED"
+    lf = _pin_font(True, 40)
     lw = d.textlength(label, font=lf)
-    d.rounded_rectangle([margin, 80, margin + lw + 44, 140], radius=30, fill=(255, 255, 255))
-    d.text((margin + 22, 87), label, font=lf, fill=theme[0])
-    # вопрос — подбираем размер
-    for size in (96, 88, 80, 72, 64, 58, 52):
+    ly = 44 if variant == 1 else panel_top + 44
+    d.rounded_rectangle([margin, ly, margin + lw + 52, ly + 74], radius=37, fill=PIN_HOT if variant == 1 else (20, 20, 24))
+    d.text((margin + 26, ly + 10), label, font=lf, fill=(255, 255, 255))
+    when = (x.get("first") or x.get("made") or "")[:10]
+    try:
+        mon = datetime.strptime(when, "%Y-%m-%d").strftime("%b %Y").upper()
+    except Exception:
+        mon = ""
+    if mon and x.get("trend"):
+        mw = d.textlength(mon, font=lf)
+        d.rounded_rectangle([PIN_W - margin - mw - 52, ly, PIN_W - margin, ly + 74], radius=37, fill=(255, 255, 255))
+        d.text((PIN_W - margin - mw - 26, ly + 10), mon, font=lf, fill=(20, 20, 24))
+    # --- огромный вопрос: главные слова жёлтым
+    subj = re.sub(r"\(.*?\)", " ", x.get("subject") or "")
+    hl = {re.sub(r"[^\w#]", "", w.lower()) for w in subj.split()} - PIN_SKIP_HL - {""}
+    top = panel_top + (44 if variant == 1 else 44 + 74 + 36)
+    avail = panel_bottom - top - 36
+    tf = _pin_font(False, 46)
+    for size in (124, 116, 108, 100, 92, 84, 76, 68, 60):
         qf = _pin_font(True, size)
         qlines = _pin_wrap(d, q, qf, width)
-        if len(qlines) <= 6:
+        lh = int(size * 1.12)
+        tlines = _pin_wrap(d, tail, tf, width)[:2] if tail else []
+        need = len(qlines) * lh + (len(tlines) * 60 + 26 if tlines else 0)
+        if len(qlines) <= 5 and need <= avail:
             break
-    tf = _pin_font(False, 46)
-    tlines = _pin_wrap(d, tail, tf, width)[:3] if tail else []
-    qh = len(qlines) * int(size * 1.18)
-    th = len(tlines) * 62 + (30 if tlines else 0)
-    block = qh + th
-    y = (PIN_H - 230 - block) if has_photo else max(220, (PIN_H - block) // 2 - 40)
+    if need > avail:
+        tlines = []
+        need = len(qlines) * lh
+    y = top + max(0, (avail - need) // 2)
+    sp = d.textlength(" ", font=qf)
     for ln in qlines:
-        d.text((margin + 3, y + 3), ln, font=qf, fill=(0, 0, 0))
-        d.text((margin, y), ln, font=qf, fill=(255, 255, 255))
-        y += int(size * 1.18)
+        xx = margin
+        for w in _pin_words(ln):
+            key = re.sub(r"[^\w#]", "", w.lower())
+            d.text((xx, y), w, font=qf, fill=hl_col if key in hl else text_col)
+            xx += d.textlength(w, font=qf) + sp
+        y += lh
     if tlines:
-        y += 30
+        y += 26
         for ln in tlines:
-            d.text((margin, y), ln, font=tf, fill=(253, 230, 138))
-            y += 62
-    # адрес сайта
-    bf = _pin_font(True, 40)
-    d.rectangle([0, PIN_H - 120, PIN_W, PIN_H], fill=(10, 10, 14))
-    d.text((margin, PIN_H - 92), "trendrundown.com", font=bf, fill=(255, 255, 255))
-    rf = _pin_font(False, 32)
-    rt = "Read the full answer"
-    d.text((PIN_W - margin - d.textlength(rt, font=rf), PIN_H - 86), rt, font=rf, fill=(200, 200, 210))
+            d.text((margin, y), ln, font=tf, fill=tail_col)
+            y += 60
+    # --- низ: адрес сайта и кнопка
+    d.rectangle([0, PIN_H - FOOT, PIN_W, PIN_H], fill=(10, 10, 14))
+    bf = _pin_font(True, 42)
+    d.text((margin, PIN_H - FOOT + 34), "trendrundown.com", font=bf, fill=(255, 255, 255))
+    rt = "Read more ›"
+    rf = _pin_font(True, 38)
+    rw = d.textlength(rt, font=rf)
+    d.rounded_rectangle([PIN_W - margin - rw - 56, PIN_H - FOOT + 26, PIN_W - margin, PIN_H - 26], radius=34, fill=PIN_ACCENT)
+    d.text((PIN_W - margin - rw - 28, PIN_H - FOOT + 34), rt, font=rf, fill=(20, 20, 24))
     os.makedirs(os.path.join(OUT, "pins"), exist_ok=True)
-    dst = f"pins/{x['slug']}.jpg"
-    bg.save(os.path.join(OUT, dst), "JPEG", quality=84, optimize=True)
+    dst = f"pins/{x['slug']}.jpg" if variant == 1 else f"pins/{x['slug']}-{variant}.jpg"
+    canvas.save(os.path.join(OUT, dst), "JPEG", quality=86, optimize=True)
     return dst
 
 
@@ -5594,16 +5641,40 @@ def build_site(store):
             if f:
                 made.append((x, f))
         pins = made
+        # 01.12: «свежий пин» — вторая картинка другого вида (variant=2) для страниц, которые уже читают из ChatGPT и соцсетей
+        # (Pinterest показывает новые картинки к тем же страницам охотнее). Один раз на страницу: guid «#pin2» Pinterest
+        # запоминает и второй раз не публикует; ссылка с ?utm_content=pin2 — чтобы видеть в Analytics, что пришли с этого пина.
+        try:
+            seen = {}
+            for r in (store.get("ga") or {}).get("pages_7d") or []:
+                if r[1] in ("AI Assistant", "Organic Social", "Referral") and str(r[0]).startswith("/x/"):
+                    seen[r[0][3:]] = seen.get(r[0][3:], 0) + (r[2] or 0)
+            by_slug = {x["slug"]: x for x, f in pins}
+            for slug in sorted(seen, key=lambda k: -seen[k]):
+                if len([1 for x, f in pins if f.endswith("-2.jpg")]) >= 8:
+                    break
+                x = by_slug.get(slug)
+                if x is None or seen[slug] < 3 or not x.get("trend"):
+                    continue
+                f2 = pin_image(x, 2)
+                if f2:
+                    pins.insert(0, (dict(x, _pin2=True), f2))
+        except Exception as e:
+            log(f"свежие пины: {e}")
 
         def pdate(x):
             try:
                 return datetime.fromisoformat((x.get("first") or x.get("made")).replace("Z", "+00:00")).strftime("%a, %d %b %Y %H:%M:%S +0000")
             except Exception:
                 return ""
+        today_rss = datetime.now(timezone.utc).strftime("%a, %d %b %Y 00:00:00 +0000")
         w("pins.xml", '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
           f"<title>{SITE_NAME}: explained</title><link>{SITE_URL}</link><description>Internet trends, slang and everyday questions, explained.</description>"
-          + "".join(f"<item><title>{E(x['title'][:100])}</title><link>{SITE_URL}/x/{x['slug']}</link><guid>{SITE_URL}/x/{x['slug']}</guid>"
-                    f"<description>{E((x.get('answer') or '')[:480])}</description><pubDate>{pdate(x)}</pubDate>"
+          + "".join(f"<item><title>{E(x['title'][:100])}</title>"
+                    + (f"<link>{SITE_URL}/x/{x['slug']}?utm_source=pinterest&amp;utm_medium=social&amp;utm_content=pin2</link>"
+                       f"<guid>{SITE_URL}/x/{x['slug']}#pin2</guid>" if x.get("_pin2") else
+                       f"<link>{SITE_URL}/x/{x['slug']}</link><guid>{SITE_URL}/x/{x['slug']}</guid>")
+                    + f"<description>{E((x.get('answer') or '')[:480])}</description><pubDate>{pdate(x) if not x.get('_pin2') else today_rss}</pubDate>"
                     f'<enclosure url="{SITE_URL}/{E(f)}" type="image/jpeg" length="0"/>'
                     f'<media:content url="{SITE_URL}/{E(f)}" medium="image"/></item>' for x, f in pins)
           + "</channel></rss>")
