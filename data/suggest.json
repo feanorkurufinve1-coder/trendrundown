@@ -21176,55 +21176,51 @@
   ]
  },
  "did-bronson-reed-die": {
-  "time": "2026-11-30T02:46:56+00:00",
+  "time": "2026-12-01T03:01:45+00:00",
   "query": "did bronson reed die",
   "in_suggest": true,
   "suggest": {
    "bronson reed": [
     "bronson reed",
     "bronson reed cause of death",
-    "bronson reed death",
     "bronson reed wife",
+    "bronson reed death",
     "bronson reed injury",
-    "bronson reed wwe",
-    "bronson reed died",
-    "bronson reed tribute",
     "bronson reed action figure",
-    "bronson reed injury crown jewel"
+    "bronson reed crown jewel injury",
+    "bronson reed died",
+    "bronson reed wwe",
+    "bronson reed death reason"
    ],
    "who is bronson reed": [
     "who is bronson reed",
-    "who is bronson reed married to",
-    "who is bronson reed's wife",
+    "who is bronson reeds wife",
     "who is bronson reed related to",
-    "who is bronson reed the wrestler",
-    "who is bronson reed and how did he die",
-    "who is bronson reeds dad",
-    "who is bronson reed's best friend",
-    "who is bronson reed's dad",
-    "who is bronson reed dating"
+    "who is bronson reed dating",
+    "who is bronson reed's father",
+    "who is bronson reed married to",
+    "who is bronson reed's tag team partner",
+    "who is bronson reed's partner",
+    "who is bronson reed in wwe",
+    "who is bronson reed's brother"
    ],
    "did bronson reed die": [
     "did bronson reed die",
     "did bronson reed die from wwe",
     "did bronson reed die in saudi arabia",
-    "did bronson reed die today",
-    "did bronson reed died yesterday",
-    "did bronson reed die in the ring",
-    "did bronson reed die from blood clots",
     "did bronson reed die at home",
-    "did bronson reed die at home or in the hospital",
-    "did bronson reed die how did he die"
+    "did bronson reed die from wrestling",
+    "did bronson reed die from his injuries at crown jewel",
+    "did bronson reed die today",
+    "did bronson reed die from a wrestling injury",
+    "did bronson kill anyone",
+    "how old is bronson reed"
    ],
    "bronson reed die": [
     "bronson reed died",
     "bronson reed died reason",
-    "bronson reed dies at 38",
-    "bronson reed died why",
-    "bronson reed died cause of death",
     "bronson reed diet",
-    "bronson reed died wwe wrestler",
-    "bronson reed died today",
+    "bronson reed died in saudi arabia",
     "did bronson reed die"
    ]
   },
@@ -21235,6 +21231,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
