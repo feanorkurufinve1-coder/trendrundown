@@ -1195,7 +1195,7 @@
   ]
  },
  "all-mlb-team": {
-  "time": "2026-11-30T16:33:58+00:00",
+  "time": "2026-12-01T16:48:39+00:00",
   "query": "what is the all-mlb team",
   "in_suggest": true,
   "suggest": {
@@ -1221,7 +1221,7 @@
     "what is the all mlb team award",
     "what is a mlb expansion team",
     "what all mlb teams are in the playoffs",
-    "what is a mlb farm team"
+    "what is a rare mlb team"
    ],
    "what is the all-mlb team": [
     "what is the all-mlb team",
@@ -1232,15 +1232,11 @@
     "what is the value of all mlb teams",
     "what is the all star team mlb",
     "what is the all time best mlb team",
-    "what is the mlb all postseason team",
-    "what is the value of all mlb teams combined"
+    "what is the value of all mlb teams combined",
+    "what is every mlb team"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -1292,11 +1288,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "hank-aaron-award": {
-  "time": "2026-11-30T16:34:02+00:00",
+  "time": "2026-12-01T16:48:45+00:00",
   "query": "what is the hank aaron award",
   "in_suggest": true,
   "suggest": {
@@ -1304,9 +1304,9 @@
     "hank aaron award",
     "hank aaron award winners",
     "hank aaron award 2026",
+    "hank aaron award finalists 2026",
     "hank aaron award winner 2026",
     "hank aaron award voting",
-    "hank aaron award finalists 2026",
     "hank aaron award finalists",
     "hank aaron award meaning",
     "hank aaron award nominees",
@@ -1337,10 +1337,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -1391,11 +1387,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "how-cy-young-is-voted": {
-  "time": "2026-11-30T16:34:09+00:00",
+  "time": "2026-12-01T16:48:52+00:00",
   "query": "how is the cy young award voted",
   "in_suggest": true,
   "suggest": {
@@ -1415,10 +1415,10 @@
     "cy young award voting",
     "cy young award voting 2025",
     "cy young award voting results",
+    "cy young award voting 2026",
     "cy young award voting history",
     "cy young award voting by year",
     "cy young award voting 2024",
-    "cy young award voting 2026",
     "what is a cy pres award"
    ],
    "how is the cy young award voted": [
@@ -1428,21 +1428,17 @@
     "cy young award voting",
     "cy young award voting 2025",
     "cy young award voting results",
+    "cy young award voting 2026",
     "cy young award voting history",
     "cy young award voting by year",
     "cy young award voting 2024",
     "cy young award vote totals",
-    "cy young award voting 2026",
     "cy young winners voting",
     "cy young award 2025 voting results"
    ]
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -1493,24 +1489,30 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "maine-2nd-district-ranked-choice": {
-  "time": "2026-11-30T16:34:21+00:00",
+  "time": "2026-12-01T16:49:06+00:00",
   "query": "why is maine 2nd district going to ranked choice",
   "in_suggest": false,
   "suggest": {
    "maine's 2nd congressional district ranked-choice tabulation": [],
    "what is maine's 2nd congressional district ranked-choice tabulation": [],
    "why is maine 2nd district going to ranked choice": [],
-   "maine 2nd district going ranked choice": []
+   "maine 2nd district going ranked choice": [
+    "maine 2nd district ranked choice",
+    "how does ranked choice work in maine",
+    "what is the second district in maine",
+    "maine 2nd district results",
+    "where is the 2nd district in maine"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -1562,11 +1564,15 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "mlb-manager-of-the-year-voting": {
-  "time": "2026-11-30T16:34:24+00:00",
+  "time": "2026-12-01T16:49:09+00:00",
   "query": "how is mlb manager of the year voted",
   "in_suggest": false,
   "suggest": {
@@ -1580,22 +1586,18 @@
     "al manager of the year voting 2025",
     "mlb coach of the year voting",
     "mlb manager of the year 2025 voting results",
-    "mlb manager of the year list"
+    "al manager of the year 2026 voting"
    ],
    "what is mlb manager of the year voting": [
     "mlb manager of the year voting",
-    "mlb manager of the year voting 2025",
     "mlb manager of the year voting results",
+    "mlb manager of the year voting 2025",
     "mlb manager of the year list"
    ],
    "how is mlb manager of the year voted": [],
    "mlb manager year voted": []
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -1647,19 +1649,23 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "mlb-rookie-eligibility": {
-  "time": "2026-11-30T16:34:27+00:00",
+  "time": "2026-12-01T16:49:12+00:00",
   "query": "what makes a player a rookie in mlb",
   "in_suggest": true,
   "suggest": {
    "mlb rookie eligibility": [
     "mlb rookie eligibility",
     "mlb rookie eligibility rules",
-    "mlb rookie eligibility requirements",
     "mlb rookie eligibility 2026",
+    "mlb rookie eligibility requirements",
     "mlb rookie eligibility date",
     "mlb rookie eligibility pitchers",
     "mlb rookie eligibility 2025",
@@ -1684,10 +1690,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -1738,25 +1740,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "murder-in-galicia-true-story": {
-  "time": "2026-11-30T16:34:30+00:00",
+  "time": "2026-12-01T16:49:15+00:00",
   "query": "is murder in galicia a true story",
   "in_suggest": true,
   "suggest": {
    "murder in galicia": [
     "murder in galicia",
-    "murder in galicia true story",
     "murder in galicia netflix",
+    "murder in galicia reviews",
+    "murder in galicia cast",
+    "murder in galicia 2026 review",
     "murder in galicia 2026",
     "murder in galicia netflix review",
-    "murder in galicia judge",
-    "murder in galicia review",
+    "murder in galicia rotten tomatoes",
     "murder in galicia series",
-    "murder in galicia imdb",
-    "murder in galicia netflix cast"
+    "murder in galicia 2026 cast"
    ],
    "what is murder in galicia": [
     "what is murder in galicia about",
@@ -1768,21 +1774,24 @@
    ],
    "is murder in galicia a true story": [
     "is murder in galicia a true story",
+    "is murder in galicia based on a true story",
     "where was the rosary murders filmed",
     "where is murdoch murders filmed",
     "was allan hawco in murdoch mysteries"
    ],
    "murder galicia true story": [
     "murder in galicia true story",
-    "is the rosary murders a true story",
+    "murder in galicia true story who died",
+    "murder in galicia netflix true story",
+    "murder in galicia 2026 true story",
+    "unprotected murder in galicia true story",
+    "murder in galicia netflix true story wikipedia",
+    "murder in galicia true story wikipedia",
+    "murder in galicia based on true story",
     "where is murdoch murders filmed"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -1833,6 +1842,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -2120,7 +2133,7 @@
   ]
  },
  "alicias-law-the-good-wife": {
-  "time": "2026-11-30T16:33:57+00:00",
+  "time": "2026-12-01T16:48:38+00:00",
   "query": "is alicia's law based on the good wife",
   "in_suggest": true,
   "suggest": {
@@ -2128,40 +2141,45 @@
     "alicia's law",
     "alicia's law netflix",
     "alicia's law netflix cast",
-    "alicia's law movie",
-    "alicia's law show",
-    "alicia's law review",
-    "alicia's law netflix reviews",
-    "alicia's law netflix rating",
-    "alicia's law pa",
-    "alicia's law cast"
+    "alicia's law cast",
+    "alicia's law netflix review",
+    "alicia's law netflix episodes",
+    "alicia's law reviews",
+    "alicia's law tv series",
+    "alicia's law netflix cast season 1",
+    "alicia's law rotten tomatoes"
    ],
    "what is alicia's law": [
     "what is alicia's law",
     "what is alicia's law on netflix about",
     "what is alice law",
+    "what is the series alicia's law about",
+    "what is the movie alicia's law about",
     "who is alicia andrews lawyer",
     "what ethnicity is alice law in katabasis",
     "what race is alice law katabasis",
     "what ethnicity is alice law",
-    "what is alicia keys legal name",
-    "what kind of lawyer is alicia florrick",
-    "does alicia sleep with finn"
+    "what is alicia keys legal name"
    ],
    "is alicia's law based on the good wife": [
     "is alicia's law based on the good wife",
+    "is alicia's law the good wife",
+    "is alicia's law like the good wife",
+    "alicia's law similar.to.the good.wife",
     "do alicia and will get together in the good wife",
     "is alicia florrick a good person",
     "is alicia florrick in the good fight",
     "is alicia florrick mentioned in the good fight"
    ],
-   "alicia's law based good wife": []
+   "alicia's law based good wife": [
+    "alicia's law based on the good wife",
+    "alicia's law good wife",
+    "who does alicia florrick end up with",
+    "who is alicia florrick new love interest",
+    "what happened to alicia florrick in the good wife"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     false
@@ -2213,11 +2231,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "edgar-martinez-award": {
-  "time": "2026-11-30T16:34:01+00:00",
+  "time": "2026-12-01T16:48:44+00:00",
   "query": "what is the edgar martinez award",
   "in_suggest": true,
   "suggest": {
@@ -2251,10 +2273,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -2305,11 +2323,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "how-is-speaker-of-the-house-elected": {
-  "time": "2026-11-30T16:34:12+00:00",
+  "time": "2026-12-01T16:48:55+00:00",
   "query": "how is the speaker of the house elected",
   "in_suggest": true,
   "suggest": {
@@ -2343,20 +2365,16 @@
     "house speaker elected",
     "house speaker election 2026",
     "house speaker election 2025",
-    "house speaker election 2023",
-    "house speaker election 2024",
-    "house speaker election 2025 live",
-    "speaker election house of commons",
     "house speaker election process",
+    "house speaker election 2027",
+    "house speaker election date",
+    "house speaker election 2023",
     "house speaker election results",
-    "speaker of the house elected president"
+    "house speaker election 2024",
+    "house speaker election 2025 live"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -2408,11 +2426,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "lame-duck-session": {
-  "time": "2026-11-30T16:34:18+00:00",
+  "time": "2026-12-01T16:49:01+00:00",
   "query": "what is a lame duck session",
   "in_suggest": true,
   "suggest": {
@@ -2426,12 +2448,13 @@
    ],
    "what is lame duck session of congress": [
     "what is lame duck session of congress",
-    "what happens during a lame duck session of congress"
+    "what happens during a lame duck session of congress",
+    "what does lame duck session in congress mean"
    ],
    "what is a lame duck session": [
     "what is a lame duck session",
-    "what is a lame duck session of congress",
     "what is a lame duck session in government",
+    "what is a lame duck session in congress",
     "what is a lame duck session in politics",
     "what is a lame duck session mean",
     "what is a lame duck session in congress mean",
@@ -2444,20 +2467,16 @@
     "lame duck session",
     "lame duck session of congress",
     "lame duck session 2026",
-    "lame duck session agenda",
+    "lame duck session definition",
+    "lame duck session illinois",
     "lame duck session congress meaning",
     "lame duck session dates",
-    "lame duck session illinois",
-    "lame duck session priorities",
-    "lame duck session nc",
-    "lame duck session news"
+    "lame duck session agenda",
+    "lame duck session means",
+    "lame duck session priorities"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -2509,11 +2528,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "mlb-posting-system": {
-  "time": "2026-11-30T16:34:25+00:00",
+  "time": "2026-12-01T16:49:11+00:00",
   "query": "what is the posting system in mlb",
   "in_suggest": true,
   "suggest": {
@@ -2523,6 +2546,9 @@
     "npb mlb posting system",
     "mlb japanese posting system",
     "how does mlb posting system work",
+    "mlb posting system是什么",
+    "mlb posting system是什麼",
+    "mlb posting system 中文",
     "mlb post schedule",
     "mlb tag up rule"
    ],
@@ -2543,17 +2569,15 @@
     "posting system baseball",
     "japanese posting system mlb",
     "mlb posting system rules",
+    "mlb’s posting system",
+    "posting system mlb 中文",
+    "posting system mlb 是什麼",
+    "posting system mlb 是什么",
     "mlb post schedule",
-    "mlb tag up rule",
-    "baseball tag up rule",
-    "mlb post game schedule"
+    "mlb tag up rule"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -2604,6 +2628,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -3093,40 +3121,36 @@
   ]
  },
  "carter-faith": {
-  "time": "2026-11-30T16:33:59+00:00",
+  "time": "2026-12-01T16:48:40+00:00",
   "query": "who is carter faith",
   "in_suggest": true,
   "suggest": {
    "carter faith": [
     "carter faith",
-    "carter faith tour",
+    "carter faith sails",
     "carter faith music",
-    "carter faith nothin’ better to do",
-    "carter faith age",
-    "carter faith husband",
+    "carter faith tour",
     "carter faith songs",
-    "carter faith setlist",
-    "carter faith top songs",
-    "carter faith nothin’ better to do lyrics"
+    "carter faith husband",
+    "carter faith age",
+    "carter faith nothin’ better to do",
+    "carter faith movie",
+    "carter faith parents"
    ],
    "who is carter faith": [
     "who is carter faith",
     "who is carter faith related to",
     "who is carter faith dating",
     "who is carter faith parents",
-    "who is carter faith country singer",
-    "who is carter faiths mom",
-    "who is carter faith opening for",
+    "who is carter faith's mother",
+    "who is carter faith touring with",
     "who is carter faith signed to",
-    "who is carter faith married to",
-    "who is carter faith touring with"
+    "who is carter faith country singer",
+    "who is carter faith opening for",
+    "how old is carter faith"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -3177,34 +3201,40 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
  },
  "harlem-park-three": {
-  "time": "2026-11-30T16:34:04+00:00",
+  "time": "2026-12-01T16:48:46+00:00",
   "query": "where are the harlem park three now",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "harlem park three": [
     "harlem park three",
-    "harlem park three case",
     "harlem park three movie",
-    "harlem park 3 documentary",
+    "harlem park three case",
+    "harlem park three documentary",
+    "harlem park three lawsuit",
+    "harlem park three reddit",
+    "harlem park three today",
+    "harlem park three where are they now",
     "harlem park 3 baltimore",
-    "is central park in harlem",
-    "is there free parking at central park",
-    "is central harlem dangerous"
+    "harlem park 3 settlement"
    ],
    "what is harlem park three": [],
-   "where are the harlem park three now": [],
+   "where are the harlem park three now": [
+    "where are the harlem park three now",
+    "where are the harlem 5 now",
+    "is harlem near central park"
+   ],
    "harlem park three now": []
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -3256,40 +3286,45 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "heartland-netflix-cast": {
-  "time": "2026-11-30T16:34:07+00:00",
+  "time": "2026-12-01T16:48:49+00:00",
   "query": "who is in the cast of heartland",
   "in_suggest": true,
   "suggest": {
    "heartland": [
     "heartland",
     "heartland cast",
-    "heartland 2026",
     "heartland season 20",
-    "heartland movie",
-    "heartland movie 2026",
-    "heartland season 19",
-    "heartland 2026 cast",
+    "heartland 2026",
+    "heartland netflix",
     "heartland credit union",
-    "heartland bank"
+    "heartland season 19",
+    "heartland bank",
+    "heartland movie",
+    "heartland dental"
    ],
    "what is heartland": [
     "what is heartland about",
-    "what is heartland streaming on",
     "what is heartland about on netflix",
-    "what is heartland dental",
+    "what is heartland streaming on",
     "what is heartland rated",
+    "what is heartland movie about",
+    "what is heartland dental",
     "what is heartland rock",
     "what is heartland america",
-    "what is heartland payment systems",
-    "what is heartland finances",
-    "what is heartland season 20 on"
+    "what is heartland season 20 on",
+    "what is heartland payment systems"
    ],
    "who is in the cast of heartland": [
     "who is in the cast of heartland",
+    "who is in the cast of heartland the movie",
     "who is the cast of heartland season 19",
     "who is the cast of heartland season 17",
     "who is the cast of heartland season 20",
@@ -3297,27 +3332,22 @@
     "who is the current cast of heartland",
     "what is the cast of heartland doing now",
     "who is the cast of christmas in the heartland",
-    "what actors are in heartland",
-    "are any of the actors on heartland related"
+    "cast of actors in heartland"
    ],
    "cast heartland": [
     "cast heartland",
+    "cast heartland movie",
     "cast heartland season 19",
     "cast heartland season 1",
-    "cast heartland season 18",
     "cast heartland netflix",
+    "cast heartland 2026",
+    "cast heartland season 18",
     "cast heartland season 17",
-    "cast heartland season 2",
-    "cast heartland season 5",
-    "cast heartland season 20",
-    "cast heartland season 16"
+    "cast heartland movie netflix",
+    "cast heartland season 20"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -3369,11 +3399,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "how-are-grammy-nominations-decided": {
-  "time": "2026-11-30T16:34:08+00:00",
+  "time": "2026-12-01T16:48:51+00:00",
   "query": "how are grammy nominations decided",
   "in_suggest": true,
   "suggest": {
@@ -3383,11 +3417,11 @@
     "grammy nominations 2026",
     "grammy nominations 2027 predictions",
     "grammy nominations predictions",
-    "grammy nominations 2027 rap",
     "grammy nominations 2027 voting",
-    "grammy nominations 2025",
+    "grammy nominations 2027 list",
+    "grammy nominations 2027 album of the year",
     "grammy nominations announcement",
-    "grammy nominations 2027 list"
+    "grammy nominations 2027 best new artist"
    ],
    "what is grammy nominations": [
     "what is grammy nominations",
@@ -3412,10 +3446,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -3466,25 +3496,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "how-is-senate-majority-leader-chosen": {
-  "time": "2026-11-30T16:34:11+00:00",
+  "time": "2026-12-01T16:48:54+00:00",
   "query": "how is the senate majority leader chosen",
   "in_suggest": true,
   "suggest": {
    "senate majority leader": [
     "senate majority leader",
     "senate majority leader vote",
+    "senate majority leader election",
     "senate majority leader kalshi",
     "senate majority leader odds",
-    "senate majority leader race",
-    "senate majority leader election",
     "senate majority leader vote date",
-    "senate majority leader 2027",
-    "senate majority leader john thune",
-    "senate majority leader democrat"
+    "senate majority leader polymarket",
+    "senate majority leader race",
+    "senate majority leader vote time",
+    "senate majority leader candidates"
    ],
    "what is senate majority leader": [
     "what is senate majority leader",
@@ -3493,35 +3527,33 @@
     "what is senate minority leader",
     "what is senate majority whip",
     "what is senate majority whip mean",
-    "what state is senate majority leader john thune from",
     "what is the senate majority leader role",
-    "what is the senate majority leaders job",
-    "what is a senate majority leader simple definition"
+    "what is a senate majority leader simple definition",
+    "what is senate deputy majority leader",
+    "what is the senate majority leader responsibilities"
    ],
    "how is the senate majority leader chosen": [
     "how is the senate majority leader chosen",
     "how is the senate minority leader chosen",
     "how is the us senate majority leader chosen",
     "how is the senate majority leader elected",
-    "how is senate minority leader elected",
+    "how is the senate minority leader elected",
     "how often is the senate majority leader elected",
+    "how is a new senate majority leader chosen",
     "is the senate majority leader elected or appointed",
     "how are the house and senate majority leaders chosen",
-    "how is the senate majority leader decided"
+    "how does senate majority leader elected"
    ],
    "senate majority leader chosen": [
     "senate majority leader chosen",
     "senate majority leader elected",
-    "how is the us senate majority leader chosen",
-    "how does senate majority leader get chosen",
+    "how is us senate majority leader chosen",
+    "senate majority leader how are they chosen",
+    "when is the new senate majority leader chosen",
     "is there a senate majority leader"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -3573,37 +3605,41 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "i-play-rocky-true-story": {
-  "time": "2026-11-30T16:34:14+00:00",
+  "time": "2026-12-01T16:48:57+00:00",
   "query": "is i play rocky a true story",
   "in_suggest": true,
   "suggest": {
    "i play rocky": [
     "i play rocky",
     "i play rocky cast",
-    "i play rocky reviews",
     "i play rocky showtimes",
-    "i play rocky box office",
     "i play rocky release date",
-    "i play rocky streaming",
+    "i play rocky reviews",
+    "i play rocky box office",
     "i play rocky trailer",
+    "i play rocky where to watch",
     "i play rocky rotten tomatoes",
-    "i play rocky near me"
+    "i play rocky streaming"
    ],
    "what is i play rocky": [
     "what is i play rocky about",
     "what is i play rocky rated",
     "what is i play rocky based on",
     "what is i play rocky all about",
-    "what is i play rocky movie",
     "what is i play rocky streaming on",
+    "what is i play rocky movie",
+    "what is i play rocky supposed to be about",
     "what is i play rocky film about",
-    "what is i play rocky reviews",
-    "what is rocky available on",
-    "who was supposed to play rocky"
+    "what is i play rocky on rotten tomatoes",
+    "what is i play rocky reviews"
    ],
    "is i play rocky a true story": [
     "is i play rocky a true story",
@@ -3620,6 +3656,7 @@
     "is i play rocky a real story",
     "is i play rocky a true story about sylvester stallone",
     "i play rocky movie based on true story",
+    "is i play rocky a true story wikipedia",
     "is rocky based on a true story",
     "did rocky die in real life",
     "is rocky based on a real person",
@@ -3629,10 +3666,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -3683,51 +3716,52 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "is-leonida-a-real-place": {
-  "time": "2026-11-30T16:34:15+00:00",
+  "time": "2026-12-01T16:48:58+00:00",
   "query": "is leonida a real place",
   "in_suggest": true,
   "suggest": {
    "leonida": [
     "leonida",
     "leonida wild white tom",
-    "leonida carrier warehouse",
     "leonida map",
+    "leonida carrier warehouse",
     "leonida black panther gta 6",
-    "leonida state prison",
     "leonida gta",
-    "leonida white tom",
     "leonida black panther",
-    "leonida keys"
+    "leonida state prison",
+    "leonida map gta 6",
+    "leonidas chocolate"
    ],
    "what is leonida": [
-    "what is leonida",
     "what is leonida in gta 6",
+    "what is leonida",
+    "what is leonida wild white tom",
     "what is leonida based on",
-    "what is leonida gta",
+    "what is leonida in gta",
     "what is leonidas known for",
-    "what is leonidas last name",
-    "what is leonida economy",
-    "what is leonida based on gta 6",
-    "what is leonida keys based on",
-    "what is leonida in gta vi"
+    "what is leonida in gta vi",
+    "what is leonida supposed to be",
+    "what is leonida named after",
+    "what is leonida in gta 6 based on"
    ],
    "is leonida a real place": [
     "is leonida a real place",
+    "is leonida a real place in florida",
     "is husavik a real place"
    ],
    "leonida real place": [
-    "leonida real place"
+    "leonida real places"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -3779,11 +3813,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "most-mvp-awards-mlb": {
-  "time": "2026-11-30T16:34:28+00:00",
+  "time": "2026-12-01T16:49:14+00:00",
   "query": "who has the most mvp awards in mlb history",
   "in_suggest": true,
   "suggest": {
@@ -3793,9 +3831,9 @@
     "mlb mvp award date",
     "mlb mvp award winners",
     "mlb mvp award announcement",
+    "mlb mvp award name",
     "mlb mvp awards by year",
     "mlb mvp award odds",
-    "mlb mvp award name",
     "mlb mvp award announcement date",
     "mlb mvp award ceremony"
    ],
@@ -3820,20 +3858,18 @@
     "who holds the record for the most mvp awards in major league baseball history",
     "which player has won the most mvp awards in major league baseball history",
     "who has the most mvp in mlb history",
+    "who has won the most mvp in baseball",
     "who has won the most mlb mvps"
    ],
    "has most mvp awards mlb history": [
     "most mvp awards mlb history",
     "who has the most mvp awards in mlb history",
     "who has won the most mvp awards in mlb history",
-    "who has the most mvp in mlb history"
+    "who has the most mvp in mlb history",
+    "who has won the most mvp in baseball"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -3884,6 +3920,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -6038,31 +6078,31 @@
   ]
  },
  "cma-awards-2026-date": {
-  "time": "2026-11-30T16:34:00+00:00",
+  "time": "2026-12-01T16:48:41+00:00",
   "query": "when are the cma awards 2026",
   "in_suggest": true,
   "suggest": {
    "cma awards 2026": [
     "cma awards 2026",
     "cma awards 2026 tickets",
-    "cma awards 2026 where to watch",
     "cma awards 2026 nominees",
     "cma awards 2026 performers",
     "cma awards 2026 nominations",
     "cma awards 2026 date",
     "cma awards 2026 host",
     "cma awards 2026 voting",
-    "cma awards 2026 schedule"
+    "cma awards 2026 where to watch",
+    "cma awards 2026 taylor swift"
    ],
    "what is cma awards 2026": [
     "what is cma awards 2026",
     "what time is cma awards 2026",
-    "what channel is cma awards 2026 on",
     "what day is cma awards 2026",
     "what date is cma awards 2026",
+    "what channel is cma awards 2026 on",
     "what channel is country music awards 2026",
-    "what time is the country music awards 2026",
     "what day is the country music awards 2026",
+    "what time is the country music awards 2026",
     "what channel is cma awards on tonight 2026"
    ],
    "when are the cma awards 2026": [
@@ -6070,18 +6110,15 @@
     "when are the cma awards 2026 on tv",
     "when are the cma awards 2026 schedule",
     "when are the cma awards 2026 nominations",
+    "when are the cma awards 2026 time",
     "when are the cma awards 2026 pacific time",
     "when are the cma awards 2026 nominees",
     "when are the cma awards 2026 tickets price",
     "when are the cma awards 2026 lineup",
-    "what date are the cma awards"
+    "when are the cma awards 2026 australia"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -6133,17 +6170,22 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "has-a-defense-secretary-been-impeached": {
-  "time": "2026-11-30T16:34:05+00:00",
+  "time": "2026-12-01T16:48:48+00:00",
   "query": "has a defense secretary ever been impeached",
   "in_suggest": true,
   "suggest": {
    "impeachment of cabinet secretaries": [
     "impeachment of cabinet secretaries",
     "impeachment of cabinet members",
+    "how impeachment of cabinet secretary works",
     "can a cabinet secretary be impeached",
     "what are the cabinet secretaries",
     "can congress remove cabinet secretaries",
@@ -6152,21 +6194,20 @@
    "what is impeachment of cabinet secretaries": [],
    "has a defense secretary ever been impeached": [
     "has a defense secretary ever been impeached",
-    "has a secretary of defense ever been impeached before",
+    "has a defense secretary been impeached before",
+    "has a defense secretary been impeached",
+    "has a secretary of defense ever been impeached in the united states",
     "has a justice ever been impeached",
     "has a federal judge ever been impeached"
    ],
    "has defense secretary ever been impeached": [
-    "has a defense secretary ever been impeached",
+    "has defense secretary ever been impeached",
     "has a secretary of defense ever been impeached before",
+    "has any secretary of defense ever been impeached",
     "how many cabinet members have been impeached"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -6218,11 +6259,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "is-thomas-massie-a-republican": {
-  "time": "2026-11-30T16:34:17+00:00",
+  "time": "2026-12-01T16:49:00+00:00",
   "query": "is thomas massie a republican or democrat",
   "in_suggest": true,
   "suggest": {
@@ -6230,12 +6275,12 @@
     "thomas massie",
     "thomas massie political views",
     "thomas massie net worth",
+    "thomas massie x",
     "thomas massie trump",
     "thomas massie wife",
     "thomas massie election",
-    "thomas massie policies",
     "thomas massie election 2026",
-    "thomas massie twitter",
+    "thomas massie policies",
     "thomas massie district"
    ],
    "who is thomas massie": [
@@ -6248,13 +6293,13 @@
     "who is thomas massie congressman",
     "who is thomas massie married to",
     "who is thomas massie funded by",
-    "who is thomas massie and what does he stand for"
+    "who is thomas massie being replaced by"
    ],
    "is thomas massie a republican or democrat": [
     "is thomas massie a republican or democrat",
     "is tom massie a republican or democrat",
     "is congressman thomas massie a republican or democrat",
-    "is representative thomas massie a democrat or republican",
+    "is representative thomas massie a republican or democrat",
     "is thomas massie a republican",
     "is thomas massie a libertarian",
     "did thomas massie win the primary",
@@ -6270,10 +6315,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -6324,11 +6365,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "latin-grammys-vs-grammys": {
-  "time": "2026-11-30T16:34:20+00:00",
+  "time": "2026-12-01T16:49:03+00:00",
   "query": "what is the difference between the latin grammys and the grammys",
   "in_suggest": false,
   "suggest": {
@@ -6336,13 +6381,13 @@
     "latin grammy awards 2026",
     "latin grammy awards",
     "latin grammy awards 2026 tickets",
-    "latin grammy awards 2026 where to watch",
+    "latin grammy awards 2026 streaming",
     "latin grammy awards tickets",
     "latin grammy awards 2026 date",
+    "latin grammy awards winners",
     "latin grammy awards 2025",
     "latin grammy awards 2026 performers",
-    "latin grammy awards performers",
-    "latin grammy awards nominees"
+    "latin grammy awards 2026 where to watch"
    ],
    "what is latin grammy awards": [
     "what is latin grammy awards",
@@ -6359,10 +6404,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    false
-   ],
-   [
     "2026-11-18",
     false
    ],
@@ -6413,25 +6454,29 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    false
    ]
   ]
  },
  "medicaid-work-requirements-start-date": {
-  "time": "2026-11-30T16:34:23+00:00",
+  "time": "2026-12-01T16:49:08+00:00",
   "query": "when do medicaid work requirements start",
   "in_suggest": true,
   "suggest": {
    "medicaid work requirements": [
     "medicaid work requirements",
+    "medicaid work requirements delay",
     "medicaid work requirements 2027",
     "medicaid work requirements by state",
     "medicaid work requirements 2026",
-    "medicaid work requirements delay",
     "medicaid work requirements pa",
     "medicaid work requirements illinois",
     "medicaid work requirements reddit",
     "medicaid work requirements ohio",
-    "medicaid work requirements michigan"
+    "medicaid work requirements washington state"
    ],
    "what is medicaid work requirements": [
     "what is medicaid work requirements",
@@ -6447,20 +6492,20 @@
    ],
    "when do medicaid work requirements start": [
     "when do medicaid work requirements start",
+    "when do medicaid work requirements start in iowa",
+    "when do medicaid work requirements start in michigan",
     "when do medicaid work requirements start in california",
     "when do medicaid work requirements start in ohio",
-    "when do medicaid work requirements start in michigan",
     "when do medicaid work requirements start in pennsylvania",
     "when do medicaid work requirements start in new york",
-    "when do medicaid work requirements start in iowa",
     "when do medicaid work requirements start in kentucky",
     "when do medicaid work requirements start in virginia",
     "when do medicaid work requirements start in illinois"
    ],
    "medicaid work requirements start": [
     "medicaid work requirements start date",
-    "medicaid work requirements start",
     "medicaid work requirements starting in 2027",
+    "medicaid work requirements start",
     "iowa medicaid work requirements start date",
     "when does medicaid work requirements start",
     "when will medicaid work requirements start",
@@ -6472,10 +6517,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    true
-   ],
-   [
     "2026-11-18",
     true
    ],
@@ -6526,25 +6567,29 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "national-book-awards-2026": {
-  "time": "2026-11-30T16:34:31+00:00",
+  "time": "2026-12-01T16:49:17+00:00",
   "query": "when are the national book awards 2026",
   "in_suggest": true,
   "suggest": {
    "national book awards 2026": [
     "national book awards 2026",
     "national book awards 2026 longlist",
+    "national book awards 2026 winners list",
     "national book awards 2026 finalists",
     "national book awards 2026 fiction",
     "national book awards 2026 nonfiction",
-    "national book awards 2026 poetry",
+    "national book awards 2026 winners",
     "national book awards 2026 fiction longlist",
     "national book awards 2026 dates",
-    "national book awards 2026 nominees",
-    "national book awards 2026 host"
+    "national book awards 2026 poetry"
    ],
    "what is national book awards 2026": [
     "national book awards 2026",
@@ -6552,21 +6597,17 @@
     "national book awards 2026 winners list",
     "national book awards 2026 finalists",
     "national book awards 2026 dates",
+    "national book awards 2026 readers poll",
     "national book awards 2026 shortlist",
     "national book awards 2026 winners",
     "national book awards 2026 judges",
-    "national book awards 2026 philippines",
-    "national book awards 2026 nominees"
+    "national book awards 2026 philippines"
    ],
    "when are the national book awards 2026": [
     "when are the national book awards 2026"
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -6618,11 +6659,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "planet-alignment-november-2026": {
-  "time": "2026-11-30T16:34:32+00:00",
+  "time": "2026-12-01T16:49:18+00:00",
   "query": "is there a planet alignment in november 2026",
   "in_suggest": false,
   "suggest": {
@@ -6631,6 +6676,7 @@
    "is there a planet alignment in november 2026": [],
    "there planet alignment november 2026": [
     "planet alignment november 2026",
+    "planet alignment nov 2026",
     "planet alignment today",
     "does planet alignment affect earth",
     "planetary alignment this weekend",
@@ -6638,10 +6684,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-17",
-    false
-   ],
    [
     "2026-11-18",
     false
@@ -6692,6 +6734,10 @@
    ],
    [
     "2026-11-30",
+    false
+   ],
+   [
+    "2026-12-01",
     false
    ]
   ]
@@ -22118,7 +22164,7 @@
   ]
  },
  "cyber-monday-2026-spending-record": {
-  "time": "2026-11-30T16:46:31+00:00",
+  "time": "2026-12-01T16:48:42+00:00",
   "query": "cyber monday 2026 sales",
   "in_suggest": true,
   "suggest": {
@@ -22134,11 +22180,15 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "los-angeles-flash-flood-high-risk-december-2026": {
-  "time": "2026-11-30T16:46:32+00:00",
+  "time": "2026-12-01T16:49:04+00:00",
   "query": "los angeles flash flood warning",
   "in_suggest": true,
   "suggest": {
@@ -22146,69 +22196,77 @@
    "what is southern california storm, dec. 1, 2026": [],
    "los angeles flash flood warning": [
     "los angeles flash flood warning",
-    "los angeles flash flood warning today",
     "los angeles flash flood warning map",
+    "los angeles flash flood warning today",
     "los angeles county flash flood warning",
     "los angeles county flash flood warning today",
     "los angeles county under flash flood warning due to heavy rainfall",
-    "flash flood warning los angeles tomorrow",
     "flash flood warning los angeles map today",
     "flash flood warning los angeles tomorrow map",
-    "flash flood warning los angeles ca"
+    "flash flood warning los angeles ca",
+    "flash flood warning los angeles now"
    ]
   },
   "history": [
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
  "luis-arraez-yankees-contract": {
-  "time": "2026-11-30T16:46:34+00:00",
+  "time": "2026-12-01T16:49:05+00:00",
   "query": "luis arraez yankees",
   "in_suggest": true,
   "suggest": {
    "luis arraez": [
     "luis arraez",
     "luis arraez stats",
-    "luis arraez yankees",
-    "luis arraez position",
-    "luis arraez age",
     "luis arraez contract",
+    "luis arraez yankees",
+    "luis arraez age",
+    "luis arraez position",
     "luis arraez savant",
-    "luis arraez fangraphs",
+    "luis arraez contract yankees",
     "luis arraez trade",
-    "luis arraez mlb"
+    "luis arraez teams"
    ],
    "what is luis arraez": [
-    "what is luis arraez contract",
-    "what is luis arraez career batting average",
-    "what is luis arraez walk up song",
     "what is luis arraez batting average",
+    "what is luis arraez contract",
+    "what is luis arraez walk up song",
     "what is luis arraez injury",
     "what is luis arraez bat speed",
     "what is luis arraez strikeout rate",
     "what is luis arraez nickname",
     "what is luis arraez number",
-    "what is luis arraez batting average with the phillies"
+    "what is luis arraez batting average with the phillies",
+    "what is luis arraez current batting average"
    ],
    "luis arraez yankees": [
     "luis arraez yankees",
-    "luis arraez yankees contract",
     "luis arraez yankees jersey",
+    "luis arraez yankees number",
+    "luis arraez yankees batting order",
     "luis arraez yankees signing",
-    "luis arraez yankees deal",
-    "luis arraez yankees lineup",
-    "luis arraez yankees trade",
     "luis arraez yankees rumors",
     "luis arraez yankees trade rumors",
-    "luis arraez yankees news"
+    "luis arraez yankees trade",
+    "luis arraez yankees news",
+    "luis arraez yankees reddit"
    ]
   },
   "history": [
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
