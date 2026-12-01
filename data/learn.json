@@ -1,18 +1,18 @@
 {
- "made": "2026-12-01T06:18:25+00:00",
+ "made": "2026-12-01T06:32:38+00:00",
  "pages": 497,
  "summary": {
   "kind": {
    "event": {
     "pages": 100,
-    "with_impr_%": 10,
+    "with_impr_%": 9,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "law": {
     "pages": 15,
-    "with_impr_%": 13,
+    "with_impr_%": 7,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -21,8 +21,8 @@
     "pages": 16,
     "with_impr_%": 19,
     "top3_%": 0,
-    "clicks": 1,
-    "clicks_per_page": 0.06
+    "clicks": 0,
+    "clicks_per_page": 0.0
    },
    "other": {
     "pages": 48,
@@ -33,7 +33,7 @@
    },
    "person": {
     "pages": 65,
-    "with_impr_%": 25,
+    "with_impr_%": 28,
     "top3_%": 5,
     "clicks": 15,
     "clicks_per_page": 0.23
@@ -54,10 +54,10 @@
    },
    "term": {
     "pages": 189,
-    "with_impr_%": 12,
+    "with_impr_%": 13,
     "top3_%": 1,
-    "clicks": 33,
-    "clicks_per_page": 0.17
+    "clicks": 21,
+    "clicks_per_page": 0.11
    },
    "tool": {
     "pages": 1,
@@ -70,10 +70,10 @@
   "source": {
    "auto": {
     "pages": 272,
-    "with_impr_%": 16,
+    "with_impr_%": 17,
     "top3_%": 1,
-    "clicks": 2,
-    "clicks_per_page": 0.01
+    "clicks": 1,
+    "clicks_per_page": 0.0
    },
    "longtail": {
     "pages": 3,
@@ -84,10 +84,10 @@
    },
    "manual": {
     "pages": 222,
-    "with_impr_%": 9,
+    "with_impr_%": 8,
     "top3_%": 2,
-    "clicks": 50,
-    "clicks_per_page": 0.23
+    "clicks": 38,
+    "clicks_per_page": 0.17
    }
   },
   "q_word": {
@@ -144,15 +144,15 @@
     "pages": 243,
     "with_impr_%": 14,
     "top3_%": 1,
-    "clicks": 38,
-    "clicks_per_page": 0.16
+    "clicks": 27,
+    "clicks_per_page": 0.11
    },
    "when": {
     "pages": 12,
     "with_impr_%": 8,
     "top3_%": 0,
-    "clicks": 6,
-    "clicks_per_page": 0.5
+    "clicks": 4,
+    "clicks_per_page": 0.33
    },
    "where": {
     "pages": 10,
@@ -163,7 +163,7 @@
    },
    "who": {
     "pages": 69,
-    "with_impr_%": 25,
+    "with_impr_%": 28,
     "top3_%": 3,
     "clicks": 6,
     "clicks_per_page": 0.09
@@ -185,18 +185,18 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 466,
-    "with_impr_%": 7,
-    "top3_%": 1,
-    "clicks": 30,
-    "clicks_per_page": 0.06
+    "pages": 462,
+    "with_impr_%": 6,
+    "top3_%": 0,
+    "clicks": 3,
+    "clicks_per_page": 0.01
    },
    "True": {
-    "pages": 31,
+    "pages": 35,
     "with_impr_%": 100,
-    "top3_%": 10,
-    "clicks": 22,
-    "clicks_per_page": 0.71
+    "top3_%": 11,
+    "clicks": 36,
+    "clicks_per_page": 1.03
    }
   }
  },
@@ -210,13 +210,13 @@
    "title_len": 61,
    "age_days": 26.6,
    "rival_exact": null,
-   "impr": 515,
-   "clicks": 26,
-   "best_pos": 1.8,
-   "title_matches_top_query": false,
+   "impr": 337,
+   "clicks": 17,
+   "best_pos": 1.9,
+   "title_matches_top_query": true,
    "top_queries": [
-    "what is a tele rally",
     "telerally",
+    "what is a tele rally",
     "what is a telerally"
    ]
   },
@@ -240,25 +240,6 @@
    ]
   },
   {
-   "slug": "cyber-monday",
-   "title": "When is Cyber Monday 2026? Nov. 30, the Monday after Thanksgiving",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "when",
-   "title_len": 65,
-   "age_days": 24.4,
-   "rival_exact": null,
-   "impr": 615,
-   "clicks": 6,
-   "best_pos": 9,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "cyber monday",
-    "when is cyber monday",
-    "what is cyber monday"
-   ]
-  },
-  {
    "slug": "scott-colom",
    "title": "Who is Scott Colom? Mississippi's Democratic senator-elect",
    "kind": "person",
@@ -267,7 +248,7 @@
    "title_len": 58,
    "age_days": 9.4,
    "rival_exact": null,
-   "impr": 553,
+   "impr": 555,
    "clicks": 6,
    "best_pos": 8,
    "title_matches_top_query": true,
@@ -275,6 +256,25 @@
     "scott colom",
     "colom",
     "scott colom positions"
+   ]
+  },
+  {
+   "slug": "cyber-monday",
+   "title": "When is Cyber Monday 2026? Nov. 30, the Monday after Thanksgiving",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "when",
+   "title_len": 65,
+   "age_days": 24.4,
+   "rival_exact": null,
+   "impr": 370,
+   "clicks": 4,
+   "best_pos": 10,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "cyber monday",
+    "what is cyber monday",
+    "when is cyber monday"
    ]
   },
   {
@@ -286,7 +286,7 @@
    "title_len": 68,
    "age_days": 24.7,
    "rival_exact": null,
-   "impr": 29,
+   "impr": 30,
    "clicks": 2,
    "best_pos": 3.5,
    "title_matches_top_query": false,
@@ -294,44 +294,6 @@
     "isabel fuentes pazos",
     "unprotected murder in galicia true story",
     "murder in galicia true story"
-   ]
-  },
-  {
-   "slug": "mutual-option",
-   "title": "What is a mutual option in baseball? Both sides must say yes",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 60,
-   "age_days": 18.6,
-   "rival_exact": null,
-   "impr": 218,
-   "clicks": 1,
-   "best_pos": 6.1,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "what does mutual option declined by player mean",
-    "what is a mutual option in baseball",
-    "mutual option baseball"
-   ]
-  },
-  {
-   "slug": "gen-z-regelt",
-   "title": "What is Gen Z regelt Germany? Youth protest group explained",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 59,
-   "age_days": 29.7,
-   "rival_exact": null,
-   "impr": 167,
-   "clicks": 1,
-   "best_pos": 4,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "gen z regelt",
-    "regelt",
-    "genz regelt"
    ]
   },
   {
@@ -352,22 +314,41 @@
    ]
   },
   {
-   "slug": "nba-draft",
-   "title": "What is the NBA draft? How teams pick players, explained",
-   "kind": "event",
+   "slug": "mutual-option",
+   "title": "What is a mutual option in baseball? Both sides must say yes",
+   "kind": "term",
    "source": "manual",
    "q_word": "what",
-   "title_len": 56,
+   "title_len": 60,
    "age_days": 18.6,
    "rival_exact": null,
-   "impr": 117,
+   "impr": 169,
    "clicks": 0,
-   "best_pos": 10,
+   "best_pos": 6.1,
    "title_matches_top_query": false,
    "top_queries": [
-    "what are nba draft picks?",
-    "what is an nba draft pick?",
-    "what is nba player draft"
+    "what does mutual option declined by player mean",
+    "what is a mutual option in baseball",
+    "mutual option mlb"
+   ]
+  },
+  {
+   "slug": "gen-z-regelt",
+   "title": "What is Gen Z regelt Germany? Youth protest group explained",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 59,
+   "age_days": 29.7,
+   "rival_exact": null,
+   "impr": 154,
+   "clicks": 0,
+   "best_pos": 4,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "gen z regelt",
+    "regelt",
+    "genz regelt"
    ]
   },
   {
@@ -390,22 +371,22 @@
    ]
   },
   {
-   "slug": "japan-open-tennis",
-   "title": "What is the Japan Open tennis tournament? Tokyo event guide",
+   "slug": "nba-draft",
+   "title": "What is the NBA draft? How teams pick players, explained",
    "kind": "event",
-   "source": "auto",
+   "source": "manual",
    "q_word": "what",
-   "title_len": 59,
-   "age_days": 30.9,
+   "title_len": 56,
+   "age_days": 18.6,
    "rival_exact": null,
-   "impr": 84,
+   "impr": 100,
    "clicks": 0,
-   "best_pos": 6,
-   "title_matches_top_query": true,
+   "best_pos": 10,
+   "title_matches_top_query": false,
    "top_queries": [
-    "japan open tennis",
-    "japan open",
-    "tokyo open"
+    "what are nba draft picks?",
+    "what is an nba draft pick?",
+    "what is nba player draft"
    ]
   },
   {
@@ -417,14 +398,33 @@
    "title_len": 56,
    "age_days": 18.6,
    "rival_exact": null,
-   "impr": 77,
+   "impr": 61,
    "clicks": 0,
    "best_pos": 4.7,
    "title_matches_top_query": true,
    "top_queries": [
     "what is tri series in cricket",
-    "what is a tri series in cricket",
-    "tri series cricket"
+    "tri series cricket",
+    "tri series means"
+   ]
+  },
+  {
+   "slug": "japan-open-tennis",
+   "title": "What is the Japan Open tennis tournament? Tokyo event guide",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 59,
+   "age_days": 30.9,
+   "rival_exact": null,
+   "impr": 59,
+   "clicks": 0,
+   "best_pos": 6,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "japan open tennis",
+    "japan open",
+    "tokyo open"
    ]
   },
   {
@@ -436,9 +436,9 @@
    "title_len": 70,
    "age_days": 18.6,
    "rival_exact": null,
-   "impr": 63,
+   "impr": 54,
    "clicks": 0,
-   "best_pos": 5.3,
+   "best_pos": 5.5,
    "title_matches_top_query": true,
    "top_queries": [
     "what is an exhibition game in basketball",
@@ -453,11 +453,11 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 70,
-   "age_days": 27.6,
+   "age_days": 27.7,
    "rival_exact": null,
-   "impr": 39,
+   "impr": 48,
    "clicks": 0,
-   "best_pos": 8.5,
+   "best_pos": 7,
    "title_matches_top_query": false,
    "top_queries": [
     "mississippi senate race 2026",
@@ -530,13 +530,14 @@
    "title_len": 61,
    "age_days": 30.7,
    "rival_exact": null,
-   "impr": 28,
+   "impr": 27,
    "clicks": 0,
-   "best_pos": 9.3,
+   "best_pos": 9,
    "title_matches_top_query": true,
    "top_queries": [
     "derby della madonnina",
-    "derby della madonnina laguppställning"
+    "milano derby",
+    "milan debry"
    ]
   },
   {
@@ -548,7 +549,7 @@
    "title_len": 62,
    "age_days": 9.0,
    "rival_exact": null,
-   "impr": 25,
+   "impr": 26,
    "clicks": 0,
    "best_pos": 5,
    "title_matches_top_query": false,
@@ -556,44 +557,6 @@
     "mlb manager of the year odds",
     "when is manager of the year announced mlb",
     "when do they announce manager of the year"
-   ]
-  },
-  {
-   "slug": "jeffery-simmons",
-   "title": "Who is Jeffery Simmons?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 23,
-   "age_days": 32.6,
-   "rival_exact": null,
-   "impr": 23,
-   "clicks": 0,
-   "best_pos": 1,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "jeffery simmons",
-    "jeffery simmons number",
-    "jeffery simmons hometown"
-   ]
-  },
-  {
-   "slug": "west-texas-intermediate",
-   "title": "What is West Texas Intermediate crude?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 38,
-   "age_days": 31.7,
-   "rival_exact": null,
-   "impr": 21,
-   "clicks": 0,
-   "best_pos": 22,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "west texas interm",
-    "wti wiki",
-    "wti stands for"
    ]
   },
   {
@@ -616,6 +579,25 @@
    ]
   },
   {
+   "slug": "jeffery-simmons",
+   "title": "Who is Jeffery Simmons?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 23,
+   "age_days": 32.6,
+   "rival_exact": null,
+   "impr": 19,
+   "clicks": 0,
+   "best_pos": 1,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "jeffery simmons",
+    "jeffery simmons number",
+    "jeffery simmons hometown"
+   ]
+  },
+  {
    "slug": "nasdaq-100",
    "title": "What is the Nasdaq 100? Index of 100 large non-financial firms",
    "kind": "term",
@@ -635,6 +617,25 @@
    ]
   },
   {
+   "slug": "west-texas-intermediate",
+   "title": "What is West Texas Intermediate crude?",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 38,
+   "age_days": 31.7,
+   "rival_exact": null,
+   "impr": 16,
+   "clicks": 0,
+   "best_pos": 22,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "wti wiki",
+    "wti stands for",
+    "west texas interm"
+   ]
+  },
+  {
    "slug": "aj-dybantsa",
    "title": "Who is AJ Dybantsa?",
    "kind": "person",
@@ -643,52 +644,13 @@
    "title_len": 19,
    "age_days": 35.3,
    "rival_exact": null,
-   "impr": 16,
+   "impr": 13,
    "clicks": 0,
-   "best_pos": 24.9,
+   "best_pos": 25.2,
    "title_matches_top_query": true,
    "top_queries": [
     "aj dybantsa",
-    "aj dybantsa age",
     "aj dybansta"
-   ]
-  },
-  {
-   "slug": "ali-g",
-   "title": "Who is the Ali G character?",
-   "kind": "other",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 27,
-   "age_days": 33.9,
-   "rival_exact": null,
-   "impr": 12,
-   "clicks": 0,
-   "best_pos": 9.8,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "when did ali g first appear on tv",
-    "is ali g british",
-    "where is ali g from"
-   ]
-  },
-  {
-   "slug": "senior-secured-debt",
-   "title": "What is senior secured debt?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 28,
-   "age_days": 33.4,
-   "rival_exact": null,
-   "impr": 11,
-   "clicks": 0,
-   "best_pos": 6,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "senior secured loans",
-    "senior secured loan",
-    "senior secured lending"
    ]
   },
   {
@@ -711,22 +673,41 @@
    ]
   },
   {
-   "slug": "katarzyna-kawa",
-   "title": "Who is Katarzyna Kawa?",
-   "kind": "person",
+   "slug": "senior-secured-debt",
+   "title": "What is senior secured debt?",
+   "kind": "term",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 22,
-   "age_days": 38.7,
+   "q_word": "what",
+   "title_len": 28,
+   "age_days": 33.4,
    "rival_exact": null,
-   "impr": 8,
+   "impr": 9,
    "clicks": 0,
-   "best_pos": 9,
+   "best_pos": 77.3,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "senior secured loans",
+    "senior secured loan",
+    "senior secured lending"
+   ]
+  },
+  {
+   "slug": "non-tender",
+   "title": "What does non-tender mean in baseball? MLB free agency, explained",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 65,
+   "age_days": 9.4,
+   "rival_exact": null,
+   "impr": 9,
+   "clicks": 0,
+   "best_pos": 1,
    "title_matches_top_query": true,
    "top_queries": [
-    "katarzyna kawa",
-    "kawa tennis",
-    "katarzyna kawa husband"
+    "what does non tender mean in baseball",
+    "non-tender",
+    "nontender"
    ]
   },
   {
@@ -744,8 +725,8 @@
    "title_matches_top_query": true,
    "top_queries": [
     "riverchase galleria",
-    "riverchase galleria",
-    "riverchase"
+    "riverchase",
+    "riverchase galleria mall"
    ]
   },
   {
@@ -784,6 +765,44 @@
     "reece terminal list",
     "james reece the terminal list",
     "james reece terminal list mother"
+   ]
+  },
+  {
+   "slug": "designated-for-assignment",
+   "title": "What does designated for assignment mean? DFA in baseball",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 57,
+   "age_days": 25.5,
+   "rival_exact": null,
+   "impr": 7,
+   "clicks": 0,
+   "best_pos": 10,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "what does designated for assignment in baseball mean",
+    "mlb dfa rules",
+    "in baseball what does designated for assignment mean"
+   ]
+  },
+  {
+   "slug": "katarzyna-kawa",
+   "title": "Who is Katarzyna Kawa?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 22,
+   "age_days": 38.7,
+   "rival_exact": null,
+   "impr": 6,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "katarzyna kawa",
+    "kawa tennis",
+    "katarzyna kawa husband"
    ]
   },
   {
@@ -830,7 +849,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 72,
-   "age_days": 31.3,
+   "age_days": 31.4,
    "rival_exact": null,
    "impr": 6,
    "clicks": 0,
@@ -862,32 +881,13 @@
    ]
   },
   {
-   "slug": "designated-for-assignment",
-   "title": "What does designated for assignment mean? DFA in baseball",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 57,
-   "age_days": 25.5,
-   "rival_exact": null,
-   "impr": 6,
-   "clicks": 0,
-   "best_pos": 11,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what does designated for assignment in baseball mean",
-    "in baseball what does designated for assignment mean",
-    "dfa mlb"
-   ]
-  },
-  {
    "slug": "champions-league-league-phase",
    "title": "What is the Champions League league phase: Matchday 4 is Nov. 3, 2026",
    "kind": "event",
    "source": "auto",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 26.4,
+   "age_days": 26.5,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
@@ -919,112 +919,22 @@
    ]
   },
   {
-   "slug": "non-tender",
-   "title": "What does non-tender mean in baseball? MLB free agency, explained",
-   "kind": "term",
+   "slug": "reminders-of-him-book",
+   "title": "Is Reminders of Him based on a book? Yes, Colleen Hoover's 2022 novel",
+   "kind": "other",
    "source": "manual",
-   "q_word": "what",
-   "title_len": 65,
-   "age_days": 9.4,
+   "q_word": "is",
+   "title_len": 69,
+   "age_days": 24.7,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
-   "best_pos": 1,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what does non tender mean in baseball",
-    "non-tender",
-    "baseball non tender meaning"
-   ]
-  },
-  {
-   "slug": "cesc-fabregas",
-   "title": "Who is Cesc Fabregas's coach? Como's manager",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 44,
-   "age_days": 36.8,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 8.7,
+   "best_pos": 6,
    "title_matches_top_query": false,
    "top_queries": [
-    "como manager",
-    "como coach"
-   ]
-  },
-  {
-   "slug": "manuel-pellegrini",
-   "title": "Who is Manuel Pellegrini?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 25,
-   "age_days": 36.7,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 13.5,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "pelegrini",
-    "manuel pellegrini"
-   ]
-  },
-  {
-   "slug": "southern-district-of-new-york",
-   "title": "What is the Southern District of New York?",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 42,
-   "age_days": 35.6,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 21,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "why is the southern district of new york so powerful",
-    "manhattan federal court"
-   ]
-  },
-  {
-   "slug": "hnry-stadium",
-   "title": "Where is Hnry Stadium in Wellington?",
-   "kind": "place",
-   "source": "auto",
-   "q_word": "where",
-   "title_len": 36,
-   "age_days": 34.8,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 11,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "hnry stadium, wellington",
-    "hnry stadium wellington cricket"
-   ]
-  },
-  {
-   "slug": "swiss-indoors-basel",
-   "title": "What is the Swiss Indoors Basel?",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 32,
-   "age_days": 32.5,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 33.3,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "tennis swiss indoors",
-    "indoors swiss"
+    "is reminders of him based on a true story",
+    "reminders of him based on true story",
+    "reminders of him a true story"
    ]
   },
   {
@@ -1062,22 +972,22 @@
    ]
   },
   {
-   "slug": "dfb-pokal",
-   "title": "What is the DFB-Pokal?",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 22,
-   "age_days": 34.5,
+   "slug": "how-mlb-mvp-is-voted",
+   "title": "How is the MLB MVP voted? 30 writers; 2026 winners were unanimous",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "how",
+   "title_len": 65,
+   "age_days": 9.0,
    "rival_exact": null,
-   "impr": 3,
+   "impr": 4,
    "clicks": 0,
-   "best_pos": 7,
-   "title_matches_top_query": true,
+   "best_pos": 9,
+   "title_matches_top_query": false,
    "top_queries": [
-    "dfb-pokal what is it",
-    "dfb-pokal",
-    "dfb pokal explained"
+    "mvp voting mlb 2026",
+    "mvp votes mlb",
+    "how to vote for mvp mlb"
    ]
   },
   {
@@ -1089,30 +999,51 @@
    "title_len": 69,
    "age_days": 24.7,
    "rival_exact": null,
-   "impr": 3,
+   "impr": 4,
    "clicks": 0,
    "best_pos": 9,
    "title_matches_top_query": false,
    "top_queries": [
-    "what are the ininnigs pitch to qualify for a rookie in mlb"
+    "what are the ininnigs pitch to qualify for a rookie in mlb",
+    "mlb rookie eligibility"
    ]
   },
   {
-   "slug": "reminders-of-him-book",
-   "title": "Is Reminders of Him based on a book? Yes, Colleen Hoover's 2022 novel",
-   "kind": "other",
-   "source": "manual",
-   "q_word": "is",
-   "title_len": 69,
-   "age_days": 24.7,
+   "slug": "manuel-pellegrini",
+   "title": "Who is Manuel Pellegrini?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 25,
+   "age_days": 36.8,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
-   "best_pos": 9.5,
+   "best_pos": 13,
    "title_matches_top_query": false,
    "top_queries": [
-    "is reminders of him based on a true story",
-    "\"colleen hoover adaptation ‘reminders of you’ sets vanessa caswill as director\""
+    "pellegrini soccer coach",
+    "pellegrini",
+    "manuel pellegrini"
+   ]
+  },
+  {
+   "slug": "payton-pritchard",
+   "title": "Who is Payton Pritchard: Celtics guard in the Oct. 26 win over Bulls",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 68,
+   "age_days": 31.2,
+   "rival_exact": null,
+   "impr": 3,
+   "clicks": 0,
+   "best_pos": 62,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "pritcherd",
+    "pritchard celtics",
+    "pritchard"
    ]
   },
   {
@@ -1122,7 +1053,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 34,
-   "age_days": 38.7,
+   "age_days": 38.8,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1134,13 +1065,30 @@
    ]
   },
   {
+   "slug": "cesc-fabregas",
+   "title": "Who is Cesc Fabregas's coach? Como's manager",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 44,
+   "age_days": 36.8,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "como manager"
+   ]
+  },
+  {
    "slug": "christian-mbilli",
    "title": "Who is Christian Mbilli?",
    "kind": "person",
    "source": "auto",
    "q_word": "who",
    "title_len": 24,
-   "age_days": 36.0,
+   "age_days": 36.1,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1148,6 +1096,23 @@
    "title_matches_top_query": false,
    "top_queries": [
     "canelo mbilli wiki"
+   ]
+  },
+  {
+   "slug": "southern-district-of-new-york",
+   "title": "What is the Southern District of New York?",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 42,
+   "age_days": 35.6,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 21,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "why is the southern district of new york so powerful"
    ]
   },
   {
@@ -1165,6 +1130,41 @@
    "title_matches_top_query": true,
    "top_queries": [
     "parc des princes"
+   ]
+  },
+  {
+   "slug": "hnry-stadium",
+   "title": "Where is Hnry Stadium in Wellington?",
+   "kind": "place",
+   "source": "auto",
+   "q_word": "where",
+   "title_len": 36,
+   "age_days": 34.8,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 21,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "hnry stadium, wellington"
+   ]
+  },
+  {
+   "slug": "ali-g",
+   "title": "Who is the Ali G character?",
+   "kind": "other",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 27,
+   "age_days": 33.9,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 10,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "is ali g british",
+    "ali g character"
    ]
   },
   {
@@ -1204,89 +1204,89 @@
    ]
   },
   {
-   "slug": "how-mlb-mvp-is-voted",
-   "title": "How is the MLB MVP voted? 30 writers; 2026 winners were unanimous",
+   "slug": "record-vs-song-of-the-year",
+   "title": "What is the difference between Record of the Year and Song of the Year?",
    "kind": "term",
    "source": "manual",
-   "q_word": "how",
-   "title_len": 65,
-   "age_days": 9.0,
+   "q_word": "what",
+   "title_len": 71,
+   "age_days": 23.7,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 9,
-   "title_matches_top_query": false,
+   "best_pos": 8,
+   "title_matches_top_query": true,
    "top_queries": [
-    "how to vote for mvp mlb",
-    "how is mlb mvp determined"
+    "record of the year vs song of the year",
+    "difference between song of the year and record"
    ]
   },
   {
-   "slug": "injured-reserve",
-   "title": "What is injured reserve in the NFL?",
-   "kind": "term",
+   "slug": "swiss-indoors-basel",
+   "title": "What is the Swiss Indoors Basel?",
+   "kind": "event",
    "source": "auto",
    "q_word": "what",
-   "title_len": 35,
-   "age_days": 36.7,
+   "title_len": 32,
+   "age_days": 32.5,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 35,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "indoors swiss"
+   ]
+  },
+  {
+   "slug": "pyotr-kochetkov",
+   "title": "Who is Pyotr Kochetkov?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 23,
+   "age_days": 32.3,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 24,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "pyotr kochetkov"
+   ]
+  },
+  {
+   "slug": "michael-wilson",
+   "title": "Who is Michael Wilson? Cardinals receiver, back in Week 8 vs. Cowboys",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 69,
+   "age_days": 29.4,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
    "best_pos": 17,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "injured reserve meaning"
-   ]
-  },
-  {
-   "slug": "ligue-1",
-   "title": "What is Ligue 1? France's top soccer league, explained",
-   "kind": "organization",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 54,
-   "age_days": 17.6,
-   "rival_exact": null,
-   "impr": 1,
-   "clicks": 0,
-   "best_pos": 14,
    "title_matches_top_query": true,
    "top_queries": [
-    "ligue 1"
+    "michael wilson"
    ]
   },
   {
-   "slug": "nba-flopping-rule",
-   "title": "What is the NBA flopping rule?",
-   "kind": "law",
+   "slug": "collins-english-dictionary",
+   "title": "What is Collins English Dictionary word of the year? \"Mogging\" for 2026",
+   "kind": "organization",
    "source": "auto",
    "q_word": "what",
-   "title_len": 30,
-   "age_days": 33.1,
+   "title_len": 71,
+   "age_days": 27.5,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 9,
-   "title_matches_top_query": false,
+   "best_pos": 8,
+   "title_matches_top_query": true,
    "top_queries": [
-    "flopping technical foul"
-   ]
-  },
-  {
-   "slug": "joan-smalls",
-   "title": "Who is Joan Smalls?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 19,
-   "age_days": 32.9,
-   "rival_exact": null,
-   "impr": 1,
-   "clicks": 0,
-   "best_pos": 9,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "is joan smalls married"
+    "mogging collins dictionary"
    ]
   },
   {
@@ -1341,20 +1341,37 @@
    ]
   },
   {
-   "slug": "record-vs-song-of-the-year",
-   "title": "What is the difference between Record of the Year and Song of the Year?",
+   "slug": "bear-market",
+   "title": "What does bear market territory mean? Nikkei case, Nov. 6, 2026",
    "kind": "term",
-   "source": "manual",
+   "source": "auto",
    "q_word": "what",
-   "title_len": 71,
-   "age_days": 23.7,
+   "title_len": 63,
+   "age_days": 24.9,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 11,
+   "best_pos": 8,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "nikkei 225 drop november 6 2026"
+   ]
+  },
+  {
+   "slug": "nonfarm-payrolls",
+   "title": "What are nonfarm payrolls? Meaning of the monthly US jobs count",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 63,
+   "age_days": 24.7,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 96,
    "title_matches_top_query": true,
    "top_queries": [
-    "difference between song of the year and record"
+    "nonfarm payrolls"
    ]
   },
   {
@@ -1379,7 +1396,7 @@
    "source": "auto",
    "q_word": "where",
    "title_len": 52,
-   "age_days": 38.7,
+   "age_days": 38.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1439,7 +1456,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 31,
-   "age_days": 38.4,
+   "age_days": 38.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1664,7 +1681,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 27,
-   "age_days": 36.7,
+   "age_days": 36.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1679,6 +1696,21 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 19,
+   "age_days": 36.8,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "injured-reserve",
+   "title": "What is injured reserve in the NFL?",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 35,
    "age_days": 36.7,
    "rival_exact": null,
    "impr": 0,
@@ -1724,7 +1756,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 23,
-   "age_days": 36.6,
+   "age_days": 36.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1754,7 +1786,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 41,
-   "age_days": 36.0,
+   "age_days": 36.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1815,6 +1847,21 @@
    "q_word": "what",
    "title_len": 33,
    "age_days": 35.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "ligue-1",
+   "title": "What is Ligue 1? France's top soccer league, explained",
+   "kind": "organization",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 54,
+   "age_days": 17.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1928,6 +1975,21 @@
    "top_queries": []
   },
   {
+   "slug": "dfb-pokal",
+   "title": "What is the DFB-Pokal?",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 22,
+   "age_days": 34.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "rot-weiss-essen",
    "title": "Who are Rot-Weiss Essen and their RB Leipzig tie?",
    "kind": "organization",
@@ -2009,7 +2071,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 35,
-   "age_days": 33.9,
+   "age_days": 34.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2024,7 +2086,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 36,
-   "age_days": 33.9,
+   "age_days": 34.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2039,7 +2101,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 33.9,
+   "age_days": 34.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2123,6 +2185,21 @@
    "top_queries": []
   },
   {
+   "slug": "nba-flopping-rule",
+   "title": "What is the NBA flopping rule?",
+   "kind": "law",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 30,
+   "age_days": 33.1,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "keaton-wagler",
    "title": "What is Keaton Wagler?",
    "kind": "other",
@@ -2130,6 +2207,21 @@
    "q_word": "what",
    "title_len": 22,
    "age_days": 33.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "joan-smalls",
+   "title": "Who is Joan Smalls?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 19,
+   "age_days": 32.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2213,21 +2305,6 @@
    "top_queries": []
   },
   {
-   "slug": "pyotr-kochetkov",
-   "title": "Who is Pyotr Kochetkov?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 23,
-   "age_days": 32.3,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "brent-crude",
    "title": "What is Brent crude?",
    "kind": "term",
@@ -2249,7 +2326,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 62,
-   "age_days": 31.3,
+   "age_days": 31.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2279,21 +2356,6 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 57,
-   "age_days": 31.2,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "payton-pritchard",
-   "title": "Who is Payton Pritchard: Celtics guard in the Oct. 26 win over Bulls",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 68,
    "age_days": 31.2,
    "rival_exact": null,
    "impr": 0,
@@ -2384,7 +2446,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 52,
-   "age_days": 30.5,
+   "age_days": 30.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2414,7 +2476,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 51,
-   "age_days": 29.9,
+   "age_days": 30.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2429,7 +2491,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 29.5,
+   "age_days": 29.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2489,21 +2551,6 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 65,
-   "age_days": 29.4,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "michael-wilson",
-   "title": "Who is Michael Wilson? Cardinals receiver, back in Week 8 vs. Cowboys",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 69,
    "age_days": 29.4,
    "rival_exact": null,
    "impr": 0,
@@ -2708,21 +2755,6 @@
    "top_queries": []
   },
   {
-   "slug": "collins-english-dictionary",
-   "title": "What is Collins English Dictionary word of the year? \"Mogging\" for 2026",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 71,
-   "age_days": 27.5,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "tornado-warning",
    "title": "What is Tornado Warning: a public alert that a tornado is near",
    "kind": "other",
@@ -2879,7 +2911,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 75,
-   "age_days": 26.6,
+   "age_days": 26.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3578,21 +3610,6 @@
    "top_queries": []
   },
   {
-   "slug": "bear-market",
-   "title": "What does bear market territory mean? Nikkei case, Nov. 6, 2026",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 63,
-   "age_days": 24.9,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "lame-duck",
    "title": "What is a Lame duck president? Meaning of the term in US politics",
    "kind": "term",
@@ -3779,21 +3796,6 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 65,
-   "age_days": 24.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "nonfarm-payrolls",
-   "title": "What are nonfarm payrolls? Meaning of the monthly US jobs count",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 63,
    "age_days": 24.7,
    "rival_exact": null,
    "impr": 0,
@@ -4229,7 +4231,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 23.0,
+   "age_days": 23.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4439,7 +4441,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 21.4,
+   "age_days": 21.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4529,7 +4531,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 61,
-   "age_days": 20.9,
+   "age_days": 21.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4544,7 +4546,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 20.8,
+   "age_days": 20.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
