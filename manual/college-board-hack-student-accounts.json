@@ -1,0 +1,36 @@
+{
+ "news": true,
+ "subject": "College Board",
+ "kind": "event",
+ "query": "college board hack",
+ "title": "College Board hack: what SAT takers need to do before Dec. 5",
+ "answer": "The College Board hack, disclosed on Nov. 27, 2026, let an unauthorized attacker reach a subset of student accounts run by the nonprofit behind the SAT and AP exams, exposing names and email addresses and, in some cases, resetting passwords. The College Board says it likely involved an AI attack tool called ARTEX and that the Dec. 5 SAT will go ahead.",
+ "in_the_news": "Students preparing for the Saturday, Dec. 5, 2026, SAT and families filling out financial aid forms found themselves logged out and facing forced password resets, while the CSS Profile aid application was taken offline in the middle of college application season.",
+ "body": "Problems surfaced over the Thanksgiving holiday, when users began receiving password reset messages they had not requested. The College Board posted a security statement on Friday, Nov. 27, and updated it on Sunday, Nov. 29. It said it had found \"unauthorized activity affecting certain user accounts and College Board products\" and that basic account information such as names and email addresses was involved. Spokesperson Massie Ritsch said only a subset of accounts was affected, without giving a number, and that there was no sign test scores were accessed. The organization has notified federal law enforcement; the FBI declined to comment.\n\nRitsch told reporters the incident had the markings of an attack facilitated by ARTEX or a similar \"agentic\" AI framework. The College Board has not confirmed exactly how the attackers got in or when, and says its investigation continues. For context, the College Board's tests reach roughly 7 million students around the world each year.\n\nWhat this means for students and parents. The College Board signed out every active session, so anyone logging in must set a new password and enter a new one-time security code; Ritsch said it is likely all users will have to reset. Accounts that showed unauthorized activity were disabled, and their owners were emailed. Creating new accounts and the online CSS Profile, which many private colleges require before awarding their own financial aid, were switched off, and the College Board asked schools to give applicants flexibility on deadlines. Practical steps: reset your College Board password now rather than on test morning, use a password you have not used anywhere else, treat any unexpected reset email or text with suspicion and go to the site directly instead of clicking links, and if you were working on a CSS Profile, check each college's aid office for an extended deadline.\n\nThe term explained: an agentic AI attack framework is software that uses AI models to carry out hacking steps on its own, such as scanning a network, picking likely weak spots and trying them, with little human direction. NPR reported that the FBI warned in November that ARTEX had been used since August in attacks on companies and government agencies.\n\nWhat comes next: the College Board says it will tell users when account creation and the CSS Profile can be safely restored. It says the Dec. 5 SAT weekend administration is on schedule.",
+ "faq": [
+  {
+   "q": "Is the Dec. 5, 2026, SAT canceled because of the hack?",
+   "a": "No. The College Board says it is working to make sure the Dec. 5 SAT weekend runs smoothly and has not reported any problem with the test itself."
+  },
+  {
+   "q": "Were SAT scores or Social Security numbers stolen?",
+   "a": "The College Board says basic account information such as names and email addresses was involved and that test scores do not appear to have been accessed. It has not reported any theft of Social Security numbers or payment data."
+  },
+  {
+   "q": "Why can't I open the CSS Profile?",
+   "a": "The College Board disabled the online CSS Profile and new account creation while it investigates. Colleges that use the form were asked to be flexible with deadlines."
+  },
+  {
+   "q": "What is ARTEX?",
+   "a": "An AI-driven hacking framework that automates attack steps. The College Board says its breach had the markings of ARTEX or a similar tool but has not confirmed it."
+  }
+ ],
+ "links": [
+  ["NPR via LAist", "College Board says hackers likely used AI to access student accounts", "https://laist.com/news/education/college-board-says-hackers-likely-used-ai-to-access-student-accounts"],
+  ["Associated Press via PBS NewsHour", "Nonprofit that runs SAT says some student accounts were hacked", "https://www.pbs.org/newshour/amp/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked"],
+  ["University Herald", "SAT Administrator College Board Hit by AI-Assisted Cyberattack Affecting Student Accounts", "https://www.universityherald.com/articles/80735/20261201/sat-administrator-college-board-hit-ai-assisted-cyberattack-affecting-student-accounts.htm"]
+ ],
+ "image_prompt": "A single yellow wooden pencil lying diagonally on a plain light gray desk, soft window light, shallow depth of field, minimalist photograph, clean empty background",
+ "made": "2026-12-01T16:45:27+00:00",
+ "first": "2026-12-01T16:45:27+00:00"
+}

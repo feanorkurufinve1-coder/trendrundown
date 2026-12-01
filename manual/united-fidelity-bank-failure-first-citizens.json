@@ -1,0 +1,37 @@
+{
+ "news": true,
+ "subject": "United Fidelity Bank",
+ "kind": "event",
+ "query": "united fidelity bank failure",
+ "title": "United Fidelity Bank failure: is your money safe at First Citizens?",
+ "answer": "United Fidelity Bank, a $5.9 billion lender based in Evansville, Indiana, was closed by federal regulators on Friday, Nov. 27, 2026, the largest U.S. bank failure since April 2024. First Citizens Bank bought the bank from the FDIC, and its 22 branches reopened under the First Citizens name by Monday, Nov. 30. Insured deposits are safe.",
+ "in_the_news": "Customers in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands spent the holiday weekend wondering about their accounts, and the failure is the seventh U.S. bank collapse of 2026, the most in a single year in almost a decade.",
+ "body": "The Office of the Comptroller of the Currency, which supervises federally chartered banks and savings associations, closed United Fidelity Bank, fsb, after finding it was in an \"unsafe or unsound condition\" and unlikely to meet its obligations. The OCC named the Federal Deposit Insurance Corporation as receiver, and the FDIC sold the bank the same day to First-Citizens Bank & Trust Company of Raleigh, North Carolina, in a whole-bank deal. As of Sept. 30, United Fidelity had about $5.9 billion in assets and $5.4 billion in deposits. First Citizens took over about $3.1 billion in loans and nearly all of the deposits; IBTimes reported that certain brokered deposits stay with the FDIC receivership. The FDIC estimates the failure will cost its Deposit Insurance Fund about $1.83 billion.\n\nRegulators did not publish a detailed cause. IBTimes reported that about 90% of the bank's roughly $3 billion loan book was in multifamily apartment loans, a heavy concentration in a single type of commercial real estate. First Citizens CEO Frank Holding Jr. called the purchase \"both financially and strategically compelling.\" It is not the Raleigh bank's first rescue deal: it bought Silicon Valley Bank from the FDIC in 2023.\n\nWhat this means if you bank there. You did not need to do anything: accounts moved to First Citizens automatically, with FDIC insurance intact up to at least $250,000 per depositor, per insured bank, for each ownership category. Checks and debit cards keep working, and borrowers should keep making loan payments as scheduled. The two Chicago branches, at 1701 W. 87th St. and 10537 S. Halsted St., reopened Saturday, Nov. 28; the rest opened Monday, Nov. 30. Customers keep using their current branches until First Citizens converts the bank's systems. Questions go to the FDIC at 1-866-431-1725, open 8 a.m. to 4 p.m.\n\nThe term explained: \"cost to the Deposit Insurance Fund\" is not a taxpayer bill. The fund is built from premiums that insured banks pay the FDIC, and the cost is the gap between what the FDIC pays to protect depositors and close the deal and what it expects to recover from the failed bank's assets.",
+ "faq": [
+  {
+   "q": "Is my money safe after United Fidelity Bank failed?",
+   "a": "Yes, insured deposits are safe. They moved to First Citizens Bank with FDIC coverage of up to at least $250,000 per depositor, per bank, for each ownership category."
+  },
+  {
+   "q": "Do I need a new debit card or checks?",
+   "a": "Not right away. Regulators say existing checks and debit cards keep working while First Citizens moves the accounts onto its own systems."
+  },
+  {
+   "q": "Where were United Fidelity Bank branches?",
+   "a": "There were 22 branches in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands. All reopened as First Citizens Bank branches."
+  },
+  {
+   "q": "What was the last bank failure this big?",
+   "a": "Republic First Bank of Philadelphia, which failed in April 2024 with about $6 billion in assets."
+  }
+ ],
+ "links": [
+  ["CBS News Chicago", "Former United Fidelity Bank branches reopen as First Citizens banks after failure", "https://www.cbsnews.com/chicago/news/former-united-fidelity-bank-branches-reopen-first-citizens/"],
+  ["Moneywise via Yahoo Finance", "United Fidelity Bank's $5.9B collapse costs the FDIC $1.83B — the 7th US bank failure of 2026", "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html"],
+  ["IBTimes UK", "Largest US Bank Collapse Since 2024 Ends as First Citizens Reopen Former United Fidelity Branches", "https://www.ibtimes.co.uk/first-citizens-united-fidelity-bank-takeover-1835783"],
+  ["FDIC", "Failed Bank Information for United Fidelity Bank, fsb, Evansville, IN", "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"]
+ ],
+ "image_prompt": "A single old brass key lying on a dark wooden table, soft warm side light, shallow depth of field, minimalist still life photograph, plain background",
+ "made": "2026-12-01T16:45:27+00:00",
+ "first": "2026-12-01T16:45:27+00:00"
+}
