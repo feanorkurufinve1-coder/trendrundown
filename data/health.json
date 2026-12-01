@@ -46,7 +46,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-01T12:32:01+00:00",
+   "at": "2026-12-01T18:32:20+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -118,7 +118,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-01T12:16:57+00:00",
+   "at": "2026-12-01T18:32:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -130,7 +130,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-01T12:17:03+00:00",
+   "at": "2026-12-01T18:32:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
