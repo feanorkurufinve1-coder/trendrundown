@@ -15369,7 +15369,7 @@
   ]
  },
  "bay-area-waterspouts-tornado-warning": {
-  "time": "2026-11-30T18:32:56+00:00",
+  "time": "2026-12-01T18:43:09+00:00",
   "query": "bay area waterspouts tornado warning",
   "in_suggest": false,
   "suggest": {
@@ -15379,10 +15379,6 @@
   },
   "history": [
    [
-    "2026-11-17",
-    false
-   ],
-   [
     "2026-11-18",
     false
    ],
@@ -15432,24 +15428,29 @@
    ],
    [
     "2026-11-30",
+    false
+   ],
+   [
+    "2026-12-01",
     false
    ]
   ]
  },
  "california-sues-openai": {
-  "time": "2026-11-30T18:32:59+00:00",
+  "time": "2026-12-01T18:43:11+00:00",
   "query": "california sues openai",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "california v. openai": [],
+   "california v. openai": [
+    "california v. openai"
+   ],
    "what is california v. openai": [],
-   "california sues openai": []
+   "california sues openai": [
+    "california sues openai over hacking risks",
+    "california sues openai reddit"
+   ]
   },
   "history": [
-   [
-    "2026-11-17",
-    true
-   ],
    [
     "2026-11-18",
     true
@@ -15501,6 +15502,10 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-01",
+    true
    ]
   ]
  },
@@ -16082,34 +16087,40 @@
   ]
  },
  "apple-outage-november-17-2026": {
-  "time": "2026-11-30T18:32:55+00:00",
+  "time": "2026-12-01T18:43:08+00:00",
   "query": "apple outage",
   "in_suggest": true,
   "suggest": {
    "apple services outage": [
     "apple services outage",
     "apple services outage today",
+    "apple services outage status",
+    "apple services outage icloud app store",
     "apple services outage streaming music apps",
     "apple service outage page",
-    "apple services status",
+    "apple care outage",
     "apple services down",
-    "apple services status page",
-    "apple services down today",
-    "apple services downdetector",
-    "apple services status check"
+    "apple services status",
+    "apple services down today"
    ],
-   "what is apple services outage": [],
+   "what is apple services outage": [
+    "what is the latest update on the apple services outage and recovery",
+    "what is the latest update on the apple services outage today",
+    "is apple under maintenance",
+    "apple service outages",
+    "is there an apple outage"
+   ],
    "apple outage": [
     "apple outage",
     "apple outage today",
-    "apple outage map",
     "apple outage status",
+    "apple outage this week",
     "apple outage page",
+    "apple outage map",
+    "apple outage reason",
+    "apple outage nsa",
     "apple outage right now",
-    "apple outage news",
-    "apple outage yesterday",
-    "apple outage reddit",
-    "apple outage this week"
+    "apple outage yesterday"
    ]
   },
   "history": [
@@ -16163,6 +16174,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -16858,21 +16873,21 @@
   ]
  },
  "cma-awards-2026-winners": {
-  "time": "2026-11-30T18:33:00+00:00",
+  "time": "2026-12-01T18:43:13+00:00",
   "query": "cma awards 2026 winners",
   "in_suggest": true,
   "suggest": {
    "2026 cma awards": [
     "2026 cma awards",
     "2026 cma awards date",
+    "2026 cma awards performers",
     "2026 cma awards tickets",
     "2026 cma awards nominees",
     "2026 cma awards show",
-    "2026 cma awards performers",
     "2026 cma awards host",
-    "2026 cma awards winners",
-    "2026 cma awards schedule",
-    "2026 cma awards lineup"
+    "2026 cma awards streaming",
+    "2026 cma awards where to watch",
+    "2026 cma awards time"
    ],
    "what is 2026 cma awards": [
     "what channel is 2026 cma awards on",
@@ -16885,14 +16900,14 @@
    "cma awards 2026 winners": [
     "cma awards 2026 winners",
     "cma awards 2026 winners list",
-    "cma awards 2026 winners list by year",
-    "country music awards 2026 winners",
-    "country music awards 2026 winners list",
-    "cma awards 2026 results",
-    "country music awards 2026 results",
-    "cma touring awards 2026 winners",
-    "cma ontario awards 2026 winners",
-    "cma awards 2026 nominees winners"
+    "cma awards 2026 winners emily ann roberts",
+    "cma awards 2026 winners full list",
+    "cma awards 2026 winners list time",
+    "cma awards 2026 winners live",
+    "cma awards 2026 winners taylor swift",
+    "cma awards 2026 winners wiki",
+    "cma awards 2026 winners and nominees",
+    "cma awards 2026 winners list by year"
    ]
   },
   "history": [
@@ -16942,6 +16957,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
@@ -17552,13 +17571,16 @@
   ]
  },
  "california-earthquake-pinnacles-november-2026": {
-  "time": "2026-11-30T18:32:58+00:00",
+  "time": "2026-12-01T18:43:10+00:00",
   "query": "earthquake california",
   "in_suggest": true,
   "suggest": {
    "pinnacles earthquake": [
-    "pinnacles earthquake",
     "pinnacles earthquake today",
+    "pinnacles earthquake",
+    "pinnacles earthquake fault",
+    "pinnacles earthquake swarm",
+    "pinnacles earthquake damage",
     "earthquake pinnacles ca",
     "pinnacles national park earthquake",
     "what is pinnacles national park"
@@ -17568,13 +17590,13 @@
     "earthquake california",
     "earthquake california today",
     "earthquake california yesterday",
-    "earthquake california damage",
-    "earthquake california 11 28 26",
-    "earthquake california manhattan beach",
     "earthquake california now",
-    "earthquake california just now",
-    "earthquake california deaths",
-    "earthquake california plane"
+    "earthquake california today just now",
+    "earthquake california los angeles",
+    "earthquake california saturday",
+    "earthquake california november 2026",
+    "earthquake california recent",
+    "earthquake california nov 28"
    ]
   },
   "history": [
@@ -17620,6 +17642,10 @@
    ],
    [
     "2026-11-30",
+    true
+   ],
+   [
+    "2026-12-01",
     true
    ]
   ]
