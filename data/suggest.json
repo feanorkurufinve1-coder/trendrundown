@@ -15407,7 +15407,7 @@
   ]
  },
  "bay-area-waterspouts-tornado-warning": {
-  "time": "2026-12-01T18:43:09+00:00",
+  "time": "2026-12-02T18:48:45+00:00",
   "query": "bay area waterspouts tornado warning",
   "in_suggest": false,
   "suggest": {
@@ -15417,10 +15417,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -15471,17 +15467,19 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "california-sues-openai": {
-  "time": "2026-12-01T18:43:11+00:00",
+  "time": "2026-12-02T18:48:47+00:00",
   "query": "california sues openai",
   "in_suggest": true,
   "suggest": {
-   "california v. openai": [
-    "california v. openai"
-   ],
+   "california v. openai": [],
    "what is california v. openai": [],
    "california sues openai": [
     "california sues openai over hacking risks",
@@ -15490,10 +15488,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -15543,6 +15537,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -16131,7 +16129,7 @@
   ]
  },
  "apple-outage-november-17-2026": {
-  "time": "2026-12-01T18:43:08+00:00",
+  "time": "2026-12-02T18:48:44+00:00",
   "query": "apple outage",
   "in_suggest": true,
   "suggest": {
@@ -16161,17 +16159,13 @@
     "apple outage this week",
     "apple outage page",
     "apple outage map",
-    "apple outage reason",
     "apple outage nsa",
+    "apple outage yesterday",
     "apple outage right now",
-    "apple outage yesterday"
+    "apple outage reported"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -16222,6 +16216,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -16948,7 +16946,7 @@
   ]
  },
  "cma-awards-2026-winners": {
-  "time": "2026-12-01T18:43:13+00:00",
+  "time": "2026-12-02T18:48:49+00:00",
   "query": "cma awards 2026 winners",
   "in_suggest": true,
   "suggest": {
@@ -17036,6 +17034,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -17681,15 +17683,15 @@
   ]
  },
  "california-earthquake-pinnacles-november-2026": {
-  "time": "2026-12-01T18:43:10+00:00",
+  "time": "2026-12-02T18:48:46+00:00",
   "query": "earthquake california",
   "in_suggest": true,
   "suggest": {
    "pinnacles earthquake": [
-    "pinnacles earthquake today",
-    "pinnacles earthquake",
     "pinnacles earthquake fault",
+    "pinnacles earthquake today",
     "pinnacles earthquake swarm",
+    "pinnacles earthquake",
     "pinnacles earthquake damage",
     "earthquake pinnacles ca",
     "pinnacles national park earthquake",
@@ -17700,13 +17702,13 @@
     "earthquake california",
     "earthquake california today",
     "earthquake california yesterday",
-    "earthquake california now",
+    "earthquake california last week",
     "earthquake california today just now",
-    "earthquake california los angeles",
-    "earthquake california saturday",
-    "earthquake california november 2026",
-    "earthquake california recent",
-    "earthquake california nov 28"
+    "earthquake california manhattan beach",
+    "earthquake california nov 28",
+    "earthquake california just now",
+    "earthquake california right now",
+    "earthquake california 2026"
    ]
   },
   "history": [
@@ -17756,6 +17758,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
