@@ -1656,7 +1656,7 @@
   ]
  },
  "mlb-rookie-eligibility": {
-  "time": "2026-12-01T16:49:12+00:00",
+  "time": "2026-12-02T17:18:23+00:00",
   "query": "what makes a player a rookie in mlb",
   "in_suggest": true,
   "suggest": {
@@ -1689,10 +1689,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1743,25 +1739,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "murder-in-galicia-true-story": {
-  "time": "2026-12-01T16:49:15+00:00",
+  "time": "2026-12-02T17:18:26+00:00",
   "query": "is murder in galicia a true story",
   "in_suggest": true,
   "suggest": {
    "murder in galicia": [
     "murder in galicia",
     "murder in galicia netflix",
-    "murder in galicia reviews",
-    "murder in galicia cast",
-    "murder in galicia 2026 review",
+    "murder in galicia true story",
     "murder in galicia 2026",
-    "murder in galicia netflix review",
+    "murder in galicia reviews",
+    "murder in galicia 2026 review",
+    "murder in galicia cast",
     "murder in galicia rotten tomatoes",
-    "murder in galicia series",
-    "murder in galicia 2026 cast"
+    "murder in galicia netflix review",
+    "murder in galicia tv series"
    ],
    "what is murder in galicia": [
     "what is murder in galicia about",
@@ -1792,10 +1792,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1846,11 +1842,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "relief-pitcher-of-the-year": {
-  "time": "2026-12-01T16:53:22+00:00",
+  "time": "2026-12-02T17:18:31+00:00",
   "query": "what is the relief pitcher of the year award",
   "in_suggest": true,
   "suggest": {
@@ -1869,10 +1869,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1923,25 +1919,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "reminders-of-him-book": {
-  "time": "2026-12-01T16:53:23+00:00",
+  "time": "2026-12-02T17:18:32+00:00",
   "query": "is reminders of him based on a book",
   "in_suggest": true,
   "suggest": {
    "reminders of him": [
     "reminders of him",
-    "reminders of him movie",
     "reminders of him cast",
+    "reminders of him movie",
     "reminders of him book",
-    "reminders of him where was it filmed",
     "reminders of him colleen hoover",
     "reminders of him where to watch",
     "reminders of him streaming",
-    "reminders of him filming location",
-    "reminders of him trailer"
+    "reminders of him trailer",
+    "reminders of him reviews",
+    "reminders of him soundtrack"
    ],
    "what is reminders of him": [
     "what is reminders of him about",
@@ -1973,10 +1973,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2027,37 +2023,41 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-habibi-mean": {
-  "time": "2026-12-01T16:53:35+00:00",
+  "time": "2026-12-02T17:18:44+00:00",
   "query": "what does habibi mean",
   "in_suggest": true,
   "suggest": {
    "habibi": [
     "habibi",
     "habibi meaning",
-    "habibi hookah",
-    "habibi in arabic",
-    "habibi costume",
-    "habibi lounge",
+    "habibi house cafe",
+    "habibi house",
+    "habibi cafe",
     "habibi vs habibti",
-    "habibi meaning in english",
-    "habibi definition",
-    "habibi meaning in arabic"
+    "habibi in arabic",
+    "habibi sauce",
+    "habibi house cafe falls church",
+    "habibi house falls church"
    ],
    "what is habibi": [
     "what is habibi",
-    "what is habibi mean",
+    "what is habibi sauce",
     "what is habibi in arabic",
     "what is habibi in english",
     "what is habibi mean in arabic",
+    "what is habibi means",
     "what is habibi mean in english",
     "what is habibi pac",
     "what is habibi flavor",
-    "what is habibi for a girl",
-    "what is habibi food"
+    "what is habibi for a girl"
    ],
    "what does habibi mean": [
     "what does habibi mean",
@@ -2074,10 +2074,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2127,6 +2123,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -2535,7 +2535,7 @@
   ]
  },
  "mlb-posting-system": {
-  "time": "2026-12-01T16:49:11+00:00",
+  "time": "2026-12-02T17:18:21+00:00",
   "query": "what is the posting system in mlb",
   "in_suggest": true,
   "suggest": {
@@ -2578,10 +2578,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2632,11 +2628,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "record-vs-song-of-the-year": {
-  "time": "2026-12-01T16:53:20+00:00",
+  "time": "2026-12-02T17:18:30+00:00",
   "query": "what is the difference between record of the year and song of the year",
   "in_suggest": true,
   "suggest": {
@@ -2677,10 +2677,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2731,11 +2727,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "richard-avedon": {
-  "time": "2026-12-01T16:53:24+00:00",
+  "time": "2026-12-02T17:18:33+00:00",
   "query": "who was richard avedon",
   "in_suggest": true,
   "suggest": {
@@ -2746,10 +2746,10 @@
     "richard avedon cause of death",
     "richard avedon netflix",
     "richard avedon books",
+    "richard avedon foundation",
     "richard avedon famous photos",
-    "richard avedon documentary ron howard",
-    "richard avedon in the american west",
-    "richard avedon son"
+    "richard avedon the harper's bazaar years",
+    "richard avedon in the american west"
    ],
    "who is richard avedon": [
     "who is richard avedon",
@@ -2778,10 +2778,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2832,11 +2828,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "silver-slugger-award": {
-  "time": "2026-12-01T16:53:28+00:00",
+  "time": "2026-12-02T17:18:37+00:00",
   "query": "what is the silver slugger award",
   "in_suggest": true,
   "suggest": {
@@ -2879,10 +2879,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2933,11 +2929,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "teruaki-sato": {
-  "time": "2026-12-01T16:53:30+00:00",
+  "time": "2026-12-02T17:18:39+00:00",
   "query": "who is teruaki sato",
   "in_suggest": true,
   "suggest": {
@@ -2945,13 +2945,13 @@
     "teruaki sato",
     "teruaki sato contract",
     "teruaki sato stats",
-    "teruaki sato cubs number",
     "teruaki sato jersey",
-    "teruaki sato press conference",
-    "teruaki sato cubs",
     "teruaki sato mlb",
-    "teruaki sato cubs jersey",
-    "teruaki sato highlights"
+    "teruaki sato yankees",
+    "teruaki sato cubs",
+    "teruaki sato scouting report",
+    "teruaki sato baseball",
+    "teruaki sato projected contract"
    ],
    "who is teruaki sato": [
     "who is teruaki sato",
@@ -2964,10 +2964,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3018,11 +3014,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "when-does-new-congress-start": {
-  "time": "2026-12-01T16:53:42+00:00",
+  "time": "2026-12-02T17:18:51+00:00",
   "query": "when does the new congress take office",
   "in_suggest": true,
   "suggest": {
@@ -3064,10 +3064,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3117,6 +3113,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -3823,7 +3823,7 @@
   ]
  },
  "most-mvp-awards-mlb": {
-  "time": "2026-12-01T16:49:14+00:00",
+  "time": "2026-12-02T17:18:24+00:00",
   "query": "who has the most mvp awards in mlb history",
   "in_suggest": true,
   "suggest": {
@@ -3834,8 +3834,8 @@
     "mlb mvp award winners",
     "mlb mvp award announcement",
     "mlb mvp award name",
-    "mlb mvp awards by year",
     "mlb mvp award odds",
+    "mlb mvp awards by year",
     "mlb mvp award announcement date",
     "mlb mvp award ceremony"
    ],
@@ -3872,10 +3872,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -3927,11 +3923,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "rookie-cy-young-winner": {
-  "time": "2026-12-01T16:53:26+00:00",
+  "time": "2026-12-02T17:18:35+00:00",
   "query": "has a rookie ever won the cy young",
   "in_suggest": true,
   "suggest": {
@@ -3984,10 +3984,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4038,11 +4034,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "the-altruists-true-story": {
-  "time": "2026-12-01T16:53:31+00:00",
+  "time": "2026-12-02T17:18:41+00:00",
   "query": "is the altruists a true story",
   "in_suggest": true,
   "suggest": {
@@ -4050,10 +4050,10 @@
     "the altruists",
     "the altruists cast",
     "the altruists real people",
-    "the altruists netflix",
-    "the altruists true story",
     "the altruists reviews",
-    "the altruists matt rife",
+    "the altruists true story",
+    "the altruists netflix",
+    "the altruists netflix reviews",
     "the altruists episodes",
     "the altruists reddit",
     "the altruists imdb"
@@ -4083,10 +4083,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4136,6 +4132,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -6577,21 +6577,21 @@
   ]
  },
  "national-book-awards-2026": {
-  "time": "2026-12-01T16:49:17+00:00",
+  "time": "2026-12-02T17:18:27+00:00",
   "query": "when are the national book awards 2026",
   "in_suggest": true,
   "suggest": {
    "national book awards 2026": [
     "national book awards 2026",
     "national book awards 2026 longlist",
-    "national book awards 2026 winners list",
     "national book awards 2026 finalists",
+    "national book awards 2026 fiction longlist",
+    "national book awards 2026 winners list",
     "national book awards 2026 fiction",
     "national book awards 2026 nonfiction",
-    "national book awards 2026 winners",
-    "national book awards 2026 fiction longlist",
     "national book awards 2026 dates",
-    "national book awards 2026 poetry"
+    "national book awards 2026 nominees",
+    "national book awards 2026 winners"
    ],
    "what is national book awards 2026": [
     "national book awards 2026",
@@ -6611,10 +6611,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6665,11 +6661,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "planet-alignment-november-2026": {
-  "time": "2026-12-01T16:49:18+00:00",
+  "time": "2026-12-02T17:18:28+00:00",
   "query": "is there a planet alignment in november 2026",
   "in_suggest": false,
   "suggest": {
@@ -6687,10 +6687,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -6741,25 +6737,29 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "the-empress-netflix-true-story": {
-  "time": "2026-12-01T16:53:33+00:00",
+  "time": "2026-12-02T17:18:42+00:00",
   "query": "is the empress on netflix a true story",
   "in_suggest": true,
   "suggest": {
    "the empress": [
     "the empress",
-    "the empress tarot",
     "the empress cast",
+    "the empress tarot",
     "the empress season 3",
-    "the empress seafood restaurant menu",
-    "the empress denver",
-    "the empress seafood restaurant",
     "the empress reversed",
-    "the empress restaurant",
-    "the empress tarot meaning"
+    "the empress tarot meaning",
+    "the empress season 4",
+    "the empress of austria",
+    "the empress remarried",
+    "the empress of ireland"
    ],
    "what is the empress": [
     "what is the empress about",
@@ -6788,10 +6788,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6842,11 +6838,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-hip-pointer": {
-  "time": "2026-12-01T16:53:36+00:00",
+  "time": "2026-12-02T17:18:45+00:00",
   "query": "what is a hip pointer injury",
   "in_suggest": true,
   "suggest": {
@@ -6863,8 +6863,8 @@
     "hip pointer pain location"
    ],
    "what is hip pointer": [
-    "what is hip pointer",
     "what is hip pointer injury",
+    "what is hip pointer",
     "what is a hip pointer feel like",
     "what is a hip pointer injury in football",
     "what is a hip pointer in football",
@@ -6887,6 +6887,7 @@
     "what causes a hip flexor injury"
    ],
    "hip pointer injury": [
+    "hip pointer injury",
     "hip pointer injury football",
     "hip pointer injury from running",
     "hip pointer injury timeline",
@@ -6895,15 +6896,10 @@
     "hip pointer injury nfl",
     "hip pointer injury recovery time",
     "hip pointer injury pictures",
-    "hip pointer injury jj mccarthy",
-    "hip pointer injury hockey"
+    "hip pointer injury jj mccarthy"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -6955,11 +6951,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-win-the-mall": {
-  "time": "2026-12-01T16:53:40+00:00",
+  "time": "2026-12-02T17:18:49+00:00",
   "query": "what is win the mall on netflix",
   "in_suggest": true,
   "suggest": {
@@ -6967,13 +6967,13 @@
     "win the mall",
     "win the mall winner",
     "win the mall netflix",
-    "win the mall location",
+    "win the mall cast",
     "win the mall host",
     "win the mall reddit",
     "win the mall season 2",
     "win the mall elimination order",
-    "win the mall filming location",
-    "win the mall amaya"
+    "win the mall location",
+    "win the mall reviews"
    ],
    "what is win the mall": [
     "what is win the mall",
@@ -7000,10 +7000,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7053,6 +7049,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -9481,14 +9481,14 @@
   ]
  },
  "when-will-social-security-run-out": {
-  "time": "2026-12-01T16:53:43+00:00",
+  "time": "2026-12-02T17:18:52+00:00",
   "query": "when will social security run out",
   "in_suggest": true,
   "suggest": {
    "social security trust fund depletion": [
-    "social security trust fund depletion date",
     "social security trust fund depletion",
     "social security trust fund depletion 2032",
+    "social security trust fund depletion date",
     "social security trust fund depletion 2033",
     "social security trust fund depletion update",
     "social security trust fund depletion today",
@@ -9508,13 +9508,13 @@
    ],
    "when will social security run out": [
     "when will social security run out",
+    "when will social security run out of money",
     "when will social security run out completely",
     "when will social security run out of funds",
     "when will social security run out of money or not be fully funded",
     "when will social security run out reddit",
     "when will social security run out in the united states",
     "when will social security run out of numbers",
-    "when will social security run out of money",
     "when will social security run out what year",
     "when does social security run out"
    ],
@@ -9532,10 +9532,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -9586,6 +9582,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -14582,7 +14582,7 @@
   ]
  },
  "what-is-the-ram-altman-meme": {
-  "time": "2026-12-01T16:53:39+00:00",
+  "time": "2026-12-02T17:18:48+00:00",
   "query": "what is the ram altman meme",
   "in_suggest": true,
   "suggest": {
@@ -14596,10 +14596,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -14650,25 +14646,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "who-is-oobah-butler": {
-  "time": "2026-12-01T16:53:45+00:00",
+  "time": "2026-12-02T17:18:54+00:00",
   "query": "who is oobah butler",
   "in_suggest": true,
   "suggest": {
    "oobah butler": [
     "oobah butler",
-    "oobah butler real name",
     "oobah butler wine",
-    "oobah butler documentary",
+    "oobah butler scams for a better tomorrow",
+    "oobah butler hbo show",
     "oobah butler amazon",
     "oobah butler partner",
     "oobah butler age",
-    "oobah butler hbo show",
     "oobah butler wife",
-    "oobah butler restaurant"
+    "oobah butler restaurant",
+    "oobah butler movies and tv shows"
    ],
    "who is oobah butler": [
     "who is oobah butler",
@@ -14681,10 +14681,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -14735,25 +14731,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-ao3-is-back": {
-  "time": "2026-12-01T16:53:46+00:00",
+  "time": "2026-12-02T17:18:55+00:00",
   "query": "why are people saying ao3 is back",
   "in_suggest": false,
   "suggest": {
    "ao3": [
     "ao3",
     "ao3 status",
-    "ao3 down",
     "ao3dle",
+    "ao3 down",
     "ao3 updates",
     "ao3 skins",
-    "ao3 website",
     "ao3 alternatives",
+    "ao3 wrapped",
     "ao3 login",
-    "ao3 app"
+    "ao3 logo"
    ],
    "what is ao3": [
     "what is ao3",
@@ -14772,10 +14772,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -14825,6 +14821,10 @@
    ],
    [
     "2026-12-01",
+    false
+   ],
+   [
+    "2026-12-02",
     false
    ]
   ]
@@ -15836,21 +15836,21 @@
   ]
  },
  "what-is-si-instead-of-ai": {
-  "time": "2026-12-01T16:53:38+00:00",
+  "time": "2026-12-02T17:18:47+00:00",
   "query": "what is si instead of ai",
   "in_suggest": true,
   "suggest": {
    "si": [
+    "sir michael caine",
+    "singer",
+    "silver diner",
     "silver price today",
-    "sierra trading post",
-    "silver price",
-    "sierra",
-    "sign up genius",
-    "silo",
-    "sirius xm",
     "sixers",
-    "sinners",
-    "sierra restaurant"
+    "sienna spiro",
+    "sis",
+    "simon edvinsson",
+    "silver price",
+    "sixers standings"
    ],
    "what is si": [
     "what is sibo",
@@ -15858,11 +15858,11 @@
     "what is signal app",
     "what is sickle cell",
     "what is si",
-    "what is singularity",
     "what is sickle cell disease",
-    "what is single player dlc",
     "what is silent hill about",
-    "what is sinusitis"
+    "what is sinusitis",
+    "what is silicon dioxide",
+    "what is signal"
    ],
    "what is si instead of ai": [
     "what is si instead of ai",
@@ -15888,10 +15888,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -15942,11 +15938,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-robert-pattinson-is-gen-z": {
-  "time": "2026-12-01T16:53:48+00:00",
+  "time": "2026-12-02T17:18:56+00:00",
   "query": "why are people saying robert pattinson is gen z",
   "in_suggest": true,
   "suggest": {
@@ -15968,10 +15968,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -16021,6 +16017,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21980,7 +21980,7 @@
   ]
  },
  "stocks-best-week-thanksgiving-2026": {
-  "time": "2026-12-01T16:53:29+00:00",
+  "time": "2026-12-02T17:18:38+00:00",
   "query": "stock market best week",
   "in_suggest": true,
   "suggest": {
@@ -22009,40 +22009,43 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "who-is-joe-milton-eagles-thanksgiving": {
-  "time": "2026-12-01T16:53:44+00:00",
+  "time": "2026-12-02T17:18:53+00:00",
   "query": "who is joe milton",
   "in_suggest": true,
   "suggest": {
    "joe milton": [
     "joe milton",
     "joe milton iii",
-    "joe milton college",
     "joe milton stats",
-    "joe milton contract",
-    "joe milton age",
-    "joe milton wife",
+    "joe milton college",
+    "joe milton weight",
     "joe milton fantasy",
-    "joe milton eagles",
-    "joe milton jersey"
+    "joe milton contract",
+    "joe milton or sam darnold",
+    "joe milton age",
+    "joe milton height"
    ],
    "what is joe milton": [
     "what is joe milton contract",
     "what is joe milton doing now",
     "what is joe milton known for",
     "what is joe milton's 40 time",
+    "what is joe milton's nickname",
     "what is joe milton throw power in madden",
     "what is joe milton stats",
     "what is joe milton's salary",
     "what is joe milton",
-    "what is joe milton speed in madden",
-    "what is joe milton's contract with the eagles"
+    "what is joe milton speed in madden"
    ],
    "who is joe milton": [
-    "who is joe milton playing for",
     "who is joe milton",
     "who is joe milton playing for now",
     "who is joe milton iii",
@@ -22051,7 +22054,8 @@
     "who is joe milton signed to",
     "who is joe milton in the nfl",
     "who is joe milton starting for",
-    "who is joe milton quarterback"
+    "who is joe milton quarterback",
+    "who is joe milton play for"
    ]
   },
   "history": [
@@ -22069,6 +22073,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -22382,7 +22390,7 @@
   ]
  },
  "thanksgiving-box-office-2026": {
-  "time": "2026-12-01T16:56:53+00:00",
+  "time": "2026-12-02T17:18:39+00:00",
   "query": "thanksgiving box office 2026",
   "in_suggest": true,
   "suggest": {
@@ -22402,6 +22410,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -23010,33 +23022,33 @@
   ]
  },
  "schumer-reelected-senate-democratic-leader": {
-  "time": "2026-12-01T16:53:27+00:00",
+  "time": "2026-12-02T17:18:36+00:00",
   "query": "schumer reelected democratic leader",
   "in_suggest": false,
   "suggest": {
    "chuck schumer": [
     "chuck schumer",
     "chuck schumer age",
-    "chuck schumer imaginary friends",
-    "chuck schumer vs van hollen",
     "chuck schumer approval rating",
-    "chuck schumer net worth",
+    "chuck schumer vs van hollen",
+    "chuck schumer reddit",
     "chuck schumer vote",
-    "chuck schumer news",
-    "chuck schumer wife",
-    "chuck schumer reelection"
+    "chuck schumer israel",
+    "chuck schumer controversy",
+    "chuck schumer reelection",
+    "chuck schumer majority leader"
    ],
    "what is chuck schumer": [
-    "what is chuck schumer's net worth",
-    "what is chuck schumer's title",
-    "what is chuck schumer's position",
-    "what is chuck schumer",
-    "what is chuck schumer's job",
     "what is chuck schumer's approval rating",
+    "what is chuck schumer's net worth",
+    "what is chuck schumer",
+    "what is chuck schumer's position",
+    "what is chuck schumer's title",
+    "what is chuck schumer running for",
+    "what is chuck schumer's job",
     "what is chuck schumer's age",
     "what is chuck schumer's role",
-    "what is chuck schumer's position in the senate",
-    "what is chuck schumer known for"
+    "what is chuck schumer's position in the senate"
    ],
    "schumer reelected democratic leader": []
   },
@@ -23044,11 +23056,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "united-fidelity-bank-failure-first-citizens": {
-  "time": "2026-12-01T16:53:34+00:00",
+  "time": "2026-12-02T17:18:43+00:00",
   "query": "united fidelity bank failure",
   "in_suggest": true,
   "suggest": {
@@ -23056,13 +23072,13 @@
     "united fidelity bank",
     "united fidelity bank collapse",
     "united fidelity bank failure",
-    "united fidelity bank locations",
+    "united fidelity bank news",
+    "united fidelity bank fsb",
     "united fidelity bank vs fidelity",
-    "united fidelity bank cd rates",
+    "united fidelity bank locations",
     "united fidelity bank stock",
     "united fidelity bank closure",
-    "united fidelity bank failure cause",
-    "united fidelity bank vs fidelity investments"
+    "united fidelity bank in indiana"
    ],
    "what is united fidelity bank": [
     "what is united fidelity bank",
@@ -23078,9 +23094,7 @@
    ],
    "united fidelity bank failure": [
     "united fidelity bank failure",
-    "united fidelity bank failure cause",
     "united fidelity bank failure reason",
-    "united fidelity bank failure multifamily",
     "united fidelity bank jobs",
     "united fidelity bank careers",
     "united fidelity bank hours",
@@ -23090,6 +23104,10 @@
   "history": [
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
