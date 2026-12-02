@@ -4140,7 +4140,7 @@
   ]
  },
  "bright-star-eastern-sky-morning": {
-  "time": "2026-12-01T16:03:21+00:00",
+  "time": "2026-12-02T16:03:53+00:00",
   "query": "what is the bright star in the eastern sky this morning",
   "in_suggest": true,
   "suggest": {
@@ -4171,10 +4171,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -4226,11 +4222,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-are-cma-awards-voted": {
-  "time": "2026-12-01T16:03:31+00:00",
+  "time": "2026-12-02T16:04:01+00:00",
   "query": "how are cma awards voted",
   "in_suggest": true,
   "suggest": {
@@ -4266,10 +4266,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4320,11 +4316,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-are-game-awards-nominees-chosen": {
-  "time": "2026-12-01T16:03:33+00:00",
+  "time": "2026-12-02T16:04:03+00:00",
   "query": "how are the game awards nominees chosen",
   "in_suggest": true,
   "suggest": {
@@ -4369,10 +4369,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4423,23 +4419,27 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-philomena-cunk-real": {
-  "time": "2026-12-01T16:03:47+00:00",
+  "time": "2026-12-02T16:04:14+00:00",
   "query": "is philomena cunk a real person",
   "in_suggest": true,
   "suggest": {
    "philomena cunk": [
     "philomena cunk",
-    "philomena cunk actress",
     "philomena cunk vision quest",
     "philomena cunk quotes",
+    "philomena cunk actress",
     "philomena cunk shows",
     "philomena cunk real name",
+    "philomena cunk accent",
     "philomena cunk netflix",
-    "philomena cunk meme",
     "philomena cunk pump up the jam",
     "philomena cunk on cinema"
    ],
@@ -4469,10 +4469,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4523,11 +4519,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "lame-duck-president": {
-  "time": "2026-12-01T16:03:52+00:00",
+  "time": "2026-12-02T16:04:18+00:00",
   "query": "what is a lame duck president",
   "in_suggest": true,
   "suggest": {
@@ -4570,10 +4570,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4624,11 +4620,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "national-parks-free-veterans-day": {
-  "time": "2026-12-01T16:03:54+00:00",
+  "time": "2026-12-02T16:04:20+00:00",
   "query": "are national parks free on veterans day",
   "in_suggest": true,
   "suggest": {
@@ -4651,10 +4651,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4705,11 +4701,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "new-snap-stocking-rules": {
-  "time": "2026-12-01T16:03:56+00:00",
+  "time": "2026-12-02T16:04:21+00:00",
   "query": "new snap rules for stores",
   "in_suggest": false,
   "suggest": {
@@ -4737,10 +4737,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -4791,23 +4787,27 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "what-is-a-quarter-quell": {
-  "time": "2026-12-01T16:04:04+00:00",
+  "time": "2026-12-02T16:04:29+00:00",
   "query": "what is a quarter quell",
   "in_suggest": true,
   "suggest": {
    "quarter quell": [
     "quarter quell",
+    "quarter quell hunger games",
     "quarter quell meaning",
-    "quarter quell ideas",
     "quarter quell quest",
-    "quarter quells hunger games",
+    "quarter quell meaning hunger games",
+    "quarter quell ideas",
     "quarter quell birthday party",
     "quarter quell tributes",
-    "quarter quell meaning hunger games",
     "quarter quell movie",
     "quarter quell arena"
    ],
@@ -4838,10 +4838,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4892,25 +4888,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-apple-homeview": {
-  "time": "2026-12-01T16:04:07+00:00",
+  "time": "2026-12-02T16:04:30+00:00",
   "query": "what is apple homeview",
   "in_suggest": true,
   "suggest": {
    "apple homeview": [
     "apple homeview",
     "apple homeview review",
-    "apple homeview starlight",
-    "apple homeview cyber monday",
     "apple homeview release date",
+    "apple homeview ad",
     "apple homeview reddit",
-    "apple homeview cyber monday deals",
-    "apple homeview price",
-    "apple homeview youtube",
-    "apple homeview ad"
+    "apple homeview wall mount",
+    "apple homeview apps",
+    "apple homeview video",
+    "apple homeview sale",
+    "apple homeview spotify"
    ],
    "what is apple homeview": [
     "what is apple homeview",
@@ -4927,10 +4927,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -4980,6 +4976,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -8098,7 +8098,7 @@
   ]
  },
  "camp-flog-gnaw-livestream": {
-  "time": "2026-12-01T16:03:22+00:00",
+  "time": "2026-12-02T16:03:54+00:00",
   "query": "will camp flog gnaw be streamed",
   "in_suggest": true,
   "suggest": {
@@ -8126,10 +8126,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -8181,11 +8177,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "el-nino-pacific-northwest": {
-  "time": "2026-12-01T16:03:28+00:00",
+  "time": "2026-12-02T16:03:58+00:00",
   "query": "what does el nino mean for the pacific northwest",
   "in_suggest": true,
   "suggest": {
@@ -8240,10 +8240,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8294,11 +8290,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-amanda-nunes-retired": {
-  "time": "2026-12-01T16:03:38+00:00",
+  "time": "2026-12-02T16:04:07+00:00",
   "query": "is amanda nunes retired",
   "in_suggest": true,
   "suggest": {
@@ -8353,10 +8353,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8407,11 +8403,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "kids-choice-awards-2026-date": {
-  "time": "2026-12-01T16:03:51+00:00",
+  "time": "2026-12-02T16:04:17+00:00",
   "query": "when are the kids choice awards 2026",
   "in_suggest": true,
   "suggest": {
@@ -8466,10 +8466,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8520,25 +8516,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-12-12-12-mean": {
-  "time": "2026-12-01T16:03:57+00:00",
+  "time": "2026-12-02T16:04:23+00:00",
   "query": "what does 12 12 12 mean",
   "in_suggest": true,
   "suggest": {
    "12 12 12": [
     "12 12 12",
     "12 12 12 episodes",
-    "12 12 12 show",
+    "12 12 12 review",
     "12 12 12 cast",
+    "12 12 12 show",
     "12 12 12 movie",
-    "12 12 12 apple tv",
-    "12 12 12 reviews",
-    "12 12 12 release date",
     "12 12 12 rotten tomatoes",
-    "12 12 12 imdb"
+    "12 12 12 apple tv",
+    "12 12 12 imdb",
+    "12 12 12 release date"
    ],
    "what is 12 12 12": [
     "what is 12 12 12 about",
@@ -8567,10 +8567,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8621,11 +8617,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-motion-to-refer": {
-  "time": "2026-12-01T16:04:03+00:00",
+  "time": "2026-12-02T16:04:28+00:00",
   "query": "what is a motion to refer",
   "in_suggest": true,
   "suggest": {
@@ -8679,10 +8679,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8732,6 +8728,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -9076,21 +9076,21 @@
   ]
  },
  "coachella-2027-tickets-on-sale": {
-  "time": "2026-12-01T16:03:24+00:00",
+  "time": "2026-12-02T16:03:55+00:00",
   "query": "when do coachella 2027 tickets go on sale",
   "in_suggest": true,
   "suggest": {
    "coachella 2027 tickets": [
     "coachella 2027 tickets",
     "coachella 2027 tickets price",
+    "coachella 2027 tickets weekend 2",
+    "coachella 2027 tickets resale",
+    "coachella 2027 tickets presale",
+    "coachella 2027 tickets weekend 1",
     "coachella 2027 tickets go on sale",
     "coachella 2027 tickets for sale",
-    "coachella 2027 tickets weekend 2",
-    "coachella 2027 tickets stubhub",
-    "coachella 2027 tickets resale",
-    "coachella 2027 tickets vip",
-    "coachella 2027 tickets weekend 1",
-    "coachella 2027 tickets sale date"
+    "coachella 2027 tickets sold out",
+    "coachella 2027 tickets reddit"
    ],
    "what is coachella 2027 tickets": [
     "is coachella 2027 tickets sold out",
@@ -9123,10 +9123,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -9177,25 +9173,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-being-heumann-a-true-story": {
-  "time": "2026-12-01T16:03:40+00:00",
+  "time": "2026-12-02T16:04:09+00:00",
   "query": "is being heumann a true story",
   "in_suggest": true,
   "suggest": {
    "being heumann": [
     "being heumann",
-    "being heumann cast",
     "being heumann movie",
+    "being heumann cast",
     "being heumann showtimes",
-    "being heumann release date",
-    "being heumann where to watch",
-    "being heumann trailer",
     "being heumann reviews",
+    "being heumann trailer",
+    "being heumann where to watch",
     "being heumann movie 2026",
-    "being heumann book"
+    "being heumann rotten tomatoes",
+    "being heumann apple tv"
    ],
    "what is being heumann": [
     "what is being heumann about",
@@ -9222,10 +9222,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -9276,11 +9272,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-gta-6-coming-to-pc": {
-  "time": "2026-12-01T16:03:44+00:00",
+  "time": "2026-12-02T16:04:12+00:00",
   "query": "is gta 6 coming to pc",
   "in_suggest": true,
   "suggest": {
@@ -9294,7 +9294,7 @@
     "grand theft auto vi pc requirements",
     "grand theft auto vi pc initial release date",
     "grand theft auto 6 release on pc",
-    "grand theft auto iv pc requirements"
+    "grand theft auto vi 2026 pc tenoke"
    ],
    "what is grand theft auto vi on pc": [
     "is grand theft auto vi on pc",
@@ -9331,10 +9331,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -9385,11 +9381,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-sudden-stratospheric-warming": {
-  "time": "2026-12-01T16:04:06+00:00",
+  "time": "2026-12-02T16:04:30+00:00",
   "query": "what is a sudden stratospheric warming",
   "in_suggest": true,
   "suggest": {
@@ -9422,10 +9422,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -9475,6 +9471,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -12755,7 +12755,7 @@
   ]
  },
  "how-to-vote-on-the-circle-hulu": {
-  "time": "2026-12-01T16:03:35+00:00",
+  "time": "2026-12-02T16:04:04+00:00",
   "query": "how to vote on the circle hulu",
   "in_suggest": true,
   "suggest": {
@@ -12768,10 +12768,6 @@
    "vote circle hulu": []
   },
   "history": [
-   [
-    "2026-11-18",
-    false
-   ],
    [
     "2026-11-19",
     true
@@ -12823,11 +12819,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-ground-stop": {
-  "time": "2026-12-01T16:04:01+00:00",
+  "time": "2026-12-02T16:04:26+00:00",
   "query": "what is a ground stop",
   "in_suggest": true,
   "suggest": {
@@ -12835,13 +12835,13 @@
     "faa ground stop",
     "faa ground stop today",
     "faa ground stop cause",
-    "faa ground stop date",
-    "faa ground stop again",
+    "faa ground stop san francisco",
+    "faa ground stop sfo",
+    "faa ground stop today sfo",
     "faa ground stop root cause",
-    "faa ground stop map",
-    "faa ground stop investigation",
-    "faa ground stop news",
-    "faa ground stop today map"
+    "faa ground stop sjc",
+    "faa ground stop hearing",
+    "faa ground stop today california"
    ],
    "what is faa ground stop": [
     "what is faa ground stop",
@@ -12868,23 +12868,19 @@
     "what is a ground stop for airlines"
    ],
    "ground stop": [
+    "ground stop sfo",
     "ground stop",
     "ground stop today",
+    "ground stop at sfo today",
     "ground stop meaning",
-    "ground stop chicago",
+    "ground stop san francisco",
+    "ground stop sfo now",
     "ground stop faa",
-    "ground stop austin",
-    "ground stop sfo",
-    "ground stoppage",
-    "ground stop lga",
-    "ground stop airport"
+    "ground stop san diego",
+    "ground stop san francisco airport"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -12935,6 +12931,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -13586,7 +13586,7 @@
   ]
  },
  "embassy-of-finland-canberra-meme": {
-  "time": "2026-12-01T16:03:30+00:00",
+  "time": "2026-12-02T16:03:59+00:00",
   "query": "what is the embassy of finland in canberra meme",
   "in_suggest": true,
   "suggest": {
@@ -13638,10 +13638,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -13692,11 +13688,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-15": {
-  "time": "2026-12-01T16:03:37+00:00",
+  "time": "2026-12-02T16:04:06+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -13715,10 +13715,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -13769,25 +13765,29 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "is-yellowjackets-season-4-the-last-season": {
-  "time": "2026-12-01T16:03:49+00:00",
+  "time": "2026-12-02T16:04:16+00:00",
   "query": "is yellowjackets season 4 the last season",
   "in_suggest": true,
   "suggest": {
    "yellowjackets season 4": [
     "yellowjackets season 4",
+    "yellowjackets season 4 cast",
     "yellowjackets season 4 episode 2",
     "yellowjackets season 4 release date",
-    "yellowjackets season 4 cast",
     "yellowjackets season 4 trailer",
-    "yellowjackets season 4 episode 1",
-    "yellowjackets season 4 episodes",
     "yellowjackets season 4 episode 3",
-    "yellowjackets season 4 episode 2 recap",
-    "yellowjackets season 4 episode 2 cast"
+    "yellowjackets season 4 episodes",
+    "yellowjackets season 4 where to watch",
+    "yellowjackets season 4 episode 3 trailer",
+    "yellowjackets season 4 episode 2 recap"
    ],
    "what is yellowjackets season 4": [
     "what is yellowjackets season 4 on",
@@ -13822,10 +13822,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -13876,11 +13872,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-microsoft-364-mean": {
-  "time": "2026-12-01T16:03:58+00:00",
+  "time": "2026-12-02T16:04:24+00:00",
   "query": "what does microsoft 364 mean",
   "in_suggest": true,
   "suggest": {
@@ -13894,7 +13894,7 @@
     "microsoft 364 meme",
     "microsoft 364 personal",
     "microsoft 3645 login",
-    "microsoft 364 family subscription"
+    "microsoft 364 joke"
    ],
    "what is microsoft 364": [
     "what is microsoft 364",
@@ -13922,10 +13922,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -13976,11 +13972,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-my-kid-mean-slang-guide": {
-  "time": "2026-12-01T16:04:00+00:00",
+  "time": "2026-12-02T16:04:25+00:00",
   "query": "teen slang 2026",
   "in_suggest": true,
   "suggest": {
@@ -14001,10 +14001,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -14054,6 +14050,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -14471,7 +14471,7 @@
   ]
  },
  "does-a-refrigerator-need-its-own-circuit": {
-  "time": "2026-12-01T16:03:26+00:00",
+  "time": "2026-12-02T16:03:57+00:00",
   "query": "does a refrigerator need its own circuit",
   "in_suggest": true,
   "suggest": {
@@ -14523,10 +14523,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -14576,6 +14572,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -14932,13 +14932,13 @@
   ]
  },
  "is-melania-the-series-the-same-as-the-movie": {
-  "time": "2026-12-01T16:03:45+00:00",
+  "time": "2026-12-02T16:04:13+00:00",
   "query": "is melania the series the same as the movie",
   "in_suggest": true,
   "suggest": {
    "melania, the series": [
     "melania the series",
-    "melania the series reviews",
+    "melania the series review",
     "melania the series on prime",
     "melania the series trailer",
     "melania the series amazon",
@@ -14957,10 +14957,6 @@
    "melania series same as movie": []
   },
   "history": [
-   [
-    "2026-11-18",
-    false
-   ],
    [
     "2026-11-19",
     false
@@ -15011,6 +15007,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -15653,33 +15653,33 @@
   ]
  },
  "is-dig-based-on-a-book": {
-  "time": "2026-12-01T16:03:42+00:00",
+  "time": "2026-12-02T16:04:10+00:00",
   "query": "is dig based on a book",
   "in_suggest": true,
   "suggest": {
    "dig": [
     "digger",
     "dig show",
-    "digital camera",
     "digger movie",
-    "digital calendar",
+    "digikey",
+    "dignity act",
+    "digital camera",
+    "digger reviews",
     "dig",
     "dig cast",
-    "digital picture frame",
-    "dignity act",
-    "digikey"
+    "digger showtimes"
    ],
    "what is dig": [
     "what is digger about",
-    "what is digger movie about",
     "what is digital marketing",
     "what is dignity",
     "what is digoxin",
-    "what is digistore",
     "what is digoxin used for",
-    "what is digeorge syndrome",
     "what is dignity act",
-    "what is digistore24"
+    "what is digital twin",
+    "what is digital literacy",
+    "what is digital footprint",
+    "what is digger about movie"
    ],
    "is dig based on a book": [
     "is dig based on a book",
@@ -15688,10 +15688,6 @@
    "dig based book": []
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -15743,11 +15739,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-black-october": {
-  "time": "2026-12-01T16:04:07+00:00",
+  "time": "2026-12-02T16:04:31+00:00",
   "query": "what is black october",
   "in_suggest": true,
   "suggest": {
@@ -15756,12 +15756,12 @@
     "black october 2026",
     "black october cybersecurity",
     "black october 1993",
+    "black october attacks",
     "black october russia",
     "black october ai",
     "black october nails",
     "black october hacking",
-    "black october cyber attacks",
-    "black october cyber"
+    "black october security"
    ],
    "what is black october": [
     "what is black october",
@@ -15777,10 +15777,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -15830,6 +15826,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
