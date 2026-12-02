@@ -154,9 +154,9 @@
   },
   {
    "url": "/x/aaron-rodgers-released-steelers",
-   "at": "2026-12-02T03:02:15+00:00",
+   "at": "2026-12-02T09:17:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -214,7 +214,7 @@
   },
   {
    "url": "/x/andy-taylor-duran-duran-dies",
-   "at": "2026-12-02T03:02:21+00:00",
+   "at": "2026-12-02T09:17:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -958,7 +958,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-15",
-   "at": "2026-12-02T03:01:50+00:00",
+   "at": "2026-12-02T09:17:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1090,7 +1090,7 @@
   },
   {
    "url": "/x/is-melania-the-series-the-same-as-the-movie",
-   "at": "2026-12-02T03:01:56+00:00",
+   "at": "2026-12-02T09:17:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1366,7 +1366,7 @@
   },
   {
    "url": "/x/macys-thanksgiving-parade-postponed-2026",
-   "at": "2026-12-02T03:16:51+00:00",
+   "at": "2026-12-02T09:17:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2482,7 +2482,7 @@
   },
   {
    "url": "/x/what-is-the-i-got-so-mad-meme",
-   "at": "2026-12-02T03:02:02+00:00",
+   "at": "2026-12-02T09:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2830,7 +2830,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-02T03:02:08+00:00",
+   "at": "2026-12-02T09:17:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3282,8 +3282,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 175,
+  "URL is unknown to Google": 176,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 28
+  "Discovered - currently not indexed": 27
  }
 }
