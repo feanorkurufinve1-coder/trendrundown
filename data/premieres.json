@@ -1,53 +1,7 @@
 {
- "made": "2026-12-01T23:19:55+00:00",
+ "made": "2026-12-02T11:34:17+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-01",
-   "show": "Trinity",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-01",
-   "summary": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense, only to discover he may be at the heart of a dangerous conspiracy.",
-   "url": "https://www.tvmaze.com/shows/85583/trinity",
-   "official": "https://www.netflix.com/title/81696435"
-  },
-  {
-   "date": "2026-12-01",
-   "show": "CMA Country Christmas",
-   "season": 2026,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [
-    "Music"
-   ],
-   "network": "ABC",
-   "premiered": "2010-11-29",
-   "summary": "Some of the biggest names in music will come together to celebrate the holidays on CMA Country Christmas a two-hour special that airs annually on ABC TV. This special is a celebration of the season featuring some of the top stars in music performing holiday songs and getting into the Christmas spirit.",
-   "url": "https://www.tvmaze.com/shows/6822/cma-country-christmas",
-   "official": "https://cmachristmas.com"
-  },
-  {
-   "date": "2026-12-01",
-   "show": "FBI True",
-   "season": 9,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "Crime"
-   ],
-   "network": "Paramount+",
-   "premiered": "2023-02-28",
-   "summary": "Each edition of FBI True focuses on dynamic insider conversations between agents when they meet at the FBI's favorite bar, the Arts &amp; Crafts Beer Parlor, just down the block from their New York headquarters. It's a hallowed place where law enforcement colleagues talk frankly about the triumphs, tragedies and real truths of their jobs. In this relaxed setting, they share hair-raising stories of",
-   "url": "https://www.tvmaze.com/shows/67172/fbi-true",
-   "official": "https://www.paramountplus.com/shows/fbi-true/"
-  },
   {
    "date": "2026-12-02",
    "show": "World War II: Behind Enemy Lines",
@@ -493,6 +447,19 @@
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
    "url": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
    "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112"
+  },
+  {
+   "date": "2026-12-16",
+   "show": "Beast Games",
+   "season": 3,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Prime Video",
+   "premiered": "2024-12-19",
+   "summary": "From the groundbreaking mind of MrBeast comes a new, record-breaking competition series. A staggering 1,000 players compete in nail-biting, physical, mental, and social challenges, for a chance to win a whopping $5 million dollar cash prize. Week by week, players will use their strength and wit to stay in the game, with the hope of being the multi-million-dollar winner.",
+   "url": "https://www.tvmaze.com/shows/75430/beast-games",
+   "official": "https://www.amazon.com/Beast-Games-Season-1/dp/B0CZ7S3N9Y"
   }
  ]
 }
