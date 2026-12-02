@@ -5074,7 +5074,7 @@
   ]
  },
  "cliff-booth-release-date": {
-  "time": "2026-12-01T05:33:30+00:00",
+  "time": "2026-12-02T05:33:56+00:00",
   "query": "the misadventures of cliff booth release date",
   "in_suggest": true,
   "suggest": {
@@ -5085,10 +5085,10 @@
     "the further mis-adventures of cliff booth where to watch",
     "the further mis-adventures of cliff booth ai",
     "the further mis-adventures of cliff booth reviews",
-    "the further mis-adventures of cliff booth streaming",
-    "the further mis-adventures of cliff booth rotten tomatoes",
     "the further mis-adventures of cliff booth release date",
-    "the further mis-adventures of cliff booth netflix"
+    "the further mis-adventures of cliff booth netflix",
+    "the further mis-adventures of cliff booth netflix release date",
+    "the further mis-adventures of cliff booth reddit"
    ],
    "what is the further mis-adventures of cliff booth": [
     "what is the further mis-adventures of cliff booth about",
@@ -5129,10 +5129,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5183,29 +5179,33 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "does-mlb-have-a-salary-cap": {
-  "time": "2026-12-01T05:33:33+00:00",
+  "time": "2026-12-02T05:33:59+00:00",
   "query": "does mlb have a salary cap",
   "in_suggest": true,
   "suggest": {
    "mlb salary cap": [
     "mlb salary cap",
     "mlb salary cap proposal",
-    "mlb salary cap by team",
     "mlb salary cap 2026",
-    "mlb salary cap explained",
-    "mlb salary cap and floor proposal",
     "mlb salary cap and floor",
+    "mlb salary caps by team",
+    "mlb salary cap explained",
     "mlb salary cap rankings",
     "mlb salary cap by team 2026",
-    "mlb salary cap commercial"
+    "mlb salary cap commercial",
+    "mlb salary cap 2027"
    ],
    "what is mlb salary cap": [
-    "what is mlb salary cap",
     "what is mlb salary cap 2026",
+    "what is mlb salary cap",
     "what is mlb salary cap 2025",
     "what is mlb salary cap per team",
     "what is baseball salary cap",
@@ -5242,10 +5242,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5296,11 +5292,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "guarding-stars-book": {
-  "time": "2026-12-01T05:33:34+00:00",
+  "time": "2026-12-02T05:34:00+00:00",
   "query": "is guarding stars based on a book",
   "in_suggest": true,
   "suggest": {
@@ -5310,11 +5310,11 @@
     "guarding stars movie",
     "guarding stars netflix",
     "guarding stars reviews",
-    "guarding stars cast little girl",
     "guarding stars book",
     "guarding stars rotten tomatoes",
-    "guarding stars cast singer",
-    "guarding stars soundtrack"
+    "guarding stars imdb",
+    "guarding stars reddit",
+    "guarding stars release date"
    ],
    "what is guarding stars": [
     "what is guarding stars about",
@@ -5341,10 +5341,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5395,11 +5391,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-to-rob-a-bank-true-story": {
-  "time": "2026-12-01T05:33:36+00:00",
+  "time": "2026-12-02T05:34:02+00:00",
   "query": "is how to rob a bank a true story",
   "in_suggest": true,
   "suggest": {
@@ -5421,10 +5421,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5475,11 +5471,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-maxxing-mean": {
-  "time": "2026-12-01T05:33:44+00:00",
+  "time": "2026-12-02T05:34:10+00:00",
   "query": "what does maxxing mean",
   "in_suggest": true,
   "suggest": {
@@ -5522,10 +5522,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5576,25 +5572,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-01T05:33:45+00:00",
+  "time": "2026-12-02T05:34:11+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
-    "uncommon goods",
-    "unc football",
     "unc basketball",
+    "uncrustables",
+    "unc football",
+    "uncommon goods",
+    "uncrustable shortage",
+    "unc basketball schedule",
     "uncle buck",
     "unc",
     "uncanny valley",
-    "unc football schedule",
-    "unc basketball schedule",
-    "uncrustables",
-    "unclaimed money"
+    "unc football schedule"
    ],
    "what is unc": [
     "what is uncured ham",
@@ -5603,10 +5603,10 @@
     "what is uncanny valley",
     "what is unconditional love",
     "what is uncured pepperoni",
+    "what is uncrustables",
     "what is unconscious bias",
     "what is uncured meat",
-    "what is unclaimed property",
-    "what is unc status"
+    "what is unclaimed property"
    ],
    "what does unc mean": [
     "what does unc mean",
@@ -5623,10 +5623,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5677,11 +5673,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-motion-to-table": {
-  "time": "2026-12-01T05:33:47+00:00",
+  "time": "2026-12-02T05:34:13+00:00",
   "query": "what is a motion to table",
   "in_suggest": true,
   "suggest": {
@@ -5736,10 +5736,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5790,11 +5786,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-privileged-resolution": {
-  "time": "2026-12-01T05:33:48+00:00",
+  "time": "2026-12-02T05:34:14+00:00",
   "query": "what is a privileged resolution",
   "in_suggest": true,
   "suggest": {
@@ -5826,10 +5826,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5880,11 +5876,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-dandori-academy": {
-  "time": "2026-12-01T05:33:51+00:00",
+  "time": "2026-12-02T05:34:17+00:00",
   "query": "what is dandori academy",
   "in_suggest": true,
   "suggest": {
@@ -5908,10 +5908,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -5962,11 +5958,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-the-bearista-cup": {
-  "time": "2026-12-01T05:33:53+00:00",
+  "time": "2026-12-02T05:34:18+00:00",
   "query": "what is the bearista cup",
   "in_suggest": true,
   "suggest": {
@@ -5975,12 +5975,12 @@
     "starbucks bearista cup holder",
     "starbucks bearista cup 2026",
     "starbucks bearista cup price",
+    "starbucks bearista cup sold out",
+    "starbucks bearista cup online",
+    "starbucks bearista cup where to buy",
+    "starbucks bearista cup sale",
     "starbucks bearista cup locations",
-    "starbucks bearista cup december 1",
-    "starbucks bearista cup dec 1",
-    "starbucks bearista cup reddit",
-    "starbucks bearista cup car seat",
-    "starbucks bearista cup release"
+    "starbucks bearista cup car seat"
    ],
    "what is starbucks bearista cup": [
     "what is starbucks bearista cup",
@@ -6010,20 +6010,16 @@
     "bearista cup",
     "bearista cup holder",
     "bearista cup starbucks",
-    "bearista cup price",
     "bearista cup car seat",
-    "bearista cup locations",
-    "bearista cup cost",
+    "bearista cup price",
+    "bearista cup holder starbucks",
     "bearista cup 2026",
-    "bearista cup starbucks price",
-    "bearista cup drop"
+    "bearista cup near me",
+    "bearista cup dec 1",
+    "bearista cup tiktok shop"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -6074,6 +6070,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -7057,7 +7057,7 @@
   ]
  },
  "40-man-roster": {
-  "time": "2026-12-01T05:33:28+00:00",
+  "time": "2026-12-02T05:33:54+00:00",
   "query": "what is the 40-man roster in baseball",
   "in_suggest": true,
   "suggest": {
@@ -7107,10 +7107,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7161,11 +7157,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "did-trump-call-into-c-span": {
-  "time": "2026-12-01T05:33:31+00:00",
+  "time": "2026-12-02T05:33:57+00:00",
   "query": "did trump call into c-span",
   "in_suggest": true,
   "suggest": {
@@ -7212,10 +7212,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7266,11 +7262,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "keepsake-sea-release-date": {
-  "time": "2026-12-01T05:33:37+00:00",
+  "time": "2026-12-02T05:34:03+00:00",
   "query": "when does the keepsake sea come out",
   "in_suggest": true,
   "suggest": {
@@ -7325,10 +7325,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7379,11 +7375,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "madden-movie-true-story": {
-  "time": "2026-12-01T05:33:39+00:00",
+  "time": "2026-12-02T05:34:05+00:00",
   "query": "is madden a true story",
   "in_suggest": true,
   "suggest": {
@@ -7392,10 +7392,10 @@
     "madden 27",
     "madden cast",
     "madden",
-    "madden movie cast",
-    "madden 26",
     "madden 27 ps5",
+    "madden 26",
     "madden 27 ratings",
+    "madden movie cast",
     "madden 27 release date",
     "madden girl"
    ],
@@ -7427,10 +7427,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7481,11 +7477,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "red-cup-day-2026": {
-  "time": "2026-12-01T05:33:40+00:00",
+  "time": "2026-12-02T05:34:06+00:00",
   "query": "when is red cup day 2026",
   "in_suggest": true,
   "suggest": {
@@ -7540,10 +7540,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7594,11 +7590,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "the-good-daughter-book": {
-  "time": "2026-12-01T05:33:42+00:00",
+  "time": "2026-12-02T05:34:07+00:00",
   "query": "is the good daughter based on a book",
   "in_suggest": true,
   "suggest": {
@@ -7608,11 +7608,11 @@
     "the good daughter book",
     "the good daughter season 2",
     "the good daughter episodes",
-    "the good daughter tv series",
-    "the good daughter how many episodes",
     "the good daughter reviews",
     "the good daughter on peacock",
-    "the good daughter series"
+    "the good daughter series",
+    "the good daughter how many episodes",
+    "the good daughter trailer"
    ],
    "what is the good daughter": [
     "what is the good daughter about",
@@ -7649,10 +7649,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7703,21 +7699,25 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "vienna-game-true-story": {
-  "time": "2026-12-01T05:33:43+00:00",
+  "time": "2026-12-02T05:34:09+00:00",
   "query": "is vienna game a true story",
   "in_suggest": false,
   "suggest": {
    "vienna game": [
     "vienna game",
-    "vienna game tv series",
     "vienna game chess",
     "vienna game opening",
     "vienna game hulu",
     "vienna game max lange defense",
+    "vienna game (tv series)",
     "vienna game disney",
     "vienna game disney plus",
     "vienna game main line",
@@ -7737,10 +7737,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -7791,11 +7787,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "what-is-a-public-benefit-corporation": {
-  "time": "2026-12-01T05:33:49+00:00",
+  "time": "2026-12-02T05:34:15+00:00",
   "query": "what is a public benefit corporation",
   "in_suggest": true,
   "suggest": {
@@ -7838,10 +7838,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -7892,25 +7888,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-a-super-el-nino": {
-  "time": "2026-12-01T05:33:50+00:00",
+  "time": "2026-12-02T05:34:16+00:00",
   "query": "what is a super el nino",
   "in_suggest": true,
   "suggest": {
    "super el niño": [
     "super el niño",
     "super el niño 2026 when",
-    "super el niño 2026 when will it start",
+    "super el niño 2026 predictions",
     "super el niño winter",
-    "super el niño 2026 when will it end",
-    "super el niño 2027",
     "super el niño 1877",
     "super el niño meaning",
     "super el niño 2026 winter",
-    "super el niño map"
+    "super el niño map",
+    "super el niño 2026 when will it end",
+    "super el niño 2026 winter prediction"
    ],
    "what is super el niño": [
     "what is super el niño",
@@ -7927,11 +7927,11 @@
    "what is a super el nino": [
     "what is a super el nino",
     "what is a super el nino 2026",
+    "what is a super el nino winter",
     "what is a super el nino winter mean",
     "what is a super el nino weather",
     "what is a super el nino mean",
     "what is a super el nino in california",
-    "what is a super el nino in winter",
     "what is a super el nino event",
     "what is a super el nino year",
     "what is a super el nino mean for colorado"
@@ -7939,21 +7939,17 @@
    "super el nino": [
     "super el nino",
     "super el nino 2026",
+    "super el nino california",
     "super el nino 2026 texas",
     "super el nino meaning",
     "super el nino winter",
     "super el nino 2026 san diego",
     "super el nino 2026 florida",
     "super el nino map",
-    "super el nino 2026 michigan",
-    "super el nino 2026 arizona"
+    "super el nino 2026 michigan"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -8005,18 +8001,22 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-tsa-confirmid": {
-  "time": "2026-12-01T05:33:53+00:00",
+  "time": "2026-12-02T05:34:19+00:00",
   "query": "what is tsa confirmid",
   "in_suggest": true,
   "suggest": {
    "tsa confirmid": [
     "tsa confirmid",
-    "tsa confirmid reddit",
     "tsa confirmid program fee",
+    "tsa confirmid reddit",
     "tsa confirmid fee",
     "tsa confirmid program",
     "tsa confirmid process",
@@ -8040,10 +8040,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -8093,6 +8089,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
