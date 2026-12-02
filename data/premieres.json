@@ -1,5 +1,5 @@
 {
- "made": "2026-12-02T11:34:17+00:00",
+ "made": "2026-12-02T23:47:25+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -98,6 +98,21 @@
    "summary": "Dance Moms: A New Era is a reboot of the ever so popular Dance Moms. This time, with a new coach, new dancers and new mama drama. Introducing beloved dance coach, Glo Hampton, who wants to take her students and prestigious dance school Studio Bleu to the next level - competing nationally every week. But the road to glory won't be an easy one. Coach Glo must juggle her tiny but mighty dancers, thei",
    "url": "https://www.tvmaze.com/shows/78689/dance-moms-a-new-era",
    "official": "https://www.hulu.com/series/dance-moms-a-new-era-29afccec-ee2a-4129-841d-428e304e8f44"
+  },
+  {
+   "date": "2026-12-04",
+   "show": "Love Is Blind: South Africa",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "Romance"
+   ],
+   "network": "Netflix",
+   "premiered": "2026-12-04",
+   "summary": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+   "url": "https://www.tvmaze.com/shows/96230/love-is-blind-south-africa",
+   "official": "https://www.netflix.com/title/81717936"
   },
   {
    "date": "2026-12-04",
