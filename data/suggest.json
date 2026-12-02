@@ -4985,7 +4985,7 @@
   ]
  },
  "what-is-pico-park": {
-  "time": "2026-12-01T16:18:47+00:00",
+  "time": "2026-12-02T16:31:49+00:00",
   "query": "what is pico park",
   "in_suggest": true,
   "suggest": {
@@ -4996,10 +4996,10 @@
     "pico park 3",
     "pico park switch",
     "pico park game",
-    "pico park free",
+    "pico park pico rivera",
     "pico park 2 switch",
-    "pico park ps5",
-    "pico park steam"
+    "pico park free",
+    "pico park ps5"
    ],
    "what is pico park": [
     "what is pico park",
@@ -5015,10 +5015,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -5069,6 +5065,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -15016,12 +15016,13 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-01T16:18:48+00:00",
+  "time": "2026-12-02T16:31:50+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
    "i got so mad meme": [
     "i got so mad meme",
+    "i got so mad meme ideas",
     "i got so mad meme picture",
     "i got so mad meme image",
     "i got so mad meme skeleton",
@@ -15029,8 +15030,7 @@
     "i got so mad meme pic",
     "i got so mad meme tiktok",
     "i got so mad meme funny",
-    "i got so mad meme original",
-    "i got so mad meme examples"
+    "i got so mad meme original"
    ],
    "what is i got so mad meme": [
     "what is the i got so mad meme",
@@ -15058,10 +15058,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -15113,11 +15109,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-01T16:18:50+00:00",
+  "time": "2026-12-02T16:31:51+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15156,10 +15156,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -15210,11 +15206,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-01T16:18:51+00:00",
+  "time": "2026-12-02T16:31:53+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15240,10 +15240,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -15294,11 +15290,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-is-my-washing-machine-dripping-water-inside": {
-  "time": "2026-12-01T16:18:53+00:00",
+  "time": "2026-12-02T16:31:55+00:00",
   "query": "why is my washing machine dripping water inside",
   "in_suggest": true,
   "suggest": {
@@ -15353,10 +15353,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -15406,6 +15402,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
