@@ -1,0 +1,48 @@
+{
+ "news": true,
+ "subject": "MLB lockout 2026",
+ "kind": "event",
+ "query": "mlb lockout",
+ "title": "MLB lockout: What does it mean? Trades and signings frozen as of Dec. 2",
+ "answer": "The MLB lockout began at 12:01 a.m. ET on Wednesday, Dec. 2, 2026, after Major League Baseball's labor contract with the players' union expired without a new deal. Owners shut down all major league business: no trades, no free-agent signings and no contact between teams and players on 40-man rosters until an agreement is reached.",
+ "in_the_news": "It is baseball's first work stoppage since the 2021-22 lockout, and it hits in the middle of the busiest stretch of the offseason, with dozens of free agents still unsigned and the Winter Meetings in San Diego reportedly canceled.",
+ "body": "The two sides met on Tuesday, Dec. 1, but ended without a deal and with no further sessions scheduled. Commissioner Rob Manfred announced the lockout that evening in a letter to fans. The core dispute is a salary cap. Owners propose a cap of $258.2 million and a payroll floor of $180.2 million starting in 2028, along with a minimum salary of $1 million in 2027 (up from $780,000) and a guarantee that players receive 50% of baseball revenue. Based on 2026 payrolls, MLB says 12 clubs would have to add a combined $636 million to reach the floor and eight would have to cut a combined $528 million to get under the cap. Manfred pointed to a $451 million gap this year between the highest- and lowest-spending clubs.\n\nThe Major League Baseball Players Association rejects any cap. In its statement, the union said owners had \"needlessly\" halted a thriving industry and called a cap \"a zero-sum game whereby every dollar one of us receives comes directly out of a teammate's pocket.\" It added: \"We love this game, we want to play, and we remain ready to bargain for a fair deal.\" Manfred wrote that the league remains \"committed to reaching an agreement without disrupting the 2027 season.\"\n\nWhat a lockout means for fans. The lockout freezes trades, major league free-agent signings, waiver claims, salary arbitration hearings and the major league phase of the Rule 5 draft. Players on 40-man rosters cannot use team facilities or talk to team staff about work. Minor league baseball is not affected: minor leaguers have their own labor contract, teams can still sign players to minor league deals, and the minor league season would go on even if major league games were canceled. No games are at risk yet; the 2027 regular season is not scheduled to start until late March.\n\nBaseball's major work stoppages. 1972: a 13-day players' strike delays the start of the season. 1981: a 50-day midseason strike wipes out more than 700 games. 1990: a 32-day spring training lockout pushes Opening Day back a week. 1994-95: a 232-day strike cancels the 1994 World Series, the stoppage Manfred cites when he says \"We cannot let that happen again.\" 2021-22: a 99-day lockout, from Dec. 2, 2021, to March 10, 2022, delays Opening Day by a week, though the full 162-game schedule is played.\n\nWhat comes next is open. When the lockout began, no further talks were scheduled. Last week MLB filed a lawsuit against the union, saying it is concerned the union could disclaim its role as the players' bargaining agent, a step that could let players challenge the lockout under antitrust law. Pressure on both sides is expected to build in February, when spring training is due to begin.",
+ "faq": [
+  {
+   "q": "Is the 2027 MLB season canceled?",
+   "a": "No. No games have been canceled. The lockout only freezes offseason business for now; games would be at risk only if there is no deal by spring training, which begins in February."
+  },
+  {
+   "q": "Can MLB teams sign free agents during the lockout?",
+   "a": "Not to major league contracts. Teams can still sign players to minor league deals and make minor league moves."
+  },
+  {
+   "q": "How long did the last MLB lockout last?",
+   "a": "99 days. It began on Dec. 2, 2021, and ended on March 10, 2022, delaying Opening Day by about a week."
+  },
+  {
+   "q": "What is the difference between a lockout and a strike?",
+   "a": "A strike is when players refuse to work; a lockout is when owners stop players from working. In both cases, baseball business stops until a new labor deal is signed."
+  }
+ ],
+ "links": [
+  [
+   "MLB.com",
+   "MLB lockout begins December 2, 2026",
+   "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+  ],
+  [
+   "MLB Trade Rumors",
+   "Major League Baseball Implements Lockout",
+   "https://mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html"
+  ],
+  [
+   "Associated Press via WBAY",
+   "MLB commissioner and baseball players' union on the lockout, in their own words",
+   "https://www.wbay.com/2026/12/02/mlb-commissioner-baseball-players-union-lockout-their-own-words/"
+  ]
+ ],
+ "image_prompt": "A single white baseball resting alone on an empty wooden dugout bench, cold winter morning light, shallow depth of field, photorealistic, no people, no text",
+ "made": "2026-12-02T16:55:00Z",
+ "first": "2026-12-02T16:55:00Z"
+}
