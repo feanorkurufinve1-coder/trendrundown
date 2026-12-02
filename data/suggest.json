@@ -1,6 +1,6 @@
 {
  "alaska-ranked-choice-voting": {
-  "time": "2026-12-01T21:31:48+00:00",
+  "time": "2026-12-02T21:33:33+00:00",
   "query": "how does alaska ranked choice voting work",
   "in_suggest": true,
   "suggest": {
@@ -55,10 +55,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -109,11 +105,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "cyber-monday": {
-  "time": "2026-12-01T21:31:48+00:00",
+  "time": "2026-12-02T21:33:34+00:00",
   "query": "what is cyber monday",
   "in_suggest": true,
   "suggest": {
@@ -121,18 +121,18 @@
     "cyber monday deals",
     "cyber monday",
     "cyber monday deals 2026",
-    "cyber monday sales",
-    "cyber monday tv deals",
-    "cyber monday flight deals",
-    "cyber monday laptop deals",
-    "cyber monday food deals",
     "cyber monday 2026",
-    "cyber monday deals amazon"
+    "cyber monday sales",
+    "cyber monday deals still going on",
+    "cyber monday tv deals",
+    "cyber monday laptop deals",
+    "cyber monday flight deals",
+    "cyber monday extended"
    ],
    "what is cyber monday": [
     "what is cyber monday",
-    "what is cyber monday sale",
     "what is cyber monday 2026",
+    "what is cyber monday sale",
     "what is cyber monday on amazon",
     "what is cyber monday vs black friday",
     "what is cyber monday walmart",
@@ -144,10 +144,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -198,25 +194,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "dane-cook-brother": {
-  "time": "2026-12-01T21:31:50+00:00",
+  "time": "2026-12-02T21:33:35+00:00",
   "query": "what happened to dane cook brother",
   "in_suggest": true,
   "suggest": {
    "darryl mccauley": [
     "darryl mccauley",
-    "darryl mccauley where is he now",
     "darryl mccauley social media",
-    "darryl mccauley now",
     "darryl mccauley wife",
+    "darryl mccauley now",
     "darryl mccauley facebook",
     "darryl mccauley instagram",
     "darryl mccauley son",
     "darryl mccauley net worth",
-    "darryl mccauley age"
+    "darryl mccauley age",
+    "darryl mccauley fedex"
    ],
    "who is darryl mccauley": [
     "who is darryl mccauley",
@@ -242,20 +242,16 @@
     "dane cook brother",
     "dane cook brother now",
     "dane cook brother wife",
-    "dane cook brother money",
     "dane cook brother documentary",
     "dane cook brother where is he now",
     "dane cook brother story",
     "dane cook brother darryl",
     "dane cook brother theft",
-    "dane cook brother darryl mccauley"
+    "dane cook brother darryl mccauley",
+    "dane cook brother money"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -307,11 +303,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "designated-for-assignment": {
-  "time": "2026-12-01T21:31:51+00:00",
+  "time": "2026-12-02T21:33:37+00:00",
   "query": "what does designated for assignment mean",
   "in_suggest": true,
   "suggest": {
@@ -365,10 +365,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -419,11 +415,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-mlb-mvp-is-voted": {
-  "time": "2026-12-01T21:31:53+00:00",
+  "time": "2026-12-02T21:33:39+00:00",
   "query": "how is the mlb mvp voted",
   "in_suggest": true,
   "suggest": {
@@ -460,10 +460,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -514,11 +510,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "non-tender": {
-  "time": "2026-12-01T21:31:55+00:00",
+  "time": "2026-12-02T21:33:40+00:00",
   "query": "what does non-tender mean in baseball",
   "in_suggest": true,
   "suggest": {
@@ -569,10 +569,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -623,19 +619,23 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "qualifying-offer": {
-  "time": "2026-12-01T21:31:56+00:00",
+  "time": "2026-12-02T21:33:42+00:00",
   "query": "what is a qualifying offer in mlb",
   "in_suggest": true,
   "suggest": {
    "qualifying offer": [
     "qualifying offer mlb",
-    "qualifying offer deadline mlb",
     "qualifying offer nba",
     "qualifying offer",
+    "qualifying offer deadline mlb",
     "qualifying offer deadline nba",
     "qualifying offer mlb 2026",
     "qualifying offer mlb 2027",
@@ -676,10 +676,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -730,11 +726,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "rule-5-draft": {
-  "time": "2026-12-01T21:31:57+00:00",
+  "time": "2026-12-02T21:33:43+00:00",
   "query": "what is the rule 5 draft",
   "in_suggest": true,
   "suggest": {
@@ -745,10 +745,10 @@
     "rule 5 draft eligibility",
     "rule 5 draft date",
     "rule 5 draft order",
+    "rule 5 draft eligible players 2026",
     "rule 5 draft meaning",
     "rule 5 draft 2025",
-    "rule 5 draft results",
-    "rule 5 draft best players"
+    "rule 5 draft results"
    ],
    "what is rule 5 draft": [
     "what is rule 5 draft in baseball",
@@ -777,10 +777,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -831,11 +827,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "scott-colom": {
-  "time": "2026-12-01T21:31:58+00:00",
+  "time": "2026-12-02T21:33:44+00:00",
   "query": "who is scott colom",
   "in_suggest": true,
   "suggest": {
@@ -843,13 +843,13 @@
     "scott colom",
     "scott colom ad",
     "scott colom results",
-    "scott colom sinners ad",
     "scott colom wife",
-    "scott colom protein ad",
-    "scott colom election results",
+    "scott colom sinners ad",
     "scott colom polls",
     "scott colom commercial",
-    "scott colom israel"
+    "scott colom protein ad",
+    "scott colom election results",
+    "scott colom wiki"
    ],
    "who is scott colom": [
     "who is scott colom",
@@ -859,16 +859,12 @@
     "who is scott colom's wife",
     "who is scott colom twin brother",
     "who is scott colom parents",
-    "who is scott colom's brother",
     "who is scott colom married to",
-    "who is scott colom's mother"
+    "who is scott colomb",
+    "who is scott collins brother"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -920,11 +916,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "telerally": {
-  "time": "2026-12-01T21:31:59+00:00",
+  "time": "2026-12-02T21:33:45+00:00",
   "query": "what is a telerally",
   "in_suggest": true,
   "suggest": {
@@ -953,10 +953,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1007,11 +1003,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "two-dan-sullivans-alaska": {
-  "time": "2026-12-01T21:32:01+00:00",
+  "time": "2026-12-02T21:33:47+00:00",
   "query": "why are there two dan sullivans on the alaska ballot",
   "in_suggest": true,
   "suggest": {
@@ -1022,6 +1022,7 @@
    "who is daniel j. sullivan jr.": [],
    "why are there two dan sullivans on the alaska ballot": [
     "why are there two dan sullivans on the alaska ballot",
+    "what has dan sullivan done for alaska",
     "is dan sullivan from alaska",
     "will sullivan win alaska"
    ],
@@ -1031,10 +1032,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    false
-   ],
    [
     "2026-11-19",
     false
@@ -1086,11 +1083,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "under-siege-netflix-true-story": {
-  "time": "2026-12-01T21:32:02+00:00",
+  "time": "2026-12-02T21:33:48+00:00",
   "query": "is under siege on netflix a true story",
   "in_suggest": true,
   "suggest": {
@@ -1099,12 +1100,12 @@
     "under siege 2",
     "under siege cast",
     "under siege 2 cast",
-    "under siege netflix",
     "under siege meaning",
+    "under siege netflix",
     "under siege movie",
-    "under siege netflix 2026",
     "under siege cake scene",
-    "under siege 3"
+    "under siege 3",
+    "under siege streaming"
    ],
    "what is under siege": [
     "what is under siege",
@@ -1136,10 +1137,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1189,6 +1186,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
