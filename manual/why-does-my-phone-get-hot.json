@@ -1,0 +1,51 @@
+{
+ "subject": "Why phones get hot",
+ "kind": "other",
+ "query": "why does my phone get hot",
+ "title": "Why does my phone get hot? The usual causes and quick fixes",
+ "answer": "A phone usually gets hot because something is working its processor, battery or radio hard: charging (especially fast or wireless charging), gaming, video calls, camera use, navigation, a hotspot, a weak signal, a big update or backup, or sitting in the sun. Warmth during those tasks is normal; a phone that is hot while idle, or shows a temperature warning, needs attention.",
+ "body": "Most likely causes, from most to least common:\n\n1. Charging while using it. Charging makes heat on its own, and fast and wireless chargers make more. Gaming or streaming on top of that is the classic way to make a phone hot.\n2. Heavy apps. Games, video calls, recording 4K video, long GPS navigation and streaming in high quality all push the processor and screen.\n3. Weak signal. With poor reception or while roaming, the phone raises its radio power to stay connected, which drains the battery and warms it. Hotspot and tethering do the same.\n4. Setup, backups and updates. A new phone, a restore from backup or a big system update can keep it busy and warm for hours. This should stop when the job is done.\n5. Heat around it. Direct sun, a car dashboard, a thick case, a pillow or a pocket next to a heater can trap heat. Apple says iPhones are meant for air temperatures of 32° to 95° F (0° to 35° C).\n6. Something running in the background. A misbehaving app, or many apps syncing at once, can keep the processor busy even when the screen is off.\n7. A damaged cable, charger, port or battery. This is the cause to take seriously.\n\nWhat to check yourself: note what you were doing when it got hot. Look at the battery usage screen in Settings to see which app used the most power. Restart the phone, install pending updates, lower screen brightness, turn off Bluetooth, GPS and hotspot when you don't need them, and take off a thick case while charging. If it's hot, unplug it, stop using it and let it cool in a shaded, room-temperature spot. Don't put it in a fridge or freezer, which can cause condensation inside.\n\nWhat the phone does on its own: when it gets too hot, phones protect themselves by pausing charging (\"Charging On Hold\" on iPhone), dimming the screen, slowing down, turning off the camera flash and, if the heat keeps rising, showing a temperature warning and shutting down. Emergency calls still work on the warning screen.\n\nWhen to get it checked: if it gets hot while idle and not charging, keeps shutting off from heat, smells of burning, or the battery looks swollen (the back or screen lifting, a gap at the edge), stop using and charging it and take it to the manufacturer or an authorized repair shop. Also stop using any cable or charger that is frayed, damaged or gets hot itself.",
+ "faq": [
+  {
+   "q": "Is it normal for my phone to get hot while charging?",
+   "a": "Warm is normal, especially with fast or wireless charging. If it gets too hot, the phone will pause charging until it cools. Avoid gaming or streaming while it charges, and charge it out of direct sun and outside thick cases."
+  },
+  {
+   "q": "Why does my phone get hot when I'm not using it?",
+   "a": "Usually a background task such as a backup, an update, syncing or an app stuck running, or a weak signal. Check battery usage in Settings, restart the phone and install updates. If it stays hot while idle, have it checked."
+  },
+  {
+   "q": "Can a hot phone damage the battery?",
+   "a": "Yes. Apple warns that very hot conditions can permanently shorten battery life, which is why phones slow down and stop charging to protect themselves."
+  },
+  {
+   "q": "How do I cool down my phone quickly?",
+   "a": "Unplug it, close heavy apps, take off the case and leave it in a shaded, room-temperature place. Don't put it in the fridge or freezer."
+  }
+ ],
+ "links": [
+  [
+   "Apple Support",
+   "If your iPhone or iPad gets too hot or too cold",
+   "https://support.apple.com/en-us/ht201678"
+  ],
+  [
+   "Google Pixel Help",
+   "Fix a Pixel phone that's getting too warm",
+   "https://support.google.com/pixelphone/answer/3333708?hl=en"
+  ],
+  [
+   "Samsung UK",
+   "What to do when your phone heats up",
+   "https://www.samsung.com/uk/support/mobile-devices/what-to-do-when-your-phone-heats-up/"
+  ],
+  [
+   "iFixit",
+   "Google Pixel Overheating",
+   "https://www.ifixit.com/Wiki/Google_Pixel_Overheating"
+  ]
+ ],
+ "image_prompt": "A single smartphone lying face down on a light wooden table with soft orange heat glow around it, realistic photo style",
+ "made": "2026-12-02T14:05:00Z",
+ "first": "2026-12-02T14:05:00Z"
+}
