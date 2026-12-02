@@ -1194,7 +1194,7 @@
   ]
  },
  "all-mlb-team": {
-  "time": "2026-12-01T16:48:39+00:00",
+  "time": "2026-12-02T17:03:46+00:00",
   "query": "what is the all-mlb team",
   "in_suggest": true,
   "suggest": {
@@ -1237,10 +1237,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1291,11 +1287,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "hank-aaron-award": {
-  "time": "2026-12-01T16:48:45+00:00",
+  "time": "2026-12-02T17:03:55+00:00",
   "query": "what is the hank aaron award",
   "in_suggest": true,
   "suggest": {
@@ -1336,10 +1336,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1390,11 +1386,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-cy-young-is-voted": {
-  "time": "2026-12-01T16:48:52+00:00",
+  "time": "2026-12-02T17:04:02+00:00",
   "query": "how is the cy young award voted",
   "in_suggest": true,
   "suggest": {
@@ -1438,10 +1438,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -1492,11 +1488,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "maine-2nd-district-ranked-choice": {
-  "time": "2026-12-01T16:49:06+00:00",
+  "time": "2026-12-02T17:04:17+00:00",
   "query": "why is maine 2nd district going to ranked choice",
   "in_suggest": false,
   "suggest": {
@@ -1513,10 +1513,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -1567,11 +1563,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "mlb-manager-of-the-year-voting": {
-  "time": "2026-12-01T16:49:09+00:00",
+  "time": "2026-12-02T17:04:21+00:00",
   "query": "how is mlb manager of the year voted",
   "in_suggest": false,
   "suggest": {
@@ -1598,10 +1598,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -1651,6 +1647,10 @@
    ],
    [
     "2026-12-01",
+    false
+   ],
+   [
+    "2026-12-02",
     false
    ]
   ]
@@ -2132,13 +2132,13 @@
   ]
  },
  "alicias-law-the-good-wife": {
-  "time": "2026-12-01T16:48:38+00:00",
+  "time": "2026-12-02T17:03:45+00:00",
   "query": "is alicia's law based on the good wife",
   "in_suggest": true,
   "suggest": {
    "alicia's law": [
-    "alicia's law",
     "alicia's law netflix",
+    "alicia's law",
     "alicia's law netflix cast",
     "alicia's law cast",
     "alicia's law netflix review",
@@ -2180,10 +2180,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2234,11 +2230,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "edgar-martinez-award": {
-  "time": "2026-12-01T16:48:44+00:00",
+  "time": "2026-12-02T17:03:54+00:00",
   "query": "what is the edgar martinez award",
   "in_suggest": true,
   "suggest": {
@@ -2272,10 +2272,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2326,11 +2322,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-is-speaker-of-the-house-elected": {
-  "time": "2026-12-01T16:48:55+00:00",
+  "time": "2026-12-02T17:04:05+00:00",
   "query": "how is the speaker of the house elected",
   "in_suggest": true,
   "suggest": {
@@ -2375,10 +2375,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -2429,11 +2425,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "lame-duck-session": {
-  "time": "2026-12-01T16:49:01+00:00",
+  "time": "2026-12-02T17:04:11+00:00",
   "query": "what is a lame duck session",
   "in_suggest": true,
   "suggest": {
@@ -2452,8 +2452,8 @@
    ],
    "what is a lame duck session": [
     "what is a lame duck session",
+    "what is a lame duck session of congress",
     "what is a lame duck session in government",
-    "what is a lame duck session in congress",
     "what is a lame duck session in politics",
     "what is a lame duck session mean",
     "what is a lame duck session in congress mean",
@@ -2466,20 +2466,16 @@
     "lame duck session",
     "lame duck session of congress",
     "lame duck session 2026",
-    "lame duck session definition",
     "lame duck session illinois",
     "lame duck session congress meaning",
     "lame duck session dates",
     "lame duck session agenda",
     "lame duck session means",
-    "lame duck session priorities"
+    "lame duck session priorities",
+    "lame duck session ohio"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -2530,6 +2526,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -3122,13 +3122,12 @@
   ]
  },
  "carter-faith": {
-  "time": "2026-12-01T16:48:40+00:00",
+  "time": "2026-12-02T17:03:49+00:00",
   "query": "who is carter faith",
   "in_suggest": true,
   "suggest": {
    "carter faith": [
     "carter faith",
-    "carter faith sails",
     "carter faith music",
     "carter faith tour",
     "carter faith songs",
@@ -3136,7 +3135,8 @@
     "carter faith age",
     "carter faith nothin’ better to do",
     "carter faith movie",
-    "carter faith parents"
+    "carter faith parents",
+    "carter faith setlist"
    ],
    "who is carter faith": [
     "who is carter faith",
@@ -3152,10 +3152,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -3207,11 +3203,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "harlem-park-three": {
-  "time": "2026-12-01T16:48:46+00:00",
+  "time": "2026-12-02T17:03:56+00:00",
   "query": "where are the harlem park three now",
   "in_suggest": true,
   "suggest": {
@@ -3237,10 +3237,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -3291,11 +3287,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "heartland-netflix-cast": {
-  "time": "2026-12-01T16:48:49+00:00",
+  "time": "2026-12-02T17:03:59+00:00",
   "query": "who is in the cast of heartland",
   "in_suggest": true,
   "suggest": {
@@ -3304,11 +3304,11 @@
     "heartland cast",
     "heartland season 20",
     "heartland 2026",
-    "heartland netflix",
-    "heartland credit union",
     "heartland season 19",
-    "heartland bank",
     "heartland movie",
+    "heartland credit union",
+    "heartland netflix",
+    "heartland bank",
     "heartland dental"
    ],
    "what is heartland": [
@@ -3350,10 +3350,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3404,11 +3400,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-are-grammy-nominations-decided": {
-  "time": "2026-12-01T16:48:51+00:00",
+  "time": "2026-12-02T17:04:01+00:00",
   "query": "how are grammy nominations decided",
   "in_suggest": true,
   "suggest": {
@@ -3447,10 +3447,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3501,25 +3497,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-is-senate-majority-leader-chosen": {
-  "time": "2026-12-01T16:48:54+00:00",
+  "time": "2026-12-02T17:04:04+00:00",
   "query": "how is the senate majority leader chosen",
   "in_suggest": true,
   "suggest": {
    "senate majority leader": [
     "senate majority leader",
     "senate majority leader vote",
+    "senate majority leader democrats",
+    "senate majority leader vote count",
     "senate majority leader election",
-    "senate majority leader kalshi",
-    "senate majority leader odds",
-    "senate majority leader vote date",
-    "senate majority leader polymarket",
-    "senate majority leader race",
+    "senate majority leader vote results",
+    "senate majority leader vote tally",
     "senate majority leader vote time",
-    "senate majority leader candidates"
+    "senate majority leader reddit",
+    "senate majority leader race"
    ],
    "what is senate majority leader": [
     "what is senate majority leader",
@@ -3539,26 +3539,23 @@
     "how is the us senate majority leader chosen",
     "how is the senate majority leader elected",
     "how is the senate minority leader elected",
-    "how often is the senate majority leader elected",
     "how is a new senate majority leader chosen",
     "is the senate majority leader elected or appointed",
     "how are the house and senate majority leaders chosen",
-    "how does senate majority leader elected"
+    "how does senate majority leader elected",
+    "how is the senate majority leader decided"
    ],
    "senate majority leader chosen": [
     "senate majority leader chosen",
     "senate majority leader elected",
     "how is us senate majority leader chosen",
     "senate majority leader how are they chosen",
+    "when will senate majority leader be chosen",
     "when is the new senate majority leader chosen",
     "is there a senate majority leader"
    ]
   },
   "history": [
-   [
-    "2026-11-18",
-    true
-   ],
    [
     "2026-11-19",
     true
@@ -3610,11 +3607,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "i-play-rocky-true-story": {
-  "time": "2026-12-01T16:48:57+00:00",
+  "time": "2026-12-02T17:04:07+00:00",
   "query": "is i play rocky a true story",
   "in_suggest": true,
   "suggest": {
@@ -3626,9 +3627,9 @@
     "i play rocky reviews",
     "i play rocky box office",
     "i play rocky trailer",
-    "i play rocky where to watch",
-    "i play rocky rotten tomatoes",
-    "i play rocky streaming"
+    "i play rocky streaming",
+    "i play rocky runtime",
+    "i play rocky rotten tomatoes"
    ],
    "what is i play rocky": [
     "what is i play rocky about",
@@ -3667,10 +3668,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3721,37 +3718,41 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-leonida-a-real-place": {
-  "time": "2026-12-01T16:48:58+00:00",
+  "time": "2026-12-02T17:04:08+00:00",
   "query": "is leonida a real place",
   "in_suggest": true,
   "suggest": {
    "leonida": [
     "leonida",
     "leonida wild white tom",
-    "leonida map",
     "leonida carrier warehouse",
+    "leonida map",
     "leonida black panther gta 6",
-    "leonida gta",
     "leonida black panther",
-    "leonida state prison",
+    "leonida state prison location",
     "leonida map gta 6",
-    "leonidas chocolate"
+    "leonida gta",
+    "leonida white tom"
    ],
    "what is leonida": [
     "what is leonida in gta 6",
     "what is leonida",
-    "what is leonida wild white tom",
     "what is leonida based on",
     "what is leonida in gta",
+    "what is leonida based on gta 6",
     "what is leonidas known for",
     "what is leonida in gta vi",
     "what is leonida supposed to be",
     "what is leonida named after",
-    "what is leonida in gta 6 based on"
+    "what is leonida wild white tom"
    ],
    "is leonida a real place": [
     "is leonida a real place",
@@ -3764,10 +3765,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -3817,6 +3814,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -6079,7 +6080,7 @@
   ]
  },
  "cma-awards-2026-date": {
-  "time": "2026-12-01T16:48:41+00:00",
+  "time": "2026-12-02T17:03:50+00:00",
   "query": "when are the cma awards 2026",
   "in_suggest": true,
   "suggest": {
@@ -6121,10 +6122,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6175,11 +6172,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "has-a-defense-secretary-been-impeached": {
-  "time": "2026-12-01T16:48:48+00:00",
+  "time": "2026-12-02T17:03:58+00:00",
   "query": "has a defense secretary ever been impeached",
   "in_suggest": true,
   "suggest": {
@@ -6210,10 +6211,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6264,25 +6261,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-thomas-massie-a-republican": {
-  "time": "2026-12-01T16:49:00+00:00",
+  "time": "2026-12-02T17:04:10+00:00",
   "query": "is thomas massie a republican or democrat",
   "in_suggest": true,
   "suggest": {
    "thomas massie": [
     "thomas massie",
     "thomas massie political views",
-    "thomas massie net worth",
     "thomas massie x",
+    "thomas massie net worth",
     "thomas massie trump",
     "thomas massie wife",
     "thomas massie election",
     "thomas massie election 2026",
     "thomas massie policies",
-    "thomas massie district"
+    "thomas massie news"
    ],
    "who is thomas massie": [
     "who is thomas massie",
@@ -6316,10 +6317,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6370,11 +6367,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "latin-grammys-vs-grammys": {
-  "time": "2026-12-01T16:49:03+00:00",
+  "time": "2026-12-02T17:04:13+00:00",
   "query": "what is the difference between the latin grammys and the grammys",
   "in_suggest": false,
   "suggest": {
@@ -6405,10 +6406,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    false
-   ],
-   [
     "2026-11-19",
     false
    ],
@@ -6459,25 +6456,29 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "medicaid-work-requirements-start-date": {
-  "time": "2026-12-01T16:49:08+00:00",
+  "time": "2026-12-02T17:04:19+00:00",
   "query": "when do medicaid work requirements start",
   "in_suggest": true,
   "suggest": {
    "medicaid work requirements": [
     "medicaid work requirements",
-    "medicaid work requirements delay",
     "medicaid work requirements 2027",
     "medicaid work requirements by state",
     "medicaid work requirements 2026",
+    "medicaid work requirements iowa",
     "medicaid work requirements pa",
-    "medicaid work requirements illinois",
     "medicaid work requirements reddit",
     "medicaid work requirements ohio",
-    "medicaid work requirements washington state"
+    "medicaid work requirements washington state",
+    "medicaid work requirements michigan"
    ],
    "what is medicaid work requirements": [
     "what is medicaid work requirements",
@@ -6518,10 +6519,6 @@
   },
   "history": [
    [
-    "2026-11-18",
-    true
-   ],
-   [
     "2026-11-19",
     true
    ],
@@ -6571,6 +6568,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21118,7 +21119,7 @@
   ]
  },
  "aaron-rodgers-released-steelers": {
-  "time": "2026-12-01T16:53:15+00:00",
+  "time": "2026-12-02T17:03:44+00:00",
   "query": "aaron rodgers released",
   "in_suggest": true,
   "suggest": {
@@ -21133,14 +21134,14 @@
    "aaron rodgers released": [
     "aaron rodgers released",
     "aaron rodgers released from steelers",
-    "aaron rodgers released what did he say",
     "aaron rodgers released by jets",
     "aaron rodgers released from packers",
     "aaron rodgers released from pittsburgh",
     "aaron rodgers released 2026",
     "aaron rodgers release time",
     "aaron rodgers release madden 26",
-    "aaron rodgers release madden 27"
+    "aaron rodgers release madden 27",
+    "aaron rodgers release time 2025"
    ]
   },
   "history": [
@@ -21167,11 +21168,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "andy-taylor-duran-duran-dies": {
-  "time": "2026-12-01T16:53:16+00:00",
+  "time": "2026-12-02T17:03:47+00:00",
   "query": "andy taylor duran duran",
   "in_suggest": true,
   "suggest": {
@@ -21181,11 +21186,11 @@
     "andy taylor cause of death",
     "andy taylor funeral",
     "andy taylor net worth",
-    "andy taylor take it easy",
-    "andy taylor wife",
     "andy taylor death",
     "andy taylor songs",
-    "andy taylor duran duran death"
+    "andy taylor wife",
+    "andy taylor died",
+    "andy taylor children"
    ],
    "who is andy taylor": [
     "who is andy taylor",
@@ -21201,11 +21206,11 @@
    ],
    "andy taylor duran duran": [
     "andy taylor duran duran",
-    "andy taylor duran duran death",
-    "andy taylor duran duran net worth",
+    "andy taylor duran duran funeral",
     "andy taylor duran duran health",
-    "andy taylor duran duran 2026",
+    "andy taylor duran duran net worth",
     "andy taylor duran duran health update",
+    "andy taylor duran duran 2026",
     "andy taylor duran duran height",
     "andy taylor duran duran wife",
     "andy taylor duran duran cancer",
@@ -21236,11 +21241,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "macys-thanksgiving-parade-postponed-2026": {
-  "time": "2026-12-01T16:53:19+00:00",
+  "time": "2026-12-02T17:04:16+00:00",
   "query": "macy's thanksgiving day parade postponed",
   "in_suggest": true,
   "suggest": {
@@ -21281,6 +21290,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21932,7 +21945,7 @@
   ]
  },
  "canada-ends-remote-border-crossing-permit": {
-  "time": "2026-12-01T16:53:17+00:00",
+  "time": "2026-12-02T17:03:49+00:00",
   "query": "canada remote area border crossing permit ending",
   "in_suggest": false,
   "suggest": {
@@ -21958,6 +21971,10 @@
    ],
    [
     "2026-12-01",
+    false
+   ],
+   [
+    "2026-12-02",
     false
    ]
   ]
@@ -22327,21 +22344,21 @@
   ]
  },
  "manhattan-beach-earthquake-november-2026": {
-  "time": "2026-12-01T16:56:53+00:00",
+  "time": "2026-12-02T17:04:18+00:00",
   "query": "manhattan beach earthquake",
   "in_suggest": true,
   "suggest": {
    "manhattan beach earthquake": [
     "manhattan beach earthquake",
-    "manhattan beach earthquake damage",
     "manhattan beach earthquake today",
-    "manhattan beach earthquake video",
-    "manhattan beach earthquake wiki",
+    "manhattan beach earthquake damage",
+    "manhattan beach earthquake today live",
     "manhattan beach earthquake now",
     "manhattan beach earthquake just now",
-    "manhattan beach earthquake today live",
-    "manhattan beach earthquake and aftershocks",
-    "manhattan beach earthquake risk"
+    "manhattan beach earthquake risk",
+    "manhattan beach ca earthquake",
+    "earthquake manhattan beach right now",
+    "earthquake manhattan beach ca today"
    ],
    "what is manhattan beach earthquake": []
   },
@@ -22356,6 +22373,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -22666,7 +22687,7 @@
   ]
  },
  "cyber-monday-2026-spending-record": {
-  "time": "2026-12-01T16:48:42+00:00",
+  "time": "2026-12-02T17:03:52+00:00",
   "query": "cyber monday 2026 sales",
   "in_suggest": true,
   "suggest": {
@@ -22686,11 +22707,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "los-angeles-flash-flood-high-risk-december-2026": {
-  "time": "2026-12-01T16:49:04+00:00",
+  "time": "2026-12-02T17:04:14+00:00",
   "query": "los angeles flash flood warning",
   "in_suggest": true,
   "suggest": {
@@ -22703,10 +22728,10 @@
     "los angeles county flash flood warning",
     "los angeles county flash flood warning today",
     "los angeles county under flash flood warning due to heavy rainfall",
+    "flash flood warning los angeles tomorrow",
     "flash flood warning los angeles map today",
     "flash flood warning los angeles tomorrow map",
-    "flash flood warning los angeles ca",
-    "flash flood warning los angeles now"
+    "flash flood warning los angeles ca"
    ]
   },
   "history": [
@@ -22717,11 +22742,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "luis-arraez-yankees-contract": {
-  "time": "2026-12-01T16:49:05+00:00",
+  "time": "2026-12-02T17:04:15+00:00",
   "query": "luis arraez yankees",
   "in_suggest": true,
   "suggest": {
@@ -22730,12 +22759,12 @@
     "luis arraez stats",
     "luis arraez contract",
     "luis arraez yankees",
-    "luis arraez age",
-    "luis arraez position",
-    "luis arraez savant",
-    "luis arraez contract yankees",
+    "luis arraez yankees number",
     "luis arraez trade",
-    "luis arraez teams"
+    "luis arraez injury",
+    "luis arraez phillies",
+    "luis arraez jersey",
+    "luis arraez press conference today"
    ],
    "what is luis arraez": [
     "what is luis arraez batting average",
@@ -22751,15 +22780,15 @@
    ],
    "luis arraez yankees": [
     "luis arraez yankees",
-    "luis arraez yankees jersey",
     "luis arraez yankees number",
-    "luis arraez yankees batting order",
-    "luis arraez yankees signing",
     "luis arraez yankees rumors",
     "luis arraez yankees trade rumors",
     "luis arraez yankees trade",
     "luis arraez yankees news",
-    "luis arraez yankees reddit"
+    "luis arraez yankees reddit",
+    "luis arráez yankees contrato",
+    "luis arráez yankees 2026",
+    "luis arraez vs yankees"
    ]
   },
   "history": [
@@ -22769,6 +22798,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -22926,21 +22959,21 @@
   ]
  },
  "college-board-hack-student-accounts": {
-  "time": "2026-12-01T16:53:18+00:00",
+  "time": "2026-12-02T17:03:51+00:00",
   "query": "college board hack",
   "in_suggest": true,
   "suggest": {
    "college board": [
     "college board",
-    "college board cyber attack",
     "college board login",
-    "college board hacked",
+    "college board cyber attack",
     "college board sat",
+    "college board ap classroom",
+    "college board sat scores",
+    "college board psat scores",
+    "college board phone number",
     "college board security breach",
-    "college board down",
-    "college board sign in",
-    "college board password reset",
-    "college board breach"
+    "college board psat"
    ],
    "what is college board": [
     "what is college board",
@@ -22949,18 +22982,18 @@
     "what is college board school recognition award",
     "what is college board idoc",
     "what is college board national recognition program award",
+    "what is college board id",
     "what is college board used for",
     "what is college boards email",
-    "what is college board number",
-    "what is college board id"
+    "what is college board number"
    ],
    "college board hack": [
-    "college board hacked",
-    "college board hackers",
-    "college board hack update",
     "college board hacked reddit",
+    "college board hackers",
+    "college board hacked sat",
+    "college board hack update",
     "college board hackathon",
-    "college board ap classroom hack",
+    "college board account hacked",
     "did college board get hacked",
     "does college board give refunds"
    ]
@@ -22968,6 +23001,10 @@
   "history": [
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
