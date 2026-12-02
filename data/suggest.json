@@ -20661,7 +20661,7 @@
   ]
  },
  "what-temperature-should-a-refrigerator-be": {
-  "time": "2026-12-01T14:16:59+00:00",
+  "time": "2026-12-02T14:17:42+00:00",
   "query": "what temperature should a refrigerator be",
   "in_suggest": true,
   "suggest": {
@@ -20690,7 +20690,7 @@
     "what is refrigerator temperature in c"
    ],
    "what temperature should a refrigerator be": [
-    "what temperature should a refrigerator be",
+    "what temperature should a refrigerator be at",
     "what temperature should a refrigerator be set at",
     "what temperature should a refrigerator be kept at",
     "what temperature should a refrigerator be set at in fahrenheit",
@@ -20738,33 +20738,37 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "when-does-the-boy-who-stole-billions-come-out": {
-  "time": "2026-12-01T14:17:01+00:00",
+  "time": "2026-12-02T14:17:43+00:00",
   "query": "when does the boy who stole billions come out",
   "in_suggest": false,
   "suggest": {
    "the boy who stole billions?": [
-    "the boy who stole billions reddit",
     "the boy who stole billions reviews",
-    "the boy who stole billions prime video",
+    "the boy who stole billions reddit",
     "the boy who stole billions rotten tomatoes",
-    "the boy who stole billions s01",
+    "the boy who stole billions imdb",
     "the boy who stole billions where to watch",
-    "the boy who stole billions tv show",
     "the boy who stole billions episodes",
-    "the boy who stole billions rating",
-    "the boy who stole billions how many episodes"
+    "the boy who stole billions cast",
+    "the boy who stole billions story",
+    "the boy who stole billions prime video",
+    "the boy who stole billions trailer"
    ],
    "what is the boy who stole billions?": [
+    "the boy who stole billions",
     "the boy who stole billions prime video",
     "the boy who stole billions where to watch",
     "the boy who stole billions imdb",
     "the boy who stole billions trailer",
     "the boy who stole billions release date",
-    "the boy who stole billions 2026",
     "the boy who stole billions movie",
     "how much money did billy the kid steal"
    ],
@@ -20795,11 +20799,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-01T14:17:02+00:00",
+  "time": "2026-12-02T14:17:45+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -20852,11 +20860,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-01T14:17:08+00:00",
+  "time": "2026-12-02T14:17:52+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -20899,11 +20911,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-01T14:17:09+00:00",
+  "time": "2026-12-02T14:17:53+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -20943,6 +20959,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21116,18 +21136,18 @@
   ]
  },
  "how-many-episodes-of-pride-and-prejudice-netflix": {
-  "time": "2026-12-01T14:16:49+00:00",
+  "time": "2026-12-02T14:17:28+00:00",
   "query": "how many episodes of pride and prejudice netflix",
   "in_suggest": true,
   "suggest": {
    "pride and prejudice": [
-    "pride and prejudice",
     "pride and prejudice 2026",
+    "pride and prejudice",
     "pride and prejudice 2005",
-    "pride and prejudice and zombies",
     "pride and prejudice cast",
     "pride and prejudice 1995",
     "pride and prejudice and zombies cast",
+    "pride and prejudice 2026 cast",
     "pride and prejudice where to watch",
     "pride and prejudice movie 1995",
     "pride and prejudice book"
@@ -21175,11 +21195,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "how-to-self-clean-a-washing-machine": {
-  "time": "2026-12-01T14:16:51+00:00",
+  "time": "2026-12-02T14:17:30+00:00",
   "query": "how to self clean a washing machine",
   "in_suggest": true,
   "suggest": {
@@ -21252,18 +21276,22 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-01T14:16:57+00:00",
+  "time": "2026-12-02T14:17:39+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
    "my moon my man trend": [
     "my moon my man trend",
-    "my moon my man trend tiktok",
     "my moon my man trend meaning",
+    "my moon my man trend tiktok",
     "my moon my man trend explained",
     "my moon my man trend song",
     "my moon my man trend tiktok song",
@@ -21317,11 +21345,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-the-pirate-shop-token-in-fortnite": {
-  "time": "2026-12-01T14:16:58+00:00",
+  "time": "2026-12-02T14:17:40+00:00",
   "query": "what is the pirate shop token in fortnite",
   "in_suggest": true,
   "suggest": {
@@ -21393,6 +21425,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21508,7 +21544,7 @@
   ]
  },
  "can-you-wash-shoes-in-the-washing-machine": {
-  "time": "2026-12-01T14:16:46+00:00",
+  "time": "2026-12-02T14:17:24+00:00",
   "query": "can you wash shoes in the washing machine",
   "in_suggest": true,
   "suggest": {
@@ -21577,11 +21613,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-01T14:16:56+00:00",
+  "time": "2026-12-02T14:17:37+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -21610,11 +21650,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-01T14:17:05+00:00",
+  "time": "2026-12-02T14:17:47+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": true,
   "suggest": {
@@ -21657,25 +21701,29 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "will-there-be-an-mlb-lockout": {
-  "time": "2026-12-01T14:17:14+00:00",
+  "time": "2026-12-02T14:17:58+00:00",
   "query": "will there be an mlb lockout",
   "in_suggest": true,
   "suggest": {
    "mlb lockout 2026": [
     "mlb lockout 2026",
     "mlb lockout 2026 explained",
+    "mlb lockout 2026 reason",
+    "mlb lockout 2026 meaning",
+    "mlb lockout 2026 why",
     "mlb lockout 2026 predictions",
     "mlb lockout 2026 date",
     "mlb lockout 2026 or 2027",
     "mlb lockout 2026 reddit",
-    "mlb lockout 2026 dodgers",
-    "mlb lockout 2026 27",
-    "mlb lockout 2026 schedule",
-    "mlb lockout 2026 impact dodgers"
+    "mlb lockout 2026 dodgers"
    ],
    "what is mlb lockout 2026": [
     "what is the mlb lockout 2026",
@@ -21725,6 +21773,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -21919,7 +21971,7 @@
   ]
  },
  "does-a-refrigerator-use-a-lot-of-electricity": {
-  "time": "2026-12-01T14:16:48+00:00",
+  "time": "2026-12-02T14:17:25+00:00",
   "query": "does a refrigerator use a lot of electricity",
   "in_suggest": true,
   "suggest": {
@@ -21972,11 +22024,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-01T14:16:52+00:00",
+  "time": "2026-12-02T14:17:31+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22004,6 +22060,10 @@
    ],
    [
     "2026-12-01",
+    false
+   ],
+   [
+    "2026-12-02",
     false
    ]
   ]
@@ -22048,7 +22108,7 @@
   ]
  },
  "why-are-people-going-bald-for-ibella": {
-  "time": "2026-12-01T14:17:04+00:00",
+  "time": "2026-12-02T14:17:46+00:00",
   "query": "why are people going bald for ibella",
   "in_suggest": true,
   "suggest": {
@@ -22075,11 +22135,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-is-everyone-mad-at-lululemon": {
-  "time": "2026-12-01T14:17:11+00:00",
+  "time": "2026-12-02T14:17:55+00:00",
   "query": "why is everyone mad at lululemon",
   "in_suggest": false,
   "suggest": {
@@ -22104,6 +22168,10 @@
    ],
    [
     "2026-12-01",
+    false
+   ],
+   [
+    "2026-12-02",
     false
    ]
   ]
@@ -22271,21 +22339,21 @@
   ]
  },
  "is-bad-monkey-season-2-based-on-a-book": {
-  "time": "2026-12-01T14:16:54+00:00",
+  "time": "2026-12-02T14:17:33+00:00",
   "query": "is bad monkey season 2 based on a book",
   "in_suggest": true,
   "suggest": {
    "bad monkey season 2": [
     "bad monkey season 2",
     "bad monkey season 2 cast",
-    "bad monkey season 2 release date",
+    "bad monkey season 2 episode 1 cast",
     "bad monkey season 2 trailer",
-    "bad monkey season 2 dax shepard",
+    "bad monkey season 2 bash",
+    "bad monkey season 2 cast bash",
+    "bad monkey season 2 episode 1",
     "bad monkey season 2 reviews",
     "bad monkey season 2 episodes",
-    "bad monkey season 2 based on book",
-    "bad monkey season 2 soundtrack",
-    "bad monkey season 2 filming locations"
+    "bad monkey season 2 release date"
    ],
    "what is bad monkey season 2": [
     "what is bad monkey season 2 based on",
@@ -22315,11 +22383,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-01T14:16:55+00:00",
+  "time": "2026-12-02T14:17:35+00:00",
   "query": "new slang november 2026",
   "in_suggest": false,
   "suggest": {
@@ -22335,11 +22407,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-01T14:17:06+00:00",
+  "time": "2026-12-02T14:17:49+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -22367,11 +22443,15 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "why-is-my-phone-screen-turning-yellow": {
-  "time": "2026-12-01T14:17:12+00:00",
+  "time": "2026-12-02T14:17:56+00:00",
   "query": "why is my phone screen turning yellow",
   "in_suggest": true,
   "suggest": {
@@ -22427,6 +22507,10 @@
    ],
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
@@ -22540,7 +22624,7 @@
   ]
  },
  "how-does-tax-refund-work-in-korea": {
-  "time": "2026-12-01T14:11:01+00:00",
+  "time": "2026-12-02T14:17:27+00:00",
   "query": "how to get tax refund in korea",
   "in_suggest": true,
   "suggest": {
@@ -22595,24 +22679,28 @@
    [
     "2026-12-01",
     true
+   ],
+   [
+    "2026-12-02",
+    true
    ]
   ]
  },
  "is-world-war-ii-behind-enemy-lines-about-band-of-brothers": {
-  "time": "2026-12-01T14:11:03+00:00",
+  "time": "2026-12-02T14:17:34+00:00",
   "query": "is world war ii behind enemy lines about band of brothers",
   "in_suggest": false,
   "suggest": {
    "world war ii: behind enemy lines": [
     "world war ii behind enemy lines",
     "world war ii behind enemy lines netflix",
+    "world war ii behind enemy lines 2026",
     "world war ii behind enemy lines trailer",
     "world war ii behind enemy lines official trailer",
     "world war ii behind enemy lines release date",
     "world war ii behind enemy lines official trailer netflix",
     "world war ii behind enemy lines imdb",
     "world war ii behind enemy lines netflix release date",
-    "world war ii behind enemy lines (2026)",
     "world war ii behind enemy lines netflix imdb"
    ],
    "what is world war ii: behind enemy lines": [
@@ -22634,11 +22722,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-01T14:11:04+00:00",
+  "time": "2026-12-02T14:17:38+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -22650,11 +22742,15 @@
    [
     "2026-12-01",
     false
+   ],
+   [
+    "2026-12-02",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-01T14:11:05+00:00",
+  "time": "2026-12-02T14:17:50+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -22671,6 +22767,10 @@
   "history": [
    [
     "2026-12-01",
+    true
+   ],
+   [
+    "2026-12-02",
     true
    ]
   ]
