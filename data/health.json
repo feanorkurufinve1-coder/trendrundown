@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-02T16:31:48+00:00",
+ "checked": "2026-12-02T16:43:35+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1473,6 +1473,30 @@
    "userCanonical": null
   },
   {
+   "url": "/x/michael-caine-dies-at-93",
+   "at": "2026-12-02T16:43:22+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/mlb-lockout-begins-2026",
+   "at": "2026-12-02T16:43:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/mlb-manager-of-the-year-voting",
    "at": "2026-12-02T16:17:25+00:00",
    "verdict": "NEUTRAL",
@@ -2135,6 +2159,18 @@
   {
    "url": "/x/walmart-earnings-q3-2026",
    "at": "2026-12-02T12:02:53+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/warren-buffett-dies-at-96",
+   "at": "2026-12-02T16:43:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3342,7 +3378,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 182,
+  "URL is unknown to Google": 185,
   "Crawled - currently not indexed": 65,
   "Discovered - currently not indexed": 26
  }
