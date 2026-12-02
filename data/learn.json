@@ -1,11 +1,11 @@
 {
- "made": "2026-12-02T06:18:36+00:00",
- "pages": 504,
+ "made": "2026-12-02T06:33:29+00:00",
+ "pages": 514,
  "summary": {
   "kind": {
    "event": {
-    "pages": 104,
-    "with_impr_%": 9,
+    "pages": 107,
+    "with_impr_%": 8,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -53,8 +53,8 @@
     "clicks_per_page": 0.02
    },
    "term": {
-    "pages": 191,
-    "with_impr_%": 13,
+    "pages": 198,
+    "with_impr_%": 14,
     "top3_%": 1,
     "clicks": 21,
     "clicks_per_page": 0.11
@@ -83,11 +83,11 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 229,
-    "with_impr_%": 8,
+    "pages": 239,
+    "with_impr_%": 9,
     "top3_%": 2,
     "clicks": 38,
-    "clicks_per_page": 0.17
+    "clicks_per_page": 0.16
    }
   },
   "q_word": {
@@ -120,8 +120,8 @@
     "clicks_per_page": 0.0
    },
    "how": {
-    "pages": 15,
-    "with_impr_%": 20,
+    "pages": 16,
+    "with_impr_%": 19,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -134,25 +134,25 @@
     "clicks_per_page": 0.07
    },
    "none": {
-    "pages": 70,
+    "pages": 71,
     "with_impr_%": 4,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 244,
-    "with_impr_%": 14,
+    "pages": 250,
+    "with_impr_%": 15,
     "top3_%": 1,
     "clicks": 27,
     "clicks_per_page": 0.11
    },
    "when": {
-    "pages": 12,
-    "with_impr_%": 8,
+    "pages": 14,
+    "with_impr_%": 7,
     "top3_%": 0,
     "clicks": 4,
-    "clicks_per_page": 0.33
+    "clicks_per_page": 0.29
    },
    "where": {
     "pages": 10,
@@ -185,18 +185,18 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 469,
+    "pages": 477,
     "with_impr_%": 6,
     "top3_%": 0,
     "clicks": 3,
     "clicks_per_page": 0.01
    },
    "True": {
-    "pages": 35,
+    "pages": 37,
     "with_impr_%": 100,
     "top3_%": 11,
     "clicks": 36,
-    "clicks_per_page": 1.03
+    "clicks_per_page": 0.97
    }
   }
  },
@@ -453,7 +453,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 70,
-   "age_days": 28.6,
+   "age_days": 28.7,
    "rival_exact": null,
    "impr": 48,
    "clicks": 0,
@@ -849,7 +849,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 72,
-   "age_days": 32.3,
+   "age_days": 32.4,
    "rival_exact": null,
    "impr": 6,
    "clicks": 0,
@@ -887,7 +887,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 27.4,
+   "age_days": 27.5,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
@@ -916,6 +916,24 @@
     "iriola",
     "dirk kuyt liverpool",
     "dirk kuyt holland"
+   ]
+  },
+  {
+   "slug": "relief-pitcher-of-the-year",
+   "title": "What is the Relief Pitcher of the Year award? Varland, Miller won first",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 71,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 5,
+   "clicks": 0,
+   "best_pos": 9.5,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "when is reliever of the year announced",
+    "relief pitcher of the year award"
    ]
   },
   {
@@ -1015,7 +1033,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 25,
-   "age_days": 37.7,
+   "age_days": 37.8,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
@@ -1047,13 +1065,32 @@
    ]
   },
   {
+   "slug": "hank-aaron-award",
+   "title": "What is the Hank Aaron Award? 2026 winners: Alvarez, Crow-Armstrong",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 67,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 3,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "hank aaron award",
+    "bobby witt",
+    "2026 hank aaron award"
+   ]
+  },
+  {
    "slug": "marine-corps-marathon",
    "title": "What is the Marine Corps Marathon?",
    "kind": "event",
    "source": "auto",
    "q_word": "what",
    "title_len": 34,
-   "age_days": 39.7,
+   "age_days": 39.8,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1088,7 +1125,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 24,
-   "age_days": 37.0,
+   "age_days": 37.1,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
@@ -1201,6 +1238,24 @@
    "top_queries": [
     "mate maa tonga",
     "mate ma'a tonga"
+   ]
+  },
+  {
+   "slug": "qualifying-offer",
+   "title": "What is a qualifying offer in MLB? $23.15M; Bednar, Jeffers said yes",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 68,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 36,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "qualifying offer mlb",
+    "mlb qualifying offer"
    ]
   },
   {
@@ -1396,7 +1451,7 @@
    "source": "auto",
    "q_word": "where",
    "title_len": 52,
-   "age_days": 39.7,
+   "age_days": 39.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1456,7 +1511,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 31,
-   "age_days": 39.4,
+   "age_days": 39.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1681,7 +1736,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 27,
-   "age_days": 37.7,
+   "age_days": 37.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1696,7 +1751,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 19,
-   "age_days": 37.7,
+   "age_days": 37.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1756,7 +1811,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 23,
-   "age_days": 37.6,
+   "age_days": 37.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1786,7 +1841,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 41,
-   "age_days": 37.0,
+   "age_days": 37.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2071,7 +2126,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 35,
-   "age_days": 34.9,
+   "age_days": 35.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2086,7 +2141,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 36,
-   "age_days": 34.9,
+   "age_days": 35.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2101,7 +2156,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 34.9,
+   "age_days": 35.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2326,7 +2381,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 62,
-   "age_days": 32.3,
+   "age_days": 32.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2446,7 +2501,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 52,
-   "age_days": 31.5,
+   "age_days": 31.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2476,7 +2531,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 51,
-   "age_days": 30.9,
+   "age_days": 31.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2491,7 +2546,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 30.5,
+   "age_days": 30.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2911,7 +2966,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 75,
-   "age_days": 27.6,
+   "age_days": 27.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4156,7 +4211,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 24.2,
+   "age_days": 24.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4231,7 +4286,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 24.0,
+   "age_days": 24.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4486,7 +4541,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 57,
-   "age_days": 22.2,
+   "age_days": 22.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4531,7 +4586,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 61,
-   "age_days": 21.9,
+   "age_days": 22.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4546,7 +4601,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 21.8,
+   "age_days": 21.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4915,6 +4970,21 @@
    "top_queries": []
   },
   {
+   "slug": "all-mlb-team",
+   "title": "What is the All-MLB Team? Fans and a panel pick it; 2026 team named",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 67,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "andy-taylor-duran-duran-dies",
    "title": "Andy Taylor, Duran Duran guitarist: How did he die? Prostate cancer at 65",
    "kind": "person",
@@ -5110,6 +5180,21 @@
    "top_queries": []
   },
   {
+   "slug": "cma-awards-2026-date",
+   "title": "When were the CMA Awards 2026? Nov. 18; Ella Langley won six",
+   "kind": "event",
+   "source": "manual",
+   "q_word": "when",
+   "title_len": 60,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "cma-awards-2026-winners",
    "title": "CMA Awards 2026 winners: Who won? Ella Langley takes a record six awards",
    "kind": "event",
@@ -5290,6 +5375,21 @@
    "top_queries": []
   },
   {
+   "slug": "edgar-martinez-award",
+   "title": "What is the Edgar Martinez Award? MLB's best DH; Yordan Alvarez won 2026",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 72,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "el-nino-pacific-northwest",
    "title": "What does El Niño mean for the Pacific Northwest? Winter 2026-27 outlook",
    "kind": "term",
@@ -5462,6 +5562,21 @@
    "q_word": "how",
    "title_len": 59,
    "age_days": 22.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "how-are-game-awards-nominees-chosen",
+   "title": "How are The Game Awards nominees chosen? The 2026 jury rules",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "how",
+   "title_len": 60,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5860,6 +5975,21 @@
    "top_queries": []
   },
   {
+   "slug": "is-the-november-full-moon-a-supermoon",
+   "title": "Was the November full moon a supermoon? Yes, on Nov. 24",
+   "kind": "event",
+   "source": "manual",
+   "q_word": "none",
+   "title_len": 55,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "is-thomas-massie-a-republican",
    "title": "Is Thomas Massie a Republican or Democrat? His party, explained",
    "kind": "person",
@@ -5980,6 +6110,21 @@
    "top_queries": []
   },
   {
+   "slug": "kids-choice-awards-2026-date",
+   "title": "When were the Kids' Choice Awards 2026? Nov. 14 on CBS and Nickelodeon",
+   "kind": "event",
+   "source": "manual",
+   "q_word": "when",
+   "title_len": 70,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "kuwait-drone-attack-two-italians-killed",
    "title": "Kuwait drone attack: Two Italian technicians killed; Iran denies role",
    "kind": "event",
@@ -6002,6 +6147,21 @@
    "q_word": "what",
    "title_len": 50,
    "age_days": 22.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "lame-duck-session",
+   "title": "What is a lame duck session? Congress returned Nov. 9 after the midterms",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 72,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
