@@ -994,7 +994,7 @@
   },
   {
    "url": "/x/iran-bahrain-radar-strike",
-   "at": "2026-12-01T21:02:18+00:00",
+   "at": "2026-12-02T03:17:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1006,7 +1006,7 @@
   },
   {
    "url": "/x/is-amanda-nunes-retired",
-   "at": "2026-12-01T21:02:24+00:00",
+   "at": "2026-12-02T03:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1018,9 +1018,9 @@
   },
   {
    "url": "/x/is-bad-monkey-season-2-based-on-a-book",
-   "at": "2026-12-01T21:02:37+00:00",
+   "at": "2026-12-02T03:17:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1030,7 +1030,7 @@
   },
   {
    "url": "/x/is-being-heumann-a-true-story",
-   "at": "2026-12-01T21:02:30+00:00",
+   "at": "2026-12-02T03:17:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1066,7 +1066,7 @@
   },
   {
    "url": "/x/is-gta-6-coming-to-pc",
-   "at": "2026-12-01T21:03:02+00:00",
+   "at": "2026-12-02T03:17:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1078,7 +1078,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-01T21:03:09+00:00",
+   "at": "2026-12-02T03:17:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1114,7 +1114,7 @@
   },
   {
    "url": "/x/is-philomena-cunk-real",
-   "at": "2026-12-01T21:03:15+00:00",
+   "at": "2026-12-02T03:18:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1366,7 +1366,7 @@
   },
   {
    "url": "/x/macys-thanksgiving-parade-postponed-2026",
-   "at": "2026-12-01T21:01:59+00:00",
+   "at": "2026-12-02T03:16:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1546,9 +1546,9 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2026-12-01T21:02:43+00:00",
+   "at": "2026-12-02T03:17:34+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2782,7 +2782,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-01T21:02:49+00:00",
+   "at": "2026-12-02T03:17:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2926,7 +2926,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-12-01T21:02:05+00:00",
+   "at": "2026-12-02T03:16:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3118,9 +3118,9 @@
   },
   {
    "url": "/x/why-is-my-phone-screen-turning-yellow",
-   "at": "2026-12-01T21:02:56+00:00",
+   "at": "2026-12-02T03:17:47+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -3142,7 +3142,7 @@
   },
   {
    "url": "/x/why-is-my-washing-machine-dripping-water-inside",
-   "at": "2026-12-01T21:02:11+00:00",
+   "at": "2026-12-02T03:17:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3282,8 +3282,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 175,
+  "URL is unknown to Google": 172,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 28
+  "Discovered - currently not indexed": 31
  }
 }
