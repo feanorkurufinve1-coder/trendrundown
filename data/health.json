@@ -1402,9 +1402,9 @@
   },
   {
    "url": "/x/manhattan-beach-earthquake-november-2026",
-   "at": "2026-12-02T01:01:50+00:00",
+   "at": "2026-12-02T07:16:52+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1942,7 +1942,7 @@
   },
   {
    "url": "/x/thanksgiving-box-office-2026",
-   "at": "2026-12-02T01:01:57+00:00",
+   "at": "2026-12-02T07:16:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3250,9 +3250,9 @@
   },
   {
    "url": "/x/wizards-fire-brian-keefe",
-   "at": "2026-12-02T01:02:03+00:00",
+   "at": "2026-12-02T07:17:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -3282,8 +3282,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 176,
+  "URL is unknown to Google": 174,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 27
+  "Discovered - currently not indexed": 29
  }
 }
