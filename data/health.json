@@ -322,7 +322,7 @@
   },
   {
    "url": "/x/canada-ends-remote-border-crossing-permit",
-   "at": "2026-12-02T01:31:58+00:00",
+   "at": "2026-12-02T07:47:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -418,7 +418,7 @@
   },
   {
    "url": "/x/colts-release-daniel-jones",
-   "at": "2026-12-02T01:47:04+00:00",
+   "at": "2026-12-02T07:47:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1606,7 +1606,7 @@
   },
   {
    "url": "/x/palisades-fire-verdict-rinderknecht-guilty",
-   "at": "2026-12-02T01:47:10+00:00",
+   "at": "2026-12-02T07:47:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1882,9 +1882,9 @@
   },
   {
    "url": "/x/stocks-best-week-thanksgiving-2026",
-   "at": "2026-12-02T01:32:04+00:00",
+   "at": "2026-12-02T07:47:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2002,7 +2002,7 @@
   },
   {
    "url": "/x/tom-jackson-espn-dies",
-   "at": "2026-12-02T01:32:17+00:00",
+   "at": "2026-12-02T07:47:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2674,7 +2674,7 @@
   },
   {
    "url": "/x/who-is-joe-milton-eagles-thanksgiving",
-   "at": "2026-12-02T01:32:10+00:00",
+   "at": "2026-12-02T07:47:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -3282,8 +3282,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 175,
+  "URL is unknown to Google": 174,
   "Crawled - currently not indexed": 65,
-  "Discovered - currently not indexed": 28
+  "Discovered - currently not indexed": 29
  }
 }
