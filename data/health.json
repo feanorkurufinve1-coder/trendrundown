@@ -46,7 +46,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-02T13:17:22+00:00",
+   "at": "2026-12-02T19:17:36+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -142,7 +142,7 @@
   },
   {
    "url": "/x/40-man-roster",
-   "at": "2026-12-02T13:17:28+00:00",
+   "at": "2026-12-02T19:17:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
