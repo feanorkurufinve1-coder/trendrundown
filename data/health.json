@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-03T20:16:51+00:00",
+ "checked": "2026-12-03T21:31:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -611,9 +611,9 @@
   },
   {
    "url": "/x/why-are-people-saying-robert-pattinson-is-gen-z",
-   "at": "2026-12-03T15:17:04+00:00",
+   "at": "2026-12-03T21:31:49+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -667,8 +667,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 33,
+  "URL is unknown to Google": 32,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 13
+  "Discovered - currently not indexed": 14
  }
 }
