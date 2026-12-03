@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-03T13:17:16+00:00",
+ "checked": "2026-12-03T14:02:17+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -46,7 +46,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-03T07:47:35+00:00",
+   "at": "2026-12-03T14:02:17+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -94,7 +94,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-03T07:47:10+00:00",
+   "at": "2026-12-03T14:01:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -106,7 +106,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-03T07:47:16+00:00",
+   "at": "2026-12-03T14:01:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -118,7 +118,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-03T07:47:22+00:00",
+   "at": "2026-12-03T14:02:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -130,7 +130,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-03T07:47:29+00:00",
+   "at": "2026-12-03T14:02:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
