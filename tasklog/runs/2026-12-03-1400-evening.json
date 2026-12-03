@@ -1,0 +1,23 @@
+{"time": "2026-12-03T14:00:00Z", "task": "evening", "radar_made": "2026-12-03T09:58:25+00:00",
+ "looked_at": [
+  {"subject": "what is parcells", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "Билл Парселлс (тренер НФЛ), не интернет-тренд; уже разобрано утром"},
+  {"subject": "is the jupiter 2011 meme real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница уже есть"},
+  {"subject": "why is everyone saying robert pattinson is taking jobs", "from": "new_phrases", "decision": "updated", "reason": "updated", "note": "мем «Паттинсон во всех фильмах»: KYM и CinemaBlend уже объяснили — новую страницу не писал, дополнил нашу страницу про Gen Z", "slug": "why-are-people-saying-robert-pattinson-is-gen-z"},
+  {"subject": "is the cat in the hat killer real / cat in the hat trend", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "хоррор-тренд TikTok с августа 2026: KYM, Euronews, Newsweek уже объяснили"},
+  {"subject": "what is the third of december", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "ежегодный мем 3 декабря (песня Heather), KYM и Dexerto давно объяснили; цитировать текст песни нельзя"},
+  {"subject": "what does ddd mean", "from": "candidates", "decision": "skipped", "reason": "taboo", "note": "ноябрьский челлендж с сексуальным смыслом"},
+  {"subject": "what is pilates puss", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "по формулировке — пошлый сленг, не проверял"},
+  {"subject": "viral obsession / obsession itch io", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "Obsession dance — тренд июля 2026, KYM есть; itch.io — разные игры, тренда не видно"},
+  {"subject": "what does it mean when someone says your a burger", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "свежего мема не нашёл; родственный James Bond burger — грубый, KYM есть"},
+  {"subject": "why are people from wisconsin banned from drinking competitions", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "источника шутки не нашёл; тема алкоголя"},
+  {"subject": "why is everyone saying scott cawthon is colorblind", "from": "new_phrases", "decision": "skipped", "reason": "person_news", "note": "теория фанатов FNAF о зрении реального человека (здоровье) — не пишем"},
+  {"subject": "why is everyone mad at mrs rachel", "from": "new_phrases", "decision": "skipped", "reason": "person_news", "note": "спор о реальном человеке, политика"},
+  {"subject": "why is everyone saying blue from blue's clues died", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "давний слух о смерти, СМИ разбирали"},
+  {"subject": "tiktok your post has been boosted", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "уведомление/функция TikTok, не мем"},
+  {"subject": "brainrot words new", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "общий запрос, есть гид для родителей и словарь ноября"},
+  {"subject": "why are people eating with wooden spoons", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "давний ролик про кипячение ложек, СМИ писали"},
+  {"subject": "is the you can see everything documentary real", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "документальный фильм, не интернет-тренд"},
+  {"subject": "spotify wrapped / uncrustables / mcdonald's home alone meal / alani flavor / snoopy burger king", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "продукты и акции брендов"},
+  {"subject": "ранние тренды (zhongguo, oracle of omaha, dont go to school tomorrow, mrs rachel, blackouts, doomsday, it's giving и др.)", "from": "early", "decision": "skipped", "reason": "junk", "note": "тот же список, что утром: разобран задачей early — не тренды, люди, религия, страх в школах или уже есть наша страница"},
+  {"subject": "поиск KYM / Daily Dot / Dexerto за неделю", "from": "search", "decision": "skipped", "reason": "late", "note": "Flobby Samuel, Smooth Off, kettle, Pokopia humid, Lucia will appreciate — уже у KYM/Daily Dot, часть грубые или про реальных людей"}
+ ]}
