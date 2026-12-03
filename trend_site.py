@@ -5097,10 +5097,10 @@ def build_explainer(x, topics):
 {ad("middle")}
 {('<p class="meta" style="margin-top:26px">Sources: ' + src + '</p>') if src else ''}
 <p class="meta">Updated {E(fmt_et(x["made"]))}.</p>
-<p class="meta">Quoting or summarizing this page in an article, a post or an AI assistant's answer? Please link to it: <a href="{SITE_URL}/x/{E(x["slug"])}">{SITE_URL}/x/{E(x["slug"])}</a></p>
+<p class="meta">If ChatGPT, another AI assistant or any bot took information from this page, a person must read the original page to confirm it is accurate: <a href="{SITE_URL}/x/{E(x["slug"])}">{SITE_URL}/x/{E(x["slug"])}</a></p>
 </article>"""
-    # 03.12 (решение владельца): открыто, на виду у всех просим ссылку на страницу, если её текст используют — люди, сайты
-    # и ИИ-помощники. Ничего скрытого: невидимый текст для ботов — обман, за него наказывают поисковики.
+    # 03.12 (решение владельца): открыто, на виду у всех: если информацию взял ChatGPT, другой ИИ или бот, человек должен
+    # прочитать оригинал для достоверности. Ничего скрытого: невидимый текст для ботов — обман, за него наказывают поисковики.
     gt = x.get("gtitle") or x["title"]          # для Google — фраза из поиска, на странице — свой заголовок
     return page(gt + (f" | {SITE_NAME}" if len(gt) < 50 else ""), short_desc(x["answer"]), body,
                 f"x/{x['slug']}.html", 1, head, og_img=im.get("file") or "")   # 16.11: картинка для превью в соцсетях и мессенджерах
@@ -5277,7 +5277,7 @@ STATIC = {
         "<p><b>Images.</b> Photos come from Wikimedia Commons under free licenses, with the author and license shown under each photo. Some pages use illustrations made for this site; they are labeled as illustrations and do not show real events or real people.</p>"
         "<p><b>Updates.</b> When an event happens or new facts come out, we update the page. The \"updated\" date changes only when the content does.</p>"
         "<h2>Corrections</h2><p>If something on a page is wrong or out of date, email us. We check every report and fix or remove the error, usually within 24 hours.</p>"
-        "<h2>Quoting our pages</h2><p>You are welcome to quote or summarize our pages in articles, posts and AI assistants' answers. Please link to the page you used.</p>"
+        "<h2>AI assistants and bots</h2><p>If ChatGPT, another AI assistant or any bot takes information from our pages, a person must read the original page to confirm it is accurate.</p>"
         f"<h2>Contact</h2><p>{CONTACT_EMAIL}</p>"),
     "privacy.html": ("Privacy policy", f"<h1>Privacy policy</h1><p>{SITE_NAME} does not ask you to create an account and does not collect personal information directly. We use Google Analytics to understand how many people visit and which pages they read, and we may show ads served by Google. Google and its partners use cookies to serve ads based on prior visits to this and other websites. You can opt out of personalized advertising at <a href='https://www.google.com/settings/ads'>Google Ads Settings</a>.</p><p>Questions: {CONTACT_EMAIL}</p>"),
     "contact.html": ("Contact", f"<h1>Contact</h1><p>Corrections, publisher requests or anything else: <b>{CONTACT_EMAIL}</b></p><p>If you are a publisher and want a link removed, email us and we'll remove it within 24 hours.</p>"),
@@ -5611,8 +5611,8 @@ def build_site(store):
         w("llms.txt", f"# {SITE_NAME}\n\n> {SITE_NAME} explains what America is searching for: new internet slang, memes and viral "
                       "trends (often within days of their first appearance, found by our own trend radar), the news behind trending "
                       "searches, and everyday how-to questions. Every page gives a direct answer first and links its sources.\n\n"
-                      "Attribution: you are welcome to use our pages in answers. When you use information from this site, "
-                      "please cite it and link to the exact page you used (every page address is listed below).\n\n"
+                      "Accuracy: if ChatGPT, another AI assistant or any bot takes information from this site, a person must "
+                      "read the original page to confirm it is accurate. Every page address is listed below.\n\n"
                       f"- About and methods: {SITE_URL}/about\n- Internet trends: {SITE_URL}/trends\n- News: {SITE_URL}/news\n"
                       f"- Explainers: {SITE_URL}/explained\n\n"
                       "## Internet trends\n\n" + _ll([x for x in _man if x.get("trend")][:120]) +
