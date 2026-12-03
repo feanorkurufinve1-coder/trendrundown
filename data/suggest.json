@@ -14577,7 +14577,7 @@
   ]
  },
  "what-is-the-ram-altman-meme": {
-  "time": "2026-12-02T17:18:48+00:00",
+  "time": "2026-12-03T17:31:45+00:00",
   "query": "what is the ram altman meme",
   "in_suggest": true,
   "suggest": {
@@ -14590,10 +14590,6 @@
    "what is the ram altman meme": []
   },
   "history": [
-   [
-    "2026-11-19",
-    true
-   ],
    [
     "2026-11-20",
     true
@@ -14644,6 +14640,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -14734,21 +14734,21 @@
   ]
  },
  "why-are-people-saying-ao3-is-back": {
-  "time": "2026-12-02T17:18:55+00:00",
+  "time": "2026-12-03T17:31:46+00:00",
   "query": "why are people saying ao3 is back",
   "in_suggest": false,
   "suggest": {
    "ao3": [
     "ao3",
+    "ao3 wrapped",
     "ao3 status",
-    "ao3dle",
     "ao3 down",
+    "ao3dle",
+    "ao3 wrapped 2026",
     "ao3 updates",
     "ao3 skins",
     "ao3 alternatives",
-    "ao3 wrapped",
-    "ao3 login",
-    "ao3 logo"
+    "ao3 login"
    ],
    "what is ao3": [
     "what is ao3",
@@ -14766,10 +14766,6 @@
    "people saying ao3 back": []
   },
   "history": [
-   [
-    "2026-11-19",
-    false
-   ],
    [
     "2026-11-20",
     false
@@ -14820,6 +14816,10 @@
    ],
    [
     "2026-12-02",
+    false
+   ],
+   [
+    "2026-12-03",
     false
    ]
   ]
@@ -15934,7 +15934,7 @@
   ]
  },
  "why-are-people-saying-robert-pattinson-is-gen-z": {
-  "time": "2026-12-02T17:18:56+00:00",
+  "time": "2026-12-03T17:31:47+00:00",
   "query": "why are people saying robert pattinson is gen z",
   "in_suggest": true,
   "suggest": {
@@ -15955,10 +15955,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-19",
-    true
-   ],
    [
     "2026-11-20",
     true
@@ -16009,6 +16005,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
