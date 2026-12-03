@@ -1,0 +1,23 @@
+{"time": "2026-12-03T10:37:00Z", "task": "early", "radar_made": "2026-12-03T09:58:25+00:00",
+ "looked_at": [
+  {"subject": "what is parcells", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "про Билла Парселлса (тренер), не интернет-тренд"},
+  {"subject": "is the keys incident real / keys keys keys meme", "from": "stories:medium", "decision": "skipped", "reason": "covered", "note": "«O Algo keys» — часть истории Jupiter Incident, наша страница уже есть"},
+  {"subject": "is the kool aid man the jar or the liquid", "from": "stories:medium", "decision": "skipped", "reason": "late", "note": "старый спор: MEL Magazine, Distractify, Sporked уже объясняли"},
+  {"subject": "why is everyone keeping their kids home today / dont go to school tomorrow", "from": "stories:medium", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам — насилие/опасность, сигнал падает (-8)"},
+  {"subject": "is the zombie apocalypse real", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "2 варианта, свежего тренда не нашёл (Zombies in China — 2022, KYM есть)"},
+  {"subject": "is the spotify twin thing real", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "функция Spotify Wrapped + фанатские сайты поиска «двойника» — продукт бренда"},
+  {"subject": "liberty biberty", "from": "candidates", "decision": "skipped", "reason": "late", "note": "уже есть страница Know Your Meme и недельный обзор KYM"},
+  {"subject": "migajera meaning", "from": "question_groups", "decision": "skipped", "reason": "weak", "note": "испанский сленг 2023–2025 («берущая крошки любви»), испаноязычные СМИ давно объяснили; новой причины роста не нашёл"},
+  {"subject": "lfg meaning", "from": "question_groups", "decision": "skipped", "reason": "weak", "note": "давнее сокращение"},
+  {"subject": "why is tobey maguire famous", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "вопрос об актёре"},
+  {"subject": "zhongguo", "from": "early", "decision": "skipped", "reason": "junk", "note": "китайское название Китая, не тренд"},
+  {"subject": "oracle of omaha", "from": "early", "decision": "skipped", "reason": "person_news", "note": "прозвище Уоррена Баффета, новости"},
+  {"subject": "david from sister wives", "from": "early", "decision": "skipped", "reason": "person_news", "note": "реалити-шоу, реальный человек"},
+  {"subject": "mrs rachel", "from": "early", "decision": "skipped", "reason": "person_news", "note": "«why is everyone mad at mrs rachel» — спор о реальном человеке"},
+  {"subject": "blackouts are coming", "from": "early", "decision": "skipped", "reason": "covered", "note": "слух о блэкаутах — наши страницы prepare-for-90-days и remember-november"},
+  {"subject": "doomsday is today / the rapture", "from": "early", "decision": "skipped", "reason": "taboo", "note": "религия"},
+  {"subject": "it's giving", "from": "early", "decision": "skipped", "reason": "weak", "note": "давний сленг"},
+  {"subject": "tillamook cheese / chipotle / copy link on instagram / mcp is dead", "from": "early", "decision": "skipped", "reason": "junk", "note": "товары, функции приложений, техника"},
+  {"subject": "sydney sweeney sports ad / tupac", "from": "early", "decision": "skipped", "reason": "person_news", "note": "реальные люди, реклама"},
+  {"subject": "дополнение: my-moon-my-man, born-from-culture, goodbye-gta-5", "from": "search", "decision": "skipped", "reason": "weak", "note": "искал новое — существенных новых фактов нет, страницы не менял"}
+ ]}
