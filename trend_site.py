@@ -4962,6 +4962,10 @@ def build_index(store):
     fresh = [x for x in xs_all if x.get("manual") and x.get("news")][:9]   # 14.11: наверху главной — только новости
     if not fresh:              # 03.12 (решение владельца): новостей больше нет — наверху главной свежие страницы трендов
         fresh = [x for x in xs_all if x.get("manual") and x.get("trend")][:9]
+    # 03.12: живая страница «What's trending on the internet today» ("pinned": true, обновляется 4 раза в день) — всегда первой
+    pinned = [x for x in xs_all if x.get("manual") and x.get("pinned")]
+    if pinned:
+        fresh = (pinned[:1] + [x for x in fresh if x["slug"] != pinned[0]["slug"]])[:9]
     lead_html = ""
     if fresh:
         def cut(t_, n_):
@@ -4970,15 +4974,17 @@ def build_index(store):
         def xcard(x, lead=False):
             im = (x.get("img") or {}).get("file")
             chip = "News" if x.get("news") else "Trend" if x.get("trend") else "Explained"
+            badge = (f'Live · updated {E(fmt_et(x["made"]))}' if x.get("pinned")      # made = время последней правки
+                     else f'{chip} · {E(fmt_et(x.get("first", x["made"])))}')
             return (f'<a class="{"lead" + (" has-img" if im else "") if lead else "card"}" href="x/{E(x["slug"])}.html">'
                     + (pic(im, "", x["subject"], lazy=not lead, sizes="(max-width: 700px) 100vw, 680px" if lead else None) if im else "")
-                    + (f'<div class="lead-txt"><span class="badge">{chip} · {E(fmt_et(x.get("first", x["made"])))}</span>'
+                    + (f'<div class="lead-txt"><span class="badge">{badge}</span>'
                        f'<h2 class="lead-term" style="font-size:clamp(26px,4.2vw,46px);line-height:1.08">{E(x["title"])}</h2>'
                        f'<hr class="dash" style="margin:8px 0"><p class="snip">{E(cut(x["answer"], 320))}</p></div>' if lead else
                        f'<div class="card-top"><span class="num">{E(fmt_et(x.get("first", x["made"]), with_date=False))}</span>'
                        f'<span class="chip-s">{chip}</span></div><h3>{E(x["title"])}</h3><p class="snip">{E(cut(x["answer"], 170))}</p>')
                     + "</a>")
-        li = next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
+        li = 0 if fresh[0].get("pinned") else next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
         fresh = [fresh[li]] + fresh[:li] + fresh[li + 1:]
         lead_html = (xcard(fresh[0], True) + '<div class="grid">' + "".join(xcard(x) for x in fresh[1:]) + "</div>"
                      + ('<h2 class="sec">Trending in the US</h2>' if top else ''))
@@ -5035,7 +5041,13 @@ def build_explainer(x, topics):
     x = dict(x)
     for k in ("answer", "body", "in_the_news"):
         x[k] = "\n\n".join(q for q in (drop_meta(scrub_outlets(p)) for p in (x.get(k) or "").split("\n\n")) if q.strip())
-    paras = "".join(f"<p>{E(p)}</p>" for p in x["body"].split("\n\n") if p.strip())
+    def own_links(h):
+        """03.12: адреса наших страниц в тексте (обзоры, «сегодня») — кликабельная ссылка с заголовком страницы."""
+        def rep(m):
+            y = EXPLAINERS.get(m.group(1))
+            return f'<a href="{E(y["slug"])}.html">{E(y["title"])}</a>' if y else m.group(0)
+        return re.sub(re.escape(SITE_URL) + r"/x/([a-z0-9-]+)", rep, h)
+    paras = "".join(f"<p>{own_links(E(p))}</p>" for p in x["body"].split("\n\n") if p.strip())
     faq = []
     for f in x.get("faq", []):
         q = f.get("q", "").strip().rstrip("?")
@@ -5043,7 +5055,7 @@ def build_explainer(x, topics):
             faq.append({"q": q[0].upper() + q[1:] + "?", "a": f["a"]})
     faq = [f for f in faq if not re.search(r"(?i)\b(should (i|you|runners|people)|eat|diet|cramp|injur|bet|odds|invest|"
                                            r"lawyer|sue\b|medic|dose|avoid)", f["q"])]
-    faq_html = "".join(f"<h3>{E(f['q'])}</h3><p>{E(f['a'])}</p>" for f in faq)
+    faq_html = "".join(f"<h3>{E(f['q'])}</h3><p>{own_links(E(f['a']))}</p>" for f in faq)
     newslist = "".join(f'<li><a href="../t/{E(n["slug"])}.html">{E(n["term"])}</a> — '
                        f'{E((n.get("ai") or {}).get("headline", ""))} <span class="meta">{E(fmt_et(n["first_seen"]).split(",")[0])}</span></li>'
                        for n in news[:12])
@@ -5212,6 +5224,8 @@ def more_pages(x, skip=(), k=6):
 def build_trends_index(ex):
     """14.11: раздел интернет-трендов — что значит слово, откуда мем, в чём суть челленджа. Свежие сверху."""
     items = sorted([x for x in ex.values() if x.get("trend")], key=lambda x: x.get("first") or x.get("made") or "", reverse=True)
+    pins = [x for x in items if x.get("pinned")]          # 03.12: живая страница «сегодня» — первой в списке
+    items = pins + [x for x in items if not x.get("pinned")]
     def _first_sentence(t):
         t = t or ""
         abbr = {"jan", "feb", "mar", "apr", "aug", "sep", "sept", "oct", "nov", "dec", "u.s", "mr", "mrs", "ms", "dr", "st",
@@ -5235,20 +5249,22 @@ def build_trends_index(ex):
                    f'<span class="meta">{E(_month(x))} — {E(_first_sentence(x["answer"]))}</span></li>' for x in items[:500])
     # 26.11: сразу под заголовком — дата и самые свежие тренды списком: на вопрос «what's trending right now»
     # ИИ-поиск (ChatGPT) берёт текст рядом с H1, и здесь он сразу получает готовый ответ. Дата — настоящая: день последней страницы.
-    fresh = [x for x in items if not x["slug"].startswith(("internet-trends-this-week", "new-slang-"))][:6]
+    fresh = [x for x in items if not x.get("pinned") and not x["slug"].startswith(("internet-trends-this-week", "new-slang-"))][:6]
     def _subj(x):
         return re.sub(r"\s*\([^)]*\)\s*$", "", x.get("subject") or x["title"]).strip()
     upd = ""
-    if items:
+    dates = [str(x.get("first") or x.get("made")) for x in items if not x.get("pinned")][:1] + [str(x.get("made")) for x in pins]
+    if dates:
         try:
-            d_ = datetime.fromisoformat(str(items[0].get("first") or items[0].get("made")).replace("Z", "+00:00"))
+            d_ = datetime.fromisoformat(max(dates).replace("Z", "+00:00"))
             upd = f'{d_.strftime("%b")}{"" if d_.month == 5 else "."} {d_.day}, {d_.year}'
         except Exception:
             upd = ""
     now_line = " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(_subj(x))}</a>' for x in fresh)
+    today = (f'Today\'s list, updated four times a day: <a href="x/{E(pins[0]["slug"])}.html">{E(_subj(pins[0]))}</a>. ' if pins else "")
     body = (f'<p class="tag">Slang, memes and viral challenges, explained in plain words</p>'
             f'<h1 class="front">What\'s trending on the internet right now</h1>'
-            f'<p class="snip">{"Updated " + E(upd) + ". " if upd else ""}Newest: {now_line}.</p>'
+            f'<p class="snip">{"Updated " + E(upd) + ". " if upd else ""}{today}Newest: {now_line}.</p>'
             f'<p class="snip">What a new word means, where a meme came from, what a viral story is about. '
             f'New trends are explained within hours, from the posts where they spread, and updated as more becomes known; '
             f'newest first.</p><ul class="list">{rows}</ul>')
