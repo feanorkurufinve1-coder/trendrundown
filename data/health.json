@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-03T20:03:58+00:00",
+ "checked": "2026-12-03T20:16:51+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -431,7 +431,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-03T14:05:37+00:00",
+   "at": "2026-12-03T20:16:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
