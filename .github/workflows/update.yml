@@ -65,7 +65,8 @@ jobs:
         run: |
           test -s site/index.html || { echo "index.html is missing: not deploying"; exit 1; }
           n=$(ls site/x/*.html 2>/dev/null | wc -l)
-          if [ "$n" -lt 50 ]; then echo "only $n pages were built: not deploying"; exit 1; fi
+          # 03.12: после чистки на сайте 40 страниц (было 273) — защита от пустой выкладки теперь с порогом 20
+          if [ "$n" -lt 20 ]; then echo "only $n pages were built: not deploying"; exit 1; fi
           echo "pages built: $n"
 
       - uses: actions/setup-node@v5
