@@ -2981,7 +2981,7 @@ def learn_table(store):
     Пишется в data/learn.json — его читает ежедневная задача и Claude."""
     ex = dict(store.get("explainers", {}))
     try:
-        ex.update(manual_pages(store))       # ручные страницы-прогнозы тоже учитываем (они лучшие)
+        ex.update(manual_pages(store, mark=False))   # ручные страницы тоже учитываем; mark=False — не трогать отметки IndexNow
     except Exception:
         pass
     rows = (store.get("gsc") or {}).get("rows") or []
@@ -4551,8 +4551,11 @@ EXPLAINERS = {}   # заполняется при сборке сайта: об�
 MANUAL_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual")
 
 
-def manual_pages(store):
-    """Пояснения, написанные вручную (папка manual/, по файлу на страницу). Автоматика их не трогает и не перезаписывает."""
+def manual_pages(store, mark=True):
+    """Пояснения, написанные вручную (папка manual/, по файлу на страницу). Автоматика их не трогает и не перезаписывает.
+    mark=False — только прочитать: не отмечать страницы как «уже отправленные в Bing» (03.12: learn_table читала страницы
+    раньше сборки и отмечала их, из-за чего сборка не видела новых страниц и IndexNow неделями ничего не отправлял —
+    Bing знал всего 28 адресов сайта)."""
     out = {}
     if not os.path.isdir(MANUAL_DIR):
         return out
@@ -4578,10 +4581,11 @@ def manual_pages(store):
         x["seen"] = x["made"]; x["manual"] = True
         x["links"] = [tuple(l) for l in x["links"]]
         ver = x["slug"] + "@" + (x.get("updated") or x["made"])
-        if ver not in pinged:
+        if mark and ver not in pinged:
             x["new"] = True; pinged.append(ver)
         out[x["slug"]] = x
-    del pinged[:-500]
+    if mark:
+        del pinged[:-500]
     return out
 
 
@@ -5551,6 +5555,12 @@ def build_site(store):
                 if t.get("ai", {}).get("made", "") >= store.get("_run_started", "~") and thin_ok(t)]
     new_urls += [f"{SITE_URL}/x/{x['slug']}" for x in ex.values() if x.pop("new", False)]
     new_urls += [f"{SITE_URL}/w/{x['slug']}" for x in pv.values() if x.pop("new", False)]
+    # 03.12: один раз отправить в Bing ВСЕ ручные страницы — из-за ошибки выше они неделями не уходили (Bing знал 28 адресов)
+    if not orig.get("indexnow_all_sent"):
+        new_urls += [f"{SITE_URL}/", f"{SITE_URL}/trends"]
+        new_urls += [f"{SITE_URL}/x/{x['slug']}" for x in ex.values() if x.get("manual") and not x.get("hold")]
+        orig["indexnow_all_sent"] = now_iso()
+    new_urls = list(dict.fromkeys(new_urls))
     if new_urls:
         orig["_pending_out"] = new_urls
         sp = orig.setdefault("sitemap_ping", {}); sp["pending"] = sp.get("pending", 0) + len(new_urls)
