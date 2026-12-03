@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-03T15:31:57+00:00",
+ "checked": "2026-12-03T15:47:06+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -287,9 +287,9 @@
   },
   {
    "url": "/x/what-is-the-goodbye-gta-5-trend",
-   "at": "2026-12-03T09:38:07+00:00",
+   "at": "2026-12-03T15:47:06+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -619,8 +619,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 34,
+  "URL is unknown to Google": 33,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 9
  }
 }
