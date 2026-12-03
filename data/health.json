@@ -1,31 +1,31 @@
 {
  "v": 3,
- "checked": "2026-12-03T21:31:49+00:00",
+ "checked": "2026-12-03T21:46:57+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-03T14:16:49.354Z",
-   "lastDownloaded": "2026-12-03T14:16:51.266Z",
+   "lastSubmitted": "2026-12-03T19:16:48.515Z",
+   "lastDownloaded": "2026-12-03T19:16:50.248Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "42",
+     "submitted": "46",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "40",
+     "submitted": "44",
      "indexed": "0"
     }
    ]
   },
   {
    "path": "https://trendrundown.com/sitemap-news.xml",
-   "lastSubmitted": "2026-12-03T14:16:49.243Z",
-   "lastDownloaded": "2026-12-03T14:16:50.730Z",
+   "lastSubmitted": "2026-12-03T19:16:48.247Z",
+   "lastDownloaded": "2026-12-03T19:16:49.647Z",
    "isPending": false,
    "warnings": "0",
    "errors": "1",
@@ -143,7 +143,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-03T15:31:57+00:00",
+   "at": "2026-12-03T21:46:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -658,7 +658,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-03T15:31:50+00:00",
+ "sm_at": "2026-12-03T21:46:49+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
