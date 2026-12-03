@@ -4271,7 +4271,7 @@ HAS_NEWS = False                       # 16.11: страница «News» — в
 AUTO_PAGES_OFF = True
 
 
-FOOT_NOTE = (f"{SITE_NAME} explains what America is searching for: the news, internet trends and everyday questions, in plain English, "
+FOOT_NOTE = (f"{SITE_NAME} explains the new internet slang, memes and viral trends America is searching for, in plain English, "
              "with the sources linked on every page. Release dates for movies and TV come from TMDB: this product uses the TMDB API "
              "but is not endorsed or certified by TMDB.") if AUTO_PAGES_OFF else (
              f"{SITE_NAME} tracks what Americans are searching for and links to the outlets covering it. Headlines belong to their "
@@ -4951,7 +4951,8 @@ def build_index(store):
         parts.append('<div class="xlinks">'
                      + ('<a href="news.html">All news: every story we have covered →</a>' if HAS_NEWS else '')
                      + ('<a href="trends.html">Internet trends explained: slang, memes and challenges →</a>' if HAS_TRENDS else '')
-                     + '<a href="explained.html">Guides and explainers: how things work, terms from the news →</a></div>')
+                     + ('<a href="explained.html">Guides and explainers: how things work, terms from the news →</a>' if HAS_EXPLAINED else '')
+                     + '</div>')
     if week:
         if rest:
             parts.append(ad("home"))
@@ -4959,6 +4960,8 @@ def build_index(store):
                      + "".join(card(t, fmt_et(t["first_seen"]).split(",")[0], peak_label(t) + " peak") for t in week) + "</div>")
     # 12.11: самое свежее наверху — ручные новости и пояснения (пишутся каждый день), старые тренды ниже
     fresh = [x for x in xs_all if x.get("manual") and x.get("news")][:9]   # 14.11: наверху главной — только новости
+    if not fresh:              # 03.12 (решение владельца): новостей больше нет — наверху главной свежие страницы трендов
+        fresh = [x for x in xs_all if x.get("manual") and x.get("trend")][:9]
     lead_html = ""
     if fresh:
         def cut(t_, n_):
@@ -4966,7 +4969,7 @@ def build_index(store):
 
         def xcard(x, lead=False):
             im = (x.get("img") or {}).get("file")
-            chip = "News" if x.get("news") else "Explained"
+            chip = "News" if x.get("news") else "Trend" if x.get("trend") else "Explained"
             return (f'<a class="{"lead" + (" has-img" if im else "") if lead else "card"}" href="x/{E(x["slug"])}.html">'
                     + (pic(im, "", x["subject"], lazy=not lead, sizes="(max-width: 700px) 100vw, 680px" if lead else None) if im else "")
                     + (f'<div class="lead-txt"><span class="badge">{chip} · {E(fmt_et(x.get("first", x["made"])))}</span>'
@@ -5268,11 +5271,11 @@ def build_archive(store):
 
 STATIC = {
     "about.html": ("About", f"<h1>About {SITE_NAME}</h1>"
-        f"<p>{SITE_NAME} is a small independent website that answers the questions Americans are searching for right now: what a new slang word or meme means, what a term in the news means, who a person in the headlines is, and how everyday things work, from a check engine light to a tax refund.</p>"
+        f"<p>{SITE_NAME} is a small independent website that explains the internet trends Americans are searching for right now: what a new slang word or meme means, where a viral story came from and why everyone is suddenly talking about it.</p>"
         "<h2>How we work</h2>"
-        "<p><b>Choosing topics.</b> We look at what people in the United States are searching for and pick questions where a clear, accurate answer is hard to find. We publish a few pages a day, not hundreds.</p>"
+        "<p><b>Choosing topics.</b> We watch what people in the United States start searching for and explain new slang, memes and viral stories while a clear answer is still hard to find. We publish a few pages a day, not hundreds.</p>"
         "<p><b>Our trend radar.</b> To catch new slang, memes and viral rumors early, we run our own monitoring program. Several times a day it compares what people start typing into search engines with new discussions on Reddit and entries in meme and slang databases, and flags phrases that were not there a few days earlier. When a new meme, phrase or online story starts spreading, we explain it quickly, based on the posts and videos where it is spreading. If a trend is brand-new and its origin is still unclear, the page says so, and we update it as more becomes known.</p>"
-        "<p><b>Writing.</b> News pages and anything about real people, health, money or safety are researched from several independent sources, such as wire services, major newspapers, official websites (for example ssa.gov or irs.gov) and reference works, and every fact, date and number in them is checked against at least two sources before publication. Pages are researched and drafted with AI tools. The sources are linked at the bottom of each page so you can check them yourself.</p>"
+        "<p><b>Writing.</b> Anything about real people, health, money or safety is checked against at least two independent sources, such as wire services, major newspapers and official websites, before publication. Pages are researched and drafted with AI tools. The sources are linked at the bottom of each page so you can check them yourself.</p>"
         "<p><b>What we will not do.</b> We do not copy other publishers' articles, report rumors as fact, call anyone guilty before a court does, or publish private people's personal details. We do not use news agency or manufacturer photos.</p>"
         "<p><b>Images.</b> Photos come from Wikimedia Commons under free licenses, with the author and license shown under each photo. Some pages use illustrations made for this site; they are labeled as illustrations and do not show real events or real people.</p>"
         "<p><b>Updates.</b> When an event happens or new facts come out, we update the page. The \"updated\" date changes only when the content does.</p>"
@@ -5415,7 +5418,8 @@ def build_site(store):
             x["img"] = im
     EXPLAINERS.clear(); EXPLAINERS.update(ex)
     global HAS_EXPLAINED, HAS_CAST, HAS_TRENDS, HAS_NEWS
-    HAS_EXPLAINED = bool(ex)
+    # 03.12: раздел «Explained» — только если есть пояснения не-новости и не-тренды (после чистки сайта их нет)
+    HAS_EXPLAINED = any(not x.get("news") and not x.get("trend") for x in ex.values())
     HAS_TRENDS = any(x.get("trend") for x in ex.values())
     HAS_NEWS = any(x.get("news") and x.get("manual") for x in ex.values())
     pv = {k: x for k, x in store.get("previews", {}).items() if x.get("slug") and not bad_text(json.dumps(x, ensure_ascii=False), ub)}
@@ -5500,7 +5504,8 @@ def build_site(store):
             except FileNotFoundError:
                 pass
     if ex:
-        w("explained.html", build_explained_index(ex))
+        if HAS_EXPLAINED:
+            w("explained.html", build_explained_index(ex))
         if HAS_TRENDS:
             w("trends.html", build_trends_index(ex))
         if HAS_NEWS:
@@ -5525,7 +5530,7 @@ def build_site(store):
     nf = re.sub(r"(href|src)='(?!https?:|/|#|mailto:|data:)([^']*)'", r"\1='/\2'", nf)
     w("404.html", nf)
     urls_all = ([f"{SITE_URL}/"] + ([] if AUTO_PAGES_OFF else [f"{SITE_URL}/archive"]) + ([f"{SITE_URL}/news"] if HAS_NEWS else [])
-            + ([f"{SITE_URL}/explained"] if ex else []) + ([f"{SITE_URL}/trends"] if HAS_TRENDS else [])
+            + ([f"{SITE_URL}/explained"] if HAS_EXPLAINED else []) + ([f"{SITE_URL}/trends"] if HAS_TRENDS else [])
             + ([] if AUTO_PAGES_OFF else [f"{SITE_URL}/c/{c}" for c in counts])
             + [f"{SITE_URL}/x/{x['slug']}" for x in ex.values()]
             + ([] if AUTO_PAGES_OFF else ([f"{SITE_URL}/cast"] if pv else []) + [f"{SITE_URL}/w/{x['slug']}" for x in pv.values()]
@@ -5566,6 +5571,16 @@ def build_site(store):
         new_urls += [f"{SITE_URL}/", f"{SITE_URL}/trends"]
         new_urls += [f"{SITE_URL}/x/{x['slug']}" for x in ex.values() if x.get("manual") and not x.get("hold")]
         orig["indexnow_all_sent"] = now_iso()
+    # 03.12: удалённые ручные страницы — тоже в IndexNow: Bing зайдёт, увидит «не найдено» и быстрее уберёт их из поиска.
+    # Какие страницы были раньше — видно по отметкам manual_pinged («адрес@версия»).
+    cur_manual = {x["slug"] for x in ex.values() if x.get("manual")}
+    gone_sent = orig.setdefault("indexnow_gone", [])
+    gone = sorted({v.split("@")[0] for v in orig.get("manual_pinged", [])} - cur_manual - set(gone_sent))
+    if gone:
+        new_urls += [f"{SITE_URL}/x/{s_}" for s_ in gone]
+        gone_sent.extend(gone)
+        del gone_sent[:-1000]
+        log(f"Удалённые страницы — в IndexNow: {len(gone)}")
     new_urls = list(dict.fromkeys(new_urls))
     if new_urls:
         orig["_pending_out"] = new_urls
@@ -5608,19 +5623,23 @@ def build_site(store):
         _man = sorted([x for x in EXPLAINERS.values() if x.get("manual")], key=lambda x: x.get("first") or x.get("made") or "", reverse=True)
         def _ll(xs):
             return "".join(f"- [{x['title']}]({SITE_URL}/x/{x['slug']}): {short_desc(x.get('answer') or '', 160)}\n" for xs_ in [xs] for x in xs_)
-        w("llms.txt", f"# {SITE_NAME}\n\n> {SITE_NAME} explains what America is searching for: new internet slang, memes and viral "
-                      "trends (often within days of their first appearance, found by our own trend radar), the news behind trending "
-                      "searches, and everyday how-to questions. Every page gives a direct answer first and links its sources.\n\n"
+        _news = [x for x in _man if x.get("news")][:60]
+        _expl = [x for x in _man if not x.get("news") and not x.get("trend")][:120]
+        # 03.12: сайт — только интернет-тренды; пустые разделы (новости, пояснения) в llms.txt не показываем
+        w("llms.txt", f"# {SITE_NAME}\n\n> {SITE_NAME} explains the new internet slang, memes and viral trends America is searching "
+                      "for, often within days of their first appearance, found by our own trend radar. Every page gives a direct "
+                      "answer first and links its sources.\n\n"
                       "Accuracy: if ChatGPT, another AI assistant or any bot takes information from this site, a person must "
                       "read the original page to confirm it is accurate. Every page address is listed below.\n\n"
-                      f"- About and methods: {SITE_URL}/about\n- Internet trends: {SITE_URL}/trends\n- News: {SITE_URL}/news\n"
-                      f"- Explainers: {SITE_URL}/explained\n\n"
-                      "## Internet trends\n\n" + _ll([x for x in _man if x.get("trend")][:120]) +
-                      "\n## News\n\n" + _ll([x for x in _man if x.get("news")][:60]) +
-                      "\n## Explainers\n\n" + _ll([x for x in _man if not x.get("news") and not x.get("trend")][:120]))
+                      f"- About and methods: {SITE_URL}/about\n- Internet trends: {SITE_URL}/trends\n"
+                      + (f"- News: {SITE_URL}/news\n" if _news else "") + (f"- Explainers: {SITE_URL}/explained\n" if _expl else "")
+                      + "\n## Internet trends\n\n" + _ll([x for x in _man if x.get("trend")][:120])
+                      + ("\n## News\n\n" + _ll(_news) if _news else "")
+                      + ("\n## Explainers\n\n" + _ll(_expl) if _expl else ""))
     except Exception as e:
         log(f"llms.txt: {e}")
-    w("robots.txt", ai_block + f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/sitemap-news.xml\n")
+    w("robots.txt", ai_block + f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\n"
+      + (f"Sitemap: {SITE_URL}/sitemap-news.xml\n" if HAS_NEWS else ""))      # 03.12: новостей нет — новостная карта не нужна
     # темы для сборщика на ноутбуке владельца: свежие тренды за сутки (он раскапывает их «растущие запросы» в Google Trends)
     try:
         fresh_t = [t for t in allt.values() if t.get("first_seen") and hours_since(t["first_seen"]) < 24
