@@ -275,9 +275,9 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-03T12:47:00+00:00",
+   "at": "2026-12-03T18:47:19+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -431,9 +431,9 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-03T12:47:07+00:00",
+   "at": "2026-12-03T18:47:25+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -631,8 +631,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 35,
+  "URL is unknown to Google": 33,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 10
  }
 }
