@@ -3727,7 +3727,7 @@
   ]
  },
  "is-leonida-a-real-place": {
-  "time": "2026-12-02T17:04:08+00:00",
+  "time": "2026-12-03T17:16:48+00:00",
   "query": "is leonida a real place",
   "in_suggest": true,
   "suggest": {
@@ -3738,10 +3738,10 @@
     "leonida map",
     "leonida black panther gta 6",
     "leonida black panther",
-    "leonida state prison location",
-    "leonida map gta 6",
+    "leonida white tom",
     "leonida gta",
-    "leonida white tom"
+    "leonida state prison location",
+    "leonida map gta 6"
    ],
    "what is leonida": [
     "what is leonida in gta 6",
@@ -3765,10 +3765,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-19",
-    true
-   ],
    [
     "2026-11-20",
     true
@@ -3819,6 +3815,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
