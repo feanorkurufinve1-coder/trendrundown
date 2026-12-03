@@ -18619,7 +18619,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-22": {
-  "time": "2026-12-02T15:03:51+00:00",
+  "time": "2026-12-03T15:17:06+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -18679,6 +18679,10 @@
    ],
    [
     "2026-12-02",
+    false
+   ],
+   [
+    "2026-12-03",
     false
    ]
   ]
@@ -18784,7 +18788,7 @@
   ]
  },
  "why-are-people-saying-lucia-cheats-on-jason": {
-  "time": "2026-12-02T15:04:07+00:00",
+  "time": "2026-12-03T15:17:11+00:00",
   "query": "why are people saying lucia cheats on jason",
   "in_suggest": true,
   "suggest": {
@@ -18795,6 +18799,7 @@
    "why are people saying lucia cheats on jason": [
     "why are people saying lucia cheats on jason",
     "why are people saying lucia cheats on jason in gta 6",
+    "did jason cheat on bethenny",
     "what's wrong with jason voorhees",
     "how to unlock all jasons in friday the 13th"
    ],
@@ -18844,22 +18849,21 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "why-are-people-throwing-mustard-at-lsu": {
-  "time": "2026-12-02T15:04:09+00:00",
+  "time": "2026-12-03T15:17:13+00:00",
   "query": "why are people throwing mustard at lsu",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "mustard thrown at lsu and lane kiffin in knoxville": [],
    "what is mustard thrown at lsu and lane kiffin in knoxville": [],
-   "why are people throwing mustard at lsu": [
-    "why are people throwing mustard at lsu",
-    "why is mustard so nasty",
-    "why do athletes eat mustard",
-    "why does mustard mean good"
-   ],
+   "why are people throwing mustard at lsu": [],
    "people throwing mustard at lsu": []
   },
   "history": [
@@ -18906,6 +18910,10 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    false
    ]
   ]
  },
@@ -19231,24 +19239,23 @@
   ]
  },
  "what-is-the-2011-jupiter-incident": {
-  "time": "2026-12-02T15:04:00+00:00",
+  "time": "2026-12-03T15:17:07+00:00",
   "query": "what is the 2011 jupiter incident",
   "in_suggest": true,
   "suggest": {
    "2011 jupiter incident": [
     "2011 jupiter incident",
-    "2011 jupiter incident wikipedia",
-    "2011 jupiter incident wiki",
     "2011 jupiter incident song",
+    "2011 jupiter incident wikipedia",
     "2011 jupiter incident kies",
+    "2011 jupiter incident wiki",
     "2011 jupiter incident song lyrics",
-    "2011 jupiter incident keis",
-    "2011 jupiter incident movie",
+    "2011 jupiter incident game",
     "2011 jupiter incident original",
-    "2011 jupiter incident audio"
+    "2011 jupiter incident mateo o algo",
+    "2011 jupiter incident trailer"
    ],
    "what is 2011 jupiter incident": [
-    "what is 2011 jupiter incident",
     "what is 2011 jupiter incident meme",
     "what happened in the 2011",
     "what happened on april 11 2011",
@@ -19256,9 +19263,8 @@
    ],
    "what is the 2011 jupiter incident": [
     "what is the 2011 jupiter incident meme",
-    "what is the 2011 jupiter incident",
     "what is the 2011 jupiter incident on tiktok",
-    "what is the 2011 jupiter incident based on",
+    "what is the 2011 jupiter incident youtube",
     "what happened on may 3 2011",
     "what happened on april 29 2011",
     "what happened may 11 2011",
@@ -19305,11 +19311,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "why-are-people-heading-to-cinemas-in-cat-ears": {
-  "time": "2026-12-02T15:04:06+00:00",
+  "time": "2026-12-03T15:17:10+00:00",
   "query": "why are people heading to cinemas in cat ears",
   "in_suggest": true,
   "suggest": {
@@ -19378,6 +19388,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -20488,7 +20502,7 @@
   ]
  },
  "what-was-general-grant-doing-on-the-thermostat": {
-  "time": "2026-12-02T15:04:04+00:00",
+  "time": "2026-12-03T15:17:08+00:00",
   "query": "what was general grant doing on the thermostat",
   "in_suggest": true,
   "suggest": {
@@ -20559,6 +20573,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
