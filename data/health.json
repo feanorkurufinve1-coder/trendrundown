@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-03T18:37:15+00:00",
+ "checked": "2026-12-03T18:51:43+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -130,6 +130,18 @@
    "userCanonical": "https://trendrundown.com/x/cyber-monday"
   },
   {
+   "url": "/x/biggest-memes-of-2026",
+   "at": "2026-12-03T18:51:11+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/embassy-of-finland-canberra-meme",
    "at": "2026-12-03T15:31:57+00:00",
    "verdict": "NEUTRAL",
@@ -214,6 +226,30 @@
    "userCanonical": null
   },
   {
+   "url": "/x/new-slang-words-of-2026",
+   "at": "2026-12-03T18:51:18+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/tiktok-trends-of-2026",
+   "at": "2026-12-03T18:51:24+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-does-huss-mean",
    "at": "2026-12-03T13:17:04+00:00",
    "verdict": "NEUTRAL",
@@ -227,7 +263,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-03T12:47:13+00:00",
+   "at": "2026-12-03T18:51:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -239,9 +275,9 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-03T12:47:20+00:00",
+   "at": "2026-12-03T18:51:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -251,7 +287,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-03T12:47:26+00:00",
+   "at": "2026-12-03T18:51:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -631,8 +667,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 33,
+  "URL is unknown to Google": 37,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 10
+  "Discovered - currently not indexed": 9
  }
 }

@@ -1,6 +1,6 @@
 {
- "made": "2026-12-03T18:47:25+00:00",
- "pages": 316,
+ "made": "2026-12-03T18:51:43+00:00",
+ "pages": 315,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 130,
+    "pages": 129,
     "with_impr_%": 15,
     "top3_%": 2,
     "clicks": 3,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 29,
+    "pages": 28,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 199,
+    "pages": 198,
     "with_impr_%": 14,
     "top3_%": 1,
     "clicks": 3,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 286,
+    "pages": 285,
     "with_impr_%": 7,
     "top3_%": 0,
     "clicks": 0,
@@ -522,7 +522,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 19,
-   "age_days": 37.8,
+   "age_days": 37.9,
    "rival_exact": null,
    "impr": 11,
    "clicks": 0,
@@ -1647,7 +1647,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 37.9,
+   "age_days": 38.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1677,7 +1677,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 34,
-   "age_days": 37.9,
+   "age_days": 38.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2802,7 +2802,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 52,
-   "age_days": 28.9,
+   "age_days": 29.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4287,7 +4287,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 23.7,
+   "age_days": 23.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4827,21 +4827,6 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 14.2,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-is-the-word-of-the-year-2026",
-   "title": "What is the word of the year 2026? Maxxing, mogging and human",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 61,
    "age_days": 14.2,
    "rival_exact": null,
    "impr": 0,
