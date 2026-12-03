@@ -1,0 +1,15 @@
+{"time": "2026-12-03T18:37:00Z", "task": "early", "radar_made": "2026-12-03T18:24:22+00:00",
+ "looked_at": [
+  {"subject": "is the snoopy burger king collab real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "акция бренда; «your a burger» уже разобран вечером — свежего мема нет"},
+  {"subject": "what does smelling salts do", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "mixed: соль/нюхательная соль — бытовые и медицинские вопросы"},
+  {"subject": "what is parcells", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "Билл Парселлс, уже разобрано днём"},
+  {"subject": "why is janai norman not on gma", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "ведущая ТВ, вопрос о реальном человеке"},
+  {"subject": "tiktok kevin train / what does kevin mean", "from": "stories:medium", "decision": "skipped", "reason": "late", "note": "сленг Kevin — у Know Your Meme уже статья и гид"},
+  {"subject": "what is the baaja rule", "from": "candidates", "decision": "skipped", "reason": "unclear", "note": "поиск ничего не дал"},
+  {"subject": "viral candle lady / viral beef bowl / viral karen / viral ai bot", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "свечи — давние ролики Bath & Body Works; beef bowl — рецепт 2025; общих мемов не видно"},
+  {"subject": "is the dr pepper needoh real / uncrustables / spotify wrapped party", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "товары и функции брендов"},
+  {"subject": "ранние тренды (oracle of omaha, keep your kids home, mlb lockout, mrs rachel, doomsday, blackouts и др.)", "from": "early", "decision": "skipped", "reason": "junk", "note": "тот же список, что утром и днём — не тренды, люди, религия, страх в школах или уже есть наша страница"},
+  {"subject": "поиск: тренды TikTok декабря (virlo, napoleoncat)", "from": "search", "decision": "skipped", "reason": "late", "note": "My moon my meow, Who's That soft launch, Huss — старые или уже у нас"},
+  {"subject": "why are people saying fortnite is ending", "from": "search", "decision": "updated", "reason": "updated", "note": "добавлено: Epic объявил «Fortnite Infinite» Season 1 вместо Chapter 8 на 5.12", "slug": "why-are-people-saying-fortnite-is-ending"}
+ ],
+ "today": ["не менял в этом запуске"]}
