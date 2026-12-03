@@ -23625,5 +23625,36 @@
     true
    ]
   ]
+ },
+ "whats-trending-on-the-internet-today": {
+  "time": "2026-12-03T18:37:16+00:00",
+  "query": "what's trending on the internet today",
+  "in_suggest": true,
+  "suggest": {
+   "what's trending on the internet today": [
+    "what's trending on the internet today",
+    "what's trending on tv right now",
+    "what is trending in the market right now"
+   ],
+   "what is what's trending on the internet today": [
+    "what is trending on the internet today",
+    "what is trending in the market right now",
+    "whats trending right now"
+   ],
+   "what's trending internet today": [
+    "what's trending online today",
+    "what's trending online today in the world",
+    "what's trending on internet today",
+    "what is trending in the market right now",
+    "what's trending on tv right now",
+    "most popular thing on the internet right now"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-03",
+    true
+   ]
+  ]
  }
 }
