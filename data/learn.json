@@ -1,6 +1,6 @@
 {
- "made": "2026-12-03T14:02:17+00:00",
- "pages": 316,
+ "made": "2026-12-03T14:05:37+00:00",
+ "pages": 315,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 130,
+    "pages": 129,
     "with_impr_%": 15,
     "top3_%": 2,
     "clicks": 3,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 29,
+    "pages": 28,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -148,7 +148,7 @@
     "clicks_per_page": 0.1
    },
    "why": {
-    "pages": 15,
+    "pages": 14,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 286,
+    "pages": 285,
     "with_impr_%": 7,
     "top3_%": 0,
     "clicks": 0,
@@ -797,7 +797,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 68,
-   "age_days": 33.5,
+   "age_days": 33.6,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
@@ -1647,7 +1647,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 37.7,
+   "age_days": 37.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1677,7 +1677,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 34,
-   "age_days": 37.7,
+   "age_days": 37.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2157,7 +2157,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 57,
-   "age_days": 33.5,
+   "age_days": 33.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2802,7 +2802,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 52,
-   "age_days": 28.7,
+   "age_days": 28.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5008,21 +5008,6 @@
    "q_word": "why",
    "title_len": 62,
    "age_days": 12.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-saying-robert-pattinson-is-gen-z",
-   "title": "Why are people saying Robert Pattinson is Gen Z? The 007 joke",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 61,
-   "age_days": 15.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
