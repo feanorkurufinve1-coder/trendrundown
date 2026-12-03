@@ -1,399 +1,266 @@
 {
- "made": "2026-12-02T23:18:27+00:00",
- "day": "2026-12-01",
+ "made": "2026-12-03T05:35:42+00:00",
+ "day": "2026-12-02",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Michael Caine",
-   "views": 2148566,
-   "before": 9434,
-   "ratio": 227.7,
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-  },
-  {
-   "article": "Michael Caine filmography",
-   "views": 501481,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine_filmography"
-  },
-  {
-   "article": "Haloti Ngata",
-   "views": 454711,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Haloti_Ngata"
-  },
-  {
    "article": "Warren Buffett",
-   "views": 339423,
-   "before": null,
-   "ratio": null,
+   "views": 1903088,
+   "before": 339423,
+   "ratio": 5.6,
    "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
   },
   {
-   "article": "Shakira Baksh",
-   "views": 338026,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shakira_Baksh"
-  },
-  {
-   "article": "Shakira Caine",
-   "views": 225760,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
-  },
-  {
-   "article": "Patricia Haines",
-   "views": 217496,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Patricia_Haines"
-  },
-  {
-   "article": "Nayirah testimony",
-   "views": 124392,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nayirah_testimony"
-  },
-  {
-   "article": "Stanley Caine",
-   "views": 97684,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stanley_Caine"
-  },
-  {
-   "article": "The Great Escaper",
-   "views": 84948,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Great_Escaper"
-  },
-  {
-   "article": "Jason Wilcox",
-   "views": 83218,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jason_Wilcox"
-  },
-  {
-   "article": "Chuck Schumer",
-   "views": 69635,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
-  },
-  {
-   "article": "Voltron (film)",
-   "views": 68583,
-   "before": 19455,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Voltron_%28film%29"
-  },
-  {
-   "article": "Supriya Sule",
-   "views": 58640,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Supriya_Sule"
-  },
-  {
-   "article": "Ramayana (2026 film)",
-   "views": 58365,
-   "before": 10277,
-   "ratio": 5.7,
-   "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
-  },
-  {
-   "article": "Chuba Hubbard",
-   "views": 56711,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chuba_Hubbard"
-  },
-  {
-   "article": "Abhijit Gangopadhyay",
-   "views": 56231,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Abhijit_Gangopadhyay"
-  },
-  {
-   "article": "The Delimitation (Second) Bill, 2026",
-   "views": 50164,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Delimitation_%28Second%29_Bill%2C_2026"
-  },
-  {
-   "article": "Bernard Kay",
-   "views": 46545,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bernard_Kay"
-  },
-  {
-   "article": "Artemijs Žižins",
-   "views": 42497,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Artemijs_%C5%BDi%C5%BEins"
-  },
-  {
-   "article": "Julia Montes",
-   "views": 39436,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Julia_Montes"
-  },
-  {
-   "article": "Rajya Sabha",
-   "views": 39294,
-   "before": 7662,
-   "ratio": 5.1,
-   "url": "https://en.wikipedia.org/wiki/Rajya_Sabha"
-  },
-  {
-   "article": "Trinity (2026 TV series)",
-   "views": 39041,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Trinity_%282026_TV_series%29"
-  },
-  {
-   "article": "Voltron",
-   "views": 36783,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Voltron"
-  },
-  {
-   "article": "James Gandolfini",
-   "views": 36488,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Gandolfini"
-  },
-  {
-   "article": "Chris Van Hollen",
-   "views": 36243,
-   "before": 10402,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Chris_Van_Hollen"
-  },
-  {
-   "article": "Sharad Pawar",
-   "views": 31949,
-   "before": 8750,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Sharad_Pawar"
-  },
-  {
-   "article": "2026 Senate Democratic Caucus leadership election",
-   "views": 31584,
-   "before": 7810,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/2026_Senate_Democratic_Caucus_leadership_election"
-  },
-  {
-   "article": "Kanimozhi Rajathi Karunanidhi",
-   "views": 31458,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kanimozhi_Rajathi_Karunanidhi"
-  },
-  {
    "article": "Susan Buffett",
-   "views": 30144,
-   "before": null,
-   "ratio": null,
+   "views": 244405,
+   "before": 30144,
+   "ratio": 8.1,
    "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
   },
   {
-   "article": "Zulu (1964 film)",
-   "views": 30029,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Zulu_%281964_film%29"
-  },
-  {
-   "article": "Baker Mayfield",
-   "views": 29198,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Baker_Mayfield"
-  },
-  {
-   "article": "Alfie (1966 film)",
-   "views": 29055,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alfie_%281966_film%29"
-  },
-  {
-   "article": "The Cider House Rules",
-   "views": 29032,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Cider_House_Rules"
-  },
-  {
-   "article": "The Italian Job",
-   "views": 29014,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
-  },
-  {
-   "article": "Bryce Young",
-   "views": 28891,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bryce_Young"
-  },
-  {
-   "article": "Berkshire Hathaway",
-   "views": 27724,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
-  },
-  {
    "article": "Howard Graham Buffett",
-   "views": 26767,
-   "before": null,
-   "ratio": null,
+   "views": 198497,
+   "before": 26767,
+   "ratio": 7.4,
    "url": "https://en.wikipedia.org/wiki/Howard_Graham_Buffett"
   },
   {
-   "article": "Sharky (internet personality)",
-   "views": 25845,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sharky_%28internet_personality%29"
-  },
-  {
-   "article": "Sansad TV",
-   "views": 25222,
-   "before": 8237,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Sansad_TV"
-  },
-  {
-   "article": "The Man Who Would Be King (film)",
-   "views": 25186,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Man_Who_Would_Be_King_%28film%29"
-  },
-  {
-   "article": "The Muppet Christmas Carol",
-   "views": 23000,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Muppet_Christmas_Carol"
-  },
-  {
-   "article": "Glenda Jackson",
-   "views": 22692,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Glenda_Jackson"
-  },
-  {
-   "article": "December 1",
-   "views": 22653,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December_1"
-  },
-  {
-   "article": "Archie MacLaren",
-   "views": 22496,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Archie_MacLaren"
-  },
-  {
-   "article": "Riley Keough",
-   "views": 21592,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Riley_Keough"
-  },
-  {
-   "article": "Tyrannosaur (film)",
-   "views": 21387,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tyrannosaur_%28film%29"
-  },
-  {
-   "article": "Bucky Irving",
-   "views": 21307,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
-  },
-  {
-   "article": "Spinal stenosis",
-   "views": 21290,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Spinal_stenosis"
-  },
-  {
-   "article": "Lisa Marie Presley",
-   "views": 21180,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lisa_Marie_Presley"
-  },
-  {
-   "article": "Jim L. Mora",
-   "views": 21175,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jim_L._Mora"
-  },
-  {
-   "article": "Pak Kasur",
-   "views": 21085,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Pak_Kasur"
-  },
-  {
-   "article": "Coco Martin",
-   "views": 21079,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Coco_Martin"
+   "article": "Berkshire Hathaway",
+   "views": 184857,
+   "before": 27724,
+   "ratio": 6.7,
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
   },
   {
    "article": "Susan Alice Buffett",
-   "views": 21029,
-   "before": null,
-   "ratio": null,
+   "views": 162308,
+   "before": 21029,
+   "ratio": 7.7,
    "url": "https://en.wikipedia.org/wiki/Susan_Alice_Buffett"
   },
   {
-   "article": "Ranch dressing",
-   "views": 20555,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ranch_dressing"
+   "article": "Peter Buffett",
+   "views": 141885,
+   "before": 17880,
+   "ratio": 7.9,
+   "url": "https://en.wikipedia.org/wiki/Peter_Buffett"
   },
   {
-   "article": "Super Bowl XLVII",
-   "views": 20051,
+   "article": "Chi McBride",
+   "views": 100372,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII"
+   "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+  },
+  {
+   "article": "Howard Warren Buffett",
+   "views": 93476,
+   "before": 12511,
+   "ratio": 7.5,
+   "url": "https://en.wikipedia.org/wiki/Howard_Warren_Buffett"
+  },
+  {
+   "article": "Charlie Munger",
+   "views": 91378,
+   "before": 11381,
+   "ratio": 8.0,
+   "url": "https://en.wikipedia.org/wiki/Charlie_Munger"
+  },
+  {
+   "article": "Howard Buffett",
+   "views": 86400,
+   "before": 11898,
+   "ratio": 7.3,
+   "url": "https://en.wikipedia.org/wiki/Howard_Buffett"
+  },
+  {
+   "article": "Jose Chameleone",
+   "views": 70132,
+   "before": 19508,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Jose_Chameleone"
+  },
+  {
+   "article": "Thinking In Systems: A Primer",
+   "views": 54374,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems%3A_A_Primer"
+  },
+  {
+   "article": "Woman of Peiting",
+   "views": 53663,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Woman_of_Peiting"
+  },
+  {
+   "article": "Jack Skipper",
+   "views": 53336,
+   "before": 7904,
+   "ratio": 6.7,
+   "url": "https://en.wikipedia.org/wiki/Jack_Skipper"
+  },
+  {
+   "article": "Teetotalism",
+   "views": 50876,
+   "before": 8908,
+   "ratio": 5.7,
+   "url": "https://en.wikipedia.org/wiki/Teetotalism"
+  },
+  {
+   "article": "Constitution (132nd Amendment) Bill, 2026",
+   "views": 48847,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Constitution_%28132nd_Amendment%29_Bill%2C_2026"
+  },
+  {
+   "article": "Morgan Freeman",
+   "views": 41585,
+   "before": 13421,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/Morgan_Freeman"
+  },
+  {
+   "article": "Greg Abel",
+   "views": 41381,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Greg_Abel"
+  },
+  {
+   "article": "Doris Buffett",
+   "views": 40424,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Doris_Buffett"
+  },
+  {
+   "article": "Dong Abay",
+   "views": 39943,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dong_Abay"
+  },
+  {
+   "article": "Maceo Parker",
+   "views": 37567,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Maceo_Parker"
+  },
+  {
+   "article": "Kaylee Hottle",
+   "views": 37122,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kaylee_Hottle"
+  },
+  {
+   "article": "The Man with the Bag (film)",
+   "views": 34141,
+   "before": 9191,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_%28film%29"
+  },
+  {
+   "article": "Chilean cruiser Esmeralda (1883)",
+   "views": 32167,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Chilean_cruiser_Esmeralda_%281883%29"
+  },
+  {
+   "article": "privacy policy",
+   "views": 29358,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/privacy_policy"
+  },
+  {
+   "article": "DATE World",
+   "views": 28858,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/DATE_World"
+  },
+  {
+   "article": "Ayanna Pressley",
+   "views": 26973,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ayanna_Pressley"
+  },
+  {
+   "article": "Benjamin Graham",
+   "views": 26859,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Graham"
+  },
+  {
+   "article": "Kamille (musician)",
+   "views": 25450,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kamille_%28musician%29"
+  },
+  {
+   "article": "Omaha, Nebraska",
+   "views": 23949,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Omaha%2C_Nebraska"
+  },
+  {
+   "article": "Bill Gates",
+   "views": 23302,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+  },
+  {
+   "article": "Astrid Menks",
+   "views": 23267,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Astrid_Menks"
+  },
+  {
+   "article": "Warren Sapp",
+   "views": 23214,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Warren_Sapp"
+  },
+  {
+   "article": "Bobby Wagner",
+   "views": 22969,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bobby_Wagner"
+  },
+  {
+   "article": "Harvey Barnes",
+   "views": 21168,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Harvey_Barnes"
+  },
+  {
+   "article": "Sean Duffy",
+   "views": 21149,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sean_Duffy"
+  },
+  {
+   "article": "December 2",
+   "views": 20019,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/December_2"
   }
  ]
 }
