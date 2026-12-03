@@ -5055,7 +5055,8 @@ def build_explainer(x, topics):
            "datePublished": x["first"], "dateModified": x["made"],
            "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
            "publisher": PUBLISHER_LD,
-           "mainEntityOfPage": f"{SITE_URL}/x/{x['slug']}"},
+           "mainEntityOfPage": f"{SITE_URL}/x/{x['slug']}", "url": f"{SITE_URL}/x/{x['slug']}",
+           "creditText": f"{SITE_NAME}, {SITE_URL}/x/{x['slug']}"},     # 03.12: как подписать, если цитируют
           crumbs_ld((SITE_NAME, SITE_URL + "/"), (sec_name, f"{SITE_URL}/{sec_file}"), (x["title"][:110], f"{SITE_URL}/x/{x['slug']}"))]
     if faq:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -5096,7 +5097,10 @@ def build_explainer(x, topics):
 {ad("middle")}
 {('<p class="meta" style="margin-top:26px">Sources: ' + src + '</p>') if src else ''}
 <p class="meta">Updated {E(fmt_et(x["made"]))}.</p>
+<p class="meta">Quoting or summarizing this page in an article, a post or an AI assistant's answer? Please link to it: <a href="{SITE_URL}/x/{E(x["slug"])}">{SITE_URL}/x/{E(x["slug"])}</a></p>
 </article>"""
+    # 03.12 (решение владельца): открыто, на виду у всех просим ссылку на страницу, если её текст используют — люди, сайты
+    # и ИИ-помощники. Ничего скрытого: невидимый текст для ботов — обман, за него наказывают поисковики.
     gt = x.get("gtitle") or x["title"]          # для Google — фраза из поиска, на странице — свой заголовок
     return page(gt + (f" | {SITE_NAME}" if len(gt) < 50 else ""), short_desc(x["answer"]), body,
                 f"x/{x['slug']}.html", 1, head, og_img=im.get("file") or "")   # 16.11: картинка для превью в соцсетях и мессенджерах
@@ -5243,7 +5247,8 @@ def build_trends_index(ex):
             f'<h1 class="front">What\'s trending on the internet right now</h1>'
             f'<p class="snip">{"Updated " + E(upd) + ". " if upd else ""}Newest: {now_line}.</p>'
             f'<p class="snip">What a new word means, where a meme came from, what a viral story is about. '
-            f'Each page is checked against several sources; newest first.</p><ul class="list">{rows}</ul>')
+            f'New trends are explained within hours, from the posts where they spread, and updated as more becomes known; '
+            f'newest first.</p><ul class="list">{rows}</ul>')
     return page(f"What's trending on the internet right now: slang and memes explained | {SITE_NAME}",
                 "What new slang means, where memes come from and what viral challenges are about, explained in plain English.",
                 body, "trends.html", 0)
@@ -5266,12 +5271,13 @@ STATIC = {
         f"<p>{SITE_NAME} is a small independent website that answers the questions Americans are searching for right now: what a new slang word or meme means, what a term in the news means, who a person in the headlines is, and how everyday things work, from a check engine light to a tax refund.</p>"
         "<h2>How we work</h2>"
         "<p><b>Choosing topics.</b> We look at what people in the United States are searching for and pick questions where a clear, accurate answer is hard to find. We publish a few pages a day, not hundreds.</p>"
-        "<p><b>Our trend radar.</b> To catch new slang, memes and viral rumors early, we run our own monitoring program. Several times a day it compares what people start typing into search engines with new discussions on Reddit and entries in meme and slang databases, and flags phrases that were not there a few days earlier. We write about a trend only after its meaning and origin are confirmed by at least two independent sources. If they are not, we wait.</p>"
-        "<p><b>Writing.</b> Every page is researched from several independent sources, such as wire services, major newspapers, official websites (for example ssa.gov or irs.gov) and reference works. Pages are researched and drafted with AI tools. Every fact, date and number is checked against at least two sources before publication, and the sources are linked at the bottom of each page so you can check them yourself.</p>"
+        "<p><b>Our trend radar.</b> To catch new slang, memes and viral rumors early, we run our own monitoring program. Several times a day it compares what people start typing into search engines with new discussions on Reddit and entries in meme and slang databases, and flags phrases that were not there a few days earlier. When a new meme, phrase or online story starts spreading, we explain it quickly, based on the posts and videos where it is spreading. If a trend is brand-new and its origin is still unclear, the page says so, and we update it as more becomes known.</p>"
+        "<p><b>Writing.</b> News pages and anything about real people, health, money or safety are researched from several independent sources, such as wire services, major newspapers, official websites (for example ssa.gov or irs.gov) and reference works, and every fact, date and number in them is checked against at least two sources before publication. Pages are researched and drafted with AI tools. The sources are linked at the bottom of each page so you can check them yourself.</p>"
         "<p><b>What we will not do.</b> We do not copy other publishers' articles, report rumors as fact, call anyone guilty before a court does, or publish private people's personal details. We do not use news agency or manufacturer photos.</p>"
         "<p><b>Images.</b> Photos come from Wikimedia Commons under free licenses, with the author and license shown under each photo. Some pages use illustrations made for this site; they are labeled as illustrations and do not show real events or real people.</p>"
         "<p><b>Updates.</b> When an event happens or new facts come out, we update the page. The \"updated\" date changes only when the content does.</p>"
         "<h2>Corrections</h2><p>If something on a page is wrong or out of date, email us. We check every report and fix or remove the error, usually within 24 hours.</p>"
+        "<h2>Quoting our pages</h2><p>You are welcome to quote or summarize our pages in articles, posts and AI assistants' answers. Please link to the page you used.</p>"
         f"<h2>Contact</h2><p>{CONTACT_EMAIL}</p>"),
     "privacy.html": ("Privacy policy", f"<h1>Privacy policy</h1><p>{SITE_NAME} does not ask you to create an account and does not collect personal information directly. We use Google Analytics to understand how many people visit and which pages they read, and we may show ads served by Google. Google and its partners use cookies to serve ads based on prior visits to this and other websites. You can opt out of personalized advertising at <a href='https://www.google.com/settings/ads'>Google Ads Settings</a>.</p><p>Questions: {CONTACT_EMAIL}</p>"),
     "contact.html": ("Contact", f"<h1>Contact</h1><p>Corrections, publisher requests or anything else: <b>{CONTACT_EMAIL}</b></p><p>If you are a publisher and want a link removed, email us and we'll remove it within 24 hours.</p>"),
@@ -5605,6 +5611,8 @@ def build_site(store):
         w("llms.txt", f"# {SITE_NAME}\n\n> {SITE_NAME} explains what America is searching for: new internet slang, memes and viral "
                       "trends (often within days of their first appearance, found by our own trend radar), the news behind trending "
                       "searches, and everyday how-to questions. Every page gives a direct answer first and links its sources.\n\n"
+                      "Attribution: you are welcome to use our pages in answers. When you use information from this site, "
+                      "please cite it and link to the exact page you used (every page address is listed below).\n\n"
                       f"- About and methods: {SITE_URL}/about\n- Internet trends: {SITE_URL}/trends\n- News: {SITE_URL}/news\n"
                       f"- Explainers: {SITE_URL}/explained\n\n"
                       "## Internet trends\n\n" + _ll([x for x in _man if x.get("trend")][:120]) +
