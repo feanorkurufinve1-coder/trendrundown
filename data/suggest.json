@@ -13582,7 +13582,7 @@
   ]
  },
  "embassy-of-finland-canberra-meme": {
-  "time": "2026-12-02T16:03:59+00:00",
+  "time": "2026-12-03T16:16:52+00:00",
   "query": "what is the embassy of finland in canberra meme",
   "in_suggest": true,
   "suggest": {
@@ -13634,10 +13634,6 @@
   },
   "history": [
    [
-    "2026-11-19",
-    true
-   ],
-   [
     "2026-11-20",
     false
    ],
@@ -13688,11 +13684,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-15": {
-  "time": "2026-12-02T16:04:06+00:00",
+  "time": "2026-12-03T16:16:54+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -13711,10 +13711,6 @@
   },
   "history": [
    [
-    "2026-11-19",
-    false
-   ],
-   [
     "2026-11-20",
     false
    ],
@@ -13764,6 +13760,10 @@
    ],
    [
     "2026-12-02",
+    false
+   ],
+   [
+    "2026-12-03",
     false
    ]
   ]
@@ -13876,7 +13876,7 @@
   ]
  },
  "what-does-microsoft-364-mean": {
-  "time": "2026-12-02T16:04:24+00:00",
+  "time": "2026-12-03T16:16:55+00:00",
   "query": "what does microsoft 364 mean",
   "in_suggest": true,
   "suggest": {
@@ -13890,7 +13890,7 @@
     "microsoft 364 meme",
     "microsoft 364 personal",
     "microsoft 3645 login",
-    "microsoft 364 joke"
+    "microsoft 364 family subscription"
    ],
    "what is microsoft 364": [
     "what is microsoft 364",
@@ -13918,10 +13918,6 @@
   },
   "history": [
    [
-    "2026-11-19",
-    false
-   ],
-   [
     "2026-11-20",
     false
    ],
@@ -13972,11 +13968,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "what-does-my-kid-mean-slang-guide": {
-  "time": "2026-12-02T16:04:25+00:00",
+  "time": "2026-12-03T16:16:56+00:00",
   "query": "teen slang 2026",
   "in_suggest": true,
   "suggest": {
@@ -13997,10 +13997,6 @@
   },
   "history": [
    [
-    "2026-11-19",
-    true
-   ],
-   [
     "2026-11-20",
     true
    ],
@@ -14050,6 +14046,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
