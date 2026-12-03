@@ -31,7 +31,14 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.8.1"
+VERSION = "1.9"
+# 1.9 (03.12.2026): чистка сюжетов. За 1–3.12 радар отметил 47 «сильных» сюжетов, половина — вопросы о покупках и
+# расписаниях: «is the ps5 pro worth it», «is the power out in my area», «is the voice live on peacock tonight» (их принесло
+# начало «is the …» из 1.8: из 292 таких фраз про «правда ли» — около 50), Spotify Wrapped, подарки на день рождения в DQ,
+# «настоящее имя Джона Уэйна», законопроект в Индии. Теперь из «is the …» берём только «правда ли / фейк / ИИ / мем» и споры
+# «X или Y» («is the kool aid man the jar or the liquid»); покупки, выходы серий, сбои приложений, сезонное, спорт, деньги и
+# политика, другие страны и вопросы о личной жизни в сюжеты не идут; сюжет, где под одним словом разные темы
+# («car»: «угнать машину в GTA 6» + «закон о детских креслах»), сильным не бывает. Запреты: «gayest» и похожие формы.
 # 1.8.1 (01.12.2026): первый проход 1.8 на ноутбуке — в ранних трендах «deepam controversy» (религиозный праздник),
 # в сильных сюжетах — талисманы и счёт команд («what is wake forest mascot», «what is the bills record»): отсеиваем.
 # 1.8 (01.12.2026): СЮЖЕТЫ (stories) — новые поисковые подсказки, сгруппированные по предмету, с оценкой «потенциала».
@@ -135,7 +142,7 @@ BLOCK = re.compile(r"(?i)\b(sex|sexual|sexy|porn|nsfw|nude|naked|onlyfans|fetish
                    r"latter-day|scientology|amish|evangelicals?|vatican|rabbis?|imams?|sermons?|baptism|exorcism|priests?|nuns?|"
                    r"deepam|karthigai|puja|pooja|navratri|kumbh|hajj|umrah|ash wednesday|good friday|palm sunday|bar mitzvah|"
                    r"bat mitzvah|ganesh chaturthi|durga|"
-                   r"gay|lesbian|bisexual|queer|lgbtq?|transgender|"
+                   r"gay\w*|lesbians?|bisexuals?|queers?|lgbtq?|transgenders?|"
                    r"torah|prayers?|pray|prays|praying|amen|hallelujah|pastors?|pope|catholics?|catholicism|satan\w*|demons?|spiritually|"
                    r"spiritual|spirituality|angel numbers?|"
                    r"weed|cocaine|meth|fentanyl|heroin|xanax|percs?|lean drink|cartel|glock|suicide|kys|self harm|rape|"
@@ -395,6 +402,18 @@ P_TIKTOK = re.compile(r"(?i)^(?:new )?tiktok (?:trend )?(.+) (trend|challenge|me
 STORY_WORDS = ("incident", "lore", "story", "conspiracy", "mystery", "experiment", "tape", "tapes", "footage", "hoax", "rumor",
                "blackout", "boycott", "drama", "controversy", "glitch", "copypasta", "audio")
 P_STORY = re.compile(r"(?i)^what(?: is|'s|s) (?:the |this |that |a |an )?(.+? (?:%s))\b" % "|".join(STORY_WORDS))
+# 1.9: с начала «is the …» берём только проверки «правда ли» («is the jupiter incident real / ai», «is the nfl scripted»,
+# «is the tiktok pro rewards legit») и споры «X или Y» («is the kool aid man the jar or the liquid»). Остальное оттуда —
+# покупки, расписания, сбои, школьные вопросы («is the ps5 pro worth it», «is the voice on tonight», «is the sky blue»).
+REAL_Q = re.compile(r"(?i)\b(real|fake|true|hoax|scam|staged|legit|myth|rumou?rs?|debunked|prank|conspiracy|cgi|scripted|"
+                    r"photoshopped|ai generated|made by ai|incident|lore|meme|trend|challenge|theory|creepypasta)\b|\bai$|"
+                    r"\b\w+ or (?:the |a |an )?\w+")
+REAL_NOT = re.compile(r"(?i)\b(true story|based on|better|worse|cheaper|faster|stronger|bigger|smaller|worth|on netflix|"
+                      r"on hulu|on peacock|on tubi|on prime|on disney|on max|on youtube tv)\b")
+
+
+def real_question(q):
+    return bool(REAL_Q.search(q)) and not REAL_NOT.search(q)
 
 
 def parse_suggest(phrase):
@@ -515,6 +534,8 @@ def sweep_suggest(st, health, fast=False):
         pkey = ("yt:" if yt else "") + prefix
         first_cover = st["prefix_first"].setdefault(pkey, day)
         for s, rel in res:
+            if fam == "real" and not real_question(s):
+                continue                    # 1.9: «is the ps5 pro worth it» и т.п. — не храним
             rec = st["phrases"].get(s)
             if rec is None:
                 st["phrases"][s] = [day, day, 1, rel, pkey, 1]
@@ -1301,6 +1322,10 @@ STORY_STOP = set("talk talking post posting doing calling going wear wearing mad
                  # сбои и служебное приложений: «tiktok broken», «tiktok server status», «tiktok shop online» — не сюжет
                  "down broken error errors issue issues crash crashing outage server status working shop login app download "
                  "account live followers coins ban banned online downloader profile picture pfp username bio password stand "
+                 # 1.9: общие глаголы — не предмет сюжета («can»: «tiktok trends you can do» + «you can see everything»)
+                 "can cant could would should will wont need needs want wants make makes made use used using see look "
+                 "world ever dont doesnt didnt isnt arent wasnt there theres off getting play playing played love friend "
+                 "friends boy boys girl girls guy guys man men woman women kid kids game games gen alpha dictionary "
                  "january february march april may june july august september october november december 2025 2026 2027".split())
 STORY_STOP |= {stem(x) for x in STORY_STOP}
 # прохождение игр: «what is the last mission of chapter 3», «what is the gta 6 update» — вопросы игроков, а не тренд
@@ -1318,6 +1343,42 @@ STORY_SKIP = re.compile(r"(?i)\b(weather|forecast|score|odds|spread|tickets?|pri
                         r"in line|lining up|lined up|camping at|camping out|line at|lines at|mascots?|standings|roster|"
                         r"depth chart)\b|(?<!world )\brecord$|"
                         r"^what(?: is|'s) (?:the )?.{2,40} on$")          # «what is dwts on» — где смотреть, а не тренд
+# 1.9: покупки («worth it», «good car», «cruelty free», что дают в кафе на день рождения), выходы и расписания («out yet»,
+# «new season», «on netflix»), сбои («app down», «in my area»), ежегодное и сезонное (Spotify Wrapped, white elephant, Санта),
+# спорт (плей-офф, форма), вопросы о людях («real name», «for a living», «related to»), деньги и политика (G20, Trump Accounts,
+# пособия), другие страны (законопроект в Индии) — люди это ищут, но это не интернет-тренд и не наш читатель
+STORY_SKIP2 = re.compile(r"(?i)\b(worth it|worth buying|worth watching|worth the money|better than|good car|good phone|"
+                         r"good beginner|for beginners|cruelty free|waterproof|same size|credit cards?|gift ideas?|gifts?|"
+                         r"coupons?|promo codes?|discounts?|for (?:your |my |their )?birthdays?|come with|comes with|on sale|"
+                         r"in stock|sold out|restock\w*|out yet|come out|comes out|coming out|release date|coming back|renewed|"
+                         r"new season|next season|season \d+|episodes?|on netflix|on hulu|on peacock|on tubi|on prime|on disney|"
+                         r"on max|on youtube tv|what channel|on tv|live tonight|on tonight|"
+                         r"in my area|down right now|still down|(?:app|website|site|network|store|server|servers) down|"
+                         r"not working|no internet|internet issues|tap to retry|"
+                         r"wrapped|recap|year in review|white elephant|secret santa|gift exchange|ugly sweaters?|stocking stuffers?|"
+                         r"advent calendars?|elf on the shelf|the elf|santa|north pole|reindeer|tooth fairy|travel tuesday|"
+                         r"giving tuesday|small business saturday|resolutions?|"
+                         r"playoffs?|bowl games?|uniforms?|jerseys?|quarterback|head coach|game today|playing today|"
+                         r"real name|full name|called now|for a living|related to|how old|married|"
+                         r"g20|g7|summit|tariffs?|stimulus|ssi|snap benefits|food stamps|ebt|irs|tax refunds?|social security|"
+                         r"medicare|medicaid|401k|trump accounts?|shutdown|housing market|interest rates?|mortgages?|"
+                         r"india|indian|pakistan|bangladesh|nepal|sri lanka|nigeria|kenya|philippines|lok sabha|rajya sabha|"
+                         r"delimitation|aadhaar|rupees?|crore|lakh)\b")
+# «what is the new star wars movie going to be about», «what is hunting wives about» — о чём фильм или сериал, не тренд
+PLOT_Q = re.compile(r"(?i)^what(?: is|'s) .{2,60} about(?: on \w+)?$")
+TRENDISH = re.compile(r"(?i)\b(trend|meme|challenge|incident|lore|rumou?r|hoax|conspiracy|theory|controversy|drama|tiktok|viral)\b")
+
+
+def story_junk(q, fam=""):
+    """1.9: фраза не годится в сюжет (запреты, здоровье, бытовое, покупки, расписания, спорт, деньги, вопросы о людях…)."""
+    if fam == "real" and not real_question(q):
+        return True
+    if PLOT_Q.match(q) and not TRENDISH.search(q):
+        return True
+    return bool(BLOCK.search(q) or HEALTH.search(q) or STORY_SKIP.search(q) or STORY_SKIP2.search(q) or JARGON.search(q)
+                or Q_SKIP.search(q) or GAME_HOWTO.search(q))
+
+
 FAM_NAME = {"slang": "what does …", "trend": "what is …", "saying": "why is everyone …", "tiktok": "tiktok …",
             "real": "is the … real", "seed": "самое короткое начало", "youtube": "YouTube"}
 
@@ -1338,7 +1399,7 @@ def story_clusters(st, health, pages, extra, qgroups):
     for q, r in st["phrases"].items():
         if not (phrase_is_fresh(r) and days_ago(r[1]) <= 2):
             continue
-        if BLOCK.search(q) or HEALTH.search(q) or STORY_SKIP.search(q) or JARGON.search(q) or Q_SKIP.search(q) or GAME_HOWTO.search(q):
+        if story_junk(q, fam_of.get(str(r[4]), "")):
             continue
         w = {x for x in sig_words(q) if x not in STORY_STOP}
         if w:
@@ -1416,6 +1477,16 @@ def story_clusters(st, health, pages, extra, qgroups):
         h["last"] = now_iso()
 
         pts, why = 1.5 * min(nv, 15), ["вариантов запроса: %d" % nv]
+        # 1.9: разные темы под одним словом («car»: «steal cars in gta6» + «car seat law in california») — не один сюжет.
+        # Фраза «своя», если кроме ключа в ней нет редких слов или хоть одно редкое слово есть и в другой фразе группы.
+        kw = set(gkey.split())
+        extras = [set(x for x in sig_words(q) if x not in kw and x not in STORY_STOP and df.get(x, 0) <= STORY_ANCHOR_MAX)
+                  for q, r, w in items]
+        lone = sum(1 for i, e in enumerate(extras) if e and not any(e & extras[j] for j in range(len(extras)) if j != i))
+        mixed = nv >= 2 and lone * 2 > nv
+        if mixed:
+            pts -= 6
+            why.append("под одним словом «%s» разные темы — это не один сюжет" % anchor)
         if growth >= 2:
             pts += 2 * min(growth, 8)
             why.append("за сутки +%d" % growth)
@@ -1465,7 +1536,9 @@ def story_clusters(st, health, pages, extra, qgroups):
         # high — только если сюжет растёт прямо сейчас (прибавились варианты за сутки или он появился вчера-сегодня сразу в
         # нескольких вариантах): иначе это просто давно известная тема с новыми формулировками
         rising = growth >= 2 or (days_ago(first) <= 1 and nv >= 2)
-        d["potential"] = "high" if pts >= 14 and novelty >= 0.3 and rising else ("medium" if pts >= 8 else "low")
+        d["potential"] = "high" if pts >= 14 and novelty >= 0.3 and rising and not mixed else ("medium" if pts >= 8 else "low")
+        if mixed:
+            d["mixed"] = True
         d["points"] = round(pts, 1)
         d["why"] = why
         ex = sorted(items, key=lambda z: (z[1][0], -len(z[0])), reverse=True)
@@ -1552,10 +1625,11 @@ def make_pack(st, health, started):
     used = set(p["url"] for c in cands[:MAX_CANDIDATES] for p in c["reddit"])
     loose = [p for p in st["posts"].values() if p["url"] not in used and EXPLAIN_TITLE.search(p["t"]) and not BLOCK.search(p["t"])]
     loose.sort(key=lambda p: p.get("at", ""), reverse=True)
-    newp = [(q, r) for q, r in st["phrases"].items() if phrase_is_fresh(r) and days_ago(r[1]) <= 2 and not BLOCK.search(q)
-            and not HEALTH.search(q) and not re.search(r"(?i)\b(score|net worth|weather|price of|stock price|in math|zodiac)\b", q)]
-    newp.sort(key=lambda z: (z[1][0], z[1][2]), reverse=True)
     fam_of = prefix_family()
+    newp = [(q, r) for q, r in st["phrases"].items() if phrase_is_fresh(r) and days_ago(r[1]) <= 2 and not BLOCK.search(q)
+            and not HEALTH.search(q) and not re.search(r"(?i)\b(score|net worth|weather|price of|stock price|in math|zodiac)\b", q)
+            and not (fam_of.get(str(r[4])) == "real" and not real_question(q))]          # 1.9
+    newp.sort(key=lambda z: (z[1][0], z[1][2]), reverse=True)
     return {"made": now_iso(), "version": VERSION,
             "run": {"started": started, "minutes": round((time.time() - T0[0]) / 60, 1), "sweeps": st["sweeps"],
                     "last_sweep": st["last_sweep"], "phrases_known": len(st["phrases"]), "posts_known": len(st["posts"]),
