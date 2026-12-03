@@ -21026,7 +21026,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-02T14:17:45+00:00",
+  "time": "2026-12-03T14:31:58+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21083,11 +21083,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-02T14:17:52+00:00",
+  "time": "2026-12-03T14:32:04+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -21134,11 +21138,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-02T14:17:53+00:00",
+  "time": "2026-12-03T14:32:05+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -21182,6 +21190,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -21515,14 +21527,14 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-02T14:17:39+00:00",
+  "time": "2026-12-03T14:31:56+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
    "my moon my man trend": [
     "my moon my man trend",
-    "my moon my man trend meaning",
     "my moon my man trend tiktok",
+    "my moon my man trend meaning",
     "my moon my man trend explained",
     "my moon my man trend song",
     "my moon my man trend tiktok song",
@@ -21579,6 +21591,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -21864,7 +21880,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-02T14:17:37+00:00",
+  "time": "2026-12-03T14:31:54+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -21897,11 +21913,15 @@
    [
     "2026-12-02",
     true
+   ],
+   [
+    "2026-12-03",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-02T14:17:47+00:00",
+  "time": "2026-12-03T14:32:00+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": true,
   "suggest": {
@@ -21947,6 +21967,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -22288,7 +22312,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-02T14:17:31+00:00",
+  "time": "2026-12-03T14:31:52+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22320,6 +22344,10 @@
    ],
    [
     "2026-12-02",
+    false
+   ],
+   [
+    "2026-12-03",
     false
    ]
   ]
@@ -22661,7 +22689,7 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-02T14:17:35+00:00",
+  "time": "2026-12-03T14:31:53+00:00",
   "query": "new slang november 2026",
   "in_suggest": false,
   "suggest": {
@@ -22681,11 +22709,15 @@
    [
     "2026-12-02",
     false
+   ],
+   [
+    "2026-12-03",
+    false
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-02T14:17:49+00:00",
+  "time": "2026-12-03T14:32:01+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -22716,6 +22748,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
@@ -23012,7 +23048,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-02T14:17:38+00:00",
+  "time": "2026-12-03T14:31:55+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23028,11 +23064,15 @@
    [
     "2026-12-02",
     false
+   ],
+   [
+    "2026-12-03",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-02T14:17:50+00:00",
+  "time": "2026-12-03T14:32:02+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23053,6 +23093,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
