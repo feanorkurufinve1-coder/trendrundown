@@ -5419,7 +5419,7 @@ def build_site(store):
     EXPLAINERS.clear(); EXPLAINERS.update(ex)
     global HAS_EXPLAINED, HAS_CAST, HAS_TRENDS, HAS_NEWS
     # 03.12: раздел «Explained» — только если есть пояснения не-новости и не-тренды (после чистки сайта их нет)
-    HAS_EXPLAINED = any(not x.get("news") and not x.get("trend") for x in ex.values())
+    HAS_EXPLAINED = any(x.get("manual") and not x.get("news") and not x.get("trend") for x in ex.values())
     HAS_TRENDS = any(x.get("trend") for x in ex.values())
     HAS_NEWS = any(x.get("news") and x.get("manual") for x in ex.values())
     pv = {k: x for k, x in store.get("previews", {}).items() if x.get("slug") and not bad_text(json.dumps(x, ensure_ascii=False), ub)}
