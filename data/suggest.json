@@ -22162,7 +22162,7 @@
   ]
  },
  "did-bronson-reed-die": {
-  "time": "2026-12-02T03:02:22+00:00",
+  "time": "2026-12-03T03:03:12+00:00",
   "query": "did bronson reed die",
   "in_suggest": true,
   "suggest": {
@@ -22173,18 +22173,18 @@
     "bronson reed death",
     "bronson reed injury",
     "bronson reed lawsuit",
-    "bronson reed injury crown jewel",
     "bronson reed funeral",
+    "bronson reed action figure",
     "bronson reed death reason",
-    "bronson reed tribute"
+    "bronson reed wwe"
    ],
    "who is bronson reed": [
     "who is bronson reed",
-    "who is bronson reed's wife",
+    "who is bronson reed married to",
     "who is bronson reed dating",
     "who is bronson reed's father",
-    "who is bronson reed married to",
     "who is bronson reed related to",
+    "who is bronson reed's wife",
     "who is bronson reed's tag team partner",
     "who is bronson reed's partner",
     "who is bronson reed in wwe",
@@ -22194,14 +22194,11 @@
     "did bronson reed die",
     "did bronson reed die in saudi arabia",
     "did bronson reed die from wwe",
-    "did bronson reed die in the ring",
-    "did bronson reed die at home",
     "did bronson kill anyone",
     "how old is bronson reed"
    ],
    "bronson reed die": [
     "bronson reed died",
-    "bronson reed died reason",
     "bronson reed diet",
     "did bronson reed die"
    ]
@@ -22221,6 +22218,10 @@
    ],
    [
     "2026-12-02",
+    true
+   ],
+   [
+    "2026-12-03",
     true
    ]
   ]
