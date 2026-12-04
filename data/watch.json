@@ -1,51 +1,11 @@
 {
- "made": "2026-12-04T07:07:08+00:00",
+ "made": "2026-12-04T07:16:51+00:00",
  "days": [
-  "2026-11-28",
   "2026-11-29",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-03"
  ],
  "pages": [
-  {
-   "page": "/t/alexandra-eala",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 2.0,
-   "by_day": {
-    "2026-11-28": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/collin-sexton",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 6.0,
-   "by_day": {
-    "2026-11-28": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/jasveen-sangha",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 5.0,
-   "by_day": {
-    "2026-11-28": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/rot-weiss-essen",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 3.0,
-   "by_day": {
-    "2026-11-28": 0
-   },
-   "manual": false
-  },
   {
    "page": "/t/chase-young",
    "clicks_3d": 0,

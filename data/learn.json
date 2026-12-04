@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T07:07:08+00:00",
+ "made": "2026-12-04T07:16:51+00:00",
  "pages": 316,
  "summary": {
   "kind": {
@@ -33,14 +33,14 @@
    },
    "person": {
     "pages": 54,
-    "with_impr_%": 24,
+    "with_impr_%": 26,
     "top3_%": 2,
-    "clicks": 6,
-    "clicks_per_page": 0.11
+    "clicks": 5,
+    "clicks_per_page": 0.09
    },
    "place": {
     "pages": 16,
-    "with_impr_%": 19,
+    "with_impr_%": 6,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -56,8 +56,8 @@
     "pages": 130,
     "with_impr_%": 15,
     "top3_%": 2,
-    "clicks": 3,
-    "clicks_per_page": 0.02
+    "clicks": 1,
+    "clicks_per_page": 0.01
    },
    "tool": {
     "pages": 1,
@@ -72,8 +72,8 @@
     "pages": 284,
     "with_impr_%": 17,
     "top3_%": 1,
-    "clicks": 9,
-    "clicks_per_page": 0.03
+    "clicks": 6,
+    "clicks_per_page": 0.02
    },
    "longtail": {
     "pages": 3,
@@ -123,8 +123,8 @@
     "pages": 199,
     "with_impr_%": 14,
     "top3_%": 1,
-    "clicks": 3,
-    "clicks_per_page": 0.02
+    "clicks": 1,
+    "clicks_per_page": 0.01
    },
    "when": {
     "pages": 2,
@@ -135,17 +135,17 @@
    },
    "where": {
     "pages": 9,
-    "with_impr_%": 33,
+    "with_impr_%": 11,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "who": {
     "pages": 61,
-    "with_impr_%": 21,
+    "with_impr_%": 23,
     "top3_%": 2,
-    "clicks": 6,
-    "clicks_per_page": 0.1
+    "clicks": 5,
+    "clicks_per_page": 0.08
    },
    "why": {
     "pages": 14,
@@ -157,18 +157,18 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 286,
-    "with_impr_%": 7,
-    "top3_%": 0,
-    "clicks": 0,
+    "pages": 293,
+    "with_impr_%": 9,
+    "top3_%": 1,
+    "clicks": 1,
     "clicks_per_page": 0.0
    },
    "True": {
-    "pages": 30,
+    "pages": 23,
     "with_impr_%": 100,
-    "top3_%": 10,
-    "clicks": 9,
-    "clicks_per_page": 0.3
+    "top3_%": 9,
+    "clicks": 5,
+    "clicks_per_page": 0.22
    }
   }
  },
@@ -182,13 +182,13 @@
    "title_len": 64,
    "age_days": 26.1,
    "rival_exact": null,
-   "impr": 567,
-   "clicks": 6,
+   "impr": 427,
+   "clicks": 5,
    "best_pos": 7,
    "title_matches_top_query": true,
    "top_queries": [
     "scott colom",
-    "colom",
+    "scott colom mississippi",
     "scott colom positions"
    ]
   },
@@ -201,14 +201,14 @@
    "title_len": 61,
    "age_days": 33.9,
    "rival_exact": null,
-   "impr": 48,
-   "clicks": 3,
+   "impr": 27,
+   "clicks": 1,
    "best_pos": 1,
-   "title_matches_top_query": true,
+   "title_matches_top_query": false,
    "top_queries": [
-    "telerally",
     "what is a tele rally",
-    "what is telerallies"
+    "telerally",
+    "telerallies"
    ]
   },
   {
@@ -220,7 +220,7 @@
    "title_len": 65,
    "age_days": 31.6,
    "rival_exact": null,
-   "impr": 99,
+   "impr": 86,
    "clicks": 0,
    "best_pos": 8,
    "title_matches_top_query": true,
@@ -239,9 +239,9 @@
    "title_len": 59,
    "age_days": 32.7,
    "rival_exact": null,
-   "impr": 88,
+   "impr": 67,
    "clicks": 0,
-   "best_pos": 4,
+   "best_pos": 6.3,
    "title_matches_top_query": true,
    "top_queries": [
     "gen z regelt",
@@ -258,71 +258,14 @@
    "title_len": 22,
    "age_days": 36.1,
    "rival_exact": null,
-   "impr": 77,
+   "impr": 57,
    "clicks": 0,
-   "best_pos": 10,
+   "best_pos": 9.9,
    "title_matches_top_query": false,
    "top_queries": [
-    "what are nba draft picks?",
     "what is nba player draft",
-    "what is an nba draft pick?"
-   ]
-  },
-  {
-   "slug": "cyber-monday",
-   "title": "When is cyber monday: Nov. 30, 2026, the Monday after Thanksgiving",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "when",
-   "title_len": 66,
-   "age_days": 24.1,
-   "rival_exact": null,
-   "impr": 56,
-   "clicks": 0,
-   "best_pos": 9,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what is cyber monday",
-    "cyber monday",
-    "when is cyber monday"
-   ]
-  },
-  {
-   "slug": "mississippi-senate-election",
-   "title": "Mississippi Senate election 2026 results: Hyde-Smith vs. Colom, Nov. 3",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "none",
-   "title_len": 70,
-   "age_days": 30.7,
-   "rival_exact": null,
-   "impr": 52,
-   "clicks": 0,
-   "best_pos": 7,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "mississippi senate race 2026",
-    "mississippi senate election 2026",
-    "senate race mississippi 2026"
-   ]
-  },
-  {
-   "slug": "japan-open-tennis",
-   "title": "What is the Japan Open tennis tournament? Tokyo event guide",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 59,
-   "age_days": 34.0,
-   "rival_exact": null,
-   "impr": 46,
-   "clicks": 0,
-   "best_pos": 9,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "japan open tennis",
-    "japan open",
-    "tokyo open"
+    "what is an nba draft pick?",
+    "what are nba draft picks?"
    ]
   },
   {
@@ -345,25 +288,6 @@
    ]
   },
   {
-   "slug": "tri-series-cricket",
-   "title": "What is a tri-series in cricket?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 32,
-   "age_days": 36.0,
-   "rival_exact": null,
-   "impr": 41,
-   "clicks": 0,
-   "best_pos": 5,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what is tri series in cricket",
-    "tri series cricket",
-    "tri series"
-   ]
-  },
-  {
    "slug": "game-time-decision",
    "title": "What is a game-time decision? Meaning in the NFL injury report",
    "kind": "term",
@@ -383,22 +307,41 @@
    ]
   },
   {
-   "slug": "mutual-option",
-   "title": "What does mutual option declined by player mean? Rays and Cedric Mullins, Oct. 3",
+   "slug": "japan-open-tennis",
+   "title": "What is the Japan Open tennis tournament? Tokyo event guide",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 59,
+   "age_days": 34.0,
+   "rival_exact": null,
+   "impr": 37,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "japan open tennis",
+    "japan open",
+    "tokyo open"
+   ]
+  },
+  {
+   "slug": "tri-series-cricket",
+   "title": "What is a tri-series in cricket?",
    "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 80,
-   "age_days": 27.1,
+   "title_len": 32,
+   "age_days": 36.0,
    "rival_exact": null,
-   "impr": 38,
+   "impr": 28,
    "clicks": 0,
    "best_pos": 5,
-   "title_matches_top_query": false,
+   "title_matches_top_query": true,
    "top_queries": [
-    "what is a mutual option in baseball",
-    "mutual option mlb",
-    "mutual option"
+    "what is tri series in cricket",
+    "tri series cricket",
+    "tri series means"
    ]
   },
   {
@@ -410,7 +353,7 @@
    "title_len": 62,
    "age_days": 30.7,
    "rival_exact": null,
-   "impr": 31,
+   "impr": 26,
    "clicks": 0,
    "best_pos": 3.3,
    "title_matches_top_query": true,
@@ -440,6 +383,44 @@
    ]
   },
   {
+   "slug": "mutual-option",
+   "title": "What does mutual option declined by player mean? Rays and Cedric Mullins, Oct. 3",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 80,
+   "age_days": 27.1,
+   "rival_exact": null,
+   "impr": 18,
+   "clicks": 0,
+   "best_pos": 5,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "what is a mutual option in baseball",
+    "mutual option mlb",
+    "mlb mutual option"
+   ]
+  },
+  {
+   "slug": "mississippi-senate-election",
+   "title": "Mississippi Senate election 2026 results: Hyde-Smith vs. Colom, Nov. 3",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "none",
+   "title_len": 70,
+   "age_days": 30.7,
+   "rival_exact": null,
+   "impr": 18,
+   "clicks": 0,
+   "best_pos": 8,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "mississippi senate race when will it be called",
+    "mississippi senate race results when",
+    "2026 united states senate election in mississippi results"
+   ]
+  },
+  {
    "slug": "nasdaq-100",
    "title": "What is the Nasdaq 100? Index of 100 large non-financial firms",
    "kind": "term",
@@ -459,41 +440,22 @@
    ]
   },
   {
-   "slug": "west-texas-intermediate",
-   "title": "What is West Texas Intermediate crude?",
+   "slug": "last-man-standing-match",
+   "title": "What is a Last Man Standing match in WWE? Rules and Crown Jewel 2026 bout",
    "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 38,
-   "age_days": 34.7,
-   "rival_exact": null,
-   "impr": 15,
-   "clicks": 0,
-   "best_pos": 6,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "wti wiki",
-    "wti stands for",
-    "west texas interm"
-   ]
-  },
-  {
-   "slug": "generic-congressional-ballot",
-   "title": "What is the generic congressional ballot: party preference poll for 2026",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 72,
-   "age_days": 32.1,
+   "title_len": 73,
+   "age_days": 27.8,
    "rival_exact": null,
    "impr": 13,
    "clicks": 0,
-   "best_pos": 6,
+   "best_pos": 4,
    "title_matches_top_query": true,
    "top_queries": [
-    "what is the generic ballot",
-    "what is a generic congressional ballot",
-    "what is the generic congressional ballot"
+    "wwe last man standing match rules",
+    "last man standing rules wwe",
+    "last man standing match rules wwe"
    ]
   },
   {
@@ -505,69 +467,14 @@
    "title_len": 61,
    "age_days": 33.7,
    "rival_exact": null,
-   "impr": 12,
+   "impr": 10,
    "clicks": 0,
-   "best_pos": 9.5,
+   "best_pos": 9.1,
    "title_matches_top_query": true,
    "top_queries": [
     "derby della madonnina",
     "what is milan derby called",
     "milan debry"
-   ]
-  },
-  {
-   "slug": "aj-dybantsa",
-   "title": "Who is AJ Dybantsa?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 19,
-   "age_days": 38.4,
-   "rival_exact": null,
-   "impr": 11,
-   "clicks": 0,
-   "best_pos": 24.7,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "aj dybantsa"
-   ]
-  },
-  {
-   "slug": "last-man-standing-match",
-   "title": "What is a Last Man Standing match in WWE? Rules and Crown Jewel 2026 bout",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 73,
-   "age_days": 27.8,
-   "rival_exact": null,
-   "impr": 10,
-   "clicks": 0,
-   "best_pos": 4,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "wwe last man standing match rules",
-    "last man standing rules wwe",
-    "last man standing match rules wwe"
-   ]
-  },
-  {
-   "slug": "senior-secured-debt",
-   "title": "What is senior secured debt?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 28,
-   "age_days": 36.4,
-   "rival_exact": null,
-   "impr": 9,
-   "clicks": 0,
-   "best_pos": 7,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "senior secured loans",
-    "senior secured lending",
-    "senior secured loan"
    ]
   },
   {
@@ -590,56 +497,77 @@
    ]
   },
   {
-   "slug": "jeffery-simmons",
-   "title": "Who is Jeffery Simmons?",
+   "slug": "aj-dybantsa",
+   "title": "Who is AJ Dybantsa?",
    "kind": "person",
    "source": "auto",
    "q_word": "who",
-   "title_len": 23,
-   "age_days": 35.7,
+   "title_len": 19,
+   "age_days": 38.4,
    "rival_exact": null,
    "impr": 8,
    "clicks": 0,
-   "best_pos": 22,
+   "best_pos": 23.9,
    "title_matches_top_query": true,
    "top_queries": [
-    "jeffery simmons",
-    "jeffery simmons number"
+    "aj dybantsa"
    ]
   },
   {
-   "slug": "alex-eala",
-   "title": "Who is Alex Eala?",
-   "kind": "person",
+   "slug": "senior-secured-debt",
+   "title": "What is senior secured debt?",
+   "kind": "term",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 17,
-   "age_days": 35.0,
+   "q_word": "what",
+   "title_len": 28,
+   "age_days": 36.4,
    "rival_exact": null,
-   "impr": 8,
+   "impr": 7,
    "clicks": 0,
-   "best_pos": 40.2,
-   "title_matches_top_query": true,
+   "best_pos": 7,
+   "title_matches_top_query": false,
    "top_queries": [
-    "alex eala"
+    "senior secured lending",
+    "senior secured loans",
+    "senior secured debt meaning"
    ]
   },
   {
-   "slug": "collin-sexton",
-   "title": "Who is Collin Sexton?",
-   "kind": "person",
+   "slug": "west-texas-intermediate",
+   "title": "What is West Texas Intermediate crude?",
+   "kind": "term",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 21,
-   "age_days": 36.1,
+   "q_word": "what",
+   "title_len": 38,
+   "age_days": 34.7,
    "rival_exact": null,
    "impr": 6,
    "clicks": 0,
-   "best_pos": 28,
+   "best_pos": 29.7,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "west texas interm",
+    "wti stands for",
+    "west texas intermediate"
+   ]
+  },
+  {
+   "slug": "generic-congressional-ballot",
+   "title": "What is the generic congressional ballot: party preference poll for 2026",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 72,
+   "age_days": 32.1,
+   "rival_exact": null,
+   "impr": 6,
+   "clicks": 0,
+   "best_pos": 7,
    "title_matches_top_query": true,
    "top_queries": [
-    "sexton",
-    "collin sexton skin"
+    "what is generic congressional ballot",
+    "what is generic ballot",
+    "what is a generic ballot poll"
    ]
   },
   {
@@ -662,22 +590,22 @@
    ]
   },
   {
-   "slug": "riverchase-galleria",
-   "title": "What is the Riverchase Galleria?",
-   "kind": "other",
+   "slug": "cyber-monday",
+   "title": "When is cyber monday: Nov. 30, 2026, the Monday after Thanksgiving",
+   "kind": "term",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 32,
-   "age_days": 34.6,
+   "q_word": "when",
+   "title_len": 66,
+   "age_days": 24.1,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
-   "best_pos": 19,
-   "title_matches_top_query": true,
+   "best_pos": 11,
+   "title_matches_top_query": false,
    "top_queries": [
-    "riverchase galleria",
-    "riverchase galleria mall",
-    "riverchase galleria birmingham al"
+    "cyber monday week",
+    "when is cyber monday this year",
+    "when is cyber monday 2024"
    ]
   },
   {
@@ -700,58 +628,20 @@
    ]
   },
   {
-   "slug": "katarzyna-kawa",
-   "title": "Who is Katarzyna Kawa?",
+   "slug": "jeffery-simmons",
+   "title": "Who is Jeffery Simmons?",
    "kind": "person",
    "source": "auto",
    "q_word": "who",
-   "title_len": 22,
-   "age_days": 41.7,
+   "title_len": 23,
+   "age_days": 35.7,
    "rival_exact": null,
    "impr": 4,
    "clicks": 0,
-   "best_pos": 69,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "kawa tennis",
-    "katarzyna kawa",
-    "k kawa tennis"
-   ]
-  },
-  {
-   "slug": "hnry-stadium",
-   "title": "Where is Hnry Stadium in Wellington?",
-   "kind": "place",
-   "source": "auto",
-   "q_word": "where",
-   "title_len": 36,
-   "age_days": 37.9,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 20,
+   "best_pos": 28.8,
    "title_matches_top_query": true,
    "top_queries": [
-    "hnry stadium, wellington",
-    "wellington hnry stadium",
-    "wellington cricket stadium"
-   ]
-  },
-  {
-   "slug": "mogging",
-   "title": "What does mogging mean: Collins word of the year 2026",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 53,
-   "age_days": 30.6,
-   "rival_exact": null,
-   "impr": 4,
-   "clicks": 0,
-   "best_pos": 10,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "mogging word of year"
+    "jeffery simmons"
    ]
   },
   {
@@ -772,22 +662,39 @@
    ]
   },
   {
-   "slug": "champions-league-league-phase",
-   "title": "What is the Champions League league phase: Matchday 4 is Nov. 3, 2026",
-   "kind": "event",
+   "slug": "collin-sexton",
+   "title": "Who is Collin Sexton?",
+   "kind": "person",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 69,
-   "age_days": 29.5,
+   "q_word": "who",
+   "title_len": 21,
+   "age_days": 36.1,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
-   "best_pos": 10,
+   "best_pos": 52,
    "title_matches_top_query": true,
    "top_queries": [
-    "what is league phase",
-    "stages of champions league",
-    "champions league phase"
+    "sexton"
+   ]
+  },
+  {
+   "slug": "riverchase-galleria",
+   "title": "What is the Riverchase Galleria?",
+   "kind": "other",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 32,
+   "age_days": 34.6,
+   "rival_exact": null,
+   "impr": 3,
+   "clicks": 0,
+   "best_pos": 26,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "riverchase galleria mall",
+    "riverchase galleria birmingham al",
+    "riverchase galleria"
    ]
   },
   {
@@ -848,20 +755,57 @@
    ]
   },
   {
-   "slug": "parc-des-princes",
-   "title": "Where is Parc des Princes?",
-   "kind": "place",
+   "slug": "katarzyna-kawa",
+   "title": "Who is Katarzyna Kawa?",
+   "kind": "person",
    "source": "auto",
-   "q_word": "where",
-   "title_len": 26,
-   "age_days": 38.5,
+   "q_word": "who",
+   "title_len": 22,
+   "age_days": 41.7,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 34,
+   "best_pos": 77,
    "title_matches_top_query": true,
    "top_queries": [
-    "parc des princes"
+    "katarzyna kawa",
+    "k kawa tennis"
+   ]
+  },
+  {
+   "slug": "champions-league-league-phase",
+   "title": "What is the Champions League league phase: Matchday 4 is Nov. 3, 2026",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 69,
+   "age_days": 29.5,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 67,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "stages of champions league",
+    "champions league phase"
+   ]
+  },
+  {
+   "slug": "hnry-stadium",
+   "title": "Where is Hnry Stadium in Wellington?",
+   "kind": "place",
+   "source": "auto",
+   "q_word": "where",
+   "title_len": 36,
+   "age_days": 37.9,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 20,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "wellington hnry stadium",
+    "wellington cricket stadium"
    ]
   },
   {
@@ -901,37 +845,38 @@
    ]
   },
   {
-   "slug": "southern-district-of-new-york",
-   "title": "What is the Southern District of New York?",
-   "kind": "organization",
+   "slug": "wta-250",
+   "title": "What is a WTA 250 tournament? Hong Kong and Memphis events explained?",
+   "kind": "term",
    "source": "auto",
    "q_word": "what",
-   "title_len": 42,
-   "age_days": 38.6,
+   "title_len": 69,
+   "age_days": 26.9,
    "rival_exact": null,
-   "impr": 1,
+   "impr": 2,
    "clicks": 0,
-   "best_pos": 64,
-   "title_matches_top_query": true,
+   "best_pos": 10,
+   "title_matches_top_query": false,
    "top_queries": [
-    "southern district of new york"
+    "wta250",
+    "wta 250 meaning tennis"
    ]
   },
   {
-   "slug": "vitality-stadium",
-   "title": "Where is Vitality Stadium?",
-   "kind": "place",
+   "slug": "lask",
+   "title": "What is LASK football club?",
+   "kind": "organization",
    "source": "auto",
-   "q_word": "where",
-   "title_len": 26,
-   "age_days": 36.5,
+   "q_word": "what",
+   "title_len": 27,
+   "age_days": 39.8,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 44,
-   "title_matches_top_query": true,
+   "best_pos": 10,
+   "title_matches_top_query": false,
    "top_queries": [
-    "vitality stadium"
+    "which country is lask linz fc"
    ]
   },
   {
@@ -966,6 +911,40 @@
    "title_matches_top_query": true,
    "top_queries": [
     "pyotr kochetkov"
+   ]
+  },
+  {
+   "slug": "alex-eala",
+   "title": "Who is Alex Eala?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 17,
+   "age_days": 35.0,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 9,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "alex eala"
+   ]
+  },
+  {
+   "slug": "jude-bellingham",
+   "title": "Who is Jude Bellingham: English midfielder at Real Madrid",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 57,
+   "age_days": 32.6,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 92,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "who does jude bellingham play for"
    ]
   },
   {
@@ -1242,7 +1221,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 29,
-   "age_days": 41.0,
+   "age_days": 41.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1257,7 +1236,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 41.0,
+   "age_days": 41.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1407,21 +1386,6 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 36,
-   "age_days": 39.8,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "lask",
-   "title": "What is LASK football club?",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 27,
    "age_days": 39.8,
    "rival_exact": null,
    "impr": 0,
@@ -1626,12 +1590,42 @@
    "top_queries": []
   },
   {
+   "slug": "southern-district-of-new-york",
+   "title": "What is the Southern District of New York?",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 42,
+   "age_days": 38.6,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "ligue-1",
    "title": "What is Ligue 1?",
    "kind": "organization",
    "source": "auto",
    "q_word": "what",
    "title_len": 16,
+   "age_days": 38.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "parc-des-princes",
+   "title": "Where is Parc des Princes?",
+   "kind": "place",
+   "source": "auto",
+   "q_word": "where",
+   "title_len": 26,
    "age_days": 38.5,
    "rival_exact": null,
    "impr": 0,
@@ -1956,6 +1950,21 @@
    "top_queries": []
   },
   {
+   "slug": "vitality-stadium",
+   "title": "Where is Vitality Stadium?",
+   "kind": "place",
+   "source": "auto",
+   "q_word": "where",
+   "title_len": 26,
+   "age_days": 36.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "nba-flopping-rule",
    "title": "What is the NBA flopping rule?",
    "kind": "law",
@@ -2142,7 +2151,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 34.3,
+   "age_days": 34.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2301,21 +2310,6 @@
    "top_queries": []
   },
   {
-   "slug": "jude-bellingham",
-   "title": "Who is Jude Bellingham: English midfielder at Real Madrid",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 57,
-   "age_days": 32.6,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "deshaun-watson",
    "title": "Who is Deshaun Watson? Browns quarterback, Week 8 injury",
    "kind": "person",
@@ -2352,7 +2346,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 65,
-   "age_days": 32.4,
+   "age_days": 32.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2533,6 +2527,21 @@
    "q_word": "what",
    "title_len": 64,
    "age_days": 30.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "mogging",
+   "title": "What does mogging mean: Collins word of the year 2026",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 53,
+   "age_days": 30.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3177,7 +3186,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 28.8,
+   "age_days": 28.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3267,7 +3276,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 57,
-   "age_days": 28.6,
+   "age_days": 28.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3282,7 +3291,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 77,
-   "age_days": 28.6,
+   "age_days": 28.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3297,7 +3306,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 28.6,
+   "age_days": 28.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3312,7 +3321,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 60,
-   "age_days": 28.6,
+   "age_days": 28.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3681,21 +3690,6 @@
    "top_queries": []
   },
   {
-   "slug": "wta-250",
-   "title": "What is a WTA 250 tournament? Hong Kong and Memphis events explained?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 69,
-   "age_days": 26.9,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "leeds-united",
    "title": "What is Leeds United? Club based in Leeds, England, playing Tottenham Nov. 7",
    "kind": "other",
@@ -4047,7 +4041,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 26.0,
+   "age_days": 26.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4197,7 +4191,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 57,
-   "age_days": 24.6,
+   "age_days": 24.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
