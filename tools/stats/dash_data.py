@@ -1,7 +1,8 @@
 """Данные для панели «Статистика TrendRundown» (артефакт Claude, тип Data).
 
 Читает то, что сайт и радар уже собирают в репозитории, и пишет 6 файлов JSON вида {rows, meta}:
-  daily.json    — по дням за 30 дней: заходы из ChatGPT и других ИИ, соцсетей, поиска, прямые; клики и показы в Google
+  daily.json    — по дням за 30 дней (дни по Нью-Йорку, как в Google Analytics): заходы всего, дольше 10 секунд,
+                  из ChatGPT и других ИИ, соцсетей, поиска, прямые, прочие; клики и показы в Google
   pages7.json   — страницы за 7 дней: просмотры всего и из ИИ
   sources7.json — откуда пришли за 7 дней (источник / канал)
   index.json    — сколько адресов сайта в поиске Google и почему остальные нет
@@ -36,28 +37,46 @@ def write(name, rows, inputs):
 
 topics = load("data/topics.json")
 ga = topics.get("ga") or {}
-fetched = (ga.get("fetched") or "")[:10]
 
-# --- по дням: GA (сеансы по каналам) + Search Console (клики, показы). День, в который GA сняли данные, неполный — не берём.
+
+def et_date(iso):
+    """Дата по Нью-Йорку (часовой пояс ресурса Google Analytics) для времени UTC в формате ISO."""
+    t = datetime.fromisoformat(iso)
+    y = t.year
+    def sunday(month, n):
+        d = datetime(y, month, 1, tzinfo=timezone.utc)
+        return d + timedelta(days=(6 - d.weekday()) % 7, weeks=n - 1)
+    dst = sunday(3, 2).replace(hour=7) <= t < sunday(11, 1).replace(hour=6)
+    return (t + timedelta(hours=-4 if dst else -5)).date()
+
+
+# --- по дням: GA (сеансы по каналам) + Search Console (клики, показы).
+# Дни — по Нью-Йорку, как их считает Google Analytics. День, который ещё шёл, когда GA сняли данные, неполный — не берём
+# (04.12: раньше границу брали по UTC, и вчерашний день США не попадал в утреннее обновление).
+fetched_day = et_date(ga["fetched"]) if ga.get("fetched") else date.today()
 CH = {"AI Assistant": "ai", "Organic Social": "social", "Organic Search": "search", "Direct": "direct"}
+ZERO = {"ai": 0, "social": 0, "search": 0, "direct": 0, "other": 0, "total": 0, "engaged": 0}
 days = {}
 for r in ga.get("by_day_channel") or []:
     d = "%s-%s-%s" % (r[0][:4], r[0][4:6], r[0][6:8])
-    if d >= fetched:
+    if d >= fetched_day.isoformat():
         continue
-    row = days.setdefault(d, {"date": d, "ai": 0, "social": 0, "search": 0, "direct": 0, "other": 0})
+    row = days.setdefault(d, {"date": d, **ZERO})
     row[CH.get(r[1], "other")] += int(r[2])
+    row["total"] += int(r[2])
+    row["engaged"] += int(r[3])                          # сеансы дольше 10 секунд (или 2+ страницы) — живые читатели
 gsc = topics.get("gsc_days") or {}
-end = date.fromisoformat(fetched) - timedelta(days=1) if fetched else date.today()
+end = fetched_day - timedelta(days=1)
 daily = []
 for i in range(29, -1, -1):
     d = (end - timedelta(days=i)).isoformat()
-    row = days.get(d, {"date": d, "ai": 0, "social": 0, "search": 0, "direct": 0, "other": 0})
+    row = days.get(d, {"date": d, **ZERO})
     t = (gsc.get(d) or {}).get("total")
     row["gsc_clicks"] = int(t[0]) if t else None        # Search Console отстаёт на 2–3 дня: нет данных — пусто, не ноль
     row["gsc_impr"] = int(t[1]) if t else None
     daily.append(row)
-write("daily.json", daily, "data/topics.json: ga.by_day_channel (сеансы), gsc_days (клики, показы)")
+write("daily.json", daily, "data/topics.json: ga.by_day_channel (сеансы и сеансы дольше 10 с по дням Нью-Йорка), "
+      "gsc_days (клики, показы); получено из GA: " + str(ga.get("fetched")))
 
 # --- наши страницы
 pages = []

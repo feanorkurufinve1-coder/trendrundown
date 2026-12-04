@@ -2571,7 +2571,11 @@ GA_PROPERTY = "560070593"     # ресурс Google Analytics (TrendRundown)
 def ga_fetch(store):
     """Раз в 6 часов: Google Analytics по дням — люди, откуда пришли, сколько читали, какие страницы. Только чтение."""
     raw = os.environ.get("GSC_KEY", "").strip()
-    if not raw or not GA_PROPERTY or hours_since(store.get("ga", {}).get("fetched", "2000-01-01T00:00:00+00:00")) < 6:
+    last = store.get("ga", {}).get("fetched", "2000-01-01T00:00:00+00:00")
+    # 04.12: и сразу после полуночи по Нью-Йорку (часовой пояс ресурса GA) — чтобы вчерашний день США
+    # был полным к утреннему обновлению панели владельца «Статистика TrendRundown»
+    new_day = to_et(datetime.now(timezone.utc))[0].date() != to_et(datetime.fromisoformat(last))[0].date()
+    if not raw or not GA_PROPERTY or (hours_since(last) < 6 and not new_day):
         return
     tok = gsc_token(json.loads(raw), "https://www.googleapis.com/auth/analytics.readonly")
     url = f"https://analyticsdata.googleapis.com/v1beta/properties/{GA_PROPERTY}:runReport"
