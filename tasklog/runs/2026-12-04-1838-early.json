@@ -1,0 +1,17 @@
+{"time": "2026-12-04T18:38:00Z", "task": "early", "radar_made": "2026-12-04T14:05:17+00:00",
+ "looked_at": [
+  {"subject": "why is everyone preparing for war", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "смешанный сюжет (Star Wars + «prepare for war»), мема нет — как в прошлых запусках"},
+  {"subject": "what is mlb lockout", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "спорт/новость"},
+  {"subject": "what is the hero world challenge", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "турнир по гольфу"},
+  {"subject": "why is everyone keeping their kids home today / don't send your kids to school", "from": "stories:medium", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам — опасность/насилие"},
+  {"subject": "why are people saying happy now", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "+4 за сутки, но поиск снова не показал конкретного мема"},
+  {"subject": "why is everyone saying o algo now", "from": "early", "decision": "skipped", "reason": "taboo", "note": "мем-персонаж «Meximutt / o algo» из имиджборд-культуры, KYM уже объяснил; этнический подтекст"},
+  {"subject": "why is everyone saying hus hus hus", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "есть наша what-does-huss-mean"},
+  {"subject": "tiktok you have been selected for screentime rewards", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "всплывающее окно «screentime to cash», The Tab писал 15.10; деньги — нужны 2 надёжных источника"},
+  {"subject": "why are people saying dont stop talking about the trees / why is everyone saying bow / jumanji / going for it", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск ничего конкретного не дал"},
+  {"subject": "lucia is trans / scott cawthon is colorblind / john wayne controversy / marlon died / oracle of omaha / mrs rachel", "from": "early", "decision": "skipped", "reason": "person_news", "note": "люди, личная жизнь, новости"},
+  {"subject": "question_groups (chris hemsworth, australian open)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "человек и спорт"},
+  {"subject": "Drill 'em down animation meme", "from": "search", "decision": "skipped", "reason": "weak", "note": "фан-анимации под звук, Virlo: с 20.11, 180 авторов за неделю, но спадает; радар не видит"},
+  {"subject": "дополнение: what-is-the-jason-two-apples-meme", "from": "search", "decision": "updated", "reason": "updated", "note": "игровой контекст (вазы с фруктами, голод), Kotaku 25.11 (старт — видео в Instagram), фан-версии, недельный обзор KYM", "slug": "what-is-the-jason-two-apples-meme"}
+ ],
+ "today": ["you can't steal cars in gta 6", "spotify wrapped 2026 / audio twin", "fortnite is ending", "jupiter incident", "holiday fast-food collabs", "avengers doomsday theories", "jason two apples", "goodbye gta 5", "my 2026 exit song", "starbucks drive-thru carol prank"]}
