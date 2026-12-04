@@ -2634,21 +2634,39 @@ def sitemap_submit(store):
     Отправляем на следующем проходе, когда новая карта уже выложена на сайт; не чаще раза в 30 минут."""
     raw = os.environ.get("GSC_KEY", "").strip()
     sm = store.setdefault("sitemap_ping", {})
-    if not raw or not sm.get("pending") or hours_since(sm.get("last", "2000-01-01T00:00:00+00:00")) < 0.5:
+    if not raw:
+        return
+    main_due = sm.get("pending") and hours_since(sm.get("last", "2000-01-01T00:00:00+00:00")) >= 0.5
+    # 04.12: карта удалённых страниц — через 20 минут после изменения (её уже выложили на сайт); пустая — убрать из Search Console.
+    # Новостная карта: новостей нет (03.12) — убрать её из Search Console один раз (там была ошибка).
+    gone_due = bool(sm.get("gone_pending")) and hours_since(sm["gone_pending"]) >= 0.33
+    news_drop = sm.get("has_news") is False and not sm.get("news_dropped")
+    if not (main_due or gone_due or news_drop):
         return
     tok = gsc_token(json.loads(raw), "https://www.googleapis.com/auth/webmasters")
     ok = []
-    for name in ("sitemap-news.xml", "sitemap.xml"):
+    def call(name, method):
         url = ("https://www.googleapis.com/webmasters/v3/sites/" + urllib.parse.quote("sc-domain:trendrundown.com", safe="")
                + "/sitemaps/" + urllib.parse.quote(f"{SITE_URL}/{name}", safe=""))
-        req = urllib.request.Request(url, method="PUT", headers={"Authorization": "Bearer " + tok, "Content-Length": "0"})
+        req = urllib.request.Request(url, method=method, headers={"Authorization": "Bearer " + tok, "Content-Length": "0"})
         try:
             with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
-                ok.append(f"{name} {r.status}")
+                ok.append(f"{method} {name} {r.status}")
+                return True
         except urllib.error.HTTPError as e:
-            ok.append(f"{name} HTTP {e.code} {e.read().decode(errors='replace')[:150]}")
-    sm.update({"last": now_iso(), "pending": 0, "result": ok})
-    log(f"Карта сайта отправлена в Google: {ok}")
+            ok.append(f"{method} {name} HTTP {e.code} {e.read().decode(errors='replace')[:150]}")
+            return e.code == 404 and method == "DELETE"        # и так нет в Search Console — тоже успех
+    if main_due:
+        for name in (["sitemap-news.xml"] if sm.get("has_news") else []) + ["sitemap.xml"]:
+            call(name, "PUT")
+        sm.update({"last": now_iso(), "pending": 0})
+    if gone_due and call("sitemap-gone.xml", "PUT" if sm.get("gone_n") else "DELETE"):
+        sm.pop("gone_pending", None)
+        sm["gone_sent"] = now_iso()
+    if news_drop and call("sitemap-news.xml", "DELETE"):
+        sm["news_dropped"] = now_iso()
+    sm["result"] = ok
+    log(f"Карта сайта в Google: {ok}")
 
 
 HEALTH_URLS = ["/", "/news", "/trends", "/explained", "/x/telerally", "/x/mutual-option", "/x/dane-cook-brother", "/x/cyber-monday"]
@@ -5610,6 +5628,26 @@ def build_site(store):
         gone_sent.extend(gone)
         del gone_sent[:-1000]
         log(f"Удалённые страницы — в IndexNow: {len(gone)}")
+    # 04.12 (решение владельца): временная карта удалённых страниц sitemap-gone.xml — Google быстрее зайдёт на эти адреса,
+    # увидит «не найдено» и раньше пересмотрит оценку сайта после чистки 03.12. Адрес держится в карте 45 дней после удаления;
+    # когда список пуст, карта убирается из Search Console (sitemap_submit).
+    if "gone_at" not in orig:
+        orig["gone_at"] = {s_: "2026-12-03" for s_ in gone_sent}      # всё, что в списке на 04.12, удалено чисткой 03.12
+    gone_at = orig["gone_at"]
+    for s_ in gone_sent:
+        gone_at.setdefault(s_, now_iso()[:10])
+    for s_ in [s_ for s_ in gone_at if s_ in cur_manual]:            # страница вернулась на сайт
+        del gone_at[s_]
+    gone_keep = sorted(s_ for s_, d_ in gone_at.items() if hours_since(d_ + "T00:00:00+00:00") <= 45 * 24)
+    if gone_keep:
+        w("sitemap-gone.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          + "".join(f"<url><loc>{SITE_URL}/x/{E(s_)}</loc><lastmod>{gone_at[s_]}</lastmod></url>" for s_ in gone_keep) + "</urlset>")
+    sp_ = orig.setdefault("sitemap_ping", {})
+    sp_["has_news"] = HAS_NEWS
+    sig_ = f"{len(gone_keep)}:{gone_keep[0] if gone_keep else ''}:{gone_keep[-1] if gone_keep else ''}"
+    if sp_.get("gone_sig") != sig_:
+        sp_.update({"gone_sig": sig_, "gone_n": len(gone_keep), "gone_pending": now_iso()})
+        log(f"Карта удалённых страниц: {len(gone_keep)} адресов — отправим в Google на следующем проходе")
     new_urls = list(dict.fromkeys(new_urls))
     if new_urls:
         orig["_pending_out"] = new_urls
