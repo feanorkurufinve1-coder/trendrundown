@@ -1,56 +1,7 @@
 {
- "made": "2026-12-03T12:02:46+00:00",
+ "made": "2026-12-04T00:17:56+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-03",
-   "show": "My Favorite Murder",
-   "season": 1,
-   "new_series": true,
-   "type": "Documentary",
-   "genres": [
-    "Crime"
-   ],
-   "network": "HBO",
-   "premiered": "2026-12-03",
-   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
-   "url": "https://www.tvmaze.com/shows/95765/my-favorite-murder",
-   "official": null
-  },
-  {
-   "date": "2026-12-03",
-   "show": "Pride and Prejudice",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Romance",
-    "History"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-03",
-   "summary": "The adaptation will hew closely to the original text, reuniting existing fans with the timeless novel, while also introducing a new generation to Austen.",
-   "url": "https://www.tvmaze.com/shows/84008/pride-and-prejudice",
-   "official": "https://www.netflix.com/title/81737965"
-  },
-  {
-   "date": "2026-12-03",
-   "show": "Dance Moms: A New Era",
-   "season": 3,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "Drama",
-    "Family",
-    "Music"
-   ],
-   "network": "Hulu",
-   "premiered": "2024-08-07",
-   "summary": "Dance Moms: A New Era is a reboot of the ever so popular Dance Moms. This time, with a new coach, new dancers and new mama drama. Introducing beloved dance coach, Glo Hampton, who wants to take her students and prestigious dance school Studio Bleu to the next level - competing nationally every week. But the road to glory won't be an easy one. Coach Glo must juggle her tiny but mighty dancers, thei",
-   "url": "https://www.tvmaze.com/shows/78689/dance-moms-a-new-era",
-   "official": "https://www.hulu.com/series/dance-moms-a-new-era-29afccec-ee2a-4129-841d-428e304e8f44"
-  },
   {
    "date": "2026-12-04",
    "show": "Love Is Blind: South Africa",
@@ -502,6 +453,64 @@
    "summary": "There won't be any lazy days of summer with Bravo Media's The Real Housewives of New Jersey, returning for its much anticipated seventh season. Teresa Giudiceand Melissa Gorga are joined by new Housewives, Dolores Catania and Siggy Flicker, along with the return of a true Jersey veteran, Jacqueline Laurita. Also appearing this season are sisters Kathy Wakile and Rosie Pierri.This season, Teresa lo",
    "url": "https://www.tvmaze.com/shows/521/the-real-housewives-of-new-jersey",
    "official": "http://www.bravotv.com/the-real-housewives-of-new-jersey"
+  },
+  {
+   "date": "2026-12-18",
+   "show": "Frisco King",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+   ],
+   "network": "Paramount+",
+   "premiered": "2026-12-18",
+   "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, ",
+   "url": "https://www.tvmaze.com/shows/85216/frisco-king",
+   "official": null
+  },
+  {
+   "date": "2026-12-18",
+   "show": "Raising The Cannons",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [],
+   "network": "Netflix",
+   "premiered": "2026-12-18",
+   "summary": "Nick Cannon is pulling back the curtain like never before. This series dives deep past the headlines and inside his intricate world: twelve kids, six different moms, a booming career and ongoing health battles. See how he navigates his wild, blended family with humor, vulnerability and a genuine commitment to the Cannon family name, with all the heartfelt drama along the way. It's glamorous, messy",
+   "url": "https://www.tvmaze.com/shows/95753/raising-the-cannons",
+   "official": null
+  },
+  {
+   "date": "2026-12-18",
+   "show": "Living the Dream",
+   "season": 1,
+   "new_series": true,
+   "type": "Animation",
+   "genres": [
+    "Comedy"
+   ],
+   "network": "Netflix",
+   "premiered": "2026-12-18",
+   "summary": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.",
+   "url": "https://www.tvmaze.com/shows/95766/living-the-dream",
+   "official": "https://www.netflix.com/title/81682772"
+  },
+  {
+   "date": "2026-12-18",
+   "show": "Hollywood Christmas Parade",
+   "season": 2026,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "The CW",
+   "premiered": "2002-12-08",
+   "summary": "The Hollywood Christmas Parade (formerly the Hollywood Santa Parade or Santa Claus Lane Parade) is an annual parade that takes place on the Sunday after Thanksgiving in the Hollywood community in Los Angeles, California, United States. The parade follows a 3.5-mile route along Sunset Boulevard and features various celebrities among its participants. Beginning in 1928, Hollywood merchants transform",
+   "url": "https://www.tvmaze.com/shows/8934/hollywood-christmas-parade",
+   "official": "http://thehollywoodchristmasparade.org/"
   }
  ]
 }
