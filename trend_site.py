@@ -2693,6 +2693,15 @@ def gsc_health(store):
     fallback = "2000-01-01T00:00:00+00:00"
     due = sorted((u for u in urls if hours_since((prev.get(u) or {}).get("at") or fallback) >= 6),
                  key=lambda u: (prev.get(u) or {}).get("at") or fallback)
+    # 04.12: «проверь сейчас» — адреса из data/inspect_now.txt (по одному в строке) проверяются первыми, не дожидаясь
+    # 6 часов (например, сразу после ручного запроса индексирования); файл после этого удаляется
+    now_path = os.path.join(HERE, "data", "inspect_now.txt")
+    try:
+        force = [l.strip() for l in open(now_path, encoding="utf-8") if l.strip() in urls]
+        os.remove(now_path)
+    except Exception:
+        force = []
+    due = force + [u for u in due if u not in force]
     if not due:
         return
     tok = gsc_token(json.loads(raw))
