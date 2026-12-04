@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-04T08:33:16+00:00",
+ "checked": "2026-12-04T09:18:21+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -191,9 +191,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-04T03:17:18+00:00",
+   "at": "2026-12-04T09:18:21+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -407,7 +407,7 @@
   },
   {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
-   "at": "2026-12-04T03:17:12+00:00",
+   "at": "2026-12-04T09:18:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -563,9 +563,9 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-04T03:02:05+00:00",
+   "at": "2026-12-04T09:18:03+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -575,7 +575,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-04T03:02:11+00:00",
+   "at": "2026-12-04T09:18:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -667,8 +667,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 44,
-  "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 2
+  "URL is unknown to Google": 46,
+  "Crawled - currently not indexed": 5
  }
 }
