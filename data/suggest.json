@@ -15007,7 +15007,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-03T16:32:14+00:00",
+  "time": "2026-12-04T16:47:16+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -15015,13 +15015,13 @@
     "i got so mad meme",
     "i got so mad meme ideas",
     "i got so mad meme picture",
-    "i got so mad meme image",
     "i got so mad meme skeleton",
-    "i got so mad meme photo",
+    "i got so mad meme image",
     "i got so mad meme pic",
     "i got so mad meme tiktok",
     "i got so mad meme funny",
-    "i got so mad meme original"
+    "i got so mad meme photo",
+    "i got so mad meme gif"
    ],
    "what is i got so mad meme": [
     "what is the i got so mad meme",
@@ -15049,10 +15049,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-20",
-    true
-   ],
    [
     "2026-11-21",
     true
@@ -15104,11 +15100,15 @@
    [
     "2026-12-03",
     true
+   ],
+   [
+    "2026-12-04",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-03T16:32:16+00:00",
+  "time": "2026-12-04T16:47:18+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15147,10 +15147,6 @@
   },
   "history": [
    [
-    "2026-11-20",
-    true
-   ],
-   [
     "2026-11-21",
     true
    ],
@@ -15201,11 +15197,15 @@
    [
     "2026-12-03",
     true
+   ],
+   [
+    "2026-12-04",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-03T16:32:17+00:00",
+  "time": "2026-12-04T16:47:19+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15231,10 +15231,6 @@
   },
   "history": [
    [
-    "2026-11-20",
-    false
-   ],
-   [
     "2026-11-21",
     false
    ],
@@ -15284,6 +15280,10 @@
    ],
    [
     "2026-12-03",
+    true
+   ],
+   [
+    "2026-12-04",
     true
    ]
   ]
