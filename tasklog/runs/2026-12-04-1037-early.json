@@ -1,0 +1,15 @@
+{"time": "2026-12-04T10:37:00Z", "task": "early", "radar_made": "2026-12-04T09:58:59+00:00",
+ "looked_at": [
+  {"subject": "why is everyone preparing for war", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "смешанный сюжет (Star Wars + «prepare for war»); нового мема не нашёл, рядом политика/война"},
+  {"subject": "what is mlb lockout", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "спорт/новость"},
+  {"subject": "what is the hero world challenge", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "турнир по гольфу"},
+  {"subject": "why is everyone saying happy now", "from": "early", "decision": "skipped", "reason": "unclear", "note": "новая подсказка 04.12 (2 варианта); связь с возвращением песни Michelle Branch «Are You Happy Now?» (Yahoo 23.11) не подтверждена"},
+  {"subject": "why are people saying don't eat the chicken and don't eat the pizza", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске только ролики-«пророчества», рядом религия — пропуск"},
+  {"subject": "viral russian song / viral ohio pot roast / viral flyers fan", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "конкретного нового тренда не нашёл"},
+  {"subject": "is the amazon christmas advert ai", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "реклама бренда"},
+  {"subject": "oracle of omaha / david from sister wives / mrs rachel / marlon died / jensen huang", "from": "early", "decision": "skipped", "reason": "person_news", "note": "люди и новости"},
+  {"subject": "question_groups (bipartisan, post quantum cryptography, thurible, carrie coon, cam thomas, jensen huang)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "словарные вопросы, люди, спорт — не интернет-тренды"},
+  {"subject": "Starbucks drive-thru Christmas carol prank", "from": "search", "decision": "skipped", "reason": "late", "note": "BroBible написал 02.12, радар не видел; поставил в живую страницу"},
+  {"subject": "дополнение: what-is-the-born-from-culture-trend", "from": "search", "decision": "updated", "reason": "updated", "note": "масштаб (30 млн у первого видео по словам автора, Латвия 1,9 млн), боливийская версия под Bohemian Rhapsody — по Neon Music 30.11", "slug": "what-is-the-born-from-culture-trend"}
+ ],
+ "today": ["spotify wrapped 2026 / audio twin", "fortnite is ending", "jupiter incident", "holiday fast-food collabs", "avengers doomsday theories", "jason two apples", "goodbye gta 5", "my moon my man", "my 2026 exit song", "starbucks drive-thru carol prank"]}
