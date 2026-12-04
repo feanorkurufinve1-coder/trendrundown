@@ -1,0 +1,14 @@
+{"time": "2026-12-04T02:37:00Z", "task": "early", "radar_made": "2026-12-04T01:57:50+00:00",
+ "looked_at": [
+  {"subject": "is the spotify twin real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "функция Spotify Wrapped (Audio Twin); уже в живой странице"},
+  {"subject": "why is everyone keeping their kids home today / don't send your kids to school", "from": "stories:medium", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам — опасность/насилие"},
+  {"subject": "what does ghost rider say when he does the penance stare / viral ghost trend", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "нового мема не нашёл; ghost trend на TikTok — 2022, KYM есть"},
+  {"subject": "is the kool aid man the jar or the liquid", "from": "stories:medium", "decision": "skipped", "reason": "late", "note": "старый спор, разобран ранее (MEL Magazine и др.); 2 варианта, не растёт"},
+  {"subject": "alani flavor / snoopy burger king / global fan spotify / ygi 925 / fence loot gta 6 / mlb lockout / nme / hero world challenge / warren buffett / parcells / car seat law", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "товары, функции приложений, игры, спорт, люди, законы — не интернет-тренды"},
+  {"subject": "ранние тренды (oracle of omaha, post quantum cryptography, david from sister wives, mrs rachel, scott cawthon, lucia is trans, john wayne, spotify wrapped, djing)", "from": "early", "decision": "skipped", "reason": "person_news", "note": "люди и новости, личная жизнь или уже в живой странице"},
+  {"subject": "why is supreme popular", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "вопрос о бренде одежды"},
+  {"subject": "viral candle lady / pilates puss / trader joe's lines / spotify boycott / one piece remake", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "свечи — давние ролики, остальное товары/новости или сомнительный смысл; нового мема не видно"},
+  {"subject": "поиск: тренды TikTok начала декабря (virlo)", "from": "search", "decision": "skipped", "reason": "late", "note": "все форматы с октября–середины ноября (My moon my meow cat, She got the lips) — радар не видел"},
+  {"subject": "дополнение: why-are-people-saying-hulk-is-on-dooms-side", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового нет (цитата Руссо от 28.09 уже в странице); страницу не менял"}
+ ],
+ "today": ["third of december", "spotify wrapped 2026 / audio twin", "fortnite is ending", "jupiter incident", "holiday fast-food collabs", "avengers doomsday theories", "jason two apples", "goodbye gta 5", "my moon my man", "my 2026 exit song"]}
