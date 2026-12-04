@@ -1,5 +1,5 @@
 {
- "made": "2026-12-04T00:17:56+00:00",
+ "made": "2026-12-04T12:32:28+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -453,6 +453,19 @@
    "summary": "There won't be any lazy days of summer with Bravo Media's The Real Housewives of New Jersey, returning for its much anticipated seventh season. Teresa Giudiceand Melissa Gorga are joined by new Housewives, Dolores Catania and Siggy Flicker, along with the return of a true Jersey veteran, Jacqueline Laurita. Also appearing this season are sisters Kathy Wakile and Rosie Pierri.This season, Teresa lo",
    "url": "https://www.tvmaze.com/shows/521/the-real-housewives-of-new-jersey",
    "official": "http://www.bravotv.com/the-real-housewives-of-new-jersey"
+  },
+  {
+   "date": "2026-12-18",
+   "show": "Breaking Alcatraz: New Evidence",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "Discovery",
+   "premiered": "2026-12-18",
+   "summary": "",
+   "url": "https://www.tvmaze.com/shows/96261/breaking-alcatraz-new-evidence",
+   "official": null
   },
   {
    "date": "2026-12-18",
