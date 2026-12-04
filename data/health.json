@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-04T01:47:40+00:00",
+ "checked": "2026-12-04T02:18:33+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -35,7 +35,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-03T20:03:58+00:00",
+   "at": "2026-12-04T02:18:27+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -47,7 +47,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-03T20:02:42+00:00",
+   "at": "2026-12-04T02:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -59,7 +59,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-03T20:02:48+00:00",
+   "at": "2026-12-04T02:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -71,7 +71,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-03T20:02:55+00:00",
+   "at": "2026-12-04T02:17:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -83,7 +83,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-03T20:03:33+00:00",
+   "at": "2026-12-04T02:18:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -95,7 +95,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-03T20:03:39+00:00",
+   "at": "2026-12-04T02:18:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -107,7 +107,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-03T20:03:46+00:00",
+   "at": "2026-12-04T02:18:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -119,7 +119,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-03T20:03:52+00:00",
+   "at": "2026-12-04T02:18:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -359,9 +359,9 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-12-03T20:02:35+00:00",
+   "at": "2026-12-04T02:17:04+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -383,7 +383,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2026-12-03T20:03:14+00:00",
+   "at": "2026-12-04T02:17:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -395,7 +395,7 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-03T20:03:20+00:00",
+   "at": "2026-12-04T02:17:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -431,7 +431,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-03T20:16:51+00:00",
+   "at": "2026-12-04T02:18:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -503,7 +503,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-bad",
-   "at": "2026-12-03T20:03:26+00:00",
+   "at": "2026-12-04T02:17:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -587,7 +587,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-03T20:03:01+00:00",
+   "at": "2026-12-04T02:17:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -647,7 +647,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2026-12-03T20:03:07+00:00",
+   "at": "2026-12-04T02:17:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -667,8 +667,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 27,
+  "URL is unknown to Google": 28,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 19
+  "Discovered - currently not indexed": 18
  }
 }
