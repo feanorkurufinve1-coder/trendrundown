@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-04T07:01:49+00:00",
+ "checked": "2026-12-04T07:07:08+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -131,9 +131,9 @@
   },
   {
    "url": "/x/biggest-memes-of-2026",
-   "at": "2026-12-04T01:02:33+00:00",
+   "at": "2026-12-04T07:06:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -227,9 +227,9 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-04T01:02:39+00:00",
+   "at": "2026-12-04T07:06:42+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -239,9 +239,9 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-04T01:02:46+00:00",
+   "at": "2026-12-04T07:06:49+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -263,7 +263,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-04T01:02:52+00:00",
+   "at": "2026-12-04T07:06:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -275,9 +275,9 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-04T01:02:58+00:00",
+   "at": "2026-12-04T07:07:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -287,7 +287,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-04T01:03:04+00:00",
+   "at": "2026-12-04T07:07:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -311,9 +311,9 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-04T01:02:21+00:00",
+   "at": "2026-12-04T07:06:23+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -467,9 +467,9 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-04T01:02:27+00:00",
+   "at": "2026-12-04T07:06:30+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -667,8 +667,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 36,
+  "URL is unknown to Google": 42,
   "Crawled - currently not indexed": 5,
-  "Discovered - currently not indexed": 10
+  "Discovered - currently not indexed": 4
  }
 }
