@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 4 дек, вечер (health.json: 52 URL — в индексе 1, 5 Crawled – not indexed, 1 Discovered, 45 неизвестны Google; GA 3 дек: ChatGPT 34 (с 15 за 2 дек), Google 6):
+  - ChatGPT за 7 дней: /trends 30, обзор 29 нояб 29, обзор среды 2 дек 21 (за 2 дня — подхвачен быстрее всех обзоров; сделан по радару и нашим страницам), Jupiter Incident 14 (были первыми, сюжет high), IBella 6. Рост 3 дек целиком от обзоров и /trends; новые тренды 30 нояб–2 дек (KYM/СМИ были раньше) — почти 0.
+  - Радар 4 дек: 3 сюжета high — все не тренды (MLB lockout, гольф-турнир, смешанный «prepare for war»); свежих мемов без KYM не нашлось. Взяли единственную новую фразу-спор дня: «you can't steal cars in GTA 6» (подсказка 4 дек; гайды по угону есть с августа, объяснения именно фразы — нет).
 - 3 дек, вечер (GSC: последний полный день 2 дек — 0 кликов / 0 показов; health.json после чистки: 48 URL — в индексе 1, 5 Crawled – not indexed, 7 Discovered, 35 неизвестны Google; GA 2 дек: ChatGPT 15 (с 7 за 1 дек), Google 1):
   - ChatGPT за 7 дней: обзор 29 нояб 27, /trends 19, Jupiter Incident 17 (были первыми, сюжет high), обзор среды 2 дек — 5 в первые сутки, IBella 5, my-moon-my-man 3, talk-to-me-doja 3. Обзоры по-прежнему главный источник; тренды 30 нояб–2 дек (fortnite, goodbye GTA 5, hulk, jason two apples), где KYM/СМИ были раньше, из ChatGPT почти 0.
   - Радар 3 дек: файл тот же, что утром (09:58 UTC); верх candidates — опять обычные слова с «slang» (spread, valid, of course, whatever…). Из 250 new_phrases свежих мемов без KYM не нашлось: Cat in the Hat killer (KYM с августа), 3 декабря / Heather (ежегодный, давно объяснён), DDD (пошлое), Obsession dance (июль), Pattinson «taking jobs» (KYM, CinemaBlend) — новых страниц 0, дополнена страница Pattinson.
