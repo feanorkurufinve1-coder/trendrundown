@@ -1,238 +1,252 @@
 {
- "made": "2026-12-04T21:47:07+00:00",
- "day": "2026-12-03",
+ "made": "2026-12-05T04:01:58+00:00",
+ "day": "2026-12-04",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Prairie madness",
-   "views": 352365,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Prairie_madness"
+   "article": "Maatrubhumi: May War Rest in Peace",
+   "views": 162602,
+   "before": 25880,
+   "ratio": 6.3,
+   "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
   },
   {
-   "article": "Chi McBride",
-   "views": 351483,
-   "before": 100372,
+   "article": "Eetha",
+   "views": 90311,
+   "before": 21352,
+   "ratio": 4.2,
+   "url": "https://en.wikipedia.org/wiki/Eetha"
+  },
+  {
+   "article": "Madan Mitra",
+   "views": 69503,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Madan_Mitra"
+  },
+  {
+   "article": "Johnson Wen",
+   "views": 64311,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Johnson_Wen"
+  },
+  {
+   "article": "Shinkichi Sakurada",
+   "views": 62714,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Shinkichi_Sakurada"
+  },
+  {
+   "article": "Justin Tucker",
+   "views": 59876,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Justin_Tucker"
+  },
+  {
+   "article": "John Bolton",
+   "views": 56193,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/John_Bolton"
+  },
+  {
+   "article": "James Thornton (actor)",
+   "views": 54157,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/James_Thornton_%28actor%29"
+  },
+  {
+   "article": "Joanna Page",
+   "views": 47325,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Joanna_Page"
+  },
+  {
+   "article": "Panic Carefully",
+   "views": 46551,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Panic_Carefully"
+  },
+  {
+   "article": "Amarinder Singh",
+   "views": 43812,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Amarinder_Singh"
+  },
+  {
+   "article": "Samantha Morton",
+   "views": 38782,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Samantha_Morton"
+  },
+  {
+   "article": "Crocodylia",
+   "views": 38302,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Crocodylia"
+  },
+  {
+   "article": "Emma Watson",
+   "views": 36741,
+   "before": 9718,
+   "ratio": 3.8,
+   "url": "https://en.wikipedia.org/wiki/Emma_Watson"
+  },
+  {
+   "article": "Jay Bhanushali",
+   "views": 35337,
+   "before": 9191,
+   "ratio": 3.8,
+   "url": "https://en.wikipedia.org/wiki/Jay_Bhanushali"
+  },
+  {
+   "article": "Vithabai Bhau Mang Narayangaonkar",
+   "views": 35165,
+   "before": 10085,
    "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+   "url": "https://en.wikipedia.org/wiki/Vithabai_Bhau_Mang_Narayangaonkar"
   },
   {
-   "article": "Jensen Huang",
-   "views": 170058,
-   "before": 48938,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
-  },
-  {
-   "article": "David Jason",
-   "views": 82683,
-   "before": 15352,
-   "ratio": 5.4,
-   "url": "https://en.wikipedia.org/wiki/David_Jason"
-  },
-  {
-   "article": "Ricky Hatton",
-   "views": 68842,
+   "article": "Murder of Abby Choi",
+   "views": 34242,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ricky_Hatton"
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi"
   },
   {
-   "article": "Sam Lloyd",
-   "views": 62601,
+   "article": "Jonathan Anderson (fashion designer)",
+   "views": 34223,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sam_Lloyd"
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_%28fashion_designer%29"
   },
   {
-   "article": "Lisa Bonet",
-   "views": 62118,
+   "article": "Jo Bachay Hain Sang Samait Lo",
+   "views": 34096,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lisa_Bonet"
+   "url": "https://en.wikipedia.org/wiki/Jo_Bachay_Hain_Sang_Samait_Lo"
   },
   {
-   "article": "John Kennedy (Louisiana politician)",
-   "views": 60075,
+   "article": "Sarov",
+   "views": 33020,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Kennedy_%28Louisiana_politician%29"
+   "url": "https://en.wikipedia.org/wiki/Sarov"
   },
   {
-   "article": "Alice Huang (executive)",
-   "views": 57320,
-   "before": 15445,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Alice_Huang_%28executive%29"
-  },
-  {
-   "article": "Pride and Prejudice (2026 TV series)",
-   "views": 51111,
-   "before": 9204,
-   "ratio": 5.6,
-   "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_%282026_TV_series%29"
-  },
-  {
-   "article": "Gus Wenner",
-   "views": 47919,
+   "article": "Jaime Pressly",
+   "views": 28959,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gus_Wenner"
+   "url": "https://en.wikipedia.org/wiki/Jaime_Pressly"
   },
   {
-   "article": "Post-quantum cryptography",
-   "views": 46412,
+   "article": "Chris Columbus (filmmaker)",
+   "views": 28818,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+   "url": "https://en.wikipedia.org/wiki/Chris_Columbus_%28filmmaker%29"
   },
   {
-   "article": "Alanis Morissette",
-   "views": 45146,
-   "before": 10517,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Alanis_Morissette"
-  },
-  {
-   "article": "Jason Momoa",
-   "views": 44517,
-   "before": 8800,
-   "ratio": 5.1,
-   "url": "https://en.wikipedia.org/wiki/Jason_Momoa"
-  },
-  {
-   "article": "Survivor 51",
-   "views": 44319,
-   "before": 7612,
-   "ratio": 5.8,
-   "url": "https://en.wikipedia.org/wiki/Survivor_51"
-  },
-  {
-   "article": "Tim Cunningham",
-   "views": 43855,
+   "article": "Matthew Rhys",
+   "views": 27621,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tim_Cunningham"
+   "url": "https://en.wikipedia.org/wiki/Matthew_Rhys"
   },
   {
-   "article": "Panchayat (TV series)",
-   "views": 43264,
-   "before": 9015,
-   "ratio": 4.8,
-   "url": "https://en.wikipedia.org/wiki/Panchayat_%28TV_series%29"
-  },
-  {
-   "article": "Elizabeth Warren",
-   "views": 38886,
+   "article": "Matthew Stafford",
+   "views": 27569,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+   "url": "https://en.wikipedia.org/wiki/Matthew_Stafford"
   },
   {
-   "article": "Elle Fanning",
-   "views": 37810,
-   "before": 10530,
-   "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/Elle_Fanning"
-  },
-  {
-   "article": "Vanessa Trump",
-   "views": 31312,
+   "article": "Ejaculation",
+   "views": 26883,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vanessa_Trump"
+   "url": "https://en.wikipedia.org/wiki/Ejaculation"
   },
   {
-   "article": "Motive Studio",
-   "views": 30726,
+   "article": "Murder of Tara Lynn Grant",
+   "views": 26701,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Motive_Studio"
+   "url": "https://en.wikipedia.org/wiki/Murder_of_Tara_Lynn_Grant"
   },
   {
-   "article": "Agnes Chow",
-   "views": 30059,
+   "article": "Vrushakarma",
+   "views": 25779,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Agnes_Chow"
+   "url": "https://en.wikipedia.org/wiki/Vrushakarma"
   },
   {
-   "article": "Cynthia Erivo",
-   "views": 28549,
+   "article": "Train (2026 film)",
+   "views": 25439,
+   "before": 8194,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/Train_%282026_film%29"
+  },
+  {
+   "article": "Nitrous (album)",
+   "views": 23891,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cynthia_Erivo"
+   "url": "https://en.wikipedia.org/wiki/Nitrous_%28album%29"
   },
   {
-   "article": "Tacko Fall",
-   "views": 27209,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tacko_Fall"
-  },
-  {
-   "article": "Tomasz Schafernaker",
-   "views": 24597,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tomasz_Schafernaker"
-  },
-  {
-   "article": "Stephen Gillett",
-   "views": 23786,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stephen_Gillett"
-  },
-  {
-   "article": "Kyawthuite",
+   "article": "Patrick Mahomes",
    "views": 23543,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kyawthuite"
+   "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes"
   },
   {
-   "article": "Megaspeed",
-   "views": 22596,
+   "article": "Matrubhoomi",
+   "views": 23391,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Megaspeed"
+   "url": "https://en.wikipedia.org/wiki/Matrubhoomi"
   },
   {
-   "article": "Katie Britt",
-   "views": 22473,
+   "article": "Mary Celeste",
+   "views": 22457,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Katie_Britt"
+   "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
   },
   {
-   "article": "Nasubi",
-   "views": 21040,
+   "article": "Mookuthi Amman 2",
+   "views": 22425,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nasubi"
+   "url": "https://en.wikipedia.org/wiki/Mookuthi_Amman_2"
   },
   {
-   "article": "Dakota Fanning",
-   "views": 20774,
+   "article": "Andy Reid",
+   "views": 21752,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dakota_Fanning"
+   "url": "https://en.wikipedia.org/wiki/Andy_Reid"
   },
   {
-   "article": "December 3",
-   "views": 20428,
+   "article": "Jena Six",
+   "views": 20176,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December_3"
-  },
-  {
-   "article": "Myfanwy Talog",
-   "views": 20304,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Myfanwy_Talog"
+   "url": "https://en.wikipedia.org/wiki/Jena_Six"
   }
  ]
 }
