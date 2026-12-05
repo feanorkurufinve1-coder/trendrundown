@@ -1,0 +1,16 @@
+{"time": "2026-12-05T10:37:00Z", "task": "early", "radar_made": "2026-12-05T09:54:40+00:00",
+ "looked_at": [
+  {"subject": "stories: high нет; medium — keep kids home / mlb lockout / alani / vlogmas / hero world challenge / quantum cryptography / gta 6 tracker", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "угрозы школам — taboo; остальное спорт, товары, техника, вопросы по игре, давняя традиция"},
+  {"subject": "lobos meaning (question_groups, 16, fresh)", "from": "question_groups", "decision": "skipped", "reason": "unclear", "note": "нашёл только старые мемы с волками и испанское слово; нового мема не видно"},
+  {"subject": "otp / dming / gts meaning", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давние сокращения"},
+  {"subject": "kim kardashian / julia garner / fiesta bowl", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди и спорт"},
+  {"subject": "don't stop talking about the trees / the disney cruise", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "есть только страницы-подборки TikTok, смысл не виден; в подсказках есть расовый оттенок — без ясности не пишем"},
+  {"subject": "why is everyone saying washington on instagram", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "ничего не нашёл"},
+  {"subject": "don't eat the chicken and don't eat the pizza", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "ничего не нашёл"},
+  {"subject": "o algo now / o algo keys", "from": "early", "decision": "skipped", "reason": "taboo", "note": "Yahoo 25.11: карикатура на мексиканцев + «keys» = призыв к самоповреждению"},
+  {"subject": "happy now / bow / jumanji", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "ничего нового не нашёл"},
+  {"subject": "marlon died / nancy guthrie / mrs rachel / obama 2028 / jensen huang / lucia is trans", "from": "early", "decision": "skipped", "reason": "person_news", "note": "люди, новости, политика; lucia is trans — личное, taboo"},
+  {"subject": "don't let your kids go to school tomorrow", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам"},
+  {"subject": "дополнение hulk-is-on-dooms-side", "from": "search", "decision": "skipped", "reason": "weak", "note": "новых подтверждённых фактов нет (интервью Руссо — сентябрь/октябрь), страницу не трогал"}
+ ],
+ "today": ["fortnite out of time finale", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song", "starbucks drive-thru carol prank"]}
