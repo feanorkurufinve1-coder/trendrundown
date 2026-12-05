@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-05T13:31:52+00:00",
+ "checked": "2026-12-05T14:07:15+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -293,7 +293,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-05T08:01:57+00:00",
+   "at": "2026-12-05T14:07:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -317,7 +317,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-05T08:02:04+00:00",
+   "at": "2026-12-05T14:07:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -354,6 +354,18 @@
   {
    "url": "/x/what-is-the-goodbye-gta-5-trend",
    "at": "2026-12-05T11:17:00+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-greeter-in-gilla",
+   "at": "2026-12-05T14:06:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -497,7 +509,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-05T08:01:51+00:00",
+   "at": "2026-12-05T14:07:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -709,7 +721,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 39,
+  "URL is unknown to Google": 40,
   "Crawled - currently not indexed": 13,
   "Discovered - currently not indexed": 2
  }
