@@ -1,0 +1,15 @@
+{"time": "2026-12-05T02:37:00Z", "task": "early", "radar_made": "2026-12-05T01:58:01+00:00",
+ "looked_at": [
+  {"subject": "what is the hero world challenge", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "турнир по гольфу"},
+  {"subject": "what is quantum cryptography / post quantum cryptography", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "технический термин из новостей"},
+  {"subject": "why is everyone keeping their kids home today", "from": "stories:medium", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам — опасность/насилие"},
+  {"subject": "vlogmas / mlb lockout / alani flavor / gta 6 standard tracker / snoopy burger king", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "давняя традиция YouTube, спорт, товары, вопросы по игре"},
+  {"subject": "happy now today / o algo now / mrs rachel / code rot / sorry to tara the robot", "from": "early", "decision": "skipped", "reason": "unclear", "note": "те же, что в прошлых запусках: happy now и tara — ничего не найдено; o algo — taboo (этнический подтекст); mrs rachel — человек; code rot — late"},
+  {"subject": "jensen huang / lisa bonet / obama 2028 / brewers / prop 38 / 14th amendment", "from": "new_phrases", "decision": "skipped", "reason": "person_news", "note": "люди, политика, спорт"},
+  {"subject": "hus hus hus / dinosaurs are back / you can't steal cars in gta 6", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "есть наши страницы"},
+  {"subject": "question_groups (scottie scheffler, chimere dike, resident evil 4)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "спорт и игра"},
+  {"subject": "I hate chess (фото Бобби Фишера)", "from": "search", "decision": "skipped", "reason": "late", "note": "Yahoo weekly roundup 4.12 уже объяснил; радар не видит; поставил в живую страницу"},
+  {"subject": "One Day Little Viking (ИИ-песня)", "from": "search", "decision": "skipped", "reason": "late", "note": "Know Your Meme и Yahoo уже есть; радар не видит; поставил в живую страницу"},
+  {"subject": "дополнение goodbye-gta-5 / hulk-is-on-dooms-side", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового существенного не нашёл — страницы не трогал"}
+ ],
+ "today": ["you can't steal cars in gta 6", "spotify wrapped 2026 / audio twin / top fan", "fortnite is ending", "jupiter incident", "i hate chess", "avengers doomsday theories", "one day little viking", "jason two apples", "my 2026 exit song", "starbucks drive-thru carol prank"]}
