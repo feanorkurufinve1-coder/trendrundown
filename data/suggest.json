@@ -14362,7 +14362,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-04T12:16:51+00:00",
+  "time": "2026-12-05T12:31:43+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14376,7 +14376,7 @@
     "dinosaurs in mexico news",
     "dinosaurs in mexico recent",
     "dinosaurs in mexico sighting",
-    "dinosaurs in mexico today"
+    "dinosaurs in mexico 2026 news"
    ],
    "what is dinosaurs in mexico": [
     "what is dinosaurs in mexico",
@@ -14408,10 +14408,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-21",
-    false
-   ],
    [
     "2026-11-22",
     false
@@ -14462,6 +14458,10 @@
    ],
    [
     "2026-12-04",
+    true
+   ],
+   [
+    "2026-12-05",
     true
    ]
   ]
