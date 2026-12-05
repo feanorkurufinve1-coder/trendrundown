@@ -1,27 +1,28 @@
 {
- "made": "2026-12-05T19:46:46+00:00",
+ "made": "2026-12-05T20:01:43+00:00",
  "days": [
-  "2026-12-01",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "pages": [
   {
-   "page": "/t/alexandra-eala",
+   "page": "/x/atlanta-dream",
    "clicks_3d": 0,
-   "impr_3d": 2,
-   "pos": 3.5,
+   "impr_3d": 4,
+   "pos": 4.7,
    "by_day": {
     "2026-12-03": 0,
-    "2026-12-04": 0
+    "2026-12-04": 0,
+    "2026-12-05": 0
    },
    "manual": false
   },
   {
-   "page": "/x/atlanta-dream",
+   "page": "/t/alexandra-eala",
    "clicks_3d": 0,
-   "impr_3d": 2,
-   "pos": 4.0,
+   "impr_3d": 3,
+   "pos": 3.2,
    "by_day": {
     "2026-12-03": 0,
     "2026-12-04": 0
@@ -31,7 +32,7 @@
   {
    "page": "/x/collin-sexton",
    "clicks_3d": 0,
-   "impr_3d": 2,
+   "impr_3d": 3,
    "pos": 5.5,
    "by_day": {
     "2026-12-03": 0,
@@ -42,11 +43,61 @@
   {
    "page": "/x/rot-weiss-essen",
    "clicks_3d": 0,
-   "impr_3d": 2,
+   "impr_3d": 3,
    "pos": 3.0,
    "by_day": {
     "2026-12-03": 0,
     "2026-12-04": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/t/chase-young",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 5.0,
+   "by_day": {
+    "2026-12-05": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/t/james-comey",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 4.0,
+   "by_day": {
+    "2026-12-05": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/t/jeffery-simmons",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 10.0,
+   "by_day": {
+    "2026-12-05": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/t/leonardo-dicaprio",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 3.0,
+   "by_day": {
+    "2026-12-05": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/t/mia-pohankova",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 9.0,
+   "by_day": {
+    "2026-12-05": 0
    },
    "manual": false
   }
