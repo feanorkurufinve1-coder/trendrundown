@@ -1,5 +1,5 @@
 {
- "made": "2026-12-05T07:31:45+00:00",
+ "made": "2026-12-05T07:47:04+00:00",
  "pages": 319,
  "summary": {
   "kind": {
@@ -19,7 +19,7 @@
    },
    "organization": {
     "pages": 16,
-    "with_impr_%": 19,
+    "with_impr_%": 12,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -33,10 +33,10 @@
    },
    "person": {
     "pages": 54,
-    "with_impr_%": 26,
+    "with_impr_%": 24,
     "top3_%": 2,
-    "clicks": 5,
-    "clicks_per_page": 0.09
+    "clicks": 3,
+    "clicks_per_page": 0.06
    },
    "place": {
     "pages": 16,
@@ -56,8 +56,8 @@
     "pages": 133,
     "with_impr_%": 14,
     "top3_%": 2,
-    "clicks": 1,
-    "clicks_per_page": 0.01
+    "clicks": 0,
+    "clicks_per_page": 0.0
    },
    "tool": {
     "pages": 1,
@@ -70,10 +70,10 @@
   "source": {
    "auto": {
     "pages": 284,
-    "with_impr_%": 17,
+    "with_impr_%": 15,
     "top3_%": 1,
-    "clicks": 6,
-    "clicks_per_page": 0.02
+    "clicks": 3,
+    "clicks_per_page": 0.01
    },
    "longtail": {
     "pages": 3,
@@ -121,10 +121,10 @@
    },
    "what": {
     "pages": 200,
-    "with_impr_%": 14,
-    "top3_%": 1,
-    "clicks": 1,
-    "clicks_per_page": 0.01
+    "with_impr_%": 13,
+    "top3_%": 0,
+    "clicks": 0,
+    "clicks_per_page": 0.0
    },
    "when": {
     "pages": 2,
@@ -142,10 +142,10 @@
    },
    "who": {
     "pages": 61,
-    "with_impr_%": 23,
+    "with_impr_%": 21,
     "top3_%": 2,
-    "clicks": 5,
-    "clicks_per_page": 0.08
+    "clicks": 3,
+    "clicks_per_page": 0.05
    },
    "why": {
     "pages": 16,
@@ -157,18 +157,18 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 296,
+    "pages": 299,
     "with_impr_%": 8,
     "top3_%": 1,
-    "clicks": 1,
+    "clicks": 0,
     "clicks_per_page": 0.0
    },
    "True": {
-    "pages": 23,
+    "pages": 20,
     "with_impr_%": 100,
-    "top3_%": 9,
-    "clicks": 5,
-    "clicks_per_page": 0.22
+    "top3_%": 5,
+    "clicks": 3,
+    "clicks_per_page": 0.15
    }
   }
  },
@@ -182,33 +182,14 @@
    "title_len": 64,
    "age_days": 27.1,
    "rival_exact": null,
-   "impr": 427,
-   "clicks": 5,
-   "best_pos": 7,
+   "impr": 246,
+   "clicks": 3,
+   "best_pos": 8.5,
    "title_matches_top_query": true,
    "top_queries": [
     "scott colom",
     "scott colom mississippi",
-    "scott colom positions"
-   ]
-  },
-  {
-   "slug": "telerally",
-   "title": "What is a telerally: Trump's tele-rallies before the midterms",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 61,
-   "age_days": 34.9,
-   "rival_exact": null,
-   "impr": 27,
-   "clicks": 1,
-   "best_pos": 1,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "what is a tele rally",
-    "telerally",
-    "telerallies"
+    "colom mississippi"
    ]
   },
   {
@@ -220,7 +201,7 @@
    "title_len": 65,
    "age_days": 32.6,
    "rival_exact": null,
-   "impr": 86,
+   "impr": 74,
    "clicks": 0,
    "best_pos": 8,
    "title_matches_top_query": true,
@@ -228,25 +209,6 @@
     "alberto aquilani",
     "aquilani",
     "sassuolo coach"
-   ]
-  },
-  {
-   "slug": "gen-z-regelt",
-   "title": "What is Gen Z regelt Germany? Youth protest group explained",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 59,
-   "age_days": 33.7,
-   "rival_exact": null,
-   "impr": 67,
-   "clicks": 0,
-   "best_pos": 6.3,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "gen z regelt",
-    "regelt",
-    "genz regelt"
    ]
   },
   {
@@ -258,9 +220,9 @@
    "title_len": 22,
    "age_days": 37.1,
    "rival_exact": null,
-   "impr": 57,
+   "impr": 46,
    "clicks": 0,
-   "best_pos": 9.9,
+   "best_pos": 9.8,
    "title_matches_top_query": false,
    "top_queries": [
     "what is nba player draft",
@@ -307,6 +269,25 @@
    ]
   },
   {
+   "slug": "gen-z-regelt",
+   "title": "What is Gen Z regelt Germany? Youth protest group explained",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 59,
+   "age_days": 33.7,
+   "rival_exact": null,
+   "impr": 35,
+   "clicks": 0,
+   "best_pos": 5.5,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "gen z regelt",
+    "regelt",
+    "genz regelt"
+   ]
+  },
+  {
    "slug": "japan-open-tennis",
    "title": "What is the Japan Open tennis tournament? Tokyo event guide",
    "kind": "event",
@@ -315,52 +296,14 @@
    "title_len": 59,
    "age_days": 35.0,
    "rival_exact": null,
-   "impr": 37,
+   "impr": 23,
    "clicks": 0,
-   "best_pos": 9,
+   "best_pos": 10,
    "title_matches_top_query": true,
    "top_queries": [
     "japan open tennis",
-    "japan open",
+    "tokyo tennis tournament",
     "tokyo open"
-   ]
-  },
-  {
-   "slug": "tri-series-cricket",
-   "title": "What is a tri-series in cricket?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 32,
-   "age_days": 37.0,
-   "rival_exact": null,
-   "impr": 28,
-   "clicks": 0,
-   "best_pos": 5,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what is tri series in cricket",
-    "tri series cricket",
-    "tri series means"
-   ]
-  },
-  {
-   "slug": "exhibition-game",
-   "title": "What is an exhibition game in basketball? UCLA's Nov. 2 opener",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 62,
-   "age_days": 31.7,
-   "rival_exact": null,
-   "impr": 26,
-   "clicks": 0,
-   "best_pos": 3.3,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what is an exhibition game in basketball",
-    "exhibition game basketball meaning",
-    "exhibition game basketball"
    ]
   },
   {
@@ -383,44 +326,6 @@
    ]
   },
   {
-   "slug": "mutual-option",
-   "title": "What does mutual option declined by player mean? Rays and Cedric Mullins, Oct. 3",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 80,
-   "age_days": 28.1,
-   "rival_exact": null,
-   "impr": 18,
-   "clicks": 0,
-   "best_pos": 5,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "what is a mutual option in baseball",
-    "mutual option mlb",
-    "mlb mutual option"
-   ]
-  },
-  {
-   "slug": "mississippi-senate-election",
-   "title": "Mississippi Senate election 2026 results: Hyde-Smith vs. Colom, Nov. 3",
-   "kind": "event",
-   "source": "auto",
-   "q_word": "none",
-   "title_len": 70,
-   "age_days": 31.7,
-   "rival_exact": null,
-   "impr": 18,
-   "clicks": 0,
-   "best_pos": 8,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "mississippi senate race when will it be called",
-    "mississippi senate race results when",
-    "2026 united states senate election in mississippi results"
-   ]
-  },
-  {
    "slug": "nasdaq-100",
    "title": "What is the Nasdaq 100? Index of 100 large non-financial firms",
    "kind": "term",
@@ -437,6 +342,63 @@
     "nasdaq 100 what is it",
     "what is nasdaq 100",
     "nasdaq100"
+   ]
+  },
+  {
+   "slug": "exhibition-game",
+   "title": "What is an exhibition game in basketball? UCLA's Nov. 2 opener",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 62,
+   "age_days": 31.7,
+   "rival_exact": null,
+   "impr": 17,
+   "clicks": 0,
+   "best_pos": 4,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "exhibition game basketball meaning",
+    "exhibition game basketball",
+    "what is an exhibition game in basketball"
+   ]
+  },
+  {
+   "slug": "tri-series-cricket",
+   "title": "What is a tri-series in cricket?",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 32,
+   "age_days": 37.0,
+   "rival_exact": null,
+   "impr": 16,
+   "clicks": 0,
+   "best_pos": 5,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "what is tri series in cricket",
+    "tri series means",
+    "tri series cricket"
+   ]
+  },
+  {
+   "slug": "telerally",
+   "title": "What is a telerally: Trump's tele-rallies before the midterms",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 61,
+   "age_days": 34.9,
+   "rival_exact": null,
+   "impr": 15,
+   "clicks": 0,
+   "best_pos": 1.7,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "what is a tele rally",
+    "telerally",
+    "what is telerallies"
    ]
   },
   {
@@ -459,22 +421,20 @@
    ]
   },
   {
-   "slug": "derby-della-madonnina",
-   "title": "What is the Derby della Madonnina? Milan vs Inter at San Siro",
-   "kind": "event",
+   "slug": "aj-dybantsa",
+   "title": "Who is AJ Dybantsa?",
+   "kind": "person",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 61,
-   "age_days": 34.7,
+   "q_word": "who",
+   "title_len": 19,
+   "age_days": 39.4,
    "rival_exact": null,
-   "impr": 10,
+   "impr": 7,
    "clicks": 0,
-   "best_pos": 9.1,
+   "best_pos": 23.1,
    "title_matches_top_query": true,
    "top_queries": [
-    "derby della madonnina",
-    "what is milan derby called",
-    "milan debry"
+    "aj dybantsa"
    ]
   },
   {
@@ -486,88 +446,33 @@
    "title_len": 35,
    "age_days": 36.0,
    "rival_exact": null,
-   "impr": 9,
+   "impr": 7,
    "clicks": 0,
    "best_pos": 57,
    "title_matches_top_query": false,
    "top_queries": [
     "toray pan pacific open schedule",
-    "toray pan",
-    "pan pacific open"
+    "pan pacific open",
+    "toray pan pacific open tennis"
    ]
   },
   {
-   "slug": "aj-dybantsa",
-   "title": "Who is AJ Dybantsa?",
-   "kind": "person",
+   "slug": "mississippi-senate-election",
+   "title": "Mississippi Senate election 2026 results: Hyde-Smith vs. Colom, Nov. 3",
+   "kind": "event",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 19,
-   "age_days": 39.4,
-   "rival_exact": null,
-   "impr": 8,
-   "clicks": 0,
-   "best_pos": 23.9,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "aj dybantsa"
-   ]
-  },
-  {
-   "slug": "senior-secured-debt",
-   "title": "What is senior secured debt?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 28,
-   "age_days": 37.4,
+   "q_word": "none",
+   "title_len": 70,
+   "age_days": 31.7,
    "rival_exact": null,
    "impr": 7,
    "clicks": 0,
-   "best_pos": 7,
+   "best_pos": 9,
    "title_matches_top_query": false,
    "top_queries": [
-    "senior secured lending",
-    "senior secured loans",
-    "senior secured debt meaning"
-   ]
-  },
-  {
-   "slug": "west-texas-intermediate",
-   "title": "What is West Texas Intermediate crude?",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 38,
-   "age_days": 35.7,
-   "rival_exact": null,
-   "impr": 6,
-   "clicks": 0,
-   "best_pos": 29.7,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "west texas interm",
-    "wti stands for",
-    "west texas intermediate"
-   ]
-  },
-  {
-   "slug": "generic-congressional-ballot",
-   "title": "What is the generic congressional ballot: party preference poll for 2026",
-   "kind": "term",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 72,
-   "age_days": 33.1,
-   "rival_exact": null,
-   "impr": 6,
-   "clicks": 0,
-   "best_pos": 7,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "what is generic congressional ballot",
-    "what is generic ballot",
-    "what is a generic ballot poll"
+    "when will mississippi senate race",
+    "mississippi senate race results when",
+    "mississippi senate race 2026 when will it be called"
    ]
   },
   {
@@ -590,22 +495,22 @@
    ]
   },
   {
-   "slug": "cyber-monday",
-   "title": "When is cyber monday: Nov. 30, 2026, the Monday after Thanksgiving",
+   "slug": "mutual-option",
+   "title": "What does mutual option declined by player mean? Rays and Cedric Mullins, Oct. 3",
    "kind": "term",
    "source": "auto",
-   "q_word": "when",
-   "title_len": 66,
-   "age_days": 25.1,
+   "q_word": "what",
+   "title_len": 80,
+   "age_days": 28.1,
    "rival_exact": null,
    "impr": 5,
    "clicks": 0,
-   "best_pos": 11,
+   "best_pos": 6,
    "title_matches_top_query": false,
    "top_queries": [
-    "cyber monday week",
-    "when is cyber monday this year",
-    "when is cyber monday 2024"
+    "mutual option mlb",
+    "what does mutual option declined by player mean",
+    "mutual option"
    ]
   },
   {
@@ -628,20 +533,59 @@
    ]
   },
   {
-   "slug": "jeffery-simmons",
-   "title": "Who is Jeffery Simmons?",
-   "kind": "person",
+   "slug": "cyber-monday",
+   "title": "When is cyber monday: Nov. 30, 2026, the Monday after Thanksgiving",
+   "kind": "term",
    "source": "auto",
-   "q_word": "who",
-   "title_len": 23,
-   "age_days": 36.7,
+   "q_word": "when",
+   "title_len": 66,
+   "age_days": 25.1,
    "rival_exact": null,
    "impr": 4,
    "clicks": 0,
-   "best_pos": 28.8,
+   "best_pos": 86,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "cyber monday week",
+    "when is cyber monday 2024"
+   ]
+  },
+  {
+   "slug": "senior-secured-debt",
+   "title": "What is senior secured debt?",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 28,
+   "age_days": 37.4,
+   "rival_exact": null,
+   "impr": 4,
+   "clicks": 0,
+   "best_pos": 7,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "senior secured lending",
+    "senior secured debt meaning",
+    "senior bond"
+   ]
+  },
+  {
+   "slug": "generic-congressional-ballot",
+   "title": "What is the generic congressional ballot: party preference poll for 2026",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 72,
+   "age_days": 33.1,
+   "rival_exact": null,
+   "impr": 4,
+   "clicks": 0,
+   "best_pos": 8,
    "title_matches_top_query": true,
    "top_queries": [
-    "jeffery simmons"
+    "what is generic congressional ballot",
+    "what is a generic ballot poll",
+    "what is a generic ballot"
    ]
   },
   {
@@ -662,77 +606,22 @@
    ]
   },
   {
-   "slug": "collin-sexton",
-   "title": "Who is Collin Sexton?",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 21,
-   "age_days": 37.1,
-   "rival_exact": null,
-   "impr": 3,
-   "clicks": 0,
-   "best_pos": 52,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "sexton"
-   ]
-  },
-  {
-   "slug": "riverchase-galleria",
-   "title": "What is the Riverchase Galleria?",
-   "kind": "other",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 32,
-   "age_days": 35.6,
-   "rival_exact": null,
-   "impr": 3,
-   "clicks": 0,
-   "best_pos": 26,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "riverchase galleria mall",
-    "riverchase galleria birmingham al",
-    "riverchase galleria"
-   ]
-  },
-  {
-   "slug": "payton-pritchard",
-   "title": "Who is Payton Pritchard: Celtics guard in the Oct. 26 win over Bulls",
-   "kind": "person",
-   "source": "auto",
-   "q_word": "who",
-   "title_len": 68,
-   "age_days": 35.3,
-   "rival_exact": null,
-   "impr": 3,
-   "clicks": 0,
-   "best_pos": 62,
-   "title_matches_top_query": false,
-   "top_queries": [
-    "pritcherd",
-    "pritchard celtics",
-    "pritchard"
-   ]
-  },
-  {
-   "slug": "tornado-watch-vs-warning",
-   "title": "Difference between tornado watch and tornado warning: watch means possible",
+   "slug": "west-texas-intermediate",
+   "title": "What is West Texas Intermediate crude?",
    "kind": "term",
    "source": "auto",
-   "q_word": "none",
-   "title_len": 74,
-   "age_days": 31.6,
+   "q_word": "what",
+   "title_len": 38,
+   "age_days": 35.7,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
-   "best_pos": 18,
+   "best_pos": 39,
    "title_matches_top_query": false,
    "top_queries": [
-    "what's the difference between tornado watch and warning",
-    "tornado warning vs watch",
-    "difference between a tornado watch and tornado warning"
+    "wti stands for",
+    "west texas intermediate",
+    "west texas interm"
    ]
   },
   {
@@ -742,7 +631,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 27.9,
+   "age_days": 28.0,
    "rival_exact": null,
    "impr": 3,
    "clicks": 0,
@@ -773,39 +662,74 @@
    ]
   },
   {
-   "slug": "champions-league-league-phase",
-   "title": "What is the Champions League league phase: Matchday 4 is Nov. 3, 2026",
-   "kind": "event",
+   "slug": "collin-sexton",
+   "title": "Who is Collin Sexton?",
+   "kind": "person",
    "source": "auto",
-   "q_word": "what",
-   "title_len": 69,
-   "age_days": 30.5,
+   "q_word": "who",
+   "title_len": 21,
+   "age_days": 37.1,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 67,
-   "title_matches_top_query": false,
+   "best_pos": 64,
+   "title_matches_top_query": true,
    "top_queries": [
-    "stages of champions league",
-    "champions league phase"
+    "sexton"
    ]
   },
   {
-   "slug": "hnry-stadium",
-   "title": "Where is Hnry Stadium in Wellington?",
-   "kind": "place",
+   "slug": "riverchase-galleria",
+   "title": "What is the Riverchase Galleria?",
+   "kind": "other",
    "source": "auto",
-   "q_word": "where",
-   "title_len": 36,
-   "age_days": 38.9,
+   "q_word": "what",
+   "title_len": 32,
+   "age_days": 35.6,
    "rival_exact": null,
    "impr": 2,
    "clicks": 0,
-   "best_pos": 20,
-   "title_matches_top_query": true,
+   "best_pos": 26,
+   "title_matches_top_query": false,
    "top_queries": [
-    "wellington hnry stadium",
-    "wellington cricket stadium"
+    "riverchase galleria mall",
+    "riverchase galleria"
+   ]
+  },
+  {
+   "slug": "payton-pritchard",
+   "title": "Who is Payton Pritchard: Celtics guard in the Oct. 26 win over Bulls",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
+   "title_len": 68,
+   "age_days": 35.3,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 62,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "pritcherd",
+    "pritchard"
+   ]
+  },
+  {
+   "slug": "derby-della-madonnina",
+   "title": "What is the Derby della Madonnina? Milan vs Inter at San Siro",
+   "kind": "event",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 61,
+   "age_days": 34.7,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 11,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "milan debry",
+    "derby della madonnina"
    ]
   },
   {
@@ -845,6 +769,24 @@
    ]
   },
   {
+   "slug": "tornado-watch-vs-warning",
+   "title": "Difference between tornado watch and tornado warning: watch means possible",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "none",
+   "title_len": 74,
+   "age_days": 31.6,
+   "rival_exact": null,
+   "impr": 2,
+   "clicks": 0,
+   "best_pos": 18,
+   "title_matches_top_query": true,
+   "top_queries": [
+    "tornado warning vs watch",
+    "difference between a tornado watch and tornado warning"
+   ]
+  },
+  {
    "slug": "wta-250",
    "title": "What is a WTA 250 tournament? Hong Kong and Memphis events explained?",
    "kind": "term",
@@ -880,37 +822,54 @@
    ]
   },
   {
-   "slug": "soleus-strain",
-   "title": "What is a soleus strain?",
-   "kind": "term",
+   "slug": "champions-league-league-phase",
+   "title": "What is the Champions League league phase: Matchday 4 is Nov. 3, 2026",
+   "kind": "event",
    "source": "auto",
    "q_word": "what",
-   "title_len": 24,
-   "age_days": 37.1,
+   "title_len": 69,
+   "age_days": 30.5,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 66,
-   "title_matches_top_query": false,
+   "best_pos": 67,
+   "title_matches_top_query": true,
    "top_queries": [
-    "soleus muscle strain"
+    "champions league phase"
    ]
   },
   {
-   "slug": "pyotr-kochetkov",
-   "title": "Who is Pyotr Kochetkov?",
+   "slug": "hnry-stadium",
+   "title": "Where is Hnry Stadium in Wellington?",
+   "kind": "place",
+   "source": "auto",
+   "q_word": "where",
+   "title_len": 36,
+   "age_days": 38.9,
+   "rival_exact": null,
+   "impr": 1,
+   "clicks": 0,
+   "best_pos": 30,
+   "title_matches_top_query": false,
+   "top_queries": [
+    "wellington cricket stadium"
+   ]
+  },
+  {
+   "slug": "jeffery-simmons",
+   "title": "Who is Jeffery Simmons?",
    "kind": "person",
    "source": "auto",
    "q_word": "who",
    "title_len": 23,
-   "age_days": 36.4,
+   "age_days": 36.7,
    "rival_exact": null,
    "impr": 1,
    "clicks": 0,
-   "best_pos": 24,
+   "best_pos": 28,
    "title_matches_top_query": true,
    "top_queries": [
-    "pyotr kochetkov"
+    "jeffery simmons"
    ]
   },
   {
@@ -962,23 +921,6 @@
    "title_matches_top_query": false,
    "top_queries": [
     "rivian r2 sales figures"
-   ]
-  },
-  {
-   "slug": "collins-english-dictionary",
-   "title": "What is Collins English Dictionary word of the year? \"Mogging\" for 2026",
-   "kind": "organization",
-   "source": "auto",
-   "q_word": "what",
-   "title_len": 71,
-   "age_days": 31.6,
-   "rival_exact": null,
-   "impr": 1,
-   "clicks": 0,
-   "best_pos": 8,
-   "title_matches_top_query": true,
-   "top_queries": [
-    "mogging collins dictionary"
    ]
   },
   {
@@ -1161,7 +1103,7 @@
    "source": "auto",
    "q_word": "where",
    "title_len": 38,
-   "age_days": 42.4,
+   "age_days": 42.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1761,7 +1703,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 22,
-   "age_days": 38.5,
+   "age_days": 38.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1776,7 +1718,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 49,
-   "age_days": 38.5,
+   "age_days": 38.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1941,7 +1883,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 36,
-   "age_days": 37.6,
+   "age_days": 37.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1957,6 +1899,21 @@
    "q_word": "where",
    "title_len": 26,
    "age_days": 37.6,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "soleus-strain",
+   "title": "What is a soleus strain?",
+   "kind": "term",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 24,
+   "age_days": 37.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2031,7 +1988,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 18,
-   "age_days": 36.5,
+   "age_days": 36.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2090,6 +2047,21 @@
    "kind": "place",
    "source": "auto",
    "q_word": "where",
+   "title_len": 23,
+   "age_days": 36.4,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "pyotr-kochetkov",
+   "title": "Who is Pyotr Kochetkov?",
+   "kind": "person",
+   "source": "auto",
+   "q_word": "who",
    "title_len": 23,
    "age_days": 36.4,
    "rival_exact": null,
@@ -2196,7 +2168,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 61,
-   "age_days": 34.8,
+   "age_days": 34.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2316,7 +2288,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 56,
-   "age_days": 33.5,
+   "age_days": 33.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2481,7 +2453,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 61,
-   "age_days": 32.0,
+   "age_days": 32.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2541,6 +2513,21 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 53,
+   "age_days": 31.6,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "collins-english-dictionary",
+   "title": "What is Collins English Dictionary word of the year? \"Mogging\" for 2026",
+   "kind": "organization",
+   "source": "auto",
+   "q_word": "what",
+   "title_len": 71,
    "age_days": 31.6,
    "rival_exact": null,
    "impr": 0,
@@ -2631,7 +2618,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 71,
-   "age_days": 31.2,
+   "age_days": 31.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2646,7 +2633,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 68,
-   "age_days": 31.2,
+   "age_days": 31.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2691,7 +2678,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 67,
-   "age_days": 30.7,
+   "age_days": 30.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2961,7 +2948,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 30.2,
+   "age_days": 30.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3126,7 +3113,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 29.9,
+   "age_days": 30.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3141,7 +3128,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 29.9,
+   "age_days": 30.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3231,7 +3218,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 29.7,
+   "age_days": 29.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3546,7 +3533,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 63,
-   "age_days": 28.7,
+   "age_days": 28.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3561,7 +3548,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 74,
-   "age_days": 28.7,
+   "age_days": 28.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3576,7 +3563,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 28.7,
+   "age_days": 28.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3591,7 +3578,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 65,
-   "age_days": 28.7,
+   "age_days": 28.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4071,7 +4058,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 54,
-   "age_days": 26.4,
+   "age_days": 26.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4101,7 +4088,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 26.3,
+   "age_days": 26.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4536,7 +4523,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 24.5,
+   "age_days": 24.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,

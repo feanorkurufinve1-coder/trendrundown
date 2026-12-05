@@ -1,5 +1,5 @@
 {
- "made": "2026-12-05T07:31:45+00:00",
+ "made": "2026-12-05T07:47:04+00:00",
  "days": [
   "2026-12-01",
   "2026-12-03",
@@ -9,40 +9,44 @@
   {
    "page": "/t/alexandra-eala",
    "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 5.0,
+   "impr_3d": 2,
+   "pos": 3.5,
    "by_day": {
-    "2026-12-03": 0
+    "2026-12-03": 0,
+    "2026-12-04": 0
    },
    "manual": false
   },
   {
    "page": "/x/atlanta-dream",
    "clicks_3d": 0,
-   "impr_3d": 1,
+   "impr_3d": 2,
    "pos": 4.0,
    "by_day": {
-    "2026-12-03": 0
+    "2026-12-03": 0,
+    "2026-12-04": 0
    },
    "manual": false
   },
   {
    "page": "/x/collin-sexton",
    "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 6.0,
+   "impr_3d": 2,
+   "pos": 5.5,
    "by_day": {
-    "2026-12-03": 0
+    "2026-12-03": 0,
+    "2026-12-04": 0
    },
    "manual": false
   },
   {
    "page": "/x/rot-weiss-essen",
    "clicks_3d": 0,
-   "impr_3d": 1,
+   "impr_3d": 2,
    "pos": 3.0,
    "by_day": {
-    "2026-12-03": 0
+    "2026-12-03": 0,
+    "2026-12-04": 0
    },
    "manual": false
   }
