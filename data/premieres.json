@@ -1,82 +1,7 @@
 {
- "made": "2026-12-04T12:32:28+00:00",
+ "made": "2026-12-05T00:34:32+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-04",
-   "show": "Love Is Blind: South Africa",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [
-    "Romance"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-04",
-   "summary": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
-   "url": "https://www.tvmaze.com/shows/96230/love-is-blind-south-africa",
-   "official": "https://www.netflix.com/title/81717936"
-  },
-  {
-   "date": "2026-12-04",
-   "show": "It's Florida, Man",
-   "season": 3,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Comedy"
-   ],
-   "network": "HBO",
-   "premiered": "2024-10-18",
-   "summary": "This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilari",
-   "url": "https://www.tvmaze.com/shows/80035/its-florida-man",
-   "official": "https://www.max.com/shows/its-florida-man/4c174782-6a46-4ee1-ba43-ed853194116b"
-  },
-  {
-   "date": "2026-12-04",
-   "show": "Selling Sunset",
-   "season": 10,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "Netflix",
-   "premiered": "2019-03-22",
-   "summary": "The elite real estate brokers at The Oppenheim Group sell the luxe life to affluent buyers in LA. The drama ramps up when a new agent joins the team.",
-   "url": "https://www.tvmaze.com/shows/41476/selling-sunset",
-   "official": "https://www.netflix.com/title/80223108"
-  },
-  {
-   "date": "2026-12-04",
-   "show": "The Devil's Hour",
-   "season": 3,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Thriller"
-   ],
-   "network": "Prime Video",
-   "premiered": "2022-10-28",
-   "summary": "The Devil's Hour tells the story of Lucy who wakes up by terrifying visions every night at exactly 3:33 AM, in the middle of the so-called devil's hour between 3 AM and 4 AM. Her eight-year-old son is withdrawn and emotionless. Her mother speaks to empty chairs. Her house is haunted by the echoes of a life that isn't her own. When Lucy's name is inexplicably connected to a string of brutal murders",
-   "url": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-   "official": "https://www.amazon.com/dp/B0B5LFBYJW"
-  },
-  {
-   "date": "2026-12-04",
-   "show": "Diary of a Wimpy Kid",
-   "season": 2026,
-   "new_series": false,
-   "type": "Animation",
-   "genres": [
-    "Comedy",
-    "Adventure",
-    "Children"
-   ],
-   "network": "Disney+",
-   "premiered": "2021-12-03",
-   "summary": "A series of animations based on the successful children's book series. ",
-   "url": "https://www.tvmaze.com/shows/71089/diary-of-a-wimpy-kid",
-   "official": null
-  },
   {
    "date": "2026-12-05",
    "show": "Lakefront Luxury",
@@ -128,6 +53,22 @@
    "summary": "Where does art come from? What motivates artists to create? What is the connection between creation and Creator? In this documentary series, painters, sculptors, photographers, illustrators, and other artists from different disciplines share how their personal faith sparks their creative spirit.",
    "url": "https://www.tvmaze.com/shows/57921/artful",
    "official": "https://www.byutv.org/artful"
+  },
+  {
+   "date": "2026-12-07",
+   "show": "Whiskin' It All with Ms. Pat",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "Comedy",
+    "Food"
+   ],
+   "network": "VH1",
+   "premiered": "2026-12-07",
+   "summary": "In Whiskin' It All with Ms. Pat, famous friends, fans, and family members step behind the counter to teach the notoriously bad cook how to prepare a dish from scratch. But what starts as a simple cooking lesson quickly turns into something much more entertaining, as kitchen mishaps give way to outrageous stories, unfiltered confessions, ruthless roasting and nonstop laughs. With each guest bringin",
+   "url": "https://www.tvmaze.com/shows/96301/whiskin-it-all-with-ms-pat",
+   "official": null
   },
   {
    "date": "2026-12-08",
