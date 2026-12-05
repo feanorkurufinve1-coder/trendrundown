@@ -1,11 +1,11 @@
 {
  "v": 3,
- "checked": "2026-12-05T10:17:11+00:00",
+ "checked": "2026-12-05T10:49:25+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-05T02:46:38.690Z",
-   "lastDownloaded": "2026-12-05T02:46:40.834Z",
+   "lastSubmitted": "2026-12-05T10:46:40.913Z",
+   "lastDownloaded": "2026-12-05T10:46:41.967Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
@@ -136,6 +136,18 @@
    "userCanonical": "https://trendrundown.com/x/cyber-monday"
   },
   {
+   "url": "/x/biggest-internet-trends-of-2026",
+   "at": "2026-12-05T10:49:12+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/biggest-memes-of-2026",
    "at": "2026-12-05T05:02:32+00:00",
    "verdict": "NEUTRAL",
@@ -149,7 +161,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-05T04:46:48+00:00",
+   "at": "2026-12-05T10:49:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -210,6 +222,18 @@
   {
    "url": "/x/is-leonida-a-real-place",
    "at": "2026-12-05T05:32:03+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/most-viral-moments-of-2026",
+   "at": "2026-12-05T10:49:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -676,7 +700,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-05T04:46:42+00:00",
+ "sm_at": "2026-12-05T10:49:06+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -685,7 +709,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 37,
+  "URL is unknown to Google": 39,
   "Crawled - currently not indexed": 13,
   "Discovered - currently not indexed": 2
  }
