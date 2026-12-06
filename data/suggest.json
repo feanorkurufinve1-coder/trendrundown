@@ -23898,7 +23898,7 @@
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-05T19:16:57+00:00",
+  "time": "2026-12-06T19:31:43+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -23951,11 +23951,15 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-05T19:16:58+00:00",
+  "time": "2026-12-06T19:31:44+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24000,11 +24004,15 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-05T19:16:59+00:00",
+  "time": "2026-12-06T19:31:45+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24050,6 +24058,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
