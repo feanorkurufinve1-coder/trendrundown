@@ -1,0 +1,18 @@
+{"time": "2026-12-06T22:37:00Z", "task": "early", "radar_made": "2026-12-06T21:57:59+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington (instagram)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "6 вариантов, +5 за сутки; расширенный поиск снова дал только подписи для Instagram и старые статьи — смысл комментария «Washington» не виден (седьмой раз)"},
+  {"subject": "is the spotify twin thing real / top fan", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "Wrapped, Audio Twin и Top Fan уже в живой странице"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla (моложе 2 дней)"},
+  {"subject": "why is everyone at the nfr wearing yellow / sec championship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "родео и студенческий футбол — спорт"},
+  {"subject": "what is a firing squad execution", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "новости, не интернет-тренд"},
+  {"subject": "why are people deleting / uninstalling fortnite", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только инструкции по удалению, причины-тренда не видно; сам финал есть в живой странице"},
+  {"subject": "viral obsession (game)", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "визуальная новелла на itch.io, вирусного объяснения не нашлось; игра, не мем"},
+  {"subject": "happy now / marlon died / fence loot / error code 267 / o algo now / sorry to tara the robot / code rot / obama 2028", "from": "early", "decision": "skipped", "reason": "unclear", "note": "разобраны в прошлых запусках (unclear / person_news / junk / taboo); нового сигнала нет"},
+  {"subject": "viral karen video / tiktok tio / grillos pickle dip / krampus / grinch / elf on the shelf", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "частные лица, товар, сезонное, неясное"},
+  {"subject": "marlyne barrett / michael jordan / arch manning / elizabeth smart / roscoe's / siloam springs tornado", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт, новости, погода"},
+  {"subject": "missive / teapot / grapevine / dispatch / water cooler / ihop", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "слова из словесных головоломок и аббревиатуры"},
+  {"subject": "дополнение: why-are-people-saying-hulk-is-on-dooms-side", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового про Халка нет (последний трейлер 23.11 о нём молчит) — не трогал"},
+  {"subject": "живая страница «сегодня»", "from": "search", "decision": "skipped", "reason": "weak", "note": "в США всё ещё воскресенье 6.12, новых пунктов нет — не трогал"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, fortnite infinite)", "greeter in gilla", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "in this town everyone gets a sweater (huss)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song"]
+}
