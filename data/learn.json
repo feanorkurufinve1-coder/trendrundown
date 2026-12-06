@@ -1,11 +1,11 @@
 {
- "made": "2026-12-06T06:32:27+00:00",
- "pages": 321,
+ "made": "2026-12-06T06:34:19+00:00",
+ "pages": 311,
  "summary": {
   "kind": {
    "event": {
-    "pages": 36,
-    "with_impr_%": 19,
+    "pages": 35,
+    "with_impr_%": 20,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -25,7 +25,7 @@
     "clicks_per_page": 0.0
    },
    "other": {
-    "pages": 34,
+    "pages": 33,
     "with_impr_%": 3,
     "top3_%": 0,
     "clicks": 0,
@@ -53,9 +53,9 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 134,
-    "with_impr_%": 13,
-    "top3_%": 1,
+    "pages": 126,
+    "with_impr_%": 14,
+    "top3_%": 2,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 34,
+    "pages": 24,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -106,7 +106,7 @@
     "clicks_per_page": 0.0
    },
    "is": {
-    "pages": 2,
+    "pages": 1,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -148,7 +148,7 @@
     "clicks_per_page": 0.05
    },
    "why": {
-    "pages": 17,
+    "pages": 8,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,8 +157,8 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 301,
-    "with_impr_%": 8,
+    "pages": 291,
+    "with_impr_%": 9,
     "top3_%": 1,
     "clicks": 0,
     "clicks_per_page": 0.0
@@ -3923,7 +3923,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 28.2,
+   "age_days": 28.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4253,7 +4253,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 57,
-   "age_days": 26.2,
+   "age_days": 26.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4403,7 +4403,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 25.7,
+   "age_days": 25.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4568,7 +4568,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 65,
-   "age_days": 25.3,
+   "age_days": 25.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4674,21 +4674,6 @@
    "q_word": "what",
    "title_len": 73,
    "age_days": 3.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "is-leonida-a-real-place",
-   "title": "Is Leonida a real place? GTA 6's fictional Florida, explained",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "is",
-   "title_len": 61,
-   "age_days": 27.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4877,21 +4862,6 @@
    "top_queries": []
   },
   {
-   "slug": "why-are-people-climbing-out-of-manholes",
-   "title": "Why are people climbing out of manholes in NYC? What police say",
-   "kind": "event",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 63,
-   "age_days": 9.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "why-are-people-heading-to-cinemas-in-cat-ears",
    "title": "Why are people heading to cinemas in cat ears? It's CatVideoFest",
    "kind": "term",
@@ -4899,21 +4869,6 @@
    "q_word": "why",
    "title_len": 64,
    "age_days": 12.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-saying-ao3-is-back",
-   "title": "Why are people saying AO3 is back? The fan fiction site returns",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 63,
-   "age_days": 19.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4937,21 +4892,6 @@
    "top_queries": []
   },
   {
-   "slug": "why-are-people-saying-dinosaurs-in-mexico",
-   "title": "Why are people saying dinosaurs in Mexico? A viral hoax, explained",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 66,
-   "age_days": 19.9,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "why-are-people-saying-gta-6-is-bad",
    "title": "Why are people saying GTA 6 is bad? The launch-day backlash",
    "kind": "term",
@@ -4967,21 +4907,6 @@
    "top_queries": []
   },
   {
-   "slug": "why-are-people-saying-gta-6-is-woke",
-   "title": "Why are people saying GTA 6 is woke? The review-bombing fight",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 61,
-   "age_days": 14.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "why-are-people-saying-hulk-is-on-dooms-side",
    "title": "Why are people saying Hulk is on Doom's side? The Encore scene",
    "kind": "term",
@@ -4989,21 +4914,6 @@
    "q_word": "why",
    "title_len": 62,
    "age_days": 4.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-saying-julia-stiles-went-to-juilliard",
-   "title": "Why are people saying Julia Stiles went to Juilliard? The DWTS joke",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 67,
-   "age_days": 18.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5048,22 +4958,7 @@
    "source": "manual",
    "q_word": "why",
    "title_len": 61,
-   "age_days": 4.1,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-saying-remember-november-2026-is-coming",
-   "title": "Why are people saying remember November 2026 is coming? A bear meme",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 67,
-   "age_days": 15.7,
+   "age_days": 4.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5079,51 +4974,6 @@
    "q_word": "why",
    "title_len": 62,
    "age_days": 14.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-throwing-mustard-at-lsu",
-   "title": "Why are people throwing mustard at LSU? A Lane Kiffin grudge",
-   "kind": "other",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 60,
-   "age_days": 13.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-trying-to-move-the-bean",
-   "title": "Why are people trying to move the Bean? The 7-inch joke, explained",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 66,
-   "age_days": 18.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "title": "Why are people wearing pajamas to Sunrise on the Reaping? Dawn shows",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "why",
-   "title_len": 68,
-   "age_days": 15.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
