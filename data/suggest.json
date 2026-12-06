@@ -24137,5 +24137,30 @@
     true
    ]
   ]
+ },
+ "internet-trends-this-week-2026-12-06": {
+  "time": "2026-12-06T14:04:07+00:00",
+  "query": "what's trending on the internet this week",
+  "in_suggest": false,
+  "suggest": {
+   "internet trends, nov. 30–dec. 6, 2026": [],
+   "what is internet trends, nov. 30–dec. 6, 2026": [],
+   "what's trending on the internet this week": [
+    "trending on the internet this week",
+    "what is trending in the market right now",
+    "whats trending right now"
+   ],
+   "what's trending internet this week": [
+    "what is trending online this week",
+    "what is trending in the market right now",
+    "what's trending on tv right now"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-06",
+    false
+   ]
+  ]
  }
 }

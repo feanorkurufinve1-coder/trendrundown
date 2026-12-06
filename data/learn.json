@@ -1,6 +1,6 @@
 {
- "made": "2026-12-06T14:01:55+00:00",
- "pages": 312,
+ "made": "2026-12-06T14:04:05+00:00",
+ "pages": 311,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 126,
+    "pages": 125,
     "with_impr_%": 13,
     "top3_%": 2,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 25,
+    "pages": 24,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -113,7 +113,7 @@
     "clicks_per_page": 0.0
    },
    "none": {
-    "pages": 25,
+    "pages": 24,
     "with_impr_%": 12,
     "top3_%": 4,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 294,
+    "pages": 293,
     "with_impr_%": 6,
     "top3_%": 0,
     "clicks": 0,
@@ -1445,7 +1445,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 40.7,
+   "age_days": 40.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1475,7 +1475,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 34,
-   "age_days": 40.7,
+   "age_days": 40.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2735,7 +2735,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 52,
-   "age_days": 31.7,
+   "age_days": 31.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4701,21 +4701,6 @@
    "q_word": "what",
    "title_len": 62,
    "age_days": 21.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-does-my-kid-mean-slang-guide",
-   "title": "Teen slang 2026: what does my kid mean? A parent's guide in plain English",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "none",
-   "title_len": 73,
-   "age_days": 7.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
