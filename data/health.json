@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-06T12:18:35+00:00",
+ "checked": "2026-12-06T12:47:03+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -221,9 +221,9 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-06T06:32:20+00:00",
+   "at": "2026-12-06T12:46:57+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -485,7 +485,7 @@
   },
   {
    "url": "/x/why-are-people-heading-to-cinemas-in-cat-ears",
-   "at": "2026-12-06T06:32:27+00:00",
+   "at": "2026-12-06T12:47:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -533,7 +533,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-06T06:32:14+00:00",
+   "at": "2026-12-06T12:46:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -721,8 +721,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 33,
+  "URL is unknown to Google": 32,
   "Crawled - currently not indexed": 15,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 8
  }
 }
