@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-06T04:02:08+00:00",
+   "at": "2026-12-06T10:17:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-06T04:02:14+00:00",
+   "at": "2026-12-06T10:17:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-12-06T04:02:01+00:00",
+   "at": "2026-12-06T10:16:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -622,9 +622,9 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-06T04:02:21+00:00",
+   "at": "2026-12-06T10:17:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -714,9 +714,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 34,
+  "URL is unknown to Google": 33,
   "Crawled - currently not indexed": 15,
-  "Discovered - currently not indexed": 5,
+  "Discovered - currently not indexed": 6,
   "error": 1
  }
 }
