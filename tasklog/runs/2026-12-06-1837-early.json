@@ -1,0 +1,16 @@
+{"time": "2026-12-06T18:37:00Z", "task": "early", "radar_made": "2026-12-06T18:21:05+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington on posts / instagram", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "8 вариантов, +4 за сутки, растёт; 4 поиска (общий, TikTok, точная фраза, «washington meme») дали только старый GIF-мем с Вашингтоном (2025) и подписи для Instagram — что значит комментарий «Washington», по-прежнему не видно (шестой раз)"},
+  {"subject": "is the spotify twin thing real / top fan", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "Spotify Wrapped, Audio Twin и Top Fan уже в живой странице"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "опечатка Gilla — наша страница what-is-the-greeter-in-gilla (моложе 2 дней, не дополнял)"},
+  {"subject": "what is the fortnite live event / end of fortnite / why are people deleting fortnite", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "страница Fortnite и живая страница; почему удаляют — источника снова нет"},
+  {"subject": "nfr wearing yellow / sec championship / utsa / firing squad / john wayne", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "спорт, новости, спор о реальном человеке"},
+  {"subject": "why is everyone keeping their kids home today", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "старый слух 17.11, не растёт"},
+  {"subject": "sorry to tara the robot / code rot / marlon died / o algo now / obama 2028", "from": "early", "decision": "skipped", "reason": "unclear", "note": "разобраны в прошлых запусках (unclear / late / person_news / taboo)"},
+  {"subject": "viral grillos pickle dip / tiktok tio / krampus / grinch / elf on the shelf", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "товар, неясное, сезонное"},
+  {"subject": "purple alert / craig conover / kirby smart / yellow mucus / manchester united / arch manning", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт, медицина, новости"},
+  {"subject": "дополнение: why-are-people-saying-you-cant-steal-cars-in-gta-6", "from": "search", "decision": "updated", "reason": "updated", "note": "патч 30.11 (Title Update 930.087.001) закрыл лазейку с импаунд-стоянкой — абзац, FAQ, ссылка Screen Rant", "slug": "why-are-people-saying-you-cant-steal-cars-in-gta-6"},
+  {"subject": "живая страница «сегодня»", "from": "search", "decision": "skipped", "reason": "weak", "note": "в США всё ещё воскресенье 6.12, новых пунктов нет — не трогал"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, fortnite infinite)", "greeter in gilla", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "in this town everyone gets a sweater (huss)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song"]
+}
