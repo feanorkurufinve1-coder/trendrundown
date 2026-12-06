@@ -1,46 +1,7 @@
 {
- "made": "2026-12-05T12:47:18+00:00",
+ "made": "2026-12-06T01:02:19+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-05",
-   "show": "Lakefront Luxury",
-   "season": 6,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "A&E",
-   "premiered": "2018-03-10",
-   "summary": "Lakefront Luxury is the ultimate escape from the hustle and bustle of the daily grind with stunning views, gorgeous waterfronts, and serene sunsets. With unlimited budgets and endless wish-lists, each episode takes you on a tour of three opulent properties, along with potential buyers, as they weigh their options and ultimately decide which home is the one for them.",
-   "url": "https://www.tvmaze.com/shows/37340/lakefront-luxury",
-   "official": "https://www.aetv.com/shows/lakefront-luxury"
-  },
-  {
-   "date": "2026-12-05",
-   "show": "Oceanfront Property Hunt",
-   "season": 3,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "A&E",
-   "premiered": "2025-01-18",
-   "summary": "Prospective buyers look to make their dream of living by the ocean a reality as they hunt for oceanfront properties along the Atlantic coastline.Who doesn't dream of living by the ocean? Oceanfront Property Hunt follows prospective buyers looking to purchase their first oceanfront home. Our buyers are families from all walks of life. In some episodes, we'll meet people looking for a unique fixer-u",
-   "url": "https://www.tvmaze.com/shows/81679/oceanfront-property-hunt",
-   "official": "https://www.aetv.com/shows/oceanfront-property-hunt"
-  },
-  {
-   "date": "2026-12-05",
-   "show": "CNN Heroes",
-   "season": 2026,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "CNN",
-   "premiered": "2007-12-06",
-   "summary": "CNN Heroes is an annual special where CNN salutes people in our world who have made an enormous positive impact in the past year.",
-   "url": "https://www.tvmaze.com/shows/9473/cnn-heroes",
-   "official": "http://www.cnn.com/specials/cnn-heroes"
-  },
   {
    "date": "2026-12-06",
    "show": "Artful",
@@ -267,6 +228,21 @@
    "summary": "The College Football Awards began with the inaugural presentation on 7 December 1991. In this annual event winners of several major NCAA college football awards are announced. There is a total of 11 awards that are present each year during this live telecast: Maxwell Award (most outstanding player), Chuck Bednarik Award (defensive player of the year), Biletnikoff Award (most outstanding wide recei",
    "url": "https://www.tvmaze.com/shows/9883/college-football-awards",
    "official": "http://espn.go.com/college-football/awards"
+  },
+  {
+   "date": "2026-12-12",
+   "show": "Heisman Trophy Presentation",
+   "season": 2026,
+   "new_series": false,
+   "type": "Award Show",
+   "genres": [
+    "Sports"
+   ],
+   "network": "ABC",
+   "premiered": "1977-12-08",
+   "summary": "The Heisman Trophy Presentation is an annual event that awards the greatest trophy in NCAA College Football history to the athlete designated as the most outstanding college football player in all of North America for the current season. Known initially as the DAC Trophy, it was first presented on 9 December 1935. Following the death of John Heisman in 1936, the DAC Trophy was renamed the Heisman ",
+   "url": "https://www.tvmaze.com/shows/8983/heisman-trophy-presentation",
+   "official": "http://espn.go.com/college-football/heisman/"
   },
   {
    "date": "2026-12-13",
