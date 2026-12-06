@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-06T15:02:24+00:00",
+ "checked": "2026-12-06T16:02:03+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -293,7 +293,7 @@
   },
   {
    "url": "/x/what-does-huss-mean",
-   "at": "2026-12-06T09:46:59+00:00",
+   "at": "2026-12-06T16:01:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -569,9 +569,9 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-woke",
-   "at": "2026-12-06T09:47:05+00:00",
+   "at": "2026-12-06T16:01:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -653,7 +653,7 @@
   },
   {
    "url": "/x/why-are-people-saying-rip-fiona",
-   "at": "2026-12-06T09:47:12+00:00",
+   "at": "2026-12-06T16:02:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -733,8 +733,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 33,
+  "URL is unknown to Google": 32,
   "Crawled - currently not indexed": 15,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 9
  }
 }
