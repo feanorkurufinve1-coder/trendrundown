@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-06T04:17:46+00:00",
+ "checked": "2026-12-06T04:47:45+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -449,15 +449,8 @@
   },
   {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
-   "at": "2026-12-05T22:40:34+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-06T04:47:38+00:00",
+   "error": "The read operation timed out"
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
@@ -605,7 +598,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-05T22:31:50+00:00",
+   "at": "2026-12-06T04:47:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -617,7 +610,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-05T22:31:57+00:00",
+   "at": "2026-12-06T04:47:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -653,7 +646,7 @@
   },
   {
    "url": "/x/why-are-people-saying-robert-pattinson-is-gen-z",
-   "at": "2026-12-05T22:40:40+00:00",
+   "at": "2026-12-06T04:47:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -721,8 +714,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 37,
+  "URL is unknown to Google": 36,
   "Crawled - currently not indexed": 15,
-  "Discovered - currently not indexed": 3
+  "Discovered - currently not indexed": 3,
+  "error": 1
  }
 }

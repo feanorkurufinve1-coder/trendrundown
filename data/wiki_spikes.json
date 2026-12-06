@@ -1,252 +1,315 @@
 {
- "made": "2026-12-05T22:31:57+00:00",
- "day": "2026-12-04",
+ "made": "2026-12-06T04:47:45+00:00",
+ "day": "2026-12-05",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Maatrubhumi: May War Rest in Peace",
-   "views": 162602,
-   "before": 25880,
-   "ratio": 6.3,
-   "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
+   "article": "Nidal Hasan",
+   "views": 525694,
+   "before": 94171,
+   "ratio": 5.6,
+   "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
   },
   {
-   "article": "Eetha",
-   "views": 90311,
-   "before": 21352,
-   "ratio": 4.2,
-   "url": "https://en.wikipedia.org/wiki/Eetha"
+   "article": "2009 Fort Hood shooting",
+   "views": 122878,
+   "before": 28735,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
   },
   {
-   "article": "Madan Mitra",
-   "views": 69503,
+   "article": "Mike Waltz",
+   "views": 115128,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Madan_Mitra"
+   "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
   },
   {
-   "article": "Johnson Wen",
-   "views": 64311,
+   "article": "UFC Fight Night: Adesanya vs. Kopylov",
+   "views": 107621,
+   "before": 8059,
+   "ratio": 13.4,
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov"
+  },
+  {
+   "article": "Blaise Metreweli",
+   "views": 101764,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Johnson_Wen"
+   "url": "https://en.wikipedia.org/wiki/Blaise_Metreweli"
   },
   {
-   "article": "Shinkichi Sakurada",
-   "views": 62714,
+   "article": "Marlyne Barrett",
+   "views": 99776,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shinkichi_Sakurada"
-  },
-  {
-   "article": "Justin Tucker",
-   "views": 59876,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Justin_Tucker"
-  },
-  {
-   "article": "John Bolton",
-   "views": 56193,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Bolton"
-  },
-  {
-   "article": "James Thornton (actor)",
-   "views": 54157,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Thornton_%28actor%29"
-  },
-  {
-   "article": "Joanna Page",
-   "views": 47325,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joanna_Page"
-  },
-  {
-   "article": "Panic Carefully",
-   "views": 46551,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Panic_Carefully"
-  },
-  {
-   "article": "Amarinder Singh",
-   "views": 43812,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Amarinder_Singh"
-  },
-  {
-   "article": "Samantha Morton",
-   "views": 38782,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Samantha_Morton"
-  },
-  {
-   "article": "Crocodylia",
-   "views": 38302,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Crocodylia"
-  },
-  {
-   "article": "Emma Watson",
-   "views": 36741,
-   "before": 9718,
-   "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/Emma_Watson"
-  },
-  {
-   "article": "Jay Bhanushali",
-   "views": 35337,
-   "before": 9191,
-   "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/Jay_Bhanushali"
-  },
-  {
-   "article": "Vithabai Bhau Mang Narayangaonkar",
-   "views": 35165,
-   "before": 10085,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Vithabai_Bhau_Mang_Narayangaonkar"
-  },
-  {
-   "article": "Murder of Abby Choi",
-   "views": 34242,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi"
-  },
-  {
-   "article": "Jonathan Anderson (fashion designer)",
-   "views": 34223,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_%28fashion_designer%29"
-  },
-  {
-   "article": "Jo Bachay Hain Sang Samait Lo",
-   "views": 34096,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jo_Bachay_Hain_Sang_Samait_Lo"
-  },
-  {
-   "article": "Sarov",
-   "views": 33020,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sarov"
-  },
-  {
-   "article": "Jaime Pressly",
-   "views": 28959,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jaime_Pressly"
-  },
-  {
-   "article": "Chris Columbus (filmmaker)",
-   "views": 28818,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chris_Columbus_%28filmmaker%29"
-  },
-  {
-   "article": "Matthew Rhys",
-   "views": 27621,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matthew_Rhys"
-  },
-  {
-   "article": "Matthew Stafford",
-   "views": 27569,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matthew_Stafford"
-  },
-  {
-   "article": "Ejaculation",
-   "views": 26883,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ejaculation"
+   "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
   },
   {
    "article": "Murder of Tara Lynn Grant",
-   "views": 26701,
-   "before": null,
-   "ratio": null,
+   "views": 93464,
+   "before": 26701,
+   "ratio": 3.5,
    "url": "https://en.wikipedia.org/wiki/Murder_of_Tara_Lynn_Grant"
   },
   {
-   "article": "Vrushakarma",
-   "views": 25779,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vrushakarma"
+   "article": "Bigg Boss (Hindi TV series) season 20",
+   "views": 72139,
+   "before": 21412,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
   },
   {
-   "article": "Train (2026 film)",
-   "views": 25439,
-   "before": 8194,
+   "article": "Jake Dickert",
+   "views": 68304,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+  },
+  {
+   "article": "Billie Holiday",
+   "views": 63502,
+   "before": 9041,
+   "ratio": 7.0,
+   "url": "https://en.wikipedia.org/wiki/Billie_Holiday"
+  },
+  {
+   "article": "Execution by firing squad",
+   "views": 62732,
+   "before": 12983,
+   "ratio": 4.8,
+   "url": "https://en.wikipedia.org/wiki/Execution_by_firing_squad"
+  },
+  {
+   "article": "Israel Adesanya",
+   "views": 60015,
+   "before": 12693,
+   "ratio": 4.7,
+   "url": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+  },
+  {
+   "article": "Miss Charm 2026",
+   "views": 57851,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Miss_Charm_2026"
+  },
+  {
+   "article": "Wake Forest University",
+   "views": 48243,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Wake_Forest_University"
+  },
+  {
+   "article": "Gio Lopez",
+   "views": 47689,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gio_Lopez"
+  },
+  {
+   "article": "Wake Forest Demon Deacons football",
+   "views": 47179,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Wake_Forest_Demon_Deacons_football"
+  },
+  {
+   "article": "Alexander Calder",
+   "views": 46378,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Alexander_Calder"
+  },
+  {
+   "article": "M110 Semi-Automatic Sniper System",
+   "views": 46252,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/M110_Semi-Automatic_Sniper_System"
+  },
+  {
+   "article": "John A. Bennett",
+   "views": 45084,
+   "before": 12147,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/John_A._Bennett"
+  },
+  {
+   "article": "Sachertorte",
+   "views": 42237,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sachertorte"
+  },
+  {
+   "article": "Wrestlepalooza (2026)",
+   "views": 40795,
+   "before": 13460,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
+  },
+  {
+   "article": "Arch Manning",
+   "views": 39802,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Arch_Manning"
+  },
+  {
+   "article": "Yaroslav Amosov",
+   "views": 38879,
+   "before": 9611,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Yaroslav_Amosov"
+  },
+  {
+   "article": "Fort Hood",
+   "views": 34202,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Fort_Hood"
+  },
+  {
+   "article": "Devon Dampier",
+   "views": 34131,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Devon_Dampier"
+  },
+  {
+   "article": "Tommy Castellanos",
+   "views": 33490,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tommy_Castellanos"
+  },
+  {
+   "article": "Chip Kelly",
+   "views": 33439,
+   "before": 8417,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Chip_Kelly"
+  },
+  {
+   "article": "Druski",
+   "views": 33032,
+   "before": 8856,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Druski"
+  },
+  {
+   "article": "Eddie Slovik",
+   "views": 31849,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Eddie_Slovik"
+  },
+  {
+   "article": "Julia Nesheiwat",
+   "views": 31504,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Julia_Nesheiwat"
+  },
+  {
+   "article": "Ian Machado Garry",
+   "views": 29117,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry"
+  },
+  {
+   "article": "Morgan Scalley",
+   "views": 29052,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Morgan_Scalley"
+  },
+  {
+   "article": "Emmanuel Emegha",
+   "views": 28806,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Emmanuel_Emegha"
+  },
+  {
+   "article": "Anwar al-Awlaki",
+   "views": 27700,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Anwar_al-Awlaki"
+  },
+  {
+   "article": "SEC Championship Game",
+   "views": 27534,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/SEC_Championship_Game"
+  },
+  {
+   "article": "Mountain Meadows Massacre",
+   "views": 27047,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mountain_Meadows_Massacre"
+  },
+  {
+   "article": "Isack Hadjar",
+   "views": 26227,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
+  },
+  {
+   "article": "Fort Hood shooting",
+   "views": 24890,
+   "before": 8066,
    "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Train_%282026_film%29"
+   "url": "https://en.wikipedia.org/wiki/Fort_Hood_shooting"
   },
   {
-   "article": "Nitrous (album)",
-   "views": 23891,
+   "article": "Darian Mensah",
+   "views": 22789,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nitrous_%28album%29"
+   "url": "https://en.wikipedia.org/wiki/Darian_Mensah"
   },
   {
-   "article": "Patrick Mahomes",
-   "views": 23543,
+   "article": "Alabama City, Alabama",
+   "views": 22578,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes"
+   "url": "https://en.wikipedia.org/wiki/Alabama_City%2C_Alabama"
   },
   {
-   "article": "Matrubhoomi",
-   "views": 23391,
+   "article": "Strictly Come Dancing series 24",
+   "views": 22052,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matrubhoomi"
+   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
   },
   {
-   "article": "Mary Celeste",
-   "views": 22457,
+   "article": "Cooper Manning",
+   "views": 21790,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+   "url": "https://en.wikipedia.org/wiki/Cooper_Manning"
   },
   {
-   "article": "Mookuthi Amman 2",
-   "views": 22425,
+   "article": "Final Battle (2026)",
+   "views": 21124,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mookuthi_Amman_2"
+   "url": "https://en.wikipedia.org/wiki/Final_Battle_%282026%29"
   },
   {
-   "article": "Andy Reid",
-   "views": 21752,
+   "article": "Rent (musical)",
+   "views": 20087,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andy_Reid"
-  },
-  {
-   "article": "Jena Six",
-   "views": 20176,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jena_Six"
+   "url": "https://en.wikipedia.org/wiki/Rent_%28musical%29"
   }
  ]
 }
