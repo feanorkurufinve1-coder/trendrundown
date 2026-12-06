@@ -1,0 +1,21 @@
+{"time": "2026-12-06T14:00:00Z", "task": "evening", "radar_made": "2026-12-06T09:58:20+00:00",
+ "looked_at": [
+  {"subject": "why are people saying washington on instagram", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "7 вариантов, +5 за сутки; 4 поиска (общий, TikTok, точная фраза) дали только пост в Threads «комментируй имя без контекста» и старые мемы с Вашингтоном — что значит, не видно"},
+  {"subject": "what does hot wine mean / wine is hot gta 6", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "вопрос игроков о механике GTA 6"},
+  {"subject": "why is everyone at the nfr wearing yellow", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "родео NFR — спорт"},
+  {"subject": "what is the sec championship game / last sec championship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "студенческий футбол"},
+  {"subject": "what is the fortnite live event", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "финал 5.12 есть в странице Fortnite, живой странице, обзоре недели и итогах года"},
+  {"subject": "tiktok for business email / what is bitcoin / roblox plus", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "письма-мошенники, деньги, покупка"},
+  {"subject": "what is the john wayne controversy", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "спор о реальном человеке"},
+  {"subject": "happy now", "from": "early", "decision": "skipped", "reason": "unclear", "note": "разобран в прошлых запусках, нового не нашлось"},
+  {"subject": "why are people rooting for dr doom", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "часть сюжета Avengers: Doomsday (страницы про Hulk и Cillian Murphy); упомянут в обзоре недели"},
+  {"subject": "why was the beach wet seaweed joke explained", "from": "question_groups", "decision": "skipped", "reason": "unclear", "note": "старый каламбур, вирусного всплеска в поиске не видно"},
+  {"subject": "why are people keeping caracals as pets", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "только старые статьи о каракалах, нового тренда нет"},
+  {"subject": "krampus / krampusnacht", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "сезонный праздник, связан с Днём святого Николая"},
+  {"subject": "margot robbie now / arch manning / manchester united bus / vergil ortiz", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт"},
+  {"subject": "teapot slang / missive meaning / tabloid definition", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "слова из словесных головоломок"},
+  {"subject": "обзор недели 30 нояб–6 дек", "from": "search", "decision": "written", "reason": "written", "note": "8 трендов: Fortnite/Drake, угон в GTA 6, Greeter, Wrapped, Doomsday, two apples, goodbye GTA 5, свитер-ремикс huss", "slug": "internet-trends-this-week-2026-12-06"},
+  {"subject": "итоги года + гид для родителей", "from": "search", "decision": "updated", "reason": "updated", "note": "most-viral-moments +Drake=Captain X; biggest-memes +One Day Little Viking; tiktok-trends — декабрь; гид: +4 слова, убран пункт про болезнь блогерши IBella (правило 03.12). Google Year in Search 2026, Meme of the Year KYM, слово года M-W ещё не вышли"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, fortnite infinite)", "greeter in gilla", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "in this town everyone gets a sweater (huss)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song"]
+}

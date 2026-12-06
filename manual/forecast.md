@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 6 дек, вечер (health.json: 56 URL — в индексе 1, 15 Crawled – not indexed, 8 Discovered, 32 неизвестны Google; GA 5 дек: ChatGPT 33, Google 6):
+  - ChatGPT за 7 дней: /trends 47, обзор 29 нояб 31, biggest-memes-of-2026 23, обзор среды 2 дек 22, живая «сегодня» 22, Jupiter 11, greeter-in-gilla 9 — за 1 день (написали 5 дек первыми: KYM и СМИ нет; сюжет стал high уже после выхода страницы), jason-two-apples 6, tiktok-trends-of-2026 6. you-cant-steal-cars (4 дек, гайды по угону уже были) — 10 прямых, 0 из ChatGPT.
+  - Радар 6 дек (09:58 UTC): high без covered — «washington on instagram» (растёт, 7 вариантов, но смысл не найден за 4 запуска), остальное спорт/игровые вопросы/деньги/люди. Новых страниц трендов нет — только обзор недели 30 нояб–6 дек; итоги года дополнены (Drake = Captain X, One Day Little Viking, ремикс huss со свитерами).
 - 5 дек, вечер (health.json: 55 URL — в индексе 1, 13 Crawled – not indexed, 2 Discovered, 39 неизвестны Google; GA 4 дек: ChatGPT 50 — рекорд, Google 5):
   - ChatGPT за 7 дней: /trends 41, обзор 29 нояб 31, обзор среды 2 дек 22, живая «сегодня» 17, итоги biggest-memes-of-2026 13 (страница 3 дек), Jupiter Incident 10 (были первыми, сюжет high), jason-two-apples 6, tiktok-trends-of-2026 6. Обзоры, живая страница и итоги года дают почти весь рост; новые тренды, где KYM/СМИ были раньше (GTA-кражи машин, goodbye GTA 5), из ChatGPT ≈0.
   - Радар 5 дек: 1 сюжет high — «tiktok for business email» (письма-мошенничество, не тренд); medium — те же, что весь день. Новое за сутки почти всё — люди, спорт, товары. Взяли только «what is the greeter in gilla» (подсказка YouTube 5 дек; слух о призраке в новой VR-игре Gilla, статей нет — шанс быть первыми). Второй и третий тренд не набрались.
