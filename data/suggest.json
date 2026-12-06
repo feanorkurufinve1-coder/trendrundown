@@ -23436,7 +23436,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-02": {
-  "time": "2026-12-05T14:31:52+00:00",
+  "time": "2026-12-06T14:46:41+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -23468,6 +23468,10 @@
    ],
    [
     "2026-12-05",
+    false
+   ],
+   [
+    "2026-12-06",
     false
    ]
   ]
@@ -23568,7 +23572,7 @@
   ]
  },
  "what-is-the-jason-two-apples-meme": {
-  "time": "2026-12-05T14:31:54+00:00",
+  "time": "2026-12-06T14:46:42+00:00",
   "query": "what is the jason two apples meme",
   "in_suggest": false,
   "suggest": {
@@ -23591,6 +23595,10 @@
    ],
    [
     "2026-12-05",
+    false
+   ],
+   [
+    "2026-12-06",
     false
    ]
   ]
