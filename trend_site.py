@@ -4202,6 +4202,16 @@ p.dc::first-letter{float:left;font:400 64px/.82 "League Gothic","Oswald",Impact,
 .now{font:15px/1.55 "Literata",Georgia,serif;margin:-4px 4px 16px;padding:0 0 10px;border-bottom:1px solid var(--soft)}
 .now b{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin-right:4px}
 .now a{white-space:normal;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+/* 06.12: ссылки внутри текста статьи видны (раньше были того же цвета без подчёркивания — читатель не понимал, что можно нажать) */
+article p:not(.meta) a,article li a,.box a{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:3px}
+/* 06.12: страницы-списки — пункт: название заголовком, текст, «First radar signal» мелко, ссылка на подробную страницу */
+.lst{margin:4px 0 8px}
+.li{padding:0 0 12px;margin:0 0 4px;border-bottom:1px solid var(--soft)}
+.li h3{margin:16px 0 6px;font-size:27px}
+.li p{margin:0 0 .55em}
+.li p.li-sig{font:italic 13px/1.4 "Old Standard TT",serif;color:var(--muted);margin:0 0 .35em}
+.li p.li-go{margin:.25em 0 .2em;font:700 16px/1.45 "Literata",Georgia,serif}
+.li p.li-go a{text-decoration-thickness:2px;text-underline-offset:4px}
 .list{list-style:none;padding:0;margin:0}
 .list li{padding:8px 0;border-bottom:1px solid var(--soft);break-inside:avoid}
 .list .src{font:700 10.5px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em}
@@ -4381,7 +4391,7 @@ def _page(title, desc, body, path, depth, extra_head="", og_img=""):
 <style>{CSS}</style>{ga_snippet()}{"" if path in NO_ADS else ads_head()}{extra_head}{'<meta name="robots" content="noindex,follow">' if path.replace(".html", "") in NOINDEX and "noindex" not in extra_head else ""}</head><body><div class="wrap">
 <header class="top"><div class="mast"><div class="ear">Late Edition<b>Every Trend</b>Explained around the clock</div>
 <div><a class="brand" href="{up}index.html">The Trend Rundown</a><div class="motto">“{E(TAGLINE)}”</div></div>
-<div class="ear">Price<b>Free</b>All the news America searches</div></div>
+<div class="ear">Price<b>Free</b>All the trends America searches</div></div>
 <div class="dateline"><span>Vol. I · No. {issue_no()}</span><span>{E(today_line())}</span><span>United States Edition · Price: Free</span></div>
 <nav><a href="{up}index.html">{"Front page" if AUTO_PAGES_OFF else "Trending now"}</a>{f'<a href="{up}news.html">News</a>' if HAS_NEWS else ''}{f'<a href="{up}cast.html">Cast guides</a>' if HAS_CAST else ''}{f'<a href="{up}trends.html">Internet trends</a>' if HAS_TRENDS else ''}{f'<a href="{up}explained.html">Explained</a>' if HAS_EXPLAINED else ''}{"".join(f'<a href="{up}c/{c}.html">{E(CATS[c])}</a>' for c in NAV_CATS)}{"" if AUTO_PAGES_OFF else f'<a href="{up}archive.html">Archive</a>'}</nav></header>
 {body}
@@ -5082,6 +5092,73 @@ def related_explainers(x, k=5):
     return [y for sc, _, y in scored if sc >= 3][:k]       # только по той же теме; чужие темы не предлагаем
 
 
+_MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+_ABBR_END = re.compile(r"(?:\b(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|St|vs|No|Inc|Jr|Sr|etc)|U\.S|U\.K|D\.C)\.[\"”’)]?$")
+
+
+def split_list(paras):
+    """06.12: страницы-списки (обзоры недели, «сегодня», итоги года) — пункты «1. Название. Текст…» или «January. Текст…».
+    Возвращает (абзацы до списка, пункты, абзацы после) или None, если это не список (меньше 3 пунктов)."""
+    num = [bool(re.match(r"\s*\d{1,2}[.)]\s+\S", p)) for p in paras]
+    mon = [bool(re.match(rf"\s*(?:{_MONTHS})(?:,? so far)?[.:]\s+\S", p)) for p in paras]
+    flags = num if sum(num) >= 3 else mon if sum(mon) >= 3 else None
+    if not flags:
+        return None
+    first = flags.index(True)
+    last = len(flags) - 1 - flags[::-1].index(True)
+    items = []
+    for p, f in zip(paras[first:last + 1], flags[first:last + 1]):
+        if f or not items:
+            items.append(p)
+        else:
+            items[-1] += "\n\n" + p           # абзац внутри списка без номера — продолжение пункта
+    return paras[:first], items, paras[last + 1:]
+
+
+def list_item_html(p, own_links):
+    """Пункт списка: название жирным заголовком, текст, «First radar signal» мелко, ссылка на нашу подробную страницу — заметной кнопкой."""
+    p = p.strip()
+    n = ""
+    m = re.match(r"(\d{1,2})[.)]\s+", p)
+    if m:
+        n, p = m.group(1), p[m.end():]
+    links = []
+    m = re.search(r"\s*(?:Full explainers?|Our explainers?|Explainers?|Read more)\s*:\s*((?:https://trendrundown\.com/x/[a-z0-9-]+"
+                  r"(?:\s*(?:,|and|&)\s*)?)+)\.?\s*$", p)
+    if m:
+        links = re.findall(r"https://trendrundown\.com/x/([a-z0-9-]+)", m.group(1))
+        p = p[:m.start()].rstrip()
+    sig = ""
+    m = re.search(r"\s*First radar signal:\s*([A-Z][a-z]{2,8}\.? \d{1,2}(?:, \d{4})?)\.?", p)
+    if m:
+        sig = m.group(1)
+        p = (p[:m.start()] + p[m.end():]).strip()
+    title = ""
+    m = re.match(rf"((?:{_MONTHS})(?:,? so far)?)[.:]\s+", p) if not n else None
+    if m:
+        title, p = m.group(1), p[m.end():]
+    else:
+        for m in re.finditer(r"[.!?][\"”’)]?(?=\s+[\"“A-Z0-9])", p):
+            cand = p[:m.end()].strip()
+            if (_ABBR_END.search(cand) or cand.count('"') % 2 or cand.count("“") > cand.count("”")
+                    or p[max(0, m.start() - 1):m.start()] == "."):          # сокращение, незакрытая кавычка или многоточие
+                continue
+            if len(cand) <= 100:
+                title, p = cand, p[m.end():].strip()
+            break
+        title = re.sub(r"\.([\"”’]?)$", r"\1", title)
+    parts = [f'<h3>{(E(n) + ". ") if n else ""}{E(title)}</h3>' if (title or n) else ""]
+    parts += [f"<p>{own_links(E(q))}</p>" for q in p.split("\n\n") if q.strip()]
+    if sig:
+        parts.append(f'<p class="li-sig">First radar signal: {E(sig.rstrip("."))}</p>')
+    for s_ in dict.fromkeys(links):
+        y = EXPLAINERS.get(s_)
+        if y:
+            q = y["title"].split("?")[0] + "?" if "?" in y["title"] else y["title"]
+            parts.append(f'<p class="li-go"><a href="{E(y["slug"])}.html">Full explainer: {E(q)} →</a></p>')
+    return '<div class="li">' + "".join(parts) + "</div>"
+
+
 def build_explainer(x, topics):
     news = [topics[s] for s in reversed(x.get("topics", [])) if s in topics]
     x = dict(x)
@@ -5139,17 +5216,31 @@ def build_explainer(x, topics):
     if im.get("file"):
         ld[0]["image"] = SITE_URL + "/" + im["file"]
         head = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+    audio_x = audio_player("x/" + x["slug"], ". ".join([x["title"], x["answer"], x.get("in_the_news", ""), x["body"]]))
+    lst = split_list([p for p in x["body"].split("\n\n") if p.strip()]) if x.get("manual") else None
+    if lst:
+        # 06.12 (решение владельца, «если упадут просмотры — вернём»): у страниц-списков сам список сразу под коротким ответом,
+        # названия пунктов — заголовками, ссылка на подробную страницу — отдельной строкой; «как составлен список»,
+        # картинка и «Listen» — ниже списка. Раньше на телефоне список начинался только на третьем экране.
+        pre, items, post = lst
+        about = ([x["in_the_news"]] if x["in_the_news"].strip() else []) + pre
+        main_x = ('<div class="lst">' + "".join(list_item_html(p, own_links) for p in items) + "</div>"
+                  + "".join(f"<p>{own_links(E(p))}</p>" for p in post) + ad("in_article")
+                  + (("<h2>About this list</h2>" + "".join(f"<p>{own_links(E(p))}</p>" for p in about)) if about else "")
+                  + hero_x + audio_x)
+    else:
+        main_x = f"""{hero_x}
+{audio_x}
+{("<h2>" + ("Why people are talking about it" if x.get("trend") else "Why it's in the news") + "</h2><p>" + E(x["in_the_news"]) + "</p>") if x["in_the_news"].strip() else ""}
+{('<ul class="list">' + newslist + '</ul>') if newslist and not AUTO_PAGES_OFF else ''}
+{ad("in_article")}
+<h2>Background</h2>{paras}"""
     body = f"""<article>
 <p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
 {trending_now(x) if x.get("manual") else ""}
-{hero_x}
-{audio_player("x/" + x["slug"], ". ".join([x["title"], x["answer"], x.get("in_the_news", ""), x["body"]]))}
-{("<h2>" + ("Why people are talking about it" if x.get("trend") else "Why it's in the news") + "</h2><p>" + E(x["in_the_news"]) + "</p>") if x["in_the_news"].strip() else ""}
-{('<ul class="list">' + newslist + '</ul>') if newslist and not AUTO_PAGES_OFF else ''}
-{ad("in_article")}
-<h2>Background</h2>{paras}
+{main_x}
 {radar_box(x) if x.get("trend") else ''}
 {('<h2>What people are asking</h2>' + faq_html) if faq_html else ''}
 {('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else ''}
