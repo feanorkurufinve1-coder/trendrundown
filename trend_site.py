@@ -2575,8 +2575,16 @@ def ga_fetch(store):
     # 04.12: и сразу после полуночи по Нью-Йорку (часовой пояс ресурса GA) — чтобы вчерашний день США
     # был полным к утреннему обновлению панели владельца «Статистика TrendRundown»
     new_day = to_et(datetime.now(timezone.utc))[0].date() != to_et(datetime.fromisoformat(last))[0].date()
-    if not raw or not GA_PROPERTY or (hours_since(last) < 6 and not new_day):
+    # 06.12: «обнови сейчас» — файл data/ga_now.txt: забираем Analytics на ближайшем проходе, файл удаляем
+    now_path = os.path.join(HERE, "data", "ga_now.txt")
+    force = os.path.exists(now_path)
+    if not raw or not GA_PROPERTY or (hours_since(last) < 6 and not new_day and not force):
         return
+    if force:
+        try:
+            os.remove(now_path)
+        except OSError:
+            pass
     tok = gsc_token(json.loads(raw), "https://www.googleapis.com/auth/analytics.readonly")
     url = f"https://analyticsdata.googleapis.com/v1beta/properties/{GA_PROPERTY}:runReport"
     def run(dims, mets, days=30, limit=1000, order=None):
@@ -2615,6 +2623,13 @@ def ga_fetch(store):
                                                   7, 1000, "screenPageViews") if r[0] != r[1]][:200]
         except Exception as e:
             log(f"GA переходы: {e}")
+        try:
+            # 06.12: на какие страницы входят люди по дням (страница входа × канал) — какие страницы ChatGPT и поиск
+            # дают ссылкой и с какого дня; и страны по дням — чтобы отделять роботов (Сингапур, 0 секунд чтения) от людей
+            ga["landing_day_30d"] = run(["date", "landingPage", "sessionDefaultChannelGroup"], m, 30, 5000)
+            ga["country_day_30d"] = run(["date", "country", "sessionDefaultChannelGroup"], m, 30, 5000)
+        except Exception as e:
+            log(f"GA страницы входа: {e}")
         try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
