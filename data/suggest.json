@@ -21129,7 +21129,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-05T14:46:48+00:00",
+  "time": "2026-12-06T15:02:31+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21198,11 +21198,15 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-05T14:46:55+00:00",
+  "time": "2026-12-06T15:02:36+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -21262,11 +21266,15 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-05T14:46:56+00:00",
+  "time": "2026-12-06T15:02:38+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -21322,6 +21330,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
@@ -21655,7 +21667,7 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-05T14:46:47+00:00",
+  "time": "2026-12-06T15:02:29+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -21731,6 +21743,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
@@ -22016,7 +22032,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-05T14:46:44+00:00",
+  "time": "2026-12-06T15:02:27+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -22061,13 +22077,17 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-05T14:46:50+00:00",
+  "time": "2026-12-06T15:02:32+00:00",
   "query": "why are people saying cillian murphy is dr doom",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "cillian murphy doctor doom theory": [
     "cillian murphy doctor doom theory",
@@ -22083,13 +22103,7 @@
     "is cillian murphy in the mask",
     "does cillian murphy have any social media"
    ],
-   "why are people saying cillian murphy is dr doom": [
-    "why are people saying cillian murphy is dr doom",
-    "is cillian murphy ill",
-    "is cillian murphy religious",
-    "is dr doom good or evil",
-    "is cillian murphy in marvel"
-   ],
+   "why are people saying cillian murphy is dr doom": [],
    "people saying cillian murphy dr doom": []
   },
   "history": [
@@ -22124,6 +22138,10 @@
    [
     "2026-12-05",
     true
+   ],
+   [
+    "2026-12-06",
+    false
    ]
   ]
  },
@@ -22464,7 +22482,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-05T14:46:42+00:00",
+  "time": "2026-12-06T15:02:25+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22508,6 +22526,10 @@
    ],
    [
     "2026-12-05",
+    false
+   ],
+   [
+    "2026-12-06",
     false
    ]
   ]
@@ -22849,7 +22871,7 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-05T14:46:43+00:00",
+  "time": "2026-12-06T15:02:26+00:00",
   "query": "new slang november 2026",
   "in_suggest": false,
   "suggest": {
@@ -22881,11 +22903,15 @@
    [
     "2026-12-05",
     false
+   ],
+   [
+    "2026-12-06",
+    false
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-05T14:46:51+00:00",
+  "time": "2026-12-06T15:02:34+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -22928,6 +22954,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
@@ -23224,7 +23254,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-05T14:46:45+00:00",
+  "time": "2026-12-06T15:02:28+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23252,11 +23282,15 @@
    [
     "2026-12-05",
     false
+   ],
+   [
+    "2026-12-06",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-05T14:46:53+00:00",
+  "time": "2026-12-06T15:02:35+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23289,6 +23323,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
