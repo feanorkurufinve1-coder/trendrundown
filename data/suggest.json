@@ -23855,7 +23855,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-05T18:47:02+00:00",
+  "time": "2026-12-06T19:01:43+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -23889,6 +23889,10 @@
    ],
    [
     "2026-12-05",
+    true
+   ],
+   [
+    "2026-12-06",
     true
    ]
   ]
