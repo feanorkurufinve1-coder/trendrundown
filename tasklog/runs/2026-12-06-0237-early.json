@@ -1,0 +1,15 @@
+{"time": "2026-12-06T02:37:00Z", "task": "early", "radar_made": "2026-12-06T01:57:54+00:00",
+ "looked_at": [
+  {"subject": "why are people saying washington on instagram", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "5 вариантов, +4 за сутки; нашёл только пост в Threads с призывом писать имя в комментариях «без контекста» — откуда и что значит «Washington», не видно (четвёртый раз)"},
+  {"subject": "what is the john wayne controversy / why are people cancelling john wayne", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "спор о реальном человеке, не мем"},
+  {"subject": "what is the fortnite live event / new battle pass", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "событие 5.12 уже дописано в страницу Fortnite и в живую страницу; новый боевой пропуск — не тренд"},
+  {"subject": "what does hot wine mean / tiktok for business email / roblox plus / sec championship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "игра, письма-мошенники, покупка, спорт"},
+  {"subject": "why are people saying don't eat the chicken and don't eat the pizza", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только старые мемы про еду"},
+  {"subject": "what is the jackpot effect", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске только казино и лотереи, тренда не видно"},
+  {"subject": "is the movie in home alone real", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "сезонный вопрос о фильме, одна подсказка"},
+  {"subject": "what is a bub ×6", "from": "question_groups", "decision": "skipped", "reason": "late", "note": "давнее слово, есть в словарях"},
+  {"subject": "purple alert / larp / npc / pnc bank / tornado / manchester united / billie holiday / jude law / tell me lies", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "новости, люди, давний сленг, спорт, сериал, погода"},
+  {"subject": "happy now / marlon died / o algo now / obama 2028 / nancy guthrie", "from": "early", "decision": "skipped", "reason": "unclear", "note": "разобраны в прошлых запусках (unclear / person_news / политика)"},
+  {"subject": "дополнение: why-are-people-saying-hulk-is-on-dooms-side", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового подтверждённого нет — только слухи до премьеры 18.12; живую страницу не трогал: в США всё ещё суббота 5.12, пункты не изменились"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, fortnite infinite)", "greeter in gilla", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "in this town everyone gets a sweater (huss)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song"]}
