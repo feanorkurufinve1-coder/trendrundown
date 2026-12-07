@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 7 дек, вечер (health.json: 57 URL — в индексе 1, 15 Crawled – not indexed, 10 Discovered, 31 неизвестны Google; GA 6 дек: ChatGPT 34, Google 5):
+  - ChatGPT за 7 дней: /trends 51, biggest-memes-of-2026 31, обзор 29 нояб 25, greeter-in-gilla 24 (за 2 дня; писали первыми, KYM и СМИ нет; high стал уже после страницы), живая «сегодня» 24, обзор среды 2 дек 22, Jupiter 13 (первые, high), tiktok-trends-of-2026 9, jason-two-apples 6. Свежий вымышленный слух в игре = лучший новый тренд недели; итоги года и обзоры держат остальное.
+  - Радар 7 дек (13:56 UTC, v1.10): high без covered — только «washington» в комментариях Instagram (10-й раз unclear). Взяли «is the zombie apocalypse real» (medium, is…real + tiktok, с 1 дек) — сериалы-истории про зомби в TikTok; KYM и СМИ по этой волне нет, только сводки трендов.
 - 6 дек, вечер (health.json: 56 URL — в индексе 1, 15 Crawled – not indexed, 8 Discovered, 32 неизвестны Google; GA 5 дек: ChatGPT 33, Google 6):
   - ChatGPT за 7 дней: /trends 47, обзор 29 нояб 31, biggest-memes-of-2026 23, обзор среды 2 дек 22, живая «сегодня» 22, Jupiter 11, greeter-in-gilla 9 — за 1 день (написали 5 дек первыми: KYM и СМИ нет; сюжет стал high уже после выхода страницы), jason-two-apples 6, tiktok-trends-of-2026 6. you-cant-steal-cars (4 дек, гайды по угону уже были) — 10 прямых, 0 из ChatGPT.
   - Радар 6 дек (09:58 UTC): high без covered — «washington on instagram» (растёт, 7 вариантов, но смысл не найден за 4 запуска), остальное спорт/игровые вопросы/деньги/люди. Новых страниц трендов нет — только обзор недели 30 нояб–6 дек; итоги года дополнены (Drake = Captain X, One Day Little Viking, ремикс huss со свитерами).

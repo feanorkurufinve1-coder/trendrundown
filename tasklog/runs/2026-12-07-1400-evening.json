@@ -1,0 +1,19 @@
+{"time": "2026-12-07T14:00:00Z", "task": "evening", "radar_made": "2026-12-07T13:56:48+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington (instagram)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "8 вариантов, +7 за сутки; два новых расширенных поиска — объяснения нигде нет (десятый раз). Оставлен честным пунктом в «сегодня»"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla (24 читателя из ChatGPT за 2 дня); нового нет"},
+  {"subject": "is the zombie apocalypse real / tiktok zombie game", "from": "stories:medium", "decision": "written", "reason": "written", "note": "анимированные истории-сериалы про зомби-эпидемию в TikTok; есть в сводках трендов NewEngen/On4t, KYM и СМИ по этой волне нет", "slug": "is-the-zombie-apocalypse-real"},
+  {"subject": "marlon is death / rip marlon", "from": "early", "decision": "skipped", "reason": "person_news", "note": "вопрос о смерти человека — не пишем без 2 надёжных источников; разобрано раньше"},
+  {"subject": "liberty biberty (why are people mad)", "from": "candidates", "decision": "skipped", "reason": "late", "note": "рекламный маскот страховой; KYM и СМИ с октября"},
+  {"subject": "what does wine is hot mean gta 6", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "не растёт; поиск не нашёл, откуда фраза"},
+  {"subject": "why are people saying do not stop talking about the disney cruise", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "одна фраза 5.12, объяснения не нашёл"},
+  {"subject": "why are people stealing fire hydrants", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "кражи металла — криминальные новости, не интернет-тренд"},
+  {"subject": "what is vlogmas", "from": "stories:medium", "decision": "skipped", "reason": "late", "note": "давняя ежегодная традиция YouTube, объяснена везде"},
+  {"subject": "teapot slang / calling card slang", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "старый сленг («tea»), словари объяснили"},
+  {"subject": "what is the jackpot effect", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "подсказка YouTube 5.12; ничего определённого не нашёл"},
+  {"subject": "keep your kids home today / don't let your kids go to school tomorrow", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "не растёт; тема безопасности — нужны 2 надёжных источника"},
+  {"subject": "john wayne name removal / mcdonald's home alone meal / ftc prime settlement / xbox game pass / bitcoin", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "новости, товары, деньги"},
+  {"subject": "kung fu fighting bottle stack / chipmunks dance (сводки TikTok)", "from": "search", "decision": "skipped", "reason": "weak", "note": "сигнала радара нет; оставить на обзор среды"},
+  {"subject": "Google Year in Search 2026 / KYM Meme of the Year", "from": "search", "decision": "skipped", "reason": "weak", "note": "ещё не вышли — итоги года не трогал"}
+ ],
+ "today": ["zombie outbreak stories (is the zombie apocalypse real)", "fortnite out of time finale", "greeter in gilla", "washington comments on instagram (unclear)", "spotify wrapped 2026", "you can't steal cars in gta 6", "in this town everyone gets a sweater (huss)", "i hate chess", "avengers doomsday theories", "my 2026 exit song"]}
