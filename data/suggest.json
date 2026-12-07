@@ -21141,7 +21141,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-06T15:02:31+00:00",
+  "time": "2026-12-07T15:16:50+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21214,11 +21214,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-06T15:02:36+00:00",
+  "time": "2026-12-07T15:16:57+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -21282,11 +21286,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-06T15:02:38+00:00",
+  "time": "2026-12-07T15:16:58+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -21346,6 +21354,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
@@ -21679,7 +21691,7 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-06T15:02:29+00:00",
+  "time": "2026-12-07T15:16:48+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -21759,6 +21771,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
@@ -22044,7 +22060,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-06T15:02:27+00:00",
+  "time": "2026-12-07T15:16:46+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -22093,11 +22109,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-06T15:02:32+00:00",
+  "time": "2026-12-07T15:16:52+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": false,
   "suggest": {
@@ -22153,6 +22173,10 @@
    ],
    [
     "2026-12-06",
+    false
+   ],
+   [
+    "2026-12-07",
     false
    ]
   ]
@@ -22494,7 +22518,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-06T15:02:25+00:00",
+  "time": "2026-12-07T15:16:44+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22542,6 +22566,10 @@
    ],
    [
     "2026-12-06",
+    false
+   ],
+   [
+    "2026-12-07",
     false
    ]
   ]
@@ -22883,7 +22911,7 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-06T15:02:26+00:00",
+  "time": "2026-12-07T15:16:45+00:00",
   "query": "new slang november 2026",
   "in_suggest": false,
   "suggest": {
@@ -22919,11 +22947,15 @@
    [
     "2026-12-06",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-06T15:02:34+00:00",
+  "time": "2026-12-07T15:16:53+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -22970,6 +23002,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
@@ -23266,7 +23302,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-06T15:02:28+00:00",
+  "time": "2026-12-07T15:16:47+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23298,11 +23334,15 @@
    [
     "2026-12-06",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-06T15:02:35+00:00",
+  "time": "2026-12-07T15:16:55+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23339,6 +23379,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
