@@ -1,315 +1,217 @@
 {
- "made": "2026-12-06T23:02:30+00:00",
- "day": "2026-12-05",
+ "made": "2026-12-07T05:17:35+00:00",
+ "day": "2026-12-06",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Nidal Hasan",
-   "views": 525694,
-   "before": 94171,
-   "ratio": 5.6,
-   "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+   "article": "Chuck Schumer",
+   "views": 106392,
+   "before": 15412,
+   "ratio": 6.9,
+   "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
   },
   {
-   "article": "2009 Fort Hood shooting",
-   "views": 122878,
-   "before": 28735,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+   "article": "2026 Formula One World Championship",
+   "views": 78707,
+   "before": 17917,
+   "ratio": 4.4,
+   "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
   },
   {
-   "article": "Mike Waltz",
-   "views": 115128,
+   "article": "UEFA Euro 2028 qualifying",
+   "views": 70125,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
+   "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying"
   },
   {
-   "article": "UFC Fight Night: Adesanya vs. Kopylov",
-   "views": 107621,
-   "before": 8059,
-   "ratio": 13.4,
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night%3A_Adesanya_vs._Kopylov"
-  },
-  {
-   "article": "Blaise Metreweli",
-   "views": 101764,
+   "article": "Killing of Jacky Jie Cai Liang",
+   "views": 68987,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Blaise_Metreweli"
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
   },
   {
-   "article": "Marlyne Barrett",
-   "views": 99776,
+   "article": "Tommy DeVito (American football)",
+   "views": 62342,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Marlyne_Barrett"
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
   },
   {
-   "article": "Murder of Tara Lynn Grant",
-   "views": 93464,
-   "before": 26701,
+   "article": "Gadi Eisenkot",
+   "views": 52859,
+   "before": 10004,
+   "ratio": 5.3,
+   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+  },
+  {
+   "article": "Kevin Godley",
+   "views": 52640,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
+  },
+  {
+   "article": "Max Verstappen",
+   "views": 46414,
+   "before": 12456,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+  },
+  {
+   "article": "Kedon Slovis",
+   "views": 44360,
+   "before": 12724,
    "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Murder_of_Tara_Lynn_Grant"
+   "url": "https://en.wikipedia.org/wiki/Kedon_Slovis"
   },
   {
-   "article": "Bigg Boss (Hindi TV series) season 20",
-   "views": 72139,
-   "before": 21412,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
-  },
-  {
-   "article": "Jake Dickert",
-   "views": 68304,
+   "article": "Ryan Cornelius",
+   "views": 43631,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+   "url": "https://en.wikipedia.org/wiki/Ryan_Cornelius"
   },
   {
-   "article": "Billie Holiday",
-   "views": 63502,
-   "before": 9041,
-   "ratio": 7.0,
-   "url": "https://en.wikipedia.org/wiki/Billie_Holiday"
-  },
-  {
-   "article": "Execution by firing squad",
-   "views": 62732,
-   "before": 12983,
-   "ratio": 4.8,
-   "url": "https://en.wikipedia.org/wiki/Execution_by_firing_squad"
-  },
-  {
-   "article": "Israel Adesanya",
-   "views": 60015,
-   "before": 12693,
-   "ratio": 4.7,
-   "url": "https://en.wikipedia.org/wiki/Israel_Adesanya"
-  },
-  {
-   "article": "Miss Charm 2026",
-   "views": 57851,
+   "article": "David Benavidez",
+   "views": 42490,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Miss_Charm_2026"
+   "url": "https://en.wikipedia.org/wiki/David_Benavidez"
   },
   {
-   "article": "Wake Forest University",
-   "views": 48243,
+   "article": "Curt Cignetti",
+   "views": 41527,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Wake_Forest_University"
+   "url": "https://en.wikipedia.org/wiki/Curt_Cignetti"
   },
   {
-   "article": "Gio Lopez",
-   "views": 47689,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gio_Lopez"
-  },
-  {
-   "article": "Wake Forest Demon Deacons football",
-   "views": 47179,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Wake_Forest_Demon_Deacons_football"
-  },
-  {
-   "article": "Alexander Calder",
-   "views": 46378,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alexander_Calder"
-  },
-  {
-   "article": "M110 Semi-Automatic Sniper System",
-   "views": 46252,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/M110_Semi-Automatic_Sniper_System"
-  },
-  {
-   "article": "John A. Bennett",
-   "views": 45084,
-   "before": 12147,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/John_A._Bennett"
-  },
-  {
-   "article": "Sachertorte",
-   "views": 42237,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sachertorte"
-  },
-  {
-   "article": "Wrestlepalooza (2026)",
-   "views": 40795,
-   "before": 13460,
-   "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
-  },
-  {
-   "article": "Arch Manning",
-   "views": 39802,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Arch_Manning"
-  },
-  {
-   "article": "Yaroslav Amosov",
-   "views": 38879,
-   "before": 9611,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Yaroslav_Amosov"
-  },
-  {
-   "article": "Fort Hood",
-   "views": 34202,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Fort_Hood"
-  },
-  {
-   "article": "Devon Dampier",
-   "views": 34131,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Devon_Dampier"
-  },
-  {
-   "article": "Tommy Castellanos",
-   "views": 33490,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tommy_Castellanos"
-  },
-  {
-   "article": "Chip Kelly",
-   "views": 33439,
-   "before": 8417,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Chip_Kelly"
-  },
-  {
-   "article": "Druski",
-   "views": 33032,
-   "before": 8856,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Druski"
-  },
-  {
-   "article": "Eddie Slovik",
-   "views": 31849,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Eddie_Slovik"
-  },
-  {
-   "article": "Julia Nesheiwat",
-   "views": 31504,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Julia_Nesheiwat"
-  },
-  {
-   "article": "Ian Machado Garry",
-   "views": 29117,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ian_Machado_Garry"
-  },
-  {
-   "article": "Morgan Scalley",
-   "views": 29052,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Morgan_Scalley"
-  },
-  {
-   "article": "Emmanuel Emegha",
-   "views": 28806,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Emmanuel_Emegha"
-  },
-  {
-   "article": "Anwar al-Awlaki",
-   "views": 27700,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anwar_al-Awlaki"
-  },
-  {
-   "article": "SEC Championship Game",
-   "views": 27534,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/SEC_Championship_Game"
-  },
-  {
-   "article": "Mountain Meadows Massacre",
-   "views": 27047,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mountain_Meadows_Massacre"
-  },
-  {
-   "article": "Isack Hadjar",
-   "views": 26227,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
-  },
-  {
-   "article": "Fort Hood shooting",
-   "views": 24890,
-   "before": 8066,
+   "article": "Brock Purdy",
+   "views": 40689,
+   "before": 13269,
    "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Fort_Hood_shooting"
+   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
   },
   {
-   "article": "Darian Mensah",
-   "views": 22789,
+   "article": "Ico",
+   "views": 40538,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Darian_Mensah"
+   "url": "https://en.wikipedia.org/wiki/Ico"
   },
   {
-   "article": "Alabama City, Alabama",
-   "views": 22578,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alabama_City%2C_Alabama"
+   "article": "Bob Chesney",
+   "views": 40376,
+   "before": 11635,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Bob_Chesney"
   },
   {
-   "article": "Strictly Come Dancing series 24",
-   "views": 22052,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
+   "article": "Kyle Whittingham",
+   "views": 39399,
+   "before": 11232,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Kyle_Whittingham"
   },
   {
-   "article": "Cooper Manning",
-   "views": 21790,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cooper_Manning"
+   "article": "Kalen DeBoer",
+   "views": 38969,
+   "before": 9045,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/Kalen_DeBoer"
   },
   {
-   "article": "Final Battle (2026)",
-   "views": 21124,
+   "article": "Naser al-Din Shah's slide",
+   "views": 38529,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Final_Battle_%282026%29"
+   "url": "https://en.wikipedia.org/wiki/Naser_al-Din_Shah%27s_slide"
   },
   {
-   "article": "Rent (musical)",
-   "views": 20087,
+   "article": "Judd Trump",
+   "views": 32803,
+   "before": 9974,
+   "ratio": 3.3,
+   "url": "https://en.wikipedia.org/wiki/Judd_Trump"
+  },
+  {
+   "article": "UEFA Euro 2028",
+   "views": 29761,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rent_%28musical%29"
+   "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2028"
+  },
+  {
+   "article": "Luca Williams-Barnett",
+   "views": 26857,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Luca_Williams-Barnett"
+  },
+  {
+   "article": "Avram Glazer",
+   "views": 26175,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Avram_Glazer"
+  },
+  {
+   "article": "Mr. Irrelevant (film)",
+   "views": 25993,
+   "before": 8332,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_%28film%29"
+  },
+  {
+   "article": "2026–27 NCAA football bowl games",
+   "views": 25529,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
+  },
+  {
+   "article": "Strike (TV series)",
+   "views": 25519,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Strike_%28TV_series%29"
+  },
+  {
+   "article": "Tom Burke (actor)",
+   "views": 24610,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tom_Burke_%28actor%29"
+  },
+  {
+   "article": "Alex Dunne",
+   "views": 24386,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Alex_Dunne"
+  },
+  {
+   "article": "Gianpiero Lambiase",
+   "views": 24274,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gianpiero_Lambiase"
+  },
+  {
+   "article": "Big Ten Football Championship Game",
+   "views": 21029,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Big_Ten_Football_Championship_Game"
+  },
+  {
+   "article": "Peter Gabriel",
+   "views": 20279,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
   }
  ]
 }
