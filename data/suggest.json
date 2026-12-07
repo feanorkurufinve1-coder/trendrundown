@@ -15007,7 +15007,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-06T17:16:47+00:00",
+  "time": "2026-12-07T17:16:50+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -15050,10 +15050,6 @@
   },
   "history": [
    [
-    "2026-11-23",
-    true
-   ],
-   [
     "2026-11-24",
     true
    ],
@@ -15104,11 +15100,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-06T17:16:48+00:00",
+  "time": "2026-12-07T17:16:52+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15147,10 +15147,6 @@
   },
   "history": [
    [
-    "2026-11-23",
-    true
-   ],
-   [
     "2026-11-24",
     true
    ],
@@ -15201,11 +15197,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-06T17:16:50+00:00",
+  "time": "2026-12-07T17:16:53+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15231,10 +15231,6 @@
   },
   "history": [
    [
-    "2026-11-23",
-    false
-   ],
-   [
     "2026-11-24",
     false
    ],
@@ -15284,6 +15280,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
