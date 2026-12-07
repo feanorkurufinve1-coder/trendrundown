@@ -31,7 +31,15 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.9"
+VERSION = "1.10"
+# 1.10 (07.12.2026): по недельному разбору «почему пропустили» (tasklog/weekly/2026-12-07.md). (1) Мемы, которые ищут без
+# вопроса («jason two apples», «one day little viking», «i hate chess meme»), радар не видел — 4 из 10 выстреливших трендов
+# недели. Новый источник: НОВЫЕ записи Know Your Meme (разделы «новые», «на проверке», «предложенные») — по каждой спрашиваем
+# Google («<название>», «<название> meme»); если ищут — ранний тренд наверху кандидатов и в списке early, плюс список kym_new.
+# (2) Наверху сильных сюжетов были погода и спорт («what is a tornado watch», «sec championship», «почему все на NFR в
+# жёлтом») — теперь не сюжеты и не ранние; не ранние и «rip <имя>», «error code …», казни. (3) Наша страница не узнавалась
+# при опечатке («is the greeter in villa real» при странице про Greeter in Gilla) — слова от 5 букв сравниваем с точностью
+# до одной буквы.
 # 1.9 (03.12.2026): чистка сюжетов. За 1–3.12 радар отметил 47 «сильных» сюжетов, половина — вопросы о покупках и
 # расписаниях: «is the ps5 pro worth it», «is the power out in my area», «is the voice live on peacock tonight» (их принесло
 # начало «is the …» из 1.8: из 292 таких фраз про «правда ли» — около 50), Spotify Wrapped, подарки на день рождения в DQ,
@@ -753,12 +761,16 @@ def ud_define(term):
             "up": top.get("thumbs_up", 0), "gist": "" if BLOCK.search(gist) else gist}
 
 
+KYM_SECTION = {}   # 1.10: адрес записи KYM -> из какого раздела она пришла (new / researching / submissions / trending …)
+
+
 def kym(health):
     """Новые и растущие мемы. Сайт иногда закрыт от программ — тогда просто без него."""
     out, err = {}, ""
-    for url in ("https://knowyourmeme.com/memes.rss", "https://knowyourmeme.com/newsfeed.rss",
-                "https://knowyourmeme.com/memes/trending", "https://knowyourmeme.com/memes",
-                "https://knowyourmeme.com/memes/researching", "https://knowyourmeme.com/memes/submissions"):
+    for url, sec in (("https://knowyourmeme.com/memes.rss", "new"), ("https://knowyourmeme.com/newsfeed.rss", "news"),
+                     ("https://knowyourmeme.com/memes/trending", "trending"), ("https://knowyourmeme.com/memes", "memes"),
+                     ("https://knowyourmeme.com/memes/researching", "researching"),
+                     ("https://knowyourmeme.com/memes/submissions", "submissions")):
         try:
             text = fetch(url, tries=1, timeout=25)
         except Exception as e:
@@ -770,16 +782,98 @@ def kym(health):
                 l = re.search(r"(?is)<link>(.*?)</link>", m.group(1))
                 if t and l:
                     title = strip_tags(re.sub(r"(?s)<!\[CDATA\[(.*?)\]\]>", r"\1", t.group(1)))
-                    out[strip_tags(l.group(1))] = title
+                    link = strip_tags(l.group(1))
+                    out[link] = title
+                    KYM_SECTION.setdefault(link.rstrip("/"), sec)
         else:
             for m in re.finditer(r'href="(/memes/[a-z0-9-]+)"[^>]*>\s*(?:<[^>]+>\s*)*([^<]{3,70})<', text):
                 if not re.search(r"/memes/(trending|popular|all|submissions|researching|newsworthy|deadpool|search|new)$", m.group(1)):
                     out["https://knowyourmeme.com" + m.group(1)] = strip_tags(m.group(2))
+                    KYM_SECTION.setdefault("https://knowyourmeme.com" + m.group(1), sec)
         time.sleep(random.uniform(2, 4))
     if out:
         health.ok("knowyourmeme", len(out))
     else:
         health.fail("knowyourmeme", err or "не найдено ни одной записи")
+    return out
+
+
+KYM_NEW_MAX = 6                                     # сколько новых записей KYM за проход проверять в подсказках Google
+KYM_FRESH = ("new", "researching", "submissions")   # разделы KYM с НОВЫМИ записями (trending и memes — бывают старые)
+KYM_ENTRY = re.compile(r"^https://knowyourmeme\.com/memes/(?!people/|events/|sites/|subcultures/|cultures/)[a-z0-9-]+$")
+
+
+def kym_name(title):
+    """1.10: название записи KYM -> запрос, как его наберут в Google («Jason's Two Apples» -> «jason's two apples»)."""
+    t = re.sub(r"(?i)\s*\|\s*know your meme\s*$", "", title or "").strip().strip("\"'“”")
+    if not (3 <= len(t) <= 60) or re.search(r"[^\x20-\x7e]", t):
+        return ""
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9' ]+", " ", t.lower())).strip()
+
+
+def kym_new(st, extra, pages, health):
+    """1.10: НОВЫЕ записи Know Your Meme — отдельный источник ранних трендов. Мемы, которые ищут без вопроса
+    («jason two apples», «one day little viking», «i hate chess meme»), радар по подсказкам «what is / why is everyone …»
+    не видел (разбор 07.12: 4 из 10 выстреливших трендов недели). Новая запись в разделах «новые», «на проверке»,
+    «предложенные» — ранний признак, ещё не разобранный; проверяем, ищут ли её в Google («<название>», «<название> meme»).
+    Люди, события, сайты и запретное не берём; то, про что уже есть наша страница, — тоже."""
+    items = extra.get("kym") or {}
+    seen = st.setdefault("kym_seen", {})
+    first_run = not seen                 # первый проход 1.10: всё, что уже лежит на KYM, запоминаем, но не предлагаем
+    now = now_iso()
+    fresh = []
+    for url, title in items.items():
+        u = url.rstrip("/")
+        if u in seen:
+            continue
+        seen[u] = now
+        if first_run or KYM_SECTION.get(u) not in KYM_FRESH or not KYM_ENTRY.match(u):
+            continue
+        q = kym_name(title)
+        tw = sig_words(q)
+        if not q or not tw or story_junk(q) or NOT_EARLY_TERMS.search(q):
+            continue
+        if any(all(fz_in(x, aw) for x in tw) for slug, sw, aw in pages or []):
+            continue
+        fresh.append((u, q))
+    cut = (now_utc() - timedelta(days=60)).isoformat(timespec="seconds")
+    st["kym_seen"] = {u: t for u, t in seen.items() if t >= cut}
+    res = []
+    for u, q in fresh[:KYM_NEW_MAX]:
+        found = []
+        for pre in (q, q + " meme"):
+            try:
+                for s, rel in suggest(pre):
+                    if s.startswith(q) and s not in found and not BLOCK.search(s):
+                        found.append(s)
+            except Exception:
+                pass
+            time.sleep(random.uniform(1, 2))
+        res.append({"term": q, "url": u, "section": KYM_SECTION.get(u, ""), "suggest": found[:6]})
+    if first_run:
+        health.ok("kym_new", 0, "первый проход: запомнил %d записей KYM, новые — со следующего прохода" % len(seen))
+    else:
+        health.ok("kym_new", len(res), "новых записей KYM: %d, их ищут в Google: %d"
+                  % (len(res), sum(1 for r in res if r["suggest"])))
+    return res
+
+
+KYM_SECTION_RU = {"new": "новая запись", "researching": "запись «на проверке»", "submissions": "предложенная запись"}
+
+
+def kym_candidates(res, top_score):
+    """1.10: новые записи KYM, которые уже ищут в Google, — в формате кандидатов (наверх списка, early)."""
+    out = []
+    for r in res:
+        if not r["suggest"]:
+            continue
+        out.append({"term": r["term"], "kind": "meme", "score": round(max(top_score, 10.0), 1), "layers": ["google", "kym"],
+                    "why": ["РАННИЙ ТРЕНД: %s на Know Your Meme — ещё не разобрана; мемы, которые ищут без вопроса, радар по "
+                            "подсказкам не видит" % KYM_SECTION_RU.get(r["section"], "новая запись"),
+                            "в подсказках Google: " + "; ".join("«%s»" % s for s in r["suggest"][:4])],
+                    "first_seen": now_iso(), "days_seen": 1,
+                    "suggest": [{"q": s, "first": today(), "new": True} for s in r["suggest"][:6]],
+                    "reddit": [], "early": True, "kym": r["url"]})
     return out
 
 
@@ -1073,7 +1167,8 @@ def score(c, sweeps, baseline=""):
     if short_abbr and not ("kym" in c["layers"] or recent_posts >= 1 or (ud and days_ago(ud["oldest"]) <= 120)):
         just_born = False
     c["early"] = bool(just_born and (c["fresh"] or recent_posts >= 2 or layers >= 2) and big_n <= 1 and not jargon
-                      and c["key"] not in STOP_TERMS and not (ud and days_ago(ud["oldest"]) > 365))
+                      and c["key"] not in STOP_TERMS and not (ud and days_ago(ud["oldest"]) > 365)
+                      and not STORY_SKIP3.search(c["term"]) and not NOT_EARLY_TERMS.search(c["term"]))     # 1.10
     if c["early"] and solid:
         s += 2
         why.insert(0, "подтверждён несколькими сигналами")
@@ -1184,7 +1279,9 @@ def mark_covered_and_same(cands, pages):
             # одно слово («huss») — только если оно целиком стоит в адресе страницы; фраза — если все её значимые слова
             # (минимум 2) есть в адресе или заголовке. Иначе «to stock up» совпало бы с «snap stocking rules».
             # 1.8: «huss huss huss» — одно значимое слово, хоть и повторено: ищем его в адресе страницы
-            if (toks[0] in slug.split("-")) if len(toks) == 1 else ((len(tw) == 1 and tw <= sw) or (len(tw) >= 2 and tw <= aw)):
+            # 1.10: слова от 5 букв — с точностью до одной буквы (опечатки в подсказках: «villa» вместо «gilla»)
+            if fz_in(toks[0], set(slug.split("-"))) if len(toks) == 1 else (
+                    (len(tw) == 1 and all(fz_in(x, sw) for x in tw)) or (len(tw) >= 2 and all(fz_in(x, aw) for x in tw))):
                 c["covered"] = slug
                 c["score"] = round(c["score"] - 5, 1)
                 c["why"] = ["уже есть наша страница: /x/" + slug] + [x for x in c["why"] if not x.startswith(NOT_EARLY_ANYMORE)]
@@ -1364,6 +1461,42 @@ STORY_SKIP2 = re.compile(r"(?i)\b(worth it|worth buying|worth watching|worth the
                          r"medicare|medicaid|401k|trump accounts?|shutdown|housing market|interest rates?|mortgages?|"
                          r"india|indian|pakistan|bangladesh|nepal|sri lanka|nigeria|kenya|philippines|lok sabha|rajya sabha|"
                          r"delimitation|aadhaar|rupees?|crore|lakh)\b")
+# 1.10: погода и спорт, которые проходили мимо STORY_SKIP («what is a tornado watch», «what is the sec championship game»,
+# «why is everyone at the nfr wearing yellow» — 3 из 5 сильных сюжетов 07.12)
+STORY_SKIP3 = re.compile(r"(?i)\b(tornado(?:es)?|hurricanes?|blizzards?|snow ?storms?|winter storms?|ice storms?|snow days?|"
+                         r"storm warnings?|flood (?:watch|warning)s?|wind chill|freeze warnings?|frost advisory|heat advisory|"
+                         r"weather alerts?|polar vortex|atmospheric river|nor'?easter|lake effect|"
+                         r"championships?|title game|national finals|nfr|rodeos?|bull riding|heisman|transfer portal|"
+                         r"college football|college basketball|cfp|world series|stanley cup|march madness|nfl|nba|mlb|nhl|"
+                         r"wnba|ncaa|nascar|grand prix|formula 1|ufc)\b")
+# 1.10: не ранний тренд — смерть человека («rip marlon»), ошибки приложений («error code 267»), казни и похороны
+NOT_EARLY_TERMS = re.compile(r"(?i)(^rip\b|\berror codes?\b|\bexecution|\bfiring squad\b|\bobituar|\bfuneral\b)")
+
+
+def _one_letter_apart(a, b):
+    """1.10: слова отличаются ровно одной буквой — заменой, лишней или пропущенной («villa» и «gilla»)."""
+    la, lb = len(a), len(b)
+    if abs(la - lb) > 1 or a == b:
+        return a == b
+    if la == lb:
+        return sum(1 for x, y in zip(a, b) if x != y) == 1
+    if la > lb:
+        a, b, la = b, a, lb
+    i = 0
+    while i < la and a[i] == b[i]:
+        i += 1
+    return a[i:] == b[i + 1:]
+
+
+def fz_in(w, words):
+    """1.10: слово есть среди слов — или есть слово с опечаткой в одну букву (только слова от 5 букв, не числа)."""
+    if w in words:
+        return True
+    if len(w) < 5 or w.isdigit():
+        return False
+    return any(len(x) >= 5 and not x.isdigit() and _one_letter_apart(w, x) for x in words)
+
+
 # «what is the new star wars movie going to be about», «what is hunting wives about» — о чём фильм или сериал, не тренд
 PLOT_Q = re.compile(r"(?i)^what(?: is|'s) .{2,60} about(?: on \w+)?$")
 TRENDISH = re.compile(r"(?i)\b(trend|meme|challenge|incident|lore|rumou?r|hoax|conspiracy|theory|controversy|drama|tiktok|viral)\b")
@@ -1376,7 +1509,7 @@ def story_junk(q, fam=""):
     if PLOT_Q.match(q) and not TRENDISH.search(q):
         return True
     return bool(BLOCK.search(q) or HEALTH.search(q) or STORY_SKIP.search(q) or STORY_SKIP2.search(q) or JARGON.search(q)
-                or Q_SKIP.search(q) or GAME_HOWTO.search(q))
+                or Q_SKIP.search(q) or GAME_HOWTO.search(q) or STORY_SKIP3.search(q))
 
 
 FAM_NAME = {"slang": "what does …", "trend": "what is …", "saying": "why is everyone …", "tiktok": "tiktok …",
@@ -1529,7 +1662,8 @@ def story_clusters(st, health, pages, extra, qgroups):
                 why.append("уже есть в Know Your Meme")
                 break
         for slug, sw, aw in pages or []:
-            if anchor in sw and (len(core2) == 1 or core2 <= aw):
+            # 1.10: с опечаткой в одну букву тоже («greeter in villa» — наша страница про Greeter in Gilla)
+            if fz_in(anchor, sw) and (len(core2) == 1 or all(fz_in(x, aw) for x in core2)):
                 d["covered"] = slug
                 why.insert(0, "уже есть наша страница: /x/" + slug)
                 break
@@ -1606,6 +1740,13 @@ def make_pack(st, health, started):
         log(traceback.format_exc()[-600:])
         stories = []
     cands.sort(key=lambda c: -c["score"])
+    try:
+        kn = kym_new(st, extra, pages, health)          # 1.10: новые записи Know Your Meme, которые уже ищут в Google
+    except Exception as e:                              # новая часть не должна ронять весь проход
+        health.fail("kym_new", "ошибка: %s" % str(e)[:120])
+        log(traceback.format_exc()[-600:])
+        kn = []
+    kc = kym_candidates(kn, cands[0]["score"] if cands else 10.0)
 
     def slim(c):
         sg = sorted(c["suggest"], key=lambda x: (not x["new"], x["first"]), reverse=False)
@@ -1628,7 +1769,8 @@ def make_pack(st, health, started):
     fam_of = prefix_family()
     newp = [(q, r) for q, r in st["phrases"].items() if phrase_is_fresh(r) and days_ago(r[1]) <= 2 and not BLOCK.search(q)
             and not HEALTH.search(q) and not re.search(r"(?i)\b(score|net worth|weather|price of|stock price|in math|zodiac)\b", q)
-            and not (fam_of.get(str(r[4])) == "real" and not real_question(q))]          # 1.9
+            and not (fam_of.get(str(r[4])) == "real" and not real_question(q))          # 1.9
+            and not STORY_SKIP3.search(q)]                                               # 1.10: погода и спорт
     newp.sort(key=lambda z: (z[1][0], z[1][2]), reverse=True)
     return {"made": now_iso(), "version": VERSION,
             "run": {"started": started, "minutes": round((time.time() - T0[0]) / 60, 1), "sweeps": st["sweeps"],
@@ -1637,11 +1779,12 @@ def make_pack(st, health, started):
                     "note": ("Первый обход: «новые подсказки» появятся со второго дня, пока оценка по остальным этажам."
                              if st["sweeps"] < 2 else "")},
             "health": dict(health),
-            "early": [c["term"] for c in cands if c.get("early")][:15],
+            "early": ([c["term"] for c in kc] + [c["term"] for c in cands if c.get("early")])[:15],
             "hot": [s["subject"] for s in stories if s["potential"] == "high" and not s.get("covered")][:10],
             "stories": stories,
             "question_groups": qgroups,
-            "candidates": [slim(c) for c in cands[:MAX_CANDIDATES]],
+            "candidates": kc + [slim(c) for c in cands[:MAX_CANDIDATES]],
+            "kym_new": kn,                                  # 1.10: все новые записи KYM этого прохода (suggest пустой — пока не ищут)
             "reddit_questions": [{"t": p["t"][:200], "sub": p.get("sub", ""), "url": p["url"], "at": p.get("at", "")} for p in loose[:120]],
             "new_phrases": [{"q": q, "first": r[0], "days": r[2],
                              "fam": "youtube" if str(r[4]).startswith("yt:") else fam_of.get(str(r[4]), "")} for q, r in newp[:250]]}
@@ -1668,6 +1811,10 @@ def write_top(pack):
                 for g in pack["question_groups"][:15]:
                     f.write("  %-32s вариантов %3d%s%s\n" % (g["subject"], g["n"], "  НОВАЯ" if g.get("fresh") else "",
                                                             ("  уже есть: " + g["covered"]) if g.get("covered") else ""))
+            if pack.get("kym_new"):
+                f.write("\nНовые записи Know Your Meme (* — уже ищут в Google):\n")
+                for r in pack["kym_new"]:
+                    f.write("  %s %-40s %s\n" % ("*" if r["suggest"] else " ", r["term"][:40], r["url"]))
             f.write("\nИсточники:\n")
             for k, v in pack["health"].items():
                 f.write("  %-16s %s\n" % (k, ("да, %s" % v["n"]) if v["ok"] else ("НЕТ: " + v.get("err", ""))))
