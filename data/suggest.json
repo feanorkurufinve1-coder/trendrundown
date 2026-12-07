@@ -14362,7 +14362,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-06T12:47:05+00:00",
+  "time": "2026-12-07T13:02:10+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14408,10 +14408,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-23",
-    false
-   ],
    [
     "2026-11-24",
     false
@@ -14462,6 +14458,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
