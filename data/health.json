@@ -1,23 +1,23 @@
 {
  "v": 3,
- "checked": "2026-12-07T18:02:01+00:00",
+ "checked": "2026-12-07T18:32:07+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-07T10:46:49.675Z",
-   "lastDownloaded": "2026-12-07T10:46:50.435Z",
+   "lastSubmitted": "2026-12-07T14:16:53.618Z",
+   "lastDownloaded": "2026-12-07T14:16:55.326Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "51",
+     "submitted": "52",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "49",
+     "submitted": "50",
      "indexed": "0"
     }
    ]
@@ -137,7 +137,7 @@
   },
   {
    "url": "/x/biggest-internet-trends-of-2026",
-   "at": "2026-12-07T12:17:59+00:00",
+   "at": "2026-12-07T18:31:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -161,7 +161,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-07T12:18:12+00:00",
+   "at": "2026-12-07T18:32:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -257,7 +257,7 @@
   },
   {
    "url": "/x/most-viral-moments-of-2026",
-   "at": "2026-12-07T12:18:06+00:00",
+   "at": "2026-12-07T18:32:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -736,7 +736,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-07T12:17:53+00:00",
+ "sm_at": "2026-12-07T18:31:47+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
