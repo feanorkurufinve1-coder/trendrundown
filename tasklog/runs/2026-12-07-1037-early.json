@@ -1,0 +1,19 @@
+{"time": "2026-12-07T10:37:00Z", "task": "early", "radar_made": "2026-12-07T09:59:25+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington (instagram)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "8 вариантов, +7 за сутки; три поиска (в т.ч. расширенные) — объяснения нигде нет (девятый раз). Поставлен честным пунктом в живую страницу «сегодня»"},
+  {"subject": "why is everyone at the nfr wearing yellow", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "родео — спорт"},
+  {"subject": "what is a tornado watch", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "погода, бытовой вопрос"},
+  {"subject": "what is the sec championship game / last sec championship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "студенческий футбол — спорт"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla, ей меньше 2 дней — дополнять в следующем запуске"},
+  {"subject": "washington on instagram / execution by firing squad / rip marlon / error code 267 / last sec championship", "from": "early", "decision": "skipped", "reason": "unclear", "note": "Washington — см. выше; остальное разобрано раньше (новости, person_news, сбой, спорт)"},
+  {"subject": "get the tea meaning (×9)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давний сленг «tea», объяснён Merriam-Webster и др."},
+  {"subject": "street legal meaning / why is jean smart / will anderson", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди и спорт, не интернет-тренд"},
+  {"subject": "why is everyone deleting / uninstalling fortnite", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "наша страница why-are-people-saying-fortnite-is-ending (обновлена 5.12, меньше 2 дней); причину надёжно не нашёл — упомянуто в живой странице без утверждений"},
+  {"subject": "is the venmo quiz real", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "ничего не нашёл; тема денег — нужны 2 надёжных источника"},
+  {"subject": "why are people mad that toby fox is straight", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "личная жизнь (ориентация)"},
+  {"subject": "viral broccoli cheddar soup / glitter hair spray / tiktok morphe", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "рецепты и товары"},
+  {"subject": "поиск: новые тренды TikTok/мемы (newengen, napoleoncat)", "from": "search", "decision": "skipped", "reason": "weak", "note": "новых мемов с сигналом радара не видно; huss и My Moon My Man уже у нас"},
+  {"subject": "дополнение: what-is-the-goodbye-gta-5-trend", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового нет — не трогал"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, deleting fortnite?)", "greeter in gilla", "washington comments on instagram (unclear)", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "in this town everyone gets a sweater (huss)", "jupiter incident (is it real)", "i hate chess", "avengers doomsday theories", "my 2026 exit song"]
+}
