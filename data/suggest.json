@@ -24360,5 +24360,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-i-want-a-burger-hehe-meme": {
+  "time": "2026-12-07T18:45:37+00:00",
+  "query": "what is the i want a burger hehe meme",
+  "in_suggest": false,
+  "suggest": {
+   "\"i want a burger, hee-hee\" meme": [],
+   "what is \"i want a burger, hee-hee\" meme": [],
+   "what is the i want a burger hehe meme": [],
+   "i want burger hehe meme": []
+  },
+  "history": [
+   [
+    "2026-12-07",
+    false
+   ]
+  ]
  }
 }

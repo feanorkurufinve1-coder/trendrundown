@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-07T18:32:07+00:00",
+ "checked": "2026-12-07T18:45:36+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -412,6 +412,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-i-want-a-burger-hehe-meme",
+   "at": "2026-12-07T18:45:36+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-jason-two-apples-meme",
    "at": "2026-12-07T13:17:57+00:00",
    "verdict": "NEUTRAL",
@@ -745,7 +757,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 32,
+  "URL is unknown to Google": 33,
   "Crawled - currently not indexed": 15,
   "Discovered - currently not indexed": 10
  }
