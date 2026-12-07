@@ -23911,7 +23911,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-06T19:01:43+00:00",
+  "time": "2026-12-07T19:36:52+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -23950,11 +23950,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-06T19:31:43+00:00",
+  "time": "2026-12-07T19:36:49+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -23991,8 +23995,8 @@
     "best memes 2026 tiktok",
     "best memes 2026 so far",
     "best memes 2026 election",
-    "best memes 2026 midterms",
-    "best world cup games 2026"
+    "best world cup games 2026",
+    "famous memes 2026"
    ]
   },
   "history": [
@@ -24011,11 +24015,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-06T19:31:44+00:00",
+  "time": "2026-12-07T19:36:50+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24064,11 +24072,15 @@
    [
     "2026-12-06",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-06T19:31:45+00:00",
+  "time": "2026-12-07T19:36:51+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24095,8 +24107,8 @@
     "tiktok trends 2026 songs",
     "tiktok trends 2026 october",
     "tiktok trends 2026 november",
-    "tiktok trends 2026 september",
     "tiktok trends 2026 dance",
+    "tiktok trends 2026 september",
     "tiktok trends 2026 - youtube",
     "tiktok trends 2026 philippines",
     "tiktok trends 2026 january",
@@ -24118,6 +24130,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
