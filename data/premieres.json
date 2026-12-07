@@ -1,20 +1,7 @@
 {
- "made": "2026-12-06T13:17:49+00:00",
+ "made": "2026-12-07T01:32:25+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-06",
-   "show": "Artful",
-   "season": 7,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "BYUtv",
-   "premiered": "2020-04-05",
-   "summary": "Where does art come from? What motivates artists to create? What is the connection between creation and Creator? In this documentary series, painters, sculptors, photographers, illustrators, and other artists from different disciplines share how their personal faith sparks their creative spirit.",
-   "url": "https://www.tvmaze.com/shows/57921/artful",
-   "official": "https://www.byutv.org/artful"
-  },
   {
    "date": "2026-12-07",
    "show": "Whiskin' It All with Ms. Pat",
@@ -441,6 +428,21 @@
    "summary": "The Hollywood Christmas Parade (formerly the Hollywood Santa Parade or Santa Claus Lane Parade) is an annual parade that takes place on the Sunday after Thanksgiving in the Hollywood community in Los Angeles, California, United States. The parade follows a 3.5-mile route along Sunset Boulevard and features various celebrities among its participants. Beginning in 1928, Hollywood merchants transform",
    "url": "https://www.tvmaze.com/shows/8934/hollywood-christmas-parade",
    "official": "http://thehollywoodchristmasparade.org/"
+  },
+  {
+   "date": "2026-12-21",
+   "show": "Untold",
+   "season": 8,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Sports"
+   ],
+   "network": "Netflix",
+   "premiered": "2021-08-10",
+   "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have. ",
+   "url": "https://www.tvmaze.com/shows/56741/untold",
+   "official": "https://www.netflix.com/untoldcollection"
   }
  ]
 }
