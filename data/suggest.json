@@ -5582,7 +5582,7 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-06T06:03:22+00:00",
+  "time": "2026-12-07T06:17:18+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
@@ -5590,25 +5590,25 @@
     "uncommon goods",
     "unc football",
     "unc basketball",
-    "uncrustables",
-    "uncle buck",
-    "unc",
-    "uncrustable shortage",
     "uncle nearest",
-    "unc basketball schedule",
-    "uncanny valley"
+    "uncle buck",
+    "uncrustables",
+    "unc",
+    "uncanny valley",
+    "unc football schedule",
+    "unc basketball schedule"
    ],
    "what is unc": [
+    "what is uncle nearest",
     "what is uncured ham",
     "what is uncured bacon",
     "what is uncanny valley",
     "what is unc",
     "what is unconditional love",
     "what is uncured pepperoni",
-    "what is uncle nearest",
+    "what is uncrustables",
     "what is unconscious bias",
-    "what is uncured meat",
-    "what is unclaimed property"
+    "what is uncured meat"
    ],
    "what does unc mean": [
     "what does unc mean",
@@ -5624,10 +5624,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-23",
-    true
-   ],
    [
     "2026-11-24",
     true
@@ -5678,6 +5674,10 @@
    ],
    [
     "2026-12-06",
+    true
+   ],
+   [
+    "2026-12-07",
     true
    ]
   ]
