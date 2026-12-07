@@ -1,0 +1,17 @@
+{"time": "2026-12-07T02:37:00Z", "task": "early", "radar_made": "2026-12-07T01:57:54+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington (instagram)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "7 вариантов, +6 за сутки; два расширенных поиска снова дали только подписи для Instagram — смысл комментария «Washington» не виден (восьмой раз)"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla (моложе 2 дней, дополнять рано)"},
+  {"subject": "why is everyone at the nfr wearing yellow / sec championship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "родео и студенческий футбол — спорт"},
+  {"subject": "execution by firing squad / rip marlon / error code 267", "from": "early", "decision": "skipped", "reason": "unclear", "note": "разобраны в прошлых запусках (новости / person_news / сбой); нового сигнала нет"},
+  {"subject": "tommy devito and agent meme", "from": "question_groups", "decision": "skipped", "reason": "late", "note": "мем 2023 года про агента Шона Стеллато, давно объяснён Fox, BroBible, Sportskeeda; вопрос о реальных людях"},
+  {"subject": "what do otp mean in slang (×14)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давно известное сокращение"},
+  {"subject": "ben johnson / chop block / keon coleman / jalen carter / mack hollins / courtland sutton / super bowl 2027", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "НФЛ — спорт и люди"},
+  {"subject": "roscoe's / elizabeth smart / siloam springs tornado / valencia marathon / ron perlman cat", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "новости, люди, погода, спорт"},
+  {"subject": "teapot / missive / eoe / krampusnacht / grinch / elf on the shelf", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "словесные головоломки, аббревиатуры, сезонное"},
+  {"subject": "поиск: новые тренды TikTok недели (virlo, newengen)", "from": "search", "decision": "skipped", "reason": "weak", "note": "свежих мемов за сутки не видно; найденное — с середины ноября или уже в живой странице"},
+  {"subject": "дополнение: what-is-the-jason-two-apples-meme", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового после KYM 1.12 нет — не трогал"},
+  {"subject": "живая страница «сегодня»", "from": "search", "decision": "skipped", "reason": "weak", "note": "в США всё ещё воскресенье 6.12, новых пунктов нет — не трогал"}
+ ],
+ "today": ["fortnite out of time finale (drake = captain x, fortnite infinite)", "greeter in gilla", "spotify wrapped 2026 / audio twin / top fan", "you can't steal cars in gta 6", "jupiter incident (is it real)", "in this town everyone gets a sweater (huss)", "i hate chess", "one day little viking", "avengers doomsday theories", "my 2026 exit song"]
+}
