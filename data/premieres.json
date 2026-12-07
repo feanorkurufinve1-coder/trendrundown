@@ -1,5 +1,5 @@
 {
- "made": "2026-12-07T01:32:25+00:00",
+ "made": "2026-12-07T13:47:20+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -284,6 +284,21 @@
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
    "url": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
    "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112"
+  },
+  {
+   "date": "2026-12-15",
+   "show": "Inside the College Football Playoff",
+   "season": 8,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Sports"
+   ],
+   "network": "ESPN+",
+   "premiered": "2019-12-23",
+   "summary": "An all-access series gives viewers a glimpse into each of the top four teams' preparation leading up to and through the semifinals and national championship.",
+   "url": "https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff",
+   "official": "https://www.espn.com/watch/catalog/590dc3f9-139f-4adf-9954-6d4380e4138f/inside-the-college-football-playoff"
   },
   {
    "date": "2026-12-16",
