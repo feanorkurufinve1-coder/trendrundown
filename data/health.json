@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-07T19:36:48+00:00",
+ "checked": "2026-12-07T20:16:55+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -245,9 +245,9 @@
   },
   {
    "url": "/x/is-the-zombie-apocalypse-real",
-   "at": "2026-12-07T14:04:27+00:00",
+   "at": "2026-12-07T20:16:55+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -757,8 +757,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 34,
+  "URL is unknown to Google": 33,
   "Crawled - currently not indexed": 15,
-  "Discovered - currently not indexed": 9
+  "Discovered - currently not indexed": 10
  }
 }
