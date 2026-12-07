@@ -24233,7 +24233,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-06T14:04:07+00:00",
+  "time": "2026-12-07T14:04:29+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24254,6 +24254,47 @@
    [
     "2026-12-06",
     false
+   ],
+   [
+    "2026-12-07",
+    false
+   ]
+  ]
+ },
+ "is-the-zombie-apocalypse-real": {
+  "time": "2026-12-07T14:04:30+00:00",
+  "query": "is the zombie apocalypse real",
+  "in_suggest": true,
+  "suggest": {
+   "zombie outbreak survival stories on tiktok": [],
+   "what is zombie outbreak survival stories on tiktok": [],
+   "is the zombie apocalypse real": [
+    "is the zombie apocalypse real",
+    "is the zombie apocalypse real 2026",
+    "is the zombie outbreak real",
+    "is the zombie apocalypse possible",
+    "is zombie apocalypse realistic",
+    "when is the zombie apocalypse in real life",
+    "what is the most realistic zombie apocalypse",
+    "will there be a zombie apocalypse in real life"
+   ],
+   "zombie apocalypse real": [
+    "zombie apocalypse real",
+    "zombie apocalypse real life",
+    "zombie apocalypse reality tv show",
+    "zombie apocalypse real life game",
+    "zombie apocalypse realistic",
+    "zombie apocalypse real life 2026",
+    "zombie apocalypse real or fake",
+    "zombie apocalypse reality show",
+    "zombie apocalypse real life simulation",
+    "zombie apocalypse really happen"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-07",
+    true
    ]
   ]
  }
