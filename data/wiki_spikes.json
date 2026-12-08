@@ -1,217 +1,189 @@
 {
- "made": "2026-12-07T17:47:42+00:00",
- "day": "2026-12-06",
+ "made": "2026-12-08T03:01:46+00:00",
+ "day": "2026-12-07",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Chuck Schumer",
-   "views": 106392,
-   "before": 15412,
-   "ratio": 6.9,
-   "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
-  },
-  {
-   "article": "2026 Formula One World Championship",
-   "views": 78707,
-   "before": 17917,
-   "ratio": 4.4,
-   "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
-  },
-  {
-   "article": "UEFA Euro 2028 qualifying",
-   "views": 70125,
+   "article": "Missionary position",
+   "views": 81041,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2028_qualifying"
+   "url": "https://en.wikipedia.org/wiki/Missionary_position"
   },
   {
-   "article": "Killing of Jacky Jie Cai Liang",
-   "views": 68987,
+   "article": "Jontay Porter",
+   "views": 79260,
+   "before": 8530,
+   "ratio": 9.3,
+   "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
+  },
+  {
+   "article": "Mason Rudolph (American football)",
+   "views": 74058,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+   "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
   },
   {
-   "article": "Tommy DeVito (American football)",
-   "views": 62342,
+   "article": "84th Golden Globe Awards",
+   "views": 59888,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
+   "url": "https://en.wikipedia.org/wiki/84th_Golden_Globe_Awards"
   },
   {
-   "article": "Gadi Eisenkot",
-   "views": 52859,
-   "before": 10004,
-   "ratio": 5.3,
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-  },
-  {
-   "article": "Kevin Godley",
-   "views": 52640,
+   "article": "Terracotta Army",
+   "views": 53366,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kevin_Godley"
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
   },
   {
-   "article": "Max Verstappen",
-   "views": 46414,
-   "before": 12456,
+   "article": "Attack on Pearl Harbor",
+   "views": 49684,
+   "before": 10900,
+   "ratio": 4.6,
+   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  },
+  {
+   "article": "10cc",
+   "views": 48134,
+   "before": 12926,
    "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+   "url": "https://en.wikipedia.org/wiki/10cc"
   },
   {
-   "article": "Kedon Slovis",
-   "views": 44360,
-   "before": 12724,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Kedon_Slovis"
-  },
-  {
-   "article": "Ryan Cornelius",
-   "views": 43631,
+   "article": "Mike McDaniel",
+   "views": 37981,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ryan_Cornelius"
+   "url": "https://en.wikipedia.org/wiki/Mike_McDaniel"
   },
   {
-   "article": "David Benavidez",
-   "views": 42490,
+   "article": "National Pearl Harbor Remembrance Day",
+   "views": 37770,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/David_Benavidez"
+   "url": "https://en.wikipedia.org/wiki/National_Pearl_Harbor_Remembrance_Day"
   },
   {
-   "article": "Curt Cignetti",
-   "views": 41527,
+   "article": "Golden Globes",
+   "views": 36188,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Curt_Cignetti"
+   "url": "https://en.wikipedia.org/wiki/Golden_Globes"
   },
   {
-   "article": "Brock Purdy",
-   "views": 40689,
-   "before": 13269,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
+   "article": "Lol Creme",
+   "views": 35976,
+   "before": 11207,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Lol_Creme"
   },
   {
-   "article": "Ico",
-   "views": 40538,
+   "article": "Yazidi genocide",
+   "views": 35354,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ico"
+   "url": "https://en.wikipedia.org/wiki/Yazidi_genocide"
   },
   {
-   "article": "Bob Chesney",
-   "views": 40376,
-   "before": 11635,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Bob_Chesney"
-  },
-  {
-   "article": "Kyle Whittingham",
-   "views": 39399,
-   "before": 11232,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Kyle_Whittingham"
-  },
-  {
-   "article": "Kalen DeBoer",
-   "views": 38969,
-   "before": 9045,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Kalen_DeBoer"
-  },
-  {
-   "article": "Naser al-Din Shah's slide",
-   "views": 38529,
+   "article": "Malaysia Airlines Flight 370",
+   "views": 32704,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Naser_al-Din_Shah%27s_slide"
+   "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370"
   },
   {
-   "article": "Judd Trump",
-   "views": 32803,
-   "before": 9974,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Judd_Trump"
-  },
-  {
-   "article": "UEFA Euro 2028",
-   "views": 29761,
+   "article": "Map",
+   "views": 31188,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2028"
+   "url": "https://en.wikipedia.org/wiki/Map"
   },
   {
-   "article": "Luca Williams-Barnett",
-   "views": 26857,
+   "article": "Bamboula's Village",
+   "views": 28269,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Luca_Williams-Barnett"
+   "url": "https://en.wikipedia.org/wiki/Bamboula%27s_Village"
   },
   {
-   "article": "Avram Glazer",
-   "views": 26175,
+   "article": "Mindy Kaling",
+   "views": 27946,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Avram_Glazer"
+   "url": "https://en.wikipedia.org/wiki/Mindy_Kaling"
   },
   {
-   "article": "Mr. Irrelevant (film)",
-   "views": 25993,
-   "before": 8332,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_%28film%29"
-  },
-  {
-   "article": "2026–27 NCAA football bowl games",
-   "views": 25529,
+   "article": "Lake Peigneur",
+   "views": 27499,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games"
+   "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
   },
   {
-   "article": "Strike (TV series)",
-   "views": 25519,
+   "article": "Thando Mngomeni",
+   "views": 27190,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strike_%28TV_series%29"
+   "url": "https://en.wikipedia.org/wiki/Thando_Mngomeni"
   },
   {
-   "article": "Tom Burke (actor)",
-   "views": 24610,
+   "article": "Vincent Bolloré",
+   "views": 25622,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tom_Burke_%28actor%29"
+   "url": "https://en.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
   },
   {
-   "article": "Alex Dunne",
-   "views": 24386,
+   "article": "Eric Stewart",
+   "views": 25219,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alex_Dunne"
+   "url": "https://en.wikipedia.org/wiki/Eric_Stewart"
   },
   {
-   "article": "Gianpiero Lambiase",
-   "views": 24274,
+   "article": "Cicero",
+   "views": 24658,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gianpiero_Lambiase"
+   "url": "https://en.wikipedia.org/wiki/Cicero"
   },
   {
-   "article": "Big Ten Football Championship Game",
-   "views": 21029,
+   "article": "Presley Gerber",
+   "views": 24579,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Big_Ten_Football_Championship_Game"
+   "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
   },
   {
-   "article": "Peter Gabriel",
-   "views": 20279,
+   "article": "December 7",
+   "views": 23364,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Peter_Gabriel"
+   "url": "https://en.wikipedia.org/wiki/December_7"
+  },
+  {
+   "article": "Michael Porter Jr.",
+   "views": 22931,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Michael_Porter_Jr."
+  },
+  {
+   "article": "Ed O'Neill",
+   "views": 22055,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ed_O%27Neill"
+  },
+  {
+   "article": "P. J. Gallagher (comedian)",
+   "views": 21534,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_%28comedian%29"
   }
  ]
 }
