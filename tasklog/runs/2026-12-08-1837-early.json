@@ -1,0 +1,15 @@
+{"time": "2026-12-08T18:37:00Z", "task": "early", "radar_made": "2026-12-08T18:15:48+00:00",
+ "looked_at": [
+  {"subject": "what is iger / what does iger mean", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "в выдаче только фамилия (Боб Айгер, Disney) и словарные значения; мема или сленга не нашёл — похоже на вопросы о человеке"},
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla, дополнена 8.12 — рано"},
+  {"subject": "why are people commenting washington / what does washington mean on instagram", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "17-й раз; YouTube-видео «Why the internet is obsessed with 'Washington'» снова не прочиталось (лимит сервиса); пункт в «сегодня» остаётся"},
+  {"subject": "why are people saying blue won", "from": "early", "decision": "skipped", "reason": "unclear", "note": "поиск дал только политику (blue wave) — мема не видно"},
+  {"subject": "why is everyone saying fly high cash", "from": "early", "decision": "skipped", "reason": "unclear", "note": "ничего не нашёл; тема денег"},
+  {"subject": "why is everyone saying nerf miner", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "старый мем Clash Royale, KYM и Dexerto есть"},
+  {"subject": "quiet on the creek", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "мем июля 2026, KYM/The Tab/XXL есть"},
+  {"subject": "wine is hot gta 6 / fence loot / standard tracker", "from": "early", "decision": "skipped", "reason": "junk", "note": "вопросы о прохождении GTA 6"},
+  {"subject": "fix bedrock minecraft / niche now / end of the world / inshallah now / noahs ark / dinosaurs never existed", "from": "early", "decision": "skipped", "reason": "late", "note": "уже разобраны в прошлых запусках (late/unclear/taboo), нового нет"},
+  {"subject": "tina fey / anne hathaway / chud / iirc / atm / hipaa / apres / christmas music", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "люди, давние аббревиатуры и словарные вопросы"},
+  {"subject": "дополнение: why-are-people-saying-you-cant-steal-cars-in-gta-6", "from": "search", "decision": "skipped", "reason": "weak", "note": "после 6.12 нового не нашёл — не трогал"}
+ ],
+ "today": ["home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "count of monte cristo in one sitting", "lank and lonk", "washington comments on instagram (unclear)", "avengers doomsday theories"]}
