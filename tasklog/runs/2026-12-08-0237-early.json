@@ -1,0 +1,18 @@
+{"time": "2026-12-08T02:37:00Z", "task": "early", "radar_made": "2026-12-08T01:58:15+00:00",
+ "looked_at": [
+  {"subject": "what does washington mean on instagram / why are people commenting washington", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "13-й раз: объяснения по-прежнему нет; остаётся честным пунктом в «сегодня»"},
+  {"subject": "wine is hot (gta 6)", "from": "early", "decision": "skipped", "reason": "junk", "note": "вопрос о миссии GTA 6, разбирали раньше"},
+  {"subject": "lank and lonk", "from": "early", "decision": "skipped", "reason": "late", "note": "глитч-мем Ocarina of Time (Switch 2): GamesRadar 9.11, Thunderdungeon 10.11, Nintendo Life 30.11, Yahoo; поставлен в «сегодня»"},
+  {"subject": "fix bedrock minecraft", "from": "early", "decision": "skipped", "reason": "late", "note": "копипаста с ноября 2025, есть KYM, meme.com, YouTube-объяснения"},
+  {"subject": "washington in instagram comments / washington on posts", "from": "early", "decision": "skipped", "reason": "unclear", "note": "тот же сюжет Washington"},
+  {"subject": "marlon is death / stockpiling", "from": "early", "decision": "skipped", "reason": "person_news", "note": "смерть человека / новости"},
+  {"subject": "why is everyone reading the count of monte cristo", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "челлендж BookTok «прочитать за день»; MSN ответил ровно на этот вопрос, Times Now 4.12; поставлен в «сегодня»"},
+  {"subject": "what is the capital of jupiter", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск выдаёт только Jupiter Incident; связи не видно"},
+  {"subject": "why is everyone quitting roblox for gta six", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "одна подсказка, игры"},
+  {"subject": "is the venmo quiz real", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "деньги — нужны 2 надёжных источника, нет"},
+  {"subject": "ryan phillippe kids / bobby petrino wife / cameron heyward wife", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "личная жизнь"},
+  {"subject": "mike mcdaniel / ben johnson / jk dobbins / jalen pitre", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "спорт"},
+  {"subject": "avid / uma / pda / iger / anther / diode", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "аббревиатуры и словарные слова"},
+  {"subject": "the greeter in gilla", "from": "candidates", "decision": "updated", "reason": "updated", "note": "30 читателей из ChatGPT за неделю; добавлены новые видео-охоты и слух о призраке Vanta, KYM/СМИ всё ещё нет", "slug": "what-is-the-greeter-in-gilla"}
+ ],
+ "today": ["zombie outbreak stories", "fortnite out of time finale", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "count of monte cristo in one sitting", "lank and lonk", "washington comments on instagram (unclear)", "you can't steal cars in gta 6", "avengers doomsday theories"]}

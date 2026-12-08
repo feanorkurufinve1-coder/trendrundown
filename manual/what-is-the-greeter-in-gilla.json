@@ -5,22 +5,74 @@
  "query": "what is the greeter in gilla",
  "title": "What is the Greeter in Gilla? A VR ghost rumor, explained",
  "answer": "\"The Greeter\" in Gilla is a rumored ghost or hacker player that YouTubers say they have spotted in Gilla, a free multiplayer VR horror game for Meta Quest, in December 2026. It is not one of the game's official monsters, and no one has shown that it is anything more than a player, a glitch or a staged clip.",
- "body": "Gilla came out in early access on Nov. 10, 2026, and within three weeks had tens of thousands of ratings on the Meta Quest store. You play an ape that moves by swinging its arms, sneak through an abandoned base for loot and hide from monsters that can hear your voice chat. The official monsters are the Grinner, the Mannequin and the Mako; the Greeter is not on that list.\n\nThe Greeter comes from a different place: YouTube. Within weeks of launch, Gilla creators started posting \"ghost hunting\" videos with titles like \"Searching for the Greeter: is it a hacker or ghost in Gilla VR?\", \"I found Gilla VR's first REAL ghost\" and \"Every known ghost in Gilla.\" Other names in these videos include \"KREG8.\" The usual story is that a strange player with an odd name or a frozen, silent avatar appears in a lobby, follows people around and vanishes. It's not clear yet who first described the Greeter or what exactly it is supposed to do, and the details change from video to video.\n\nIf this sounds familiar, it is the same playbook as the \"ghost\" legends of Gorilla Tag, the older ape-movement VR game, where creators have hunted for mysterious accounts for years. Those ghosts usually turn out to be ordinary players playing along, modders or made-up stories that make for a good thumbnail. For parents: Gilla is a horror game with open voice chat, and the ghost videos are mostly aimed at young players, so it's worth reminding kids that \"real ghost\" clips are entertainment, not proof of anything.",
+ "body": "Gilla came out in early access on Nov. 10, 2026, and within three weeks had tens of thousands of ratings on the Meta Quest store. You play an ape that moves by swinging its arms, sneak through an abandoned base for loot and hide from monsters that can hear your voice chat. The official monsters are the Grinner, the Mannequin and the Mako; the Greeter is not on that list.\n\nThe Greeter comes from a different place: YouTube. Within weeks of launch, Gilla creators started posting \"ghost hunting\" videos with titles like \"Searching for the Greeter: is it a hacker or ghost in Gilla VR?\", \"I found Gilla VR's first REAL ghost\" and \"Every known ghost in Gilla.\" Other names in these videos include \"KREG8.\" The usual story is that a strange player with an odd name or a frozen, silent avatar appears in a lobby, follows people around and vanishes. It's not clear yet who first described the Greeter or what exactly it is supposed to do, and the details change from video to video.\n\nIf this sounds familiar, it is the same playbook as the \"ghost\" legends of Gorilla Tag, the older ape-movement VR game, where creators have hunted for mysterious accounts for years. Those ghosts usually turn out to be ordinary players playing along, modders or made-up stories that make for a good thumbnail. For parents: Gilla is a horror game with open voice chat, and the ghost videos are mostly aimed at young players, so it's worth reminding kids that \"real ghost\" clips are entertainment, not proof of anything.\n\nUpdate, Dec. 8: The Greeter has turned into its own small genre of Gilla videos. Since our first version of this page, more creators have posted hunts with titles such as \"We found the Greeter in Gilla\" and \"I went ghost hunting to find the Greeter,\" and the rumored ghost list keeps growing: one creator says he found a new ghost called \"Vanta\" in late November. None of these videos shows anything the developers have confirmed, and as of Dec. 8 neither Know Your Meme nor any news outlet has written about the Greeter, so the story still lives almost entirely on YouTube.",
  "in_the_news": "The new search question \"what is the greeter in gilla\" appeared on Dec. 5, 2026, as YouTube ghost-hunting videos about the game spread.",
  "faq": [
-  {"q": "Is the Greeter in Gilla real?", "a": "There is no evidence that it is a real ghost or a hidden monster. It is not on the game's official monster list; at most it's a player, a modder, a glitch or a story made up for videos."},
-  {"q": "What are the monsters in Gilla?", "a": "The game's own site lists the Grinner, the Mannequin and the Mako. Players also report more monsters in the \"Be the Monster\" mode, but the Greeter is not an official one."},
-  {"q": "What is Gilla?", "a": "Gilla is a free multiplayer VR horror game for Meta Quest that launched in early access on Nov. 10, 2026. Players move as apes by swinging their arms and hide from monsters that react to voice chat."},
-  {"q": "Are there other Gilla ghosts?", "a": "Yes, at least as rumors: YouTube videos also talk about a ghost called \"KREG8\" and about \"every known ghost\" in the game. None has been confirmed by the developers."}
+  {
+   "q": "Is the Greeter in Gilla real?",
+   "a": "There is no evidence that it is a real ghost or a hidden monster. It is not on the game's official monster list; at most it's a player, a modder, a glitch or a story made up for videos."
+  },
+  {
+   "q": "What are the monsters in Gilla?",
+   "a": "The game's own site lists the Grinner, the Mannequin and the Mako. Players also report more monsters in the \"Be the Monster\" mode, but the Greeter is not an official one."
+  },
+  {
+   "q": "What is Gilla?",
+   "a": "Gilla is a free multiplayer VR horror game for Meta Quest that launched in early access on Nov. 10, 2026. Players move as apes by swinging their arms and hide from monsters that react to voice chat."
+  },
+  {
+   "q": "Are there other Gilla ghosts?",
+   "a": "Yes, at least as rumors: YouTube videos also talk about ghosts called \"KREG8\" and \"Vanta\" and about \"every known ghost\" in the game. None has been confirmed by the developers."
+  }
  ],
  "links": [
-  ["Gilla VR guide", "GILLA VR Guide: Free Meta Quest Ape Horror, Monsters & Facts", "https://gilla.org/"],
-  ["Gilla VR guide", "Gilla VR Guide: Monsters, Modes, Controls & Updates", "https://gillavr.dev/"],
-  ["YouTube", "Searching for the Greeter: is it a hacker or ghost in Gilla VR?", "https://www.youtube.com/watch?v=1k9Ul2H69Fs"],
-  ["YouTube", "Every known ghost in Gilla", "https://www.youtube.com/watch?v=fDScodNsHgU"]
+  [
+   "Gilla VR guide",
+   "GILLA VR Guide: Free Meta Quest Ape Horror, Monsters & Facts",
+   "https://gilla.org/"
+  ],
+  [
+   "Gilla VR guide",
+   "Gilla VR Guide: Monsters, Modes, Controls & Updates",
+   "https://gillavr.dev/"
+  ],
+  [
+   "YouTube",
+   "Searching for the Greeter: is it a hacker or ghost in Gilla VR?",
+   "https://www.youtube.com/watch?v=1k9Ul2H69Fs"
+  ],
+  [
+   "YouTube",
+   "Every known ghost in Gilla",
+   "https://www.youtube.com/watch?v=fDScodNsHgU"
+  ],
+  [
+   "YouTube",
+   "We found the Greeter in Gilla (scariest ghost in the game)",
+   "https://www.youtube.com/watch?v=W6BhmphbPZc"
+  ],
+  [
+   "YouTube",
+   "I went ghost hunting to find The Greeter in Gilla",
+   "https://www.youtube.com/watch?v=NGLKiSe3jx8"
+  ],
+  [
+   "YouTube",
+   "Gilla Added a GHOST..",
+   "https://www.youtube.com/watch?v=C0ACWSFIWdM"
+  ]
  ],
- "radar": {"first": "2026-12-05", "phrases": ["what is the greeter in gilla"], "where": ["youtube"]},
+ "radar": {
+  "first": "2026-12-05",
+  "phrases": [
+   "what is the greeter in gilla"
+  ],
+  "where": [
+   "youtube"
+  ]
+ },
  "image_prompt": "A single virtual reality headset resting on a dark wooden floor in a dim abandoned hallway, a faint ghostly mist glowing behind it, soft illustrated style",
  "made": "2026-12-05T14:05:00Z",
- "first": "2026-12-05T14:05:00Z"
+ "first": "2026-12-05T14:05:00Z",
+ "updated": "2026-12-08T02:44:00Z"
 }
