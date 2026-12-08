@@ -24280,7 +24280,7 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-07T14:16:54+00:00",
+  "time": "2026-12-08T14:17:01+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
@@ -24298,7 +24298,6 @@
    "greeter gilla": [
     "greeter gilla",
     "greeter gilla image",
-    "greeter gilla image girl",
     "greeter gilla picture",
     "greeter gilla sound",
     "greeter gill photo",
@@ -24316,6 +24315,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
