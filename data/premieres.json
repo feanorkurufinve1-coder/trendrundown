@@ -1,23 +1,7 @@
 {
- "made": "2026-12-07T13:47:20+00:00",
+ "made": "2026-12-08T01:49:21+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-07",
-   "show": "Whiskin' It All with Ms. Pat",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [
-    "Comedy",
-    "Food"
-   ],
-   "network": "VH1",
-   "premiered": "2026-12-07",
-   "summary": "In Whiskin' It All with Ms. Pat, famous friends, fans, and family members step behind the counter to teach the notoriously bad cook how to prepare a dish from scratch. But what starts as a simple cooking lesson quickly turns into something much more entertaining, as kitchen mishaps give way to outrageous stories, unfiltered confessions, ruthless roasting and nonstop laughs. With each guest bringin",
-   "url": "https://www.tvmaze.com/shows/96301/whiskin-it-all-with-ms-pat",
-   "official": null
-  },
   {
    "date": "2026-12-08",
    "show": "Men vs. Food",
@@ -171,6 +155,19 @@
    "summary": "The Game Awards is an annual awards ceremony honoring achievements in the video game industry. Established in 2014, the shows are produced and hosted by game journalist Geoff Keighley, who worked on its predecessor, the Spike Video Game Awards, for over ten years. With the permission of Spike, he worked with several video game companies to create the show. In addition to the awards, the Game Award",
    "url": "https://www.tvmaze.com/shows/33928/the-game-awards",
    "official": "https://thegameawards.com/"
+  },
+  {
+   "date": "2026-12-10",
+   "show": "Raising Chelsea",
+   "season": 2,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Disney+",
+   "premiered": "2026-04-02",
+   "summary": "Follow he nation's favourite 'nearly parents', Jamie Laing and Sophie Habboo, as they embrace their latest challenge and greatest joy to date... parenthood.",
+   "url": "https://www.tvmaze.com/shows/91109/raising-chelsea",
+   "official": null
   },
   {
    "date": "2026-12-11",
