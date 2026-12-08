@@ -1,0 +1,16 @@
+{"time": "2026-12-08T22:37:00Z", "task": "early", "radar_made": "2026-12-08T21:58:40+00:00",
+ "looked_at": [
+  {"subject": "is the greeter in villa real", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "наша страница what-is-the-greeter-in-gilla, дополнена 8.12 — рано дополнять"},
+  {"subject": "what is the third option theory", "from": "early", "decision": "skipped", "reason": "unclear", "note": "мем-«теория» в Shorts и TikTok (видео от 5.12), но ни один источник не прочитался (TikTok, YouTube, meme.fandom закрыты) — что это, не понял; проверить в следующем запуске"},
+  {"subject": "why are people commenting washington / what does washington mean on instagram", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "18-й раз; новое видео «Reddit Asked Why Everyone Was Commenting Washington» не прочиталось (лимит сервиса); пункт в «сегодня» остаётся"},
+  {"subject": "why are people saying o algo is a dog whistle", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "персонаж-«сойджак» Meximutt с имиджбордов, расовая тема"},
+  {"subject": "why is everyone saying fah", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "мем-звук Fahh 2025 года, KYM есть"},
+  {"subject": "why are people saying robert pattinson will take your job", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "мем о Паттинсоне на всех ролях — KYM, Fast Company, Philstar уже объяснили; одна новая подсказка, рост слабый"},
+  {"subject": "why are people saying sorry for looking into your eyes", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только старые тренды про взгляд; что это — не видно"},
+  {"subject": "what are yams slang", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "×12; сленг с телесным/пошлым смыслом, в выдаче только спам-сайты"},
+  {"subject": "jacksepticeye is cancelled / marlon is death / rip marlon", "from": "early", "decision": "skipped", "reason": "person_news", "note": "вопросы о реальных людях"},
+  {"subject": "wine is hot / fix bedrock minecraft / blue won / fly high cash / niche now / inshallah now / noahs ark / dinosaurs never existed / end of the world / wired earbuds again", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках (junk/late/unclear/taboo) или давний тренд; нового нет"},
+  {"subject": "qed / api / mcp / ymca / kpi / iso / npc / carey hart", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давние аббревиатуры и вопрос о человеке"},
+  {"subject": "дополнение: what-is-the-jason-two-apples-meme", "from": "search", "decision": "skipped", "reason": "weak", "note": "после 4.12 нового не нашёл; остальные свежие страницы моложе 2 дней"}
+ ],
+ "today": ["home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "count of monte cristo in one sitting", "lank and lonk", "washington comments on instagram (unclear)", "avengers doomsday theories"]}
