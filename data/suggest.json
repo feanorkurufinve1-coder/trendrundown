@@ -21146,7 +21146,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-07T15:16:50+00:00",
+  "time": "2026-12-08T15:17:34+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21223,17 +21223,20 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-07T15:16:57+00:00",
+  "time": "2026-12-08T15:17:40+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
    "\"ohio isn't a state\" joke": [
     "ohio isn't a state joke",
-    "what is the joke that ohio is not a state",
     "why is ohio not a state",
     "why is ohio technically not a state"
    ],
@@ -21295,11 +21298,15 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-07T15:16:58+00:00",
+  "time": "2026-12-08T15:17:41+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -21307,14 +21314,9 @@
    "what is \"prepare for 90 days\" blackout rumor": [],
    "why are people saying prepare for 90 days": [
     "why are people saying prepare for 90 days",
-    "why are people saying prep for 90 days",
     "why are people saying to prepare for a 90 day blackout"
    ],
-   "people saying prepare 90 days": [
-    "why are people saying prepare for 90 days",
-    "what is 90 day fiance before the 90 days",
-    "what is 90 days before today"
-   ]
+   "people saying prepare 90 days": []
   },
   "history": [
    [
@@ -21363,6 +21365,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
@@ -21696,7 +21702,7 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-07T15:16:48+00:00",
+  "time": "2026-12-08T15:17:32+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -21704,8 +21710,8 @@
     "my moon my man trend",
     "my moon my man trend tiktok",
     "my moon my man trend meaning",
-    "my moon my man trend explained",
     "my moon my man trend song",
+    "my moon my man trend explained",
     "my moon my man trend tiktok song",
     "my moon my man trend tiktok meaning",
     "my moon my man trend what does it mean",
@@ -21720,9 +21726,9 @@
     "my moon my man trend meaning",
     "my moon my man trend song",
     "my moon my man trend explained",
+    "my moon my man instagram trend",
     "my moon my man trend tiktok song",
-    "my moon my man trend tiktok meaning",
-    "my moon my man trend significado"
+    "my moon my man trend tik tok"
    ],
    "what is the my moon my man trend": [
     "what is the my moon my man trend",
@@ -21732,9 +21738,9 @@
     "my moon my man trend meaning",
     "my moon my man trend song",
     "my moon my man trend explained",
+    "my moon my man instagram trend",
     "my moon my man trend tiktok song",
-    "my moon my man trend tiktok meaning",
-    "my moon my man trend significado"
+    "my moon my man trend tik tok"
    ]
   },
   "history": [
@@ -21780,6 +21786,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
@@ -22065,7 +22075,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-07T15:16:46+00:00",
+  "time": "2026-12-08T15:17:30+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -22118,22 +22128,29 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-07T15:16:52+00:00",
+  "time": "2026-12-08T15:17:35+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": false,
   "suggest": {
    "cillian murphy doctor doom theory": [
     "cillian murphy doctor doom theory",
+    "what is the cillian murphy doctor doom theory from the new avengers teaser",
     "does cillian murphy have any social media",
     "what is cillian murphy known for",
     "is cillian murphy in marvel"
    ],
    "what is cillian murphy doctor doom theory": [
+    "what is the cillian murphy doctor doom theory from the new avengers teaser",
     "cillian murphy doctor doom theory",
+    "what is the cillian murphy avengers casting theory for doctor doom",
     "is cillian murphy in marvel",
     "what is cillian murphy known for",
     "how is cillian murphy in real life",
@@ -22182,6 +22199,10 @@
    ],
    [
     "2026-12-07",
+    false
+   ],
+   [
+    "2026-12-08",
     false
    ]
   ]
@@ -22523,7 +22544,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-07T15:16:44+00:00",
+  "time": "2026-12-08T15:17:28+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22575,6 +22596,10 @@
    ],
    [
     "2026-12-07",
+    false
+   ],
+   [
+    "2026-12-08",
     false
    ]
   ]
@@ -22916,13 +22941,17 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-07T15:16:45+00:00",
+  "time": "2026-12-08T15:17:29+00:00",
   "query": "new slang november 2026",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "new slang, november 2026": [],
+   "new slang, november 2026": [
+    "new slang november 2026"
+   ],
    "what is new slang, november 2026": [],
-   "new slang november 2026": []
+   "new slang november 2026": [
+    "new slang november 2026"
+   ]
   },
   "history": [
    [
@@ -22956,11 +22985,15 @@
    [
     "2026-12-07",
     false
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-07T15:16:53+00:00",
+  "time": "2026-12-08T15:17:37+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -23011,6 +23044,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
@@ -23307,7 +23344,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-07T15:16:47+00:00",
+  "time": "2026-12-08T15:17:31+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23343,11 +23380,15 @@
    [
     "2026-12-07",
     false
+   ],
+   [
+    "2026-12-08",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-07T15:16:55+00:00",
+  "time": "2026-12-08T15:17:38+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23357,6 +23398,7 @@
     "why are people saying hulk is on doom's side",
     "was hulk scared of thanos",
     "is hulk scared of thanos in the comics",
+    "why was hulk afraid of thanos",
     "why does hulk hate banner"
    ],
    "people saying hulk doom's side": []
@@ -23388,6 +23430,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
