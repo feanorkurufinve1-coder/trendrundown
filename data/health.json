@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-08T10:40:48+00:00",
+ "checked": "2026-12-08T11:02:20+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -377,9 +377,9 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-08T04:46:56+00:00",
+   "at": "2026-12-08T11:01:53+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -461,7 +461,7 @@
   },
   {
    "url": "/x/what-is-the-ram-altman-meme",
-   "at": "2026-12-08T04:47:02+00:00",
+   "at": "2026-12-08T11:01:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -545,7 +545,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ao3-is-back",
-   "at": "2026-12-08T04:47:15+00:00",
+   "at": "2026-12-08T11:02:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -569,7 +569,7 @@
   },
   {
    "url": "/x/why-are-people-saying-dinosaurs-in-mexico",
-   "at": "2026-12-08T04:47:21+00:00",
+   "at": "2026-12-08T11:02:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -713,9 +713,9 @@
   },
   {
    "url": "/x/why-are-people-saying-you-cant-steal-cars-in-gta-6",
-   "at": "2026-12-08T04:47:09+00:00",
+   "at": "2026-12-08T11:02:06+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -769,8 +769,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 29,
+  "URL is unknown to Google": 31,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 12
  }
 }
