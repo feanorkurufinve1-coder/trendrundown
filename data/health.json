@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-08T00:32:00+00:00",
+ "checked": "2026-12-08T00:47:22+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -161,7 +161,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-07T18:32:07+00:00",
+   "at": "2026-12-08T00:47:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -257,7 +257,7 @@
   },
   {
    "url": "/x/most-viral-moments-of-2026",
-   "at": "2026-12-07T18:32:01+00:00",
+   "at": "2026-12-08T00:47:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,15 +425,15 @@
   },
   {
    "url": "/x/what-is-the-i-want-a-burger-hehe-meme",
-   "at": "2026-12-07T18:45:36+00:00",
+   "at": "2026-12-08T00:47:22+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-07T18:50:51Z",
+   "googleCanonical": "https://trendrundown.com/x/what-is-the-i-want-a-burger-hehe-meme",
+   "userCanonical": "https://trendrundown.com/x/what-is-the-i-want-a-burger-hehe-meme"
   },
   {
    "url": "/x/what-is-the-jason-two-apples-meme",
@@ -769,8 +769,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 31,
-  "Crawled - currently not indexed": 15,
+  "URL is unknown to Google": 30,
+  "Crawled - currently not indexed": 16,
   "Discovered - currently not indexed": 13
  }
 }
