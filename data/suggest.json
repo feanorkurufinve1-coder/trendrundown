@@ -24029,7 +24029,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-07T19:36:52+00:00",
+  "time": "2026-12-08T19:47:00+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -24072,11 +24072,15 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-07T19:36:49+00:00",
+  "time": "2026-12-08T19:46:57+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24100,9 +24104,9 @@
     "best memes of 2026 so far",
     "what is the top meme of 2026",
     "what is the greatest meme of 2026",
-    "what is the famous meme of 2026",
     "what is the biggest meme of february 2026",
-    "what is the biggest meme of june 2026"
+    "what is the biggest meme of june 2026",
+    "what is the biggest meme of march 2026"
    ],
    "biggest memes 2026": [
     "biggest memes 2026",
@@ -24112,9 +24116,9 @@
     "big memes 2026",
     "best memes 2026 tiktok",
     "best memes 2026 so far",
-    "best memes 2026 election",
     "best world cup games 2026",
-    "famous memes 2026"
+    "greatest memes 2026",
+    "top memes 2026 reddit"
    ]
   },
   "history": [
@@ -24137,23 +24141,27 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-07T19:36:50+00:00",
+  "time": "2026-12-08T19:46:58+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
    "new slang words of 2026": [
     "new slang words of 2026",
-    "popular slang words of 2026",
+    "new slang words 2026 urban dictionary",
     "new slang words 2026 tiktok",
     "new slang words 2026 funny",
     "new slang words 2026 reddit",
+    "new slang words 2026 urban",
+    "new slang words 2026 urban dictionary tiktok",
     "new slang words 2026 gen alpha",
-    "newest slang words 2026",
-    "most popular slang words of 2026",
     "new slang words september 2026",
     "new slang words august 2026"
    ],
@@ -24167,11 +24175,11 @@
     "new slang words 2026 tiktok",
     "new slang words 2026 funny",
     "new slang words 2026 reddit",
+    "new slang words 2026 urban",
+    "new slang words 2026 urban dictionary tiktok",
     "new slang words 2026 gen alpha",
-    "newest slang words 2026",
-    "teen slang words 2026",
     "latest slang words 2026",
-    "popular slang words 2026"
+    "new kids slang words 2026"
    ]
   },
   "history": [
@@ -24194,11 +24202,15 @@
    [
     "2026-12-07",
     true
+   ],
+   [
+    "2026-12-08",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-07T19:36:51+00:00",
+  "time": "2026-12-08T19:46:59+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24252,6 +24264,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
