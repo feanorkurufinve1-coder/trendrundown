@@ -23535,7 +23535,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-02": {
-  "time": "2026-12-07T14:46:47+00:00",
+  "time": "2026-12-08T14:47:41+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -23575,6 +23575,10 @@
    ],
    [
     "2026-12-07",
+    false
+   ],
+   [
+    "2026-12-08",
     false
    ]
   ]
@@ -23675,11 +23679,14 @@
   ]
  },
  "what-is-the-jason-two-apples-meme": {
-  "time": "2026-12-07T14:46:49+00:00",
+  "time": "2026-12-08T14:47:42+00:00",
   "query": "what is the jason two apples meme",
   "in_suggest": false,
   "suggest": {
-   "jason two apples meme": [],
+   "jason two apples meme": [
+    "jason 2 apples meme",
+    "types of apples at trader joe's"
+   ],
    "what is jason two apples meme": [],
    "what is the jason two apples meme": []
   },
@@ -23706,6 +23713,10 @@
    ],
    [
     "2026-12-07",
+    false
+   ],
+   [
+    "2026-12-08",
     false
    ]
   ]
@@ -24140,27 +24151,45 @@
   ]
  },
  "why-are-people-saying-you-cant-steal-cars-in-gta-6": {
-  "time": "2026-12-07T14:32:07+00:00",
+  "time": "2026-12-08T14:47:44+00:00",
   "query": "why are people saying you can't steal cars in gta 6",
   "in_suggest": true,
   "suggest": {
    "car theft in gta 6": [
     "car theft in gta 6",
-    "stealing cars in gta 6",
-    "most stolen car in gta",
-    "grand theft auto cars list",
-    "what can you do in gta 6",
-    "is stealing a car grand theft auto"
+    "car stolen in gta 6",
+    "car stealing in gta 6",
+    "car jacking in gta 6",
+    "best robbery car in gta 6",
+    "sell stolen car in gta 6",
+    "register stolen car in gta 6",
+    "keep stolen car in gta 6",
+    "save stolen car in gta 6",
+    "store stolen cars in gta 6"
    ],
-   "what is car theft in gta 6": [],
+   "what is car theft in gta 6": [
+    "car theft in gta 6",
+    "is stealing a car grand theft auto",
+    "what is the crime grand theft auto",
+    "what are all the grand theft autos",
+    "grand theft auto cars list",
+    "difference between auto theft and grand theft auto"
+   ],
    "why are people saying you can't steal cars in gta 6": [
     "why are people saying you can't steal cars in gta 6",
     "why can't gta have real cars",
     "why doesn't gta have real cars",
     "why doesn't gta use real car names",
+    "why gta has no real cars",
     "can you steal cars and keep them gta online"
    ],
-   "people saying you can't steal cars gta 6": []
+   "people saying you can't steal cars gta 6": [
+    "why are people saying you can't steal cars in gta 6",
+    "why do people say you can't steal cars in gta 6",
+    "can you steal cars and keep them gta online",
+    "can you steal cars in gta online",
+    "can you steal cars in gta 5"
+   ]
   },
   "history": [
    [
@@ -24177,6 +24206,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
