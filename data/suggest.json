@@ -14362,7 +14362,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-07T13:02:10+00:00",
+  "time": "2026-12-08T13:17:04+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14371,30 +14371,31 @@
     "dinosaurs in mexico 2026",
     "dinosaurs in mexico right now",
     "dinosaurs in mexico meme",
-    "dinosaurs in mexico video",
+    "dinosaurs in mexico is it real",
     "dinosaurs in mexico pictures",
     "dinosaurs in mexico news",
+    "dinosaurs in mexico video",
     "dinosaurs in mexico recent",
-    "dinosaurs in mexico sighting",
-    "dinosaurs in mexico 2026 news"
+    "dinosaurs in mexico sighting"
    ],
    "what is dinosaurs in mexico": [
     "what is dinosaurs in mexico",
+    "what dinosaur is in mexico right now",
     "what is the dinosaurs in mexico meme",
+    "what is the thing about dinosaurs in mexico",
     "what is happening with dinosaurs in mexico",
-    "what's up with dinosaurs in mexico",
+    "what is up with dinosaurs in mexico",
     "what is the flying dinosaur in mexico",
     "what is going on with dinosaurs in mexico",
-    "what is this thing about dinosaurs in mexico",
     "what is the news about dinosaurs in mexico",
-    "what dinosaurs lived in mexico",
-    "what are the dinosaurs in mexico right now"
+    "what dinosaurs lived in mexico"
    ],
    "why are people saying dinosaurs in mexico": [
     "why are people saying dinosaurs in mexico",
     "why are people saying there's dinosaurs in mexico",
     "why are people saying there's dinosaurs in mexico right now",
-    "why do people say there are dinosaurs in mexico",
+    "why do people say dinosaurs are in mexico",
+    "why do people say there's dinosaurs in mexico",
     "were there dinosaurs in mexico",
     "what dinosaurs were found in mexico",
     "what dinosaurs lived in mexico",
@@ -14408,10 +14409,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-24",
-    false
-   ],
    [
     "2026-11-25",
     false
@@ -14462,6 +14459,10 @@
    ],
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
