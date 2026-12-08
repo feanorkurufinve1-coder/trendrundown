@@ -1,0 +1,18 @@
+{"time": "2026-12-08T13:59:00Z", "task": "evening", "radar_made": "2026-12-08T13:55:30+00:00",
+ "looked_at": [
+  {"subject": "home alone ai trend", "from": "candidates", "decision": "written", "reason": "written", "note": "из kym_new (submission KYM); ИИ-ролики с лицом пользователя в сцене «Один дома»; сводка On4t 2.12, крупных СМИ нет; подсказок радара нет — поле radar не ставили", "slug": "what-is-the-home-alone-ai-trend"},
+  {"subject": "why are people commenting washington / what does washington mean on instagram", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "16-й раз; нашёлся только пост в Threads с этими вопросами в тегах и подписью «comment … everywhere, no context» — похоже на шутку-спам в комментариях, но не подтверждено; уточнён пункт в «сегодня»"},
+  {"subject": "why are people saying dinosaurs never existed", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "старая теория заговора, LADbible/JOE писали в 2023–2024; нового повода не нашёл"},
+  {"subject": "why are people talking about the end of the world", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "в выдаче — RaptureTok и пророчества (религия)"},
+  {"subject": "why is everyone saying quietly", "from": "early", "decision": "skipped", "reason": "unclear", "note": "мема не нашёл"},
+  {"subject": "what is the capital of jupiter", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "поиск ничего не дал"},
+  {"subject": "third option theory", "from": "early", "decision": "skipped", "reason": "unclear", "note": "поиск ничего не дал"},
+  {"subject": "why is everyone using the word bespoke", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "давнее раздражение модным словом, мема нет"},
+  {"subject": "the grid is going down tomorrow / prep for 90 days / stocking up on food", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "слух о блэкауте — пункт в «сегодня» и страница prepare-for-90-days"},
+  {"subject": "jacksepticeye is cancelled / why is everyone leaving smosh / marlon is death", "from": "early", "decision": "skipped", "reason": "person_news", "note": "реальные люди"},
+  {"subject": "lucia is trans gta 6 / toby fox is straight / inshallah now / noahs ark / allahu akbar", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "личная жизнь, религия"},
+  {"subject": "o in o'clock / gadi eisenkot / execution by firing squad / anthropic / nvidia", "from": "early", "decision": "skipped", "reason": "junk", "note": "словарные вопросы, политика, компании"},
+  {"subject": "quitting etsy / butterball turkey / boneless couch / zara camo / glitter hair spray", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "товары и бизнес"},
+  {"subject": "they're gonna kill everyone warning us / headstand pushup challenge (Virlo)", "from": "search", "decision": "skipped", "reason": "weak", "note": "сигнала радара нет; описания нет; оставить на обзор среды при росте"}
+ ],
+ "today": ["home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "count of monte cristo in one sitting", "lank and lonk", "washington comments on instagram (unclear)", "avengers doomsday theories"]}

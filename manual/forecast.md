@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 8 дек, вечер (health.json: 60 URL — в индексе 1, 16 Crawled – not indexed, 10 Discovered, 33 неизвестны Google; GA 7 дек: ChatGPT 54 — новый рекорд, Google 9):
+  - ChatGPT за 7 дней: /trends 57, biggest-memes-of-2026 40, живая «сегодня» 40, greeter-in-gilla 38 (тренд; первые, KYM/СМИ нет; high стал после страницы), обзор среды 2 дек 22, tiktok-trends-of-2026 12, обзор 29 нояб 10, Jupiter 8, обзор 6 дек 7 (за 1 день), jason-two-apples 6. Zombie apocalypse (7 дек, medium, первые) — пока 0 из ChatGPT, 10 прямых.
+  - Радар 8 дек (13:55 UTC, v1.10): high-сюжетов нет вовсе; «washington» — 16-й раз unclear. Взяли «Home Alone AI trend» (новая страница KYM-submission в kym_new; сводка On4t 2 дек) — подсказок радара нет, первыми не были, но крупных СМИ по нему нет.
 - 7 дек, вечер (health.json: 57 URL — в индексе 1, 15 Crawled – not indexed, 10 Discovered, 31 неизвестны Google; GA 6 дек: ChatGPT 34, Google 5):
   - ChatGPT за 7 дней: /trends 51, biggest-memes-of-2026 31, обзор 29 нояб 25, greeter-in-gilla 24 (за 2 дня; писали первыми, KYM и СМИ нет; high стал уже после страницы), живая «сегодня» 24, обзор среды 2 дек 22, Jupiter 13 (первые, high), tiktok-trends-of-2026 9, jason-two-apples 6. Свежий вымышленный слух в игре = лучший новый тренд недели; итоги года и обзоры держат остальное.
   - Радар 7 дек (13:56 UTC, v1.10): high без covered — только «washington» в комментариях Instagram (10-й раз unclear). Взяли «is the zombie apocalypse real» (medium, is…real + tiktok, с 1 дек) — сериалы-истории про зомби в TikTok; KYM и СМИ по этой волне нет, только сводки трендов.
