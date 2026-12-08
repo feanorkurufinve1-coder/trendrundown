@@ -24321,7 +24321,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-07T14:04:29+00:00",
+  "time": "2026-12-08T14:10:01+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24346,11 +24346,15 @@
    [
     "2026-12-07",
     false
+   ],
+   [
+    "2026-12-08",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-07T14:04:30+00:00",
+  "time": "2026-12-08T14:10:03+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -24376,12 +24380,16 @@
     "zombie apocalypse real or fake",
     "zombie apocalypse reality show",
     "zombie apocalypse real life simulation",
-    "zombie apocalypse really happen"
+    "zombie apocalypse possible"
    ]
   },
   "history": [
    [
     "2026-12-07",
+    true
+   ],
+   [
+    "2026-12-08",
     true
    ]
   ]
@@ -24432,6 +24440,22 @@
    [
     "2026-12-07",
     true
+   ]
+  ]
+ },
+ "what-is-the-home-alone-ai-trend": {
+  "time": "2026-12-08T14:10:04+00:00",
+  "query": "what is the home alone ai trend",
+  "in_suggest": false,
+  "suggest": {
+   "home alone ai trend": [],
+   "what is home alone ai trend": [],
+   "what is the home alone ai trend": []
+  },
+  "history": [
+   [
+    "2026-12-08",
+    false
    ]
   ]
  }
