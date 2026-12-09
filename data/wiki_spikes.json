@@ -1,189 +1,273 @@
 {
- "made": "2026-12-08T21:31:54+00:00",
- "day": "2026-12-07",
+ "made": "2026-12-09T03:46:45+00:00",
+ "day": "2026-12-08",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Missionary position",
-   "views": 81041,
+   "article": "Primitive accumulation",
+   "views": 329428,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Missionary_position"
+   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
   },
   {
-   "article": "Jontay Porter",
-   "views": 79260,
-   "before": 8530,
-   "ratio": 9.3,
-   "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
-  },
-  {
-   "article": "Mason Rudolph (American football)",
-   "views": 74058,
+   "article": "Frank Miller",
+   "views": 233380,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
+   "url": "https://en.wikipedia.org/wiki/Frank_Miller"
   },
   {
-   "article": "84th Golden Globe Awards",
-   "views": 59888,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/84th_Golden_Globe_Awards"
-  },
-  {
-   "article": "Terracotta Army",
-   "views": 53366,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
-  },
-  {
-   "article": "Attack on Pearl Harbor",
-   "views": 49684,
-   "before": 10900,
-   "ratio": 4.6,
-   "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
-  },
-  {
-   "article": "10cc",
-   "views": 48134,
-   "before": 12926,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/10cc"
-  },
-  {
-   "article": "Mike McDaniel",
-   "views": 37981,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mike_McDaniel"
-  },
-  {
-   "article": "National Pearl Harbor Remembrance Day",
-   "views": 37770,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/National_Pearl_Harbor_Remembrance_Day"
-  },
-  {
-   "article": "Golden Globes",
-   "views": 36188,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Golden_Globes"
-  },
-  {
-   "article": "Lol Creme",
-   "views": 35976,
-   "before": 11207,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Lol_Creme"
-  },
-  {
-   "article": "Yazidi genocide",
-   "views": 35354,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Yazidi_genocide"
-  },
-  {
-   "article": "Malaysia Airlines Flight 370",
-   "views": 32704,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370"
-  },
-  {
-   "article": "Map",
-   "views": 31188,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Map"
-  },
-  {
-   "article": "Bamboula's Village",
-   "views": 28269,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bamboula%27s_Village"
-  },
-  {
-   "article": "Mindy Kaling",
-   "views": 27946,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mindy_Kaling"
-  },
-  {
-   "article": "Lake Peigneur",
-   "views": 27499,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
-  },
-  {
-   "article": "Thando Mngomeni",
-   "views": 27190,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Thando_Mngomeni"
-  },
-  {
-   "article": "Vincent Bolloré",
-   "views": 25622,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vincent_Bollor%C3%A9"
-  },
-  {
-   "article": "Eric Stewart",
-   "views": 25219,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Eric_Stewart"
-  },
-  {
-   "article": "Cicero",
-   "views": 24658,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cicero"
+   "article": "Alexandria Ocasio-Cortez",
+   "views": 182299,
+   "before": 33082,
+   "ratio": 5.5,
+   "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
   },
   {
    "article": "Presley Gerber",
-   "views": 24579,
-   "before": null,
-   "ratio": null,
+   "views": 83732,
+   "before": 24579,
+   "ratio": 3.4,
    "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
   },
   {
-   "article": "December 7",
-   "views": 23364,
+   "article": "Ulrich Siegmund",
+   "views": 74056,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December_7"
+   "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
   },
   {
-   "article": "Michael Porter Jr.",
-   "views": 22931,
+   "article": "Jun Maeda",
+   "views": 67962,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michael_Porter_Jr."
+   "url": "https://en.wikipedia.org/wiki/Jun_Maeda"
   },
   {
-   "article": "Ed O'Neill",
-   "views": 22055,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ed_O%27Neill"
+   "article": "Ruby Franke",
+   "views": 67611,
+   "before": 15130,
+   "ratio": 4.5,
+   "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
   },
   {
-   "article": "P. J. Gallagher (comedian)",
-   "views": 21534,
+   "article": "Hilda Dajč",
+   "views": 54149,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_%28comedian%29"
+   "url": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D"
+  },
+  {
+   "article": "Saxony-Anhalt",
+   "views": 52784,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Saxony-Anhalt"
+  },
+  {
+   "article": "Godzilla x Kong: Supernova",
+   "views": 52668,
+   "before": 10974,
+   "ratio": 4.8,
+   "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova"
+  },
+  {
+   "article": "Nancy Grace Roman Space Telescope",
+   "views": 49950,
+   "before": 15002,
+   "ratio": 3.3,
+   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+  },
+  {
+   "article": "Harry McKirdy",
+   "views": 48638,
+   "before": 8548,
+   "ratio": 5.7,
+   "url": "https://en.wikipedia.org/wiki/Harry_McKirdy"
+  },
+  {
+   "article": "Alternative for Germany",
+   "views": 47760,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+  },
+  {
+   "article": "Abc conjecture",
+   "views": 46441,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+  },
+  {
+   "article": "Star domain",
+   "views": 41364,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Star_domain"
+  },
+  {
+   "article": "Sinéad O'Connor",
+   "views": 40116,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O%27Connor"
+  },
+  {
+   "article": "Zach Charbonnet",
+   "views": 37029,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Zach_Charbonnet"
+  },
+  {
+   "article": "Only Murders in the Building",
+   "views": 34027,
+   "before": 10545,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building"
+  },
+  {
+   "article": "Sonic the Hedgehog 4 (film)",
+   "views": 29430,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_4_%28film%29"
+  },
+  {
+   "article": "NewJeans",
+   "views": 28886,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/NewJeans"
+  },
+  {
+   "article": "Nancy Grace Roman",
+   "views": 28869,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman"
+  },
+  {
+   "article": "Meredith Whittaker",
+   "views": 28813,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Meredith_Whittaker"
+  },
+  {
+   "article": "Katie Britt",
+   "views": 27802,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Katie_Britt"
+  },
+  {
+   "article": "Dimebag Darrell",
+   "views": 27244,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dimebag_Darrell"
+  },
+  {
+   "article": "Jerry Jones",
+   "views": 27232,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jerry_Jones"
+  },
+  {
+   "article": "Nicky Hilton",
+   "views": 26864,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Nicky_Hilton"
+  },
+  {
+   "article": "Levent Alpöge",
+   "views": 26362,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+  },
+  {
+   "article": "Baseball metaphors for sex",
+   "views": 24753,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Baseball_metaphors_for_sex"
+  },
+  {
+   "article": "2026 Saxony-Anhalt state election",
+   "views": 24732,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+  },
+  {
+   "article": "Pink (singer)",
+   "views": 24206,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pink_%28singer%29"
+  },
+  {
+   "article": "Chris Rea",
+   "views": 23620,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Chris_Rea"
+  },
+  {
+   "article": "Anthony Levandowski",
+   "views": 23469,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Anthony_Levandowski"
+  },
+  {
+   "article": "Steven Cheung",
+   "views": 23458,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Steven_Cheung"
+  },
+  {
+   "article": "Columbus nightclub shooting",
+   "views": 23025,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Columbus_nightclub_shooting"
+  },
+  {
+   "article": "Wesley Britt",
+   "views": 21708,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Wesley_Britt"
+  },
+  {
+   "article": "Atherosclerotic cardiovascular disease",
+   "views": 21191,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Atherosclerotic_cardiovascular_disease"
+  },
+  {
+   "article": "December 8",
+   "views": 21107,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/December_8"
+  },
+  {
+   "article": "James Taylor",
+   "views": 20930,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/James_Taylor"
   }
  ]
 }
