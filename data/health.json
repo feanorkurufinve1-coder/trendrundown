@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-08T23:47:20+00:00",
+ "checked": "2026-12-09T00:17:31+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -53,15 +53,8 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-08T18:02:20+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-09T00:17:08+00:00",
+   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "/trends",
@@ -77,7 +70,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-08T18:02:26+00:00",
+   "at": "2026-12-09T00:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -461,7 +454,7 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-12-08T18:02:13+00:00",
+   "at": "2026-12-09T00:16:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -689,15 +682,8 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-08T18:02:33+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-09T00:17:31+00:00",
+   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "/x/why-are-people-saying-rip-fiona",
@@ -781,8 +767,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 28,
+  "error": 2,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 16
+  "URL is unknown to Google": 27,
+  "Discovered - currently not indexed": 15
  }
 }
