@@ -358,7 +358,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-08T23:01:59+00:00",
+   "at": "2026-12-09T05:02:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -646,7 +646,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-08T22:46:57+00:00",
+   "at": "2026-12-09T05:02:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -723,9 +723,9 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-08T23:01:53+00:00",
+   "at": "2026-12-09T05:02:18+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -769,7 +769,7 @@
   "Submitted and indexed": 1,
   "error": 2,
   "Crawled - currently not indexed": 16,
-  "URL is unknown to Google": 28,
-  "Discovered - currently not indexed": 14
+  "URL is unknown to Google": 29,
+  "Discovered - currently not indexed": 13
  }
 }
