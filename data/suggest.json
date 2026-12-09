@@ -24443,13 +24443,12 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-08T14:17:01+00:00",
+  "time": "2026-12-09T14:17:10+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
    "the greeter in gilla": [
     "the greeter in gila",
-    "the greeter in gilla vr",
     "who is humpy gussy",
     "where is masons cavies",
     "who is the grand poobah"
@@ -24461,10 +24460,7 @@
    "greeter gilla": [
     "greeter gilla",
     "greeter gilla image",
-    "greeter gilla picture",
-    "greeter gilla sound",
-    "greeter gill photo",
-    "greeter gilla ghost"
+    "greeter gilla sound"
    ]
   },
   "history": [
@@ -24483,11 +24479,15 @@
    [
     "2026-12-08",
     true
+   ],
+   [
+    "2026-12-09",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-08T14:10:01+00:00",
+  "time": "2026-12-09T14:17:08+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24516,11 +24516,15 @@
    [
     "2026-12-08",
     false
+   ],
+   [
+    "2026-12-09",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-08T14:10:03+00:00",
+  "time": "2026-12-09T14:17:09+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -24556,6 +24560,10 @@
    ],
    [
     "2026-12-08",
+    true
+   ],
+   [
+    "2026-12-09",
     true
    ]
   ]
@@ -24618,7 +24626,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-08T14:10:04+00:00",
+  "time": "2026-12-09T14:17:12+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": false,
   "suggest": {
@@ -24629,6 +24637,10 @@
   "history": [
    [
     "2026-12-08",
+    false
+   ],
+   [
+    "2026-12-09",
     false
    ]
   ]
