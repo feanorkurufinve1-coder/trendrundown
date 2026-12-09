@@ -24632,5 +24632,91 @@
     false
    ]
   ]
+ },
+ "internet-trends-this-week-2026-12-09": {
+  "time": "2026-12-09T14:04:48+00:00",
+  "query": "what's trending on the internet this week",
+  "in_suggest": false,
+  "suggest": {
+   "internet trends, dec. 7–9, 2026": [],
+   "what is internet trends, dec. 7–9, 2026": [],
+   "what's trending on the internet this week": [
+    "trending on the internet this week",
+    "what is trending in the market right now",
+    "whats trending right now"
+   ],
+   "what's trending internet this week": [
+    "what is trending online this week",
+    "what is trending in the market right now",
+    "what's trending on tv right now"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-09",
+    false
+   ]
+  ]
+ },
+ "what-does-merch-mean-in-slang": {
+  "time": "2026-12-09T14:04:49+00:00",
+  "query": "what does merch mean in slang",
+  "in_suggest": true,
+  "suggest": {
+   "merch": [
+    "merchant of venice",
+    "merchants funeral home",
+    "merchant of venice characters",
+    "merchant of venice heiress",
+    "merchant marine",
+    "merchants craft soda",
+    "merchandise",
+    "merch",
+    "merchant",
+    "merchants favor wow forever"
+   ],
+   "what is merch": [
+    "what is merchandising",
+    "what is merchant marine",
+    "what is merch",
+    "what is merchant",
+    "what is merchant services",
+    "what is merchandising experience",
+    "what is merchants favor in wow forever",
+    "what is merchandise associate",
+    "what is merchant banking",
+    "what is merchant mariner credentialing"
+   ],
+   "what does merch mean in slang": [
+    "what does merch mean in slang",
+    "what does merch mean in slang tiktok",
+    "what does merch mean in slang terms",
+    "what does merch mean in slang urban dictionary",
+    "what does merch mean in slang tiktok urban dictionary",
+    "what does merch mean in slang 2026",
+    "what does merch mean in slang text",
+    "what does store mean in slang",
+    "what does merch mean in nyc slang",
+    "what does merch mean in florida slang"
+   ],
+   "merch slang": [
+    "merch slang",
+    "merch slang meaning",
+    "merch slang origin",
+    "merch slang definition",
+    "merch slang meaning chicago",
+    "merch slang urban dictionary",
+    "merch slang florida",
+    "merch slang meaning tiktok",
+    "merch slang nyc",
+    "merch slang new york"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-09",
+    true
+   ]
+  ]
  }
 }

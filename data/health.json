@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-09T14:02:06+00:00",
+ "checked": "2026-12-09T14:04:46+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -232,6 +232,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/internet-trends-this-week-2026-12-09",
+   "at": "2026-12-09T14:04:40+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/is-leonida-a-real-place",
    "at": "2026-12-09T08:48:38+00:00",
    "verdict": "NEUTRAL",
@@ -306,6 +318,18 @@
   {
    "url": "/x/what-does-huss-mean",
    "at": "2026-12-09T12:02:38+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-does-merch-mean-in-slang",
+   "at": "2026-12-09T14:04:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -781,7 +805,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 32,
+  "URL is unknown to Google": 34,
   "Crawled - currently not indexed": 16,
   "Discovered - currently not indexed": 12
  }
