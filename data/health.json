@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-09T16:16:50+00:00",
+ "checked": "2026-12-09T17:47:28+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -341,7 +341,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-09T11:32:18+00:00",
+   "at": "2026-12-09T17:47:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -365,7 +365,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-09T11:32:24+00:00",
+   "at": "2026-12-09T17:47:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -401,9 +401,9 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-09T11:32:30+00:00",
+   "at": "2026-12-09T17:47:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -593,7 +593,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-09T11:32:11+00:00",
+   "at": "2026-12-09T17:47:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -805,8 +805,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 39,
+  "URL is unknown to Google": 40,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 6
  }
 }
