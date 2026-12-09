@@ -2212,10 +2212,14 @@ def tmdb_facts(x):
     return d, kw, genres, text
 
 
+TMDB_ON = False   # 09.12 (решение владельца: «TMDB убери, он нам не нужен»): сайт только про интернет-тренды, страниц о фильмах
+                  # нет с 03.12; TMDB не вызываем вообще — для сайта с рекламой его данные требуют коммерческой лицензии
+
+
 def tmdb_candidates(store):
     """Релизы ближайших дней, у которых TMDB отмечает «по реальным событиям» или «по книге». Пишем вопрос людей
     заранее, только если в поиске ещё нет точных ответов. Источники: карточка TMDB + страницы из выдачи."""
-    if not os.environ.get("TMDB_KEY", "").strip():
+    if not TMDB_ON or not os.environ.get("TMDB_KEY", "").strip():
         return []
     st = store.setdefault("tmdb", {})
     if st.get("last") and hours_since(st["last"]) < 1:
@@ -4327,12 +4331,11 @@ HAS_NEWS = False                       # 16.11: страница «News» — в
 AUTO_PAGES_OFF = True
 
 
+# 09.12: строки про TMDB убраны — его данные сайт больше не использует (решение владельца)
 FOOT_NOTE = (f"{SITE_NAME} explains the new internet slang, memes and viral trends America is searching for, in plain English, "
-             "with the sources linked on every page. Release dates for movies and TV come from TMDB: this product uses the TMDB API "
-             "but is not endorsed or certified by TMDB.") if AUTO_PAGES_OFF else (
+             "with the sources linked on every page.") if AUTO_PAGES_OFF else (
              f"{SITE_NAME} tracks what Americans are searching for and links to the outlets covering it. Headlines belong to their "
-             "publishers; every link goes to the original source. Movie and TV data from TMDB: this product uses the TMDB API but is "
-             "not endorsed or certified by TMDB.")
+             "publishers; every link goes to the original source.")
 
 
 def today_line():
