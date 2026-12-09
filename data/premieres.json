@@ -1,98 +1,21 @@
 {
- "made": "2026-12-08T14:02:48+00:00",
+ "made": "2026-12-09T02:17:31+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
-   "date": "2026-12-08",
-   "show": "Men vs. Food",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [
-    "Food"
-   ],
-   "network": "Discovery",
-   "premiered": "2026-12-08",
-   "summary": "Each week, former NFL pros and friends Ryan Fitzpatrick and Vince Wilfork will touch down in a new NFL city in search of unforgettable flavors, hidden gems and larger-than-life food challenges. After 17 seasons, nine teams and a career built on fierce competition, longtime NFL quarterback and football analyst Ryan Fitzpatrick is taking his competitive streak to a new arena. For two-time Super Bowl",
-   "url": "https://www.tvmaze.com/shows/94915/men-vs-food",
-   "official": "https://www.discovery.com/shows/men-vs-food"
-  },
-  {
-   "date": "2026-12-08",
-   "show": "Celebrity Scares",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "YouTube",
-   "premiered": "2026-12-08",
-   "summary": "An unscripted, immersive horror-interview series that pairs genre legends and celebrities with premier haunted attractions for terrifying, raw conversations while navigating jump scares.",
-   "url": "https://www.tvmaze.com/shows/94966/celebrity-scares",
-   "official": "https://celebrityscares.com/"
-  },
-  {
-   "date": "2026-12-08",
-   "show": "The Elite: Army Rangers",
+   "date": "2026-12-09",
+   "show": "Overkill: What Happened to Todd Stermer?",
    "season": 1,
    "new_series": true,
    "type": "Documentary",
    "genres": [
-    "Action"
-   ],
-   "network": "Paramount+",
-   "premiered": "2026-12-08",
-   "summary": "The Elite: Army Rangers follows a class from Day 1 at Fort Benning to the moment each candidate earns the Tab or goes home. Embedded with instructors and students in the field, the series captures the physical demands, mental fatigue and moral clarity forged under extreme conditions. For the first time ever, viewers will witness the intense deliberations that decide each candidate's fate. For many",
-   "url": "https://www.tvmaze.com/shows/95544/the-elite-army-rangers",
-   "official": null
-  },
-  {
-   "date": "2026-12-08",
-   "show": "The Loud House",
-   "season": 11,
-   "new_series": false,
-   "type": "Animation",
-   "genres": [
-    "Comedy",
-    "Children",
-    "Family"
-   ],
-   "network": "Nickelodeon",
-   "premiered": "2016-05-02",
-   "summary": "Welcome to the Loud House, where life can get pretty crazy. One boy, TEN girls?! Lincoln Loud wouldn't change it for the world!",
-   "url": "https://www.tvmaze.com/shows/6405/the-loud-house",
-   "official": "http://www.nick.com/loud-house/"
-  },
-  {
-   "date": "2026-12-08",
-   "show": "Rock and Roll Hall of Fame Induction Ceremony",
-   "season": 2026,
-   "new_series": false,
-   "type": "Award Show",
-   "genres": [
-    "Music"
-   ],
-   "network": "Disney+",
-   "premiered": "1986-01-23",
-   "summary": "Leaders in the music industry joined together in 1983 to establish the Rock and Roll Hall of Fame Foundation. One of the Foundation's many functions is to recognize the contributions of those who have had a significant impact on the evolution, development and perpetuation of rock and roll by inducting them into the Hall of Fame!",
-   "url": "https://www.tvmaze.com/shows/11052/rock-and-roll-hall-of-fame-induction-ceremony",
-   "official": "https://rockhall.com/"
-  },
-  {
-   "date": "2026-12-08",
-   "show": "Only Murders in the Building",
-   "season": 6,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
+    "Crime"
    ],
    "network": "Hulu",
-   "premiered": "2021-08-31",
-   "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
-   "url": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
-   "official": "https://www.hulu.com/series/only-murders-in-the-building"
+   "premiered": "2026-12-09",
+   "summary": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
+   "url": "https://www.tvmaze.com/shows/96437/overkill-what-happened-to-todd-stermer",
+   "official": null
   },
   {
    "date": "2026-12-09",
