@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-09T03:46:45+00:00",
+ "checked": "2026-12-09T04:01:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -214,9 +214,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-06",
-   "at": "2026-12-08T22:01:43+00:00",
+   "at": "2026-12-09T04:01:49+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -769,7 +769,7 @@
   "Submitted and indexed": 1,
   "error": 2,
   "Crawled - currently not indexed": 16,
-  "URL is unknown to Google": 29,
-  "Discovered - currently not indexed": 13
+  "URL is unknown to Google": 28,
+  "Discovered - currently not indexed": 14
  }
 }
