@@ -4,20 +4,20 @@
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-09T10:47:08.248Z",
-   "lastDownloaded": "2026-12-09T10:47:09.214Z",
+   "lastSubmitted": "2026-12-09T18:46:58.282Z",
+   "lastDownloaded": "2026-12-09T18:47:01.226Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "55",
+     "submitted": "57",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "53",
+     "submitted": "55",
      "indexed": "0"
     }
    ]
@@ -41,7 +41,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-09T13:32:10+00:00",
+   "at": "2026-12-09T19:47:13+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -125,7 +125,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-09T13:32:04+00:00",
+   "at": "2026-12-09T19:47:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -533,7 +533,7 @@
   },
   {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
-   "at": "2026-12-09T13:32:35+00:00",
+   "at": "2026-12-09T19:47:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -557,9 +557,9 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-09T13:32:16+00:00",
+   "at": "2026-12-09T19:47:19+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -689,7 +689,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-09T13:32:23+00:00",
+   "at": "2026-12-09T19:47:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-09T13:32:29+00:00",
+   "at": "2026-12-09T19:47:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -737,7 +737,7 @@
   },
   {
    "url": "/x/why-are-people-saying-robert-pattinson-is-gen-z",
-   "at": "2026-12-09T13:46:56+00:00",
+   "at": "2026-12-09T19:47:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -796,7 +796,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-09T13:46:49+00:00",
+ "sm_at": "2026-12-09T19:47:00+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -805,8 +805,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 43,
+  "URL is unknown to Google": 44,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 3
+  "Discovered - currently not indexed": 2
  }
 }
