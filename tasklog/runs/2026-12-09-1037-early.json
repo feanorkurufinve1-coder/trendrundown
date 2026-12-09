@@ -1,0 +1,97 @@
+{
+ "time": "2026-12-09T10:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-09T09:59:27+00:00",
+ "looked_at": [
+  {
+   "subject": "what does alan jackson have",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопрос о здоровье реального человека — не пишем"
+  },
+  {
+   "subject": "what is on the hard drive in gta 6",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "смешанный сюжет; вопрос прохождения игры"
+  },
+  {
+   "subject": "is the grinch his name job or species",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одна подсказка; спор «Гринч — имя, работа или вид» ходит минимум с декабря 2024 (Threads, страница TikTok discover), не новый мем"
+  },
+  {
+   "subject": "what's merch mean in slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "×6; чикагское «merch» = «клянусь / докажи», объяснили GenZ Decoded 23.10 и MeansToday 10.11; всплеска сейчас не видно"
+  },
+  {
+   "subject": "is the infinite token real (fortnite)",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игровая механика Fortnite Infinite (жетоны), вопрос игроков"
+  },
+  {
+   "subject": "why are people saying fortnite is dead / gta 6 is too woke",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть наши страницы fortnite-is-ending и gta-6-is-woke; новых фактов не нашёл"
+  },
+  {
+   "subject": "why are people commenting washington",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "20-й раз: объяснения нет; growth -1; пункт в «сегодня» остаётся"
+  },
+  {
+   "subject": "injustice 3 / twitch recap / frank miller / mountain lion child / halle berry / taylormade / turkish airlines / nissan stadium / star wars mtg / miles teller / discord checkpoint / vevo / aoc / brent pry / steven cheung / stuart scott",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, новости, игры, инструкции, частная жизнь — не интернет-тренды"
+  },
+  {
+   "subject": "chud / spoonerism / immaculate conception / hemp / singularity / missive",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "давний сленг, словарные вопросы, религия (запрет), политика"
+  },
+  {
+   "subject": "fix bedrock / jacksepticeye / third option / inshallah now / niche now / noahs ark / wired earbuds / end of the world / nerf miner / nice try diddy / on the creek",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "разобраны в прошлых запусках, нового нет; kym_new — только тестовые записи (zzprobe)"
+  },
+  {
+   "subject": "дополнение: is-the-zombie-apocalypse-real",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "добавлен абзац: SILive/Yahoo 7.12 написали о тренде (со ссылкой на нас), пример с Costco, кампания CDC 2011",
+   "slug": "is-the-zombie-apocalypse-real"
+  }
+ ],
+ "today": [
+  "home alone ai trend",
+  "zombie outbreak stories",
+  "greeter in gilla",
+  "the everhalls",
+  "i want a burger hee-hee",
+  "blackout / be prepared rumors",
+  "count of monte cristo in one sitting",
+  "lank and lonk",
+  "washington comments on instagram (unclear)",
+  "avengers doomsday theories"
+ ]
+}
