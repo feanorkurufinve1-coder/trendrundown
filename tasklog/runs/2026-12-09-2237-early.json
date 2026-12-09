@@ -1,0 +1,14 @@
+{"time": "2026-12-09T22:37:00Z", "task": "early", "radar_made": "2026-12-09T21:58:48+00:00",
+ "looked_at": [
+  {"subject": "pord", "from": "early", "decision": "written", "reason": "written", "note": "новая запись KYM (submission) + подсказка «pord meaning» с 9.12; мем «третья температура» с X 26.11; есть только GagBase и Vorpish, крупных сайтов нет", "slug": "what-does-pord-mean"},
+  {"subject": "lobster salad (why is everyone talking about lobster salad)", "from": "early", "decision": "skipped", "reason": "late", "note": "история Ники Хилтон о бывшей няне; WaPo, HuffPost, CBS12 уже написали 8–9.12; о реальном человеке — только пункт в «сегодня»"},
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека"},
+  {"subject": "what is on the hard drive in gta 6", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "смешанный сюжет, вопрос прохождения"},
+  {"subject": "what is the federal hemp ban", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон/политика"},
+  {"subject": "is the grinch his name job or species", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "одна подсказка, свежего тренда в поиске не нашёл"},
+  {"subject": "noahs ark has been found", "from": "early", "decision": "skipped", "reason": "taboo", "note": "религия"},
+  {"subject": "sicnorp / trans naming discourse", "from": "early", "decision": "skipped", "reason": "taboo", "note": "kym_new без поисковых подсказок; второе — тема личной жизни/идентичности"},
+  {"subject": "sfpwm / fix bedrock / jacksepticeye / third option / inshallah now / niche now / mj is alive / wired earbuds / end of the world / fly high cash / free britney / washington", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках, нового нет; washington — по-прежнему без объяснения, остаётся в «сегодня»"},
+  {"subject": "putty / corey slang / definition of insanity / atp, srt, nato, espn и др. / john cena / taraji p henson", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "те же группы, что в прошлом запуске: словарные вопросы, давние сокращения, люди"}
+ ],
+ "today": ["merch slang", "pord", "nicky hilton lobster salad", "home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "washington comments on instagram (unclear)"]}
