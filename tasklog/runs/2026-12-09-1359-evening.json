@@ -1,0 +1,18 @@
+{"time": "2026-12-09T13:59:00Z", "task": "evening", "radar_made": "2026-12-09T09:59:27+00:00",
+ "looked_at": [
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека — не пишем"},
+  {"subject": "what is on the hard drive in gta 6", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "смешанный сюжет; вопрос прохождения игры"},
+  {"subject": "what's merch mean in slang", "from": "question_groups", "decision": "written", "reason": "written", "note": "поздно: чикагский сленг «merch» = «клянусь / докажи» объясняли SlangWordz (июль 2026), Mytour (ноябрь); взяли как позднюю, т.к. за день 5 новых вариантов вопроса", "slug": "what-does-merch-mean-in-slang"},
+  {"subject": "обзор середины недели 7–9 дек", "from": "search", "decision": "written", "reason": "written", "note": "среда: 6 трендов (Home Alone AI, зомби-истории, burger hee-hee, Everhalls, Монте-Кристо за день, merch)", "slug": "internet-trends-this-week-2026-12-09"},
+  {"subject": "fix bedrock minecraft", "from": "early", "decision": "skipped", "reason": "late", "note": "копипаста в комментариях с ноября 2025, KYM и meme.com есть; лимит поздних страниц (1) отдан merch"},
+  {"subject": "why are people commenting washington", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "21-й раз; объяснения нет, growth -1; похоже на ту же породу комментарийной копипасты, что fix bedrock / nerf miner, но подтверждения нет; пункт в «сегодня» остаётся"},
+  {"subject": "nerf miner", "from": "early", "decision": "skipped", "reason": "late", "note": "старая копипаста Clash Royale, KYM давно есть"},
+  {"subject": "he wanna pay full price (SNL Druski)", "from": "search", "decision": "skipped", "reason": "late", "note": "тренд с 8.11, по Virlo затухает; в радаре сигнала нет"},
+  {"subject": "lank and lonk", "from": "search", "decision": "skipped", "reason": "weak", "note": "глитч от 8.11, в радаре подсказок нет; убран из «сегодня» как старый"},
+  {"subject": "why are people saying sorry for looking into your eyes", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске только старые тренды про взгляд"},
+  {"subject": "is the infinite token real / fortnite is dead / gta 6 too woke", "from": "stories:medium", "decision": "skipped", "reason": "covered", "note": "игровая механика или есть наши страницы"},
+  {"subject": "chud / spoonerism / vevo / immaculate conception / hemp / only murders in london", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "словарные вопросы, политика, новости, религия (запрет), сериалы"},
+  {"subject": "injustice 3 / twitch recap / frank miller / halle berry / mindy kaling / ed o'neill", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, новости, игры — не интернет-тренды"},
+  {"subject": "candidates: economy, effect, either, justice, spouse, literally, of course…", "from": "candidates", "decision": "skipped", "reason": "junk", "note": "мусор вверху candidates: обычные словарные слова с оценкой 11 (google+mastodon)"}
+ ],
+ "today": ["merch slang", "home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "count of monte cristo in one sitting", "washington comments on instagram (unclear)", "avengers doomsday theories"]}

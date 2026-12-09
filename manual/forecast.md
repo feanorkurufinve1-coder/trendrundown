@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 9 дек, вечер (health.json: 61 URL — в индексе 1, 16 Crawled – not indexed, 12 Discovered, 32 неизвестны Google; GA 8 дек: ChatGPT 56 — рекорд, Google 2):
+  - ChatGPT за 7 дней: живая «сегодня» 64 (23 за 8 дек — главный вход из ИИ), /trends 60, biggest-memes-of-2026 47, greeter-in-gilla 41 (тренд; первые, KYM/СМИ нет), обзор среды 2 дек 22, tiktok-trends-of-2026 15, обзор 6 дек 13. Свежие тренды 7–8 дек: i-want-a-burger 5 и home-alone-ai 4 из ChatGPT за 1–2 дня (оба medium/kym_new; burger — первые среди сайтов, home alone — после On4t), everhalls 0 из ChatGPT, но 20 прямых.
+  - Радар 9 дек (09:59 UTC, v1.10): 2 high — здоровье Алана Джексона (табу) и смешанный GTA 6 «hard drive» (вопрос прохождения). Взяли «merch» (группа вопросов ×6, 5 новых за день) — поздняя: сленг объяснён другими ещё летом–осенью; плюс обзор среды 7–9 дек.
 - 8 дек, вечер (health.json: 60 URL — в индексе 1, 16 Crawled – not indexed, 10 Discovered, 33 неизвестны Google; GA 7 дек: ChatGPT 54 — новый рекорд, Google 9):
   - ChatGPT за 7 дней: /trends 57, biggest-memes-of-2026 40, живая «сегодня» 40, greeter-in-gilla 38 (тренд; первые, KYM/СМИ нет; high стал после страницы), обзор среды 2 дек 22, tiktok-trends-of-2026 12, обзор 29 нояб 10, Jupiter 8, обзор 6 дек 7 (за 1 день), jason-two-apples 6. Zombie apocalypse (7 дек, medium, первые) — пока 0 из ChatGPT, 10 прямых.
   - Радар 8 дек (13:55 UTC, v1.10): high-сюжетов нет вовсе; «washington» — 16-й раз unclear. Взяли «Home Alone AI trend» (новая страница KYM-submission в kym_new; сводка On4t 2 дек) — подсказок радара нет, первыми не были, но крупных СМИ по нему нет.
