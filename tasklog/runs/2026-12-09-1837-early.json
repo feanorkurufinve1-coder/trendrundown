@@ -1,0 +1,18 @@
+{"time": "2026-12-09T18:37:00Z", "task": "early", "radar_made": "2026-12-09T18:22:18+00:00",
+ "looked_at": [
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека — не пишем"},
+  {"subject": "what is on the hard drive in gta 6", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "смешанный сюжет; вопрос прохождения игры"},
+  {"subject": "what is the federal hemp ban", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика/закон, не интернет-тренд"},
+  {"subject": "sfpwm", "from": "early", "decision": "skipped", "reason": "unclear", "note": "в поиске только технический термин (ШИМ), смысла как тренда не нашёл"},
+  {"subject": "why are people saying mj is alive", "from": "early", "decision": "skipped", "reason": "person_news", "note": "давняя теория заговора о смерти Майкла Джексона, разобрана Snopes, Lead Stories и др.; о реальном человеке"},
+  {"subject": "fly high cash / free britney / fix bedrock / jacksepticeye / third option / inshallah now / niche now / nerf miner / nice try diddy / washington", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках, нового нет; washington — 22-й раз без объяснения, остаётся в «сегодня»"},
+  {"subject": "putty meaning (×17)", "from": "question_groups", "decision": "skipped", "reason": "unclear", "note": "смесь словарных вопросов (silly putty, puddy tat), нового сленга не нашёл"},
+  {"subject": "corey slang (×11)", "from": "question_groups", "decision": "skipped", "reason": "unclear", "note": "британский рифмованный сленг; свежего объяснения или тренда не нашёл, есть риск пошлого значения"},
+  {"subject": "definition of insanity meme (×14)", "from": "question_groups", "decision": "skipped", "reason": "late", "note": "мем Ваас из Far Cry 3 (2012), давно известен"},
+  {"subject": "atp / srt / nato / espn / pots / dc / ffa / cdc / ps / billy", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "расшифровки давно известных сокращений и словарные вопросы"},
+  {"subject": "why is john cena popular / taraji p henson", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "вопросы о реальных людях"},
+  {"subject": "he looks like a thumb (bad haircut)", "from": "search", "decision": "skipped", "reason": "weak", "note": "звук TikTok с 18.11, пик 3.12, по Virlo затухает; в радаре сигнала нет"},
+  {"subject": "in this town everybody goes out partying except me", "from": "search", "decision": "skipped", "reason": "late", "note": "формат с конца октября, затухает; связан с нашей страницей huss"},
+  {"subject": "дополнение: what-is-the-everhalls", "from": "search", "decision": "updated", "reason": "updated", "note": "Pirate Wires 7.12: 20+ млн просмотров в X, реакция сооснователя The Verge, спор «искусство или slop»", "slug": "what-is-the-everhalls"}
+ ],
+ "today": ["merch slang", "home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "blackout / be prepared rumors", "count of monte cristo in one sitting", "washington comments on instagram (unclear)", "avengers doomsday theories"]}
