@@ -23641,7 +23641,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-02": {
-  "time": "2026-12-08T14:47:41+00:00",
+  "time": "2026-12-09T15:03:35+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -23685,6 +23685,10 @@
    ],
    [
     "2026-12-08",
+    false
+   ],
+   [
+    "2026-12-09",
     false
    ]
   ]
@@ -23785,7 +23789,7 @@
   ]
  },
  "what-is-the-jason-two-apples-meme": {
-  "time": "2026-12-08T14:47:42+00:00",
+  "time": "2026-12-09T15:03:36+00:00",
   "query": "what is the jason two apples meme",
   "in_suggest": false,
   "suggest": {
@@ -23823,6 +23827,10 @@
    ],
    [
     "2026-12-08",
+    false
+   ],
+   [
+    "2026-12-09",
     false
    ]
   ]
@@ -24273,7 +24281,7 @@
   ]
  },
  "why-are-people-saying-you-cant-steal-cars-in-gta-6": {
-  "time": "2026-12-08T14:47:44+00:00",
+  "time": "2026-12-09T15:03:38+00:00",
   "query": "why are people saying you can't steal cars in gta 6",
   "in_suggest": true,
   "suggest": {
@@ -24332,6 +24340,10 @@
    ],
    [
     "2026-12-08",
+    true
+   ],
+   [
+    "2026-12-09",
     true
    ]
   ]
