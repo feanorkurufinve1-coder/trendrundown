@@ -1,5 +1,5 @@
 {
- "made": "2026-12-10T02:41:49+00:00",
+ "made": "2026-12-10T14:47:27+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -16,6 +16,22 @@
    "premiered": "2026-12-10",
    "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramse",
    "url": "https://www.tvmaze.com/shows/79407/the-murder-of-jonbenet-ramsey",
+   "official": "https://www.netflix.com/title/82925778"
+  },
+  {
+   "date": "2026-12-10",
+   "show": "Who The Hell Is Hamish?",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "Paramount+",
+   "premiered": "2026-12-10",
+   "summary": "Who The Hell Is Hamish? is inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him. The charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something",
+   "url": "https://www.tvmaze.com/shows/94765/who-the-hell-is-hamish",
    "official": null
   },
   {
@@ -147,6 +163,21 @@
    "official": "https://play.aetv.com/shows/late-night-law"
   },
   {
+   "date": "2026-12-13",
+   "show": "Martin Scorsese Presents: The Saints",
+   "season": 3,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "History"
+   ],
+   "network": "Fox Nation",
+   "premiered": "2024-11-17",
+   "summary": "Explores the lives and sacrifices of historical saints like Joan of Arc, Francis of Assisi, John the Baptist, Thomas Becket, Mary Magdalene, Moses the Black, Sebastian, and Maximillian Kolbe, highlighting their acts.",
+   "url": "https://www.tvmaze.com/shows/80671/martin-scorsese-presents-the-saints",
+   "official": "https://nation.foxnews.com/martin-scorsese-presents-the-saints-nation/"
+  },
+  {
    "date": "2026-12-14",
    "show": "90 Day: Florida",
    "season": 1,
@@ -271,7 +302,7 @@
    "genres": [],
    "network": "Discovery",
    "premiered": "2026-12-18",
-   "summary": "",
+   "summary": "When podcasters uncover evidence that John and Clarence Anglin may have survived their 1962 Alcatraz escape, they enlist cold case experts to investigate new clues and DNA evidence that could rewrite history and expose decades of government cover-up.",
    "url": "https://www.tvmaze.com/shows/96261/breaking-alcatraz-new-evidence",
    "official": null
   },
@@ -290,7 +321,7 @@
    "premiered": "2026-12-18",
    "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, ",
    "url": "https://www.tvmaze.com/shows/85216/frisco-king",
-   "official": null
+   "official": "https://www.paramountplus.com/shows/frisco-king/"
   },
   {
    "date": "2026-12-18",
