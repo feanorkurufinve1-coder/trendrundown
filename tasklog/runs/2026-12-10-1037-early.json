@@ -1,0 +1,12 @@
+{"time": "2026-12-10T10:37:00Z", "task": "early", "radar_made": "2026-12-10T09:58:52+00:00",
+ "looked_at": [
+  {"subject": "why are people talking about lobster salad", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "растёт (+3), но это история о реальном человеке (Ники Хилтон), СМИ написали 8–9.12; оставил пунктом №1 в «сегодня»"},
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека"},
+  {"subject": "washington в комментариях Instagram", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "нашёл YouTube Shorts «Washington meme explained», но содержание не открывается; статей нет; growth -1; остаётся в «сегодня»"},
+  {"subject": "sfpwm / inshallah now / mj is alive / niche now / noahs ark / wired earbuds / end of the world / fly high cash / free britney / nerf miner / nice try diddy", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках, нового нет"},
+  {"subject": "gta 6 is dying / end of chapter 4 gta 6 / interest rate / daca / filibuster / kraken / ohio sign / panera soup", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "прохождение игры, деньги, политика, товары; gta 6 — уже есть наши страницы"},
+  {"subject": "lido deck meaning ×34 / bta ×19 / tim allen / cesar chavez / bob saget / buzz williams / gander", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, словарь, сокращения — не интернет-тренды"},
+  {"subject": "patryk rabbit / bouncy apple", "from": "search", "decision": "skipped", "reason": "weak", "note": "trendhaus 6–7.12, в радаре запросов нет"},
+  {"subject": "greeter in gilla", "from": "search", "decision": "updated", "reason": "updated", "note": "с 8.12 появились фан-вики: «Hello Ghost», говорит hello и включает искажённую музыку, новые имена PPVB; подтверждения разработчиков нет", "slug": "what-is-the-greeter-in-gilla"}
+ ],
+ "today": ["nicky hilton lobster salad", "merch slang", "pord", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "talking john dog virus", "home alone ai trend", "washington comments on instagram (unclear)"]}
