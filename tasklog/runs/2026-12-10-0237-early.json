@@ -1,0 +1,14 @@
+{"time": "2026-12-10T02:37:00Z", "task": "early", "radar_made": "2026-12-10T01:59:35+00:00",
+ "looked_at": [
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека"},
+  {"subject": "what is the federal hemp ban", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон/политика"},
+  {"subject": "talking john dog virus", "from": "search", "decision": "skipped", "reason": "late", "note": "мем-шутка о «вирусном» детском приложении с 29.11; KYM, Yahoo (9.12 17:53 UTC), meme.com, refog уже объяснили; в радаре сигнала нет — поставил пунктом в «сегодня»"},
+  {"subject": "silly billy meaning (×8)", "from": "question_groups", "decision": "skipped", "reason": "weak", "note": "старый мем FNF 2024 + словарные вопросы, нового тренда не нашёл"},
+  {"subject": "drill 'em down animation meme", "from": "search", "decision": "skipped", "reason": "weak", "note": "формат анимаций с 20.11, ~260 видео, в радаре нет вопросов"},
+  {"subject": "is the infinite token real / fortnite is dead / gta 6 too woke", "from": "stories:medium", "decision": "skipped", "reason": "covered", "note": "игровая механика или есть наши страницы"},
+  {"subject": "washington в комментариях", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "объяснения по-прежнему нет, growth -1; остаётся в «сегодня»"},
+  {"subject": "sfpwm / inshallah now / mj is alive / niche now / noahs ark / wired earbuds / end of the world / fly high cash / free britney / nerf miner / nice try diddy", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках (junk/late/unclear/taboo), нового нет"},
+  {"subject": "david montgomery / mitch mcconnell / joe mixon / jim valvano / brent pry / rma, fafsa, heb", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт, сокращения"},
+  {"subject": "i want a burger hehe", "from": "search", "decision": "updated", "reason": "updated", "note": "meme.com 7.12: начало — ИИ-видео в TikTok 4.11, ремиксы с 1 млн+ просмотров в ноябре; поправил answer, faq", "slug": "what-is-the-i-want-a-burger-hehe-meme"}
+ ],
+ "today": ["merch slang", "pord", "talking john dog virus", "nicky hilton lobster salad", "home alone ai trend", "zombie outbreak stories", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "washington comments on instagram (unclear)"]}
