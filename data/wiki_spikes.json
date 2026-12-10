@@ -1,273 +1,203 @@
 {
- "made": "2026-12-09T22:16:56+00:00",
- "day": "2026-12-08",
+ "made": "2026-12-10T11:16:42+00:00",
+ "day": "2026-12-09",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Primitive accumulation",
-   "views": 329428,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+   "article": "Alan Jackson",
+   "views": 262426,
+   "before": 8655,
+   "ratio": 30.3,
+   "url": "https://en.wikipedia.org/wiki/Alan_Jackson"
   },
   {
-   "article": "Frank Miller",
-   "views": 233380,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Frank_Miller"
-  },
-  {
-   "article": "Alexandria Ocasio-Cortez",
-   "views": 182299,
-   "before": 33082,
-   "ratio": 5.5,
-   "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
-  },
-  {
-   "article": "Presley Gerber",
-   "views": 83732,
-   "before": 24579,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
-  },
-  {
-   "article": "Ulrich Siegmund",
-   "views": 74056,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
-  },
-  {
-   "article": "Jun Maeda",
-   "views": 67962,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jun_Maeda"
-  },
-  {
-   "article": "Ruby Franke",
-   "views": 67611,
-   "before": 15130,
-   "ratio": 4.5,
-   "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
-  },
-  {
-   "article": "Hilda Dajč",
-   "views": 54149,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D"
-  },
-  {
-   "article": "Saxony-Anhalt",
-   "views": 52784,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Saxony-Anhalt"
-  },
-  {
-   "article": "Godzilla x Kong: Supernova",
-   "views": 52668,
-   "before": 10974,
-   "ratio": 4.8,
-   "url": "https://en.wikipedia.org/wiki/Godzilla_x_Kong%3A_Supernova"
-  },
-  {
-   "article": "Nancy Grace Roman Space Telescope",
-   "views": 49950,
-   "before": 15002,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
-  },
-  {
-   "article": "Harry McKirdy",
-   "views": 48638,
-   "before": 8548,
+   "article": "Phil Collins",
+   "views": 84529,
+   "before": 14729,
    "ratio": 5.7,
-   "url": "https://en.wikipedia.org/wiki/Harry_McKirdy"
+   "url": "https://en.wikipedia.org/wiki/Phil_Collins"
   },
   {
-   "article": "Alternative for Germany",
-   "views": 47760,
+   "article": "Jack Clayton (cricketer)",
+   "views": 84157,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+   "url": "https://en.wikipedia.org/wiki/Jack_Clayton_%28cricketer%29"
   },
   {
-   "article": "Abc conjecture",
-   "views": 46441,
+   "article": "Ben Cleveland",
+   "views": 78533,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+   "url": "https://en.wikipedia.org/wiki/Ben_Cleveland"
   },
   {
-   "article": "Star domain",
-   "views": 41364,
+   "article": "Charcot–Marie–Tooth disease",
+   "views": 69739,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Star_domain"
+   "url": "https://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease"
   },
   {
-   "article": "Sinéad O'Connor",
-   "views": 40116,
+   "article": "TamilRockers",
+   "views": 68866,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sin%C3%A9ad_O%27Connor"
+   "url": "https://en.wikipedia.org/wiki/TamilRockers"
   },
   {
-   "article": "Zach Charbonnet",
-   "views": 37029,
+   "article": "2026 Tumbler Ridge shooting",
+   "views": 68216,
+   "before": 10235,
+   "ratio": 6.7,
+   "url": "https://en.wikipedia.org/wiki/2026_Tumbler_Ridge_shooting"
+  },
+  {
+   "article": "Sade (singer)",
+   "views": 67313,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Zach_Charbonnet"
+   "url": "https://en.wikipedia.org/wiki/Sade_%28singer%29"
   },
   {
-   "article": "Only Murders in the Building",
-   "views": 34027,
-   "before": 10545,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building"
-  },
-  {
-   "article": "Sonic the Hedgehog 4 (film)",
-   "views": 29430,
+   "article": "Billy Idol",
+   "views": 47531,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_4_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Billy_Idol"
   },
   {
-   "article": "NewJeans",
-   "views": 28886,
+   "article": "Christian Eriksen",
+   "views": 46114,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/NewJeans"
+   "url": "https://en.wikipedia.org/wiki/Christian_Eriksen"
   },
   {
-   "article": "Nancy Grace Roman",
-   "views": 28869,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman"
+   "article": "Andrew Tate",
+   "views": 45771,
+   "before": 10896,
+   "ratio": 4.2,
+   "url": "https://en.wikipedia.org/wiki/Andrew_Tate"
   },
   {
-   "article": "Meredith Whittaker",
-   "views": 28813,
+   "article": "Luther Vandross",
+   "views": 45704,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Meredith_Whittaker"
+   "url": "https://en.wikipedia.org/wiki/Luther_Vandross"
   },
   {
-   "article": "Katie Britt",
-   "views": 27802,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Katie_Britt"
+   "article": "James Rothschild",
+   "views": 44982,
+   "before": 14736,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/James_Rothschild"
   },
   {
-   "article": "Dimebag Darrell",
-   "views": 27244,
+   "article": "Rick Rubin",
+   "views": 44968,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dimebag_Darrell"
+   "url": "https://en.wikipedia.org/wiki/Rick_Rubin"
   },
   {
-   "article": "Jerry Jones",
-   "views": 27232,
+   "article": "Nancy Pelosi",
+   "views": 37808,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jerry_Jones"
+   "url": "https://en.wikipedia.org/wiki/Nancy_Pelosi"
   },
   {
-   "article": "Nicky Hilton",
-   "views": 26864,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nicky_Hilton"
+   "article": "Lily Collins",
+   "views": 36935,
+   "before": 10368,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Lily_Collins"
   },
   {
-   "article": "Levent Alpöge",
-   "views": 26362,
+   "article": "Spaceballs: The New One",
+   "views": 36228,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+   "url": "https://en.wikipedia.org/wiki/Spaceballs%3A_The_New_One"
   },
   {
-   "article": "Baseball metaphors for sex",
-   "views": 24753,
+   "article": "Mel Brooks",
+   "views": 34516,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Baseball_metaphors_for_sex"
+   "url": "https://en.wikipedia.org/wiki/Mel_Brooks"
   },
   {
-   "article": "2026 Saxony-Anhalt state election",
-   "views": 24732,
+   "article": "George Strait",
+   "views": 32066,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+   "url": "https://en.wikipedia.org/wiki/George_Strait"
   },
   {
-   "article": "Pink (singer)",
-   "views": 24206,
+   "article": "Natalie Harp",
+   "views": 28252,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Pink_%28singer%29"
+   "url": "https://en.wikipedia.org/wiki/Natalie_Harp"
   },
   {
-   "article": "Chris Rea",
-   "views": 23620,
+   "article": "Neuralese",
+   "views": 27927,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chris_Rea"
+   "url": "https://en.wikipedia.org/wiki/Neuralese"
   },
   {
-   "article": "Anthony Levandowski",
-   "views": 23469,
+   "article": "Wu-Tang Clan",
+   "views": 27364,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anthony_Levandowski"
+   "url": "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
   },
   {
-   "article": "Steven Cheung",
-   "views": 23458,
+   "article": "Sicilian Baroque",
+   "views": 26459,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Steven_Cheung"
+   "url": "https://en.wikipedia.org/wiki/Sicilian_Baroque"
   },
   {
-   "article": "Columbus nightclub shooting",
-   "views": 23025,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Columbus_nightclub_shooting"
+   "article": "Mitch McConnell",
+   "views": 24577,
+   "before": 7297,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Mitch_McConnell"
   },
   {
-   "article": "Wesley Britt",
-   "views": 21708,
+   "article": "Travis Barker",
+   "views": 21816,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Wesley_Britt"
+   "url": "https://en.wikipedia.org/wiki/Travis_Barker"
   },
   {
-   "article": "Atherosclerotic cardiovascular disease",
-   "views": 21191,
+   "article": "Kylian Mbappé",
+   "views": 21382,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Atherosclerotic_cardiovascular_disease"
+   "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
   },
   {
-   "article": "December 8",
-   "views": 21107,
+   "article": "Canidae",
+   "views": 21055,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December_8"
+   "url": "https://en.wikipedia.org/wiki/Canidae"
   },
   {
-   "article": "James Taylor",
-   "views": 20930,
+   "article": "Revenge dress",
+   "views": 20924,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Taylor"
+   "url": "https://en.wikipedia.org/wiki/Revenge_dress"
   }
  ]
 }
