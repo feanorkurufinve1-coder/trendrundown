@@ -1,0 +1,14 @@
+{"time": "2026-12-10T22:37:00Z", "task": "early", "radar_made": "2026-12-10T21:58:50+00:00",
+ "looked_at": [
+  {"subject": "why are people commenting washington / what is the washington meme", "from": "stories:medium", "decision": "written", "reason": "written", "note": "наконец нашлось объяснение (заметка 10.12 + запись KYM): создатель попросил писать «Washington» под популярными постами; крупные СМИ ещё не писали; 12 вариантов вопроса с 5.12", "slug": "why-is-everyone-commenting-washington"},
+  {"subject": "is the grinch his name job or species", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "2 подсказки 9–10.12; спор ходит каждый декабрь с 2024 (Threads), свежего вирусного поста не нашёл"},
+  {"subject": "what is lido deck on a cruise ship", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "круизный термин, смешан с непонятной фразой про Disney cruise"},
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека"},
+  {"subject": "what is the federal ban on thc", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон и политика"},
+  {"subject": "why is everyone hating on liberty biberty", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "маскот страховой компании, Yahoo и др. писали в октябре; бренд"},
+  {"subject": "sfpwm / mj is alive / noahs ark / wired earbuds / end of the world / fly high cash / free britney / nerf miner / nice try diddy / overly / side quest / quad axel", "from": "early", "decision": "skipped", "reason": "late", "note": "те же, что в прошлых запусках, разобраны; kym_new пуст"},
+  {"subject": "interest rate / filibuster / daca / gta 6 chapter / tiktok fights / kraken / sciatica", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "деньги, политика, прохождение игры, насилие, медицина"},
+  {"subject": "mark zuckerberg / david letterman / cesar chavez / umass gun / eamonn holmes / joe mazzulla", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди и новости"},
+  {"subject": "what is a furry slang / shoebox meaning / elo / larp / minifig", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "furry — пошлые варианты; остальное — словарь, не тренд"}
+ ],
+ "today": ["nicky hilton lobster salad", "panem today panem tomorrow", "merch slang", "pord", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "talking john dog virus", "home alone ai trend", "washington comments on instagram"]}
