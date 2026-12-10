@@ -5023,6 +5023,10 @@ def build_index(store):
         fresh = [x for x in xs_all if x.get("manual") and x.get("trend")][:9]
     # 03.12: живая страница «What's trending on the internet today» ("pinned": true, обновляется 4 раза в день) — всегда первой
     pinned = [x for x in xs_all if x.get("manual") and x.get("pinned")]
+    # 10.12: живые подборки ("live": true — TikTok сейчас, мемы недели) — строкой «Also live» под главной карточкой, не в сетке
+    lives = sorted([x for x in xs_all if x.get("manual") and x.get("live") and not x.get("pinned")],
+                   key=lambda x: x["live"] if type(x.get("live")) is int else 9)   # "live": 1, 2 … — порядок
+    fresh = [x for x in fresh if not x.get("live")]
     if pinned:
         fresh = (pinned[:1] + [x for x in fresh if x["slug"] != pinned[0]["slug"]])[:9]
     lead_html = ""
@@ -5045,7 +5049,9 @@ def build_index(store):
                     + "</a>")
         li = 0 if fresh[0].get("pinned") else next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
         fresh = [fresh[li]] + fresh[:li] + fresh[li + 1:]
-        lead_html = (xcard(fresh[0], True) + '<div class="grid">' + "".join(xcard(x) for x in fresh[1:]) + "</div>"
+        live_html = ('<p class="snip">Also live: ' + " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(x["subject"])}</a>' for x in lives)
+                     + '</p>') if lives else ""
+        lead_html = (xcard(fresh[0], True) + live_html + '<div class="grid">' + "".join(xcard(x) for x in fresh[1:]) + "</div>"
                      + ('<h2 class="sec">Trending in the US</h2>' if top else ''))
     body = (f'<p class="tag">{E(TAGLINE)} · Updated {E(fmt_et(store.get("updated", now_iso())))}</p>'
             f'<h1 class="front">{"Latest from TrendRundown" if fresh else "Trending in the US right now"}</h1>{lead_html}{"".join(parts)}'
@@ -5365,7 +5371,9 @@ def build_trends_index(ex):
     """14.11: раздел интернет-трендов — что значит слово, откуда мем, в чём суть челленджа. Свежие сверху."""
     items = sorted([x for x in ex.values() if x.get("trend")], key=lambda x: x.get("first") or x.get("made") or "", reverse=True)
     pins = [x for x in items if x.get("pinned")]          # 03.12: живая страница «сегодня» — первой в списке
-    items = pins + [x for x in items if not x.get("pinned")]
+    lives = sorted([x for x in items if x.get("live") and not x.get("pinned")],   # 10.12: живые подборки (TikTok, мемы) — сразу за ней
+                   key=lambda x: x["live"] if type(x.get("live")) is int else 9)
+    items = pins + lives + [x for x in items if not x.get("pinned") and not x.get("live")]
     def _first_sentence(t):
         t = t or ""
         abbr = {"jan", "feb", "mar", "apr", "aug", "sep", "sept", "oct", "nov", "dec", "u.s", "mr", "mrs", "ms", "dr", "st",
@@ -5389,11 +5397,12 @@ def build_trends_index(ex):
                    f'<span class="meta">{E(_month(x))} — {E(_first_sentence(x["answer"]))}</span></li>' for x in items[:500])
     # 26.11: сразу под заголовком — дата и самые свежие тренды списком: на вопрос «what's trending right now»
     # ИИ-поиск (ChatGPT) берёт текст рядом с H1, и здесь он сразу получает готовый ответ. Дата — настоящая: день последней страницы.
-    fresh = [x for x in items if not x.get("pinned") and not x["slug"].startswith(("internet-trends-this-week", "new-slang-"))][:6]
+    fresh = [x for x in items if not x.get("pinned") and not x.get("live") and not x["slug"].startswith(("internet-trends-this-week", "new-slang-"))][:6]
     def _subj(x):
         return re.sub(r"\s*\([^)]*\)\s*$", "", x.get("subject") or x["title"]).strip()
     upd = ""
-    dates = [str(x.get("first") or x.get("made")) for x in items if not x.get("pinned")][:1] + [str(x.get("made")) for x in pins]
+    dates = ([str(x.get("first") or x.get("made")) for x in items if not x.get("pinned") and not x.get("live")][:1]
+             + [str(x.get("made")) for x in pins + lives])
     if dates:
         try:
             d_ = datetime.fromisoformat(max(dates).replace("Z", "+00:00"))
@@ -5402,6 +5411,8 @@ def build_trends_index(ex):
             upd = ""
     now_line = " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(_subj(x))}</a>' for x in fresh)
     today = (f'Today\'s list, updated four times a day: <a href="x/{E(pins[0]["slug"])}.html">{E(_subj(pins[0]))}</a>. ' if pins else "")
+    if lives:
+        today += "Also live: " + " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(_subj(x))}</a>' for x in lives) + ". "
     body = (f'<p class="tag">Slang, memes and viral challenges, explained in plain words</p>'
             f'<h1 class="front">What\'s trending on the internet right now</h1>'
             f'<p class="snip">{"Updated " + E(upd) + ". " if upd else ""}{today}Newest: {now_line}.</p>'
