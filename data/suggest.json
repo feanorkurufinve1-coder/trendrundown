@@ -24734,7 +24734,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-09T14:04:48+00:00",
+  "time": "2026-12-10T14:05:36+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24755,25 +24755,29 @@
    [
     "2026-12-09",
     false
+   ],
+   [
+    "2026-12-10",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-09T14:04:49+00:00",
+  "time": "2026-12-10T14:05:38+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
-    "merchant of venice",
-    "merchants funeral home",
-    "merchant of venice characters",
-    "merchant of venice heiress",
     "merchant marine",
-    "merchants craft soda",
+    "merchant of venice",
     "merchandise",
     "merch",
     "merchant",
-    "merchants favor wow forever"
+    "merchants favor wow forever",
+    "merchant seaman",
+    "merchant marine academy",
+    "merchandiser jobs",
+    "merchant mariner jobs"
    ],
    "what is merch": [
     "what is merchandising",
@@ -24815,6 +24819,10 @@
   "history": [
    [
     "2026-12-09",
+    true
+   ],
+   [
+    "2026-12-10",
     true
    ]
   ]
@@ -24864,6 +24872,66 @@
   "history": [
    [
     "2026-12-09",
+    true
+   ]
+  ]
+ },
+ "what-is-the-panem-today-panem-tomorrow-trend": {
+  "time": "2026-12-10T14:05:39+00:00",
+  "query": "what is the panem today panem tomorrow trend",
+  "in_suggest": false,
+  "suggest": {
+   "panem today, panem tomorrow, panem forever": [
+    "panem today panem tomorrow panem forever meaning",
+    "panem today panem tomorrow panem forever",
+    "panem today panem tomorrow panem forever meme",
+    "panem today panem tomorrow panem forever gif",
+    "panem today panem tomorrow panem forever reference",
+    "panem today panem tomorrow panem forever origin",
+    "panem today panem tomorrow panem forever quote",
+    "panem today panem tomorrow panem forever katniss",
+    "panem today panem tomorrow panem forever coin",
+    "who says panem today panem tomorrow panem forever"
+   ],
+   "what is panem today, panem tomorrow, panem forever": [
+    "panem today panem tomorrow panem forever",
+    "panem today panem tomorrow panem forever meaning",
+    "panem today panem tomorrow panem forever gif",
+    "panem today panem tomorrow panem forever quote",
+    "panem today panem tomorrow panem forever katniss",
+    "panem today panem tomorrow panem forever reference",
+    "panem today panem tomorrow panem forever meme",
+    "panem today panem tomorrow panem forever coin",
+    "who says panem today panem tomorrow panem forever",
+    "what is panem"
+   ],
+   "what is the panem today panem tomorrow trend": [],
+   "panem today panem tomorrow trend": []
+  },
+  "history": [
+   [
+    "2026-12-10",
+    false
+   ]
+  ]
+ },
+ "why-is-everyone-talking-about-lobster-salad": {
+  "time": "2026-12-10T14:05:41+00:00",
+  "query": "why is everyone talking about lobster salad",
+  "in_suggest": true,
+  "suggest": {
+   "nicky hilton lobster salad debate": [],
+   "what is nicky hilton lobster salad debate": [],
+   "why is everyone talking about lobster salad": [
+    "why is everyone talking about lobster salad",
+    "is lobster salad healthy",
+    "what is lobster salad"
+   ],
+   "everyone talking about lobster salad": []
+  },
+  "history": [
+   [
+    "2026-12-10",
     true
    ]
   ]
