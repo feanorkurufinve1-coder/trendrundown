@@ -1,0 +1,13 @@
+{"time": "2026-12-10T18:37:00Z", "task": "early", "radar_made": "2026-12-10T18:17:18+00:00",
+ "looked_at": [
+  {"subject": "what does alan jackson have", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "здоровье реального человека"},
+  {"subject": "what is the federal ban on thc", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон и политика, не интернет-тренд"},
+  {"subject": "washington в комментариях Instagram", "from": "stories:medium", "decision": "skipped", "reason": "unclear", "note": "growth -1, объяснения так и нет; остаётся пунктом в «сегодня»"},
+  {"subject": "sfpwm / mj is alive / noahs ark / wired earbuds / end of the world / fly high cash / free britney / nerf miner / nice try diddy / overly / side quest / quad axel", "from": "early", "decision": "skipped", "reason": "late", "note": "разобраны в прошлых запусках или давний сленг/не тренд; kym_new пуст"},
+  {"subject": "tiktok fights / tiktok fight videos (звук Khang Khang)", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "новые подсказки 10.12 — это видео настоящих драк, часто школьных (несовершеннолетние), под суахили-звуком из фильма; meme.com написал 10.12; насилие — не пишем и в живые подборки не ставим"},
+  {"subject": "gta 6 dying / end of chapter 4 / interest rate / daca / filibuster / kraken / ohio sign / panera soup / f trae young / fauci", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "прохождение игры, деньги, политика, спорт, товары"},
+  {"subject": "thesis statement / sat / nasa / ceo / dare / stem / cvs / ixl", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "школьные расшифровки сокращений"},
+  {"subject": "tweening (wobble edit)", "from": "search", "decision": "skipped", "reason": "late", "note": "формат с августа 2026, в радаре нет"},
+  {"subject": "home alone ai trend", "from": "search", "decision": "skipped", "reason": "covered", "note": "проверил для дополнения: нового нет, только сайты с шаблонами"}
+ ],
+ "today": ["nicky hilton lobster salad", "panem today panem tomorrow", "merch slang", "pord", "greeter in gilla", "the everhalls", "i want a burger hee-hee", "talking john dog virus", "home alone ai trend", "washington comments on instagram (unclear)"]}
