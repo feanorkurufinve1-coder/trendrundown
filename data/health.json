@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-10T17:17:14+00:00",
+ "checked": "2026-12-10T17:56:18+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -280,6 +280,18 @@
    "userCanonical": "https://trendrundown.com/x/most-viral-moments-of-2026"
   },
   {
+   "url": "/x/new-memes-this-week",
+   "at": "2026-12-10T17:55:58+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/new-slang-november-2026",
    "at": "2026-12-10T16:03:13+00:00",
    "verdict": "NEUTRAL",
@@ -314,6 +326,18 @@
    "lastCrawlTime": "2026-12-04T15:19:43Z",
    "googleCanonical": "https://trendrundown.com/x/tiktok-trends-of-2026",
    "userCanonical": "https://trendrundown.com/x/tiktok-trends-of-2026"
+  },
+  {
+   "url": "/x/viral-ai-trends-of-2026",
+   "at": "2026-12-10T17:56:05+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-does-huss-mean",
@@ -378,6 +402,18 @@
   {
    "url": "/x/what-does-unc-mean",
    "at": "2026-12-10T12:31:52+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-maxxing",
+   "at": "2026-12-10T17:56:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -578,6 +614,18 @@
    "lastCrawlTime": "2026-12-04T15:17:43Z",
    "googleCanonical": "https://trendrundown.com/x/whats-trending-on-the-internet-today",
    "userCanonical": "https://trendrundown.com/x/whats-trending-on-the-internet-today"
+  },
+  {
+   "url": "/x/whats-trending-on-tiktok-right-now",
+   "at": "2026-12-10T17:56:18+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
@@ -841,7 +889,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 47,
+  "URL is unknown to Google": 51,
   "Crawled - currently not indexed": 16,
   "Discovered - currently not indexed": 2
  }
