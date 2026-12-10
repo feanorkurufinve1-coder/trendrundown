@@ -24913,21 +24913,21 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-09T22:45:30+00:00",
+  "time": "2026-12-10T22:46:39+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
     "pordenone italy",
     "pordenone",
-    "prodigy",
     "pordier at war",
+    "prodigy",
     "pord meaning",
     "wordle",
     "product recall",
-    "pordenone italy map",
-    "porsche",
-    "pordiosero significado"
+    "portos",
+    "porder batrol",
+    "porda"
    ],
    "what is pord": [
     "what is pord",
@@ -24957,6 +24957,10 @@
   "history": [
    [
     "2026-12-09",
+    true
+   ],
+   [
+    "2026-12-10",
     true
    ]
   ]
@@ -25147,6 +25151,27 @@
     "what are trending tiktok dances right now",
     "what is trending on tiktok right now in nigeria"
    ]
+  },
+  "history": [
+   [
+    "2026-12-10",
+    true
+   ]
+  ]
+ },
+ "why-is-everyone-commenting-washington": {
+  "time": "2026-12-10T22:46:41+00:00",
+  "query": "why is everyone commenting washington",
+  "in_suggest": true,
+  "suggest": {
+   "\"washington\" comment trend on instagram": [],
+   "what is \"washington\" comment trend on instagram": [],
+   "why is everyone commenting washington": [
+    "why is everyone commenting washington",
+    "why did washington dislike political parties",
+    "why did washington hate political parties"
+   ],
+   "everyone commenting washington": []
   },
   "history": [
    [
