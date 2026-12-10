@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-10T17:56:18+00:00",
+ "checked": "2026-12-10T18:46:54+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -449,9 +449,9 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-10T12:31:58+00:00",
+   "at": "2026-12-10T18:46:54+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -889,8 +889,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 52,
-  "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 1
+  "URL is unknown to Google": 53,
+  "Crawled - currently not indexed": 16
  }
 }
