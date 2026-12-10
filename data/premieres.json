@@ -1,38 +1,7 @@
 {
- "made": "2026-12-09T14:32:28+00:00",
+ "made": "2026-12-10T02:41:49+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-09",
-   "show": "Overkill: What Happened to Todd Stermer?",
-   "season": 1,
-   "new_series": true,
-   "type": "Documentary",
-   "genres": [
-    "Crime"
-   ],
-   "network": "Hulu",
-   "premiered": "2026-12-09",
-   "summary": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
-   "url": "https://www.tvmaze.com/shows/96437/overkill-what-happened-to-todd-stermer",
-   "official": null
-  },
-  {
-   "date": "2026-12-09",
-   "show": "Lil Kev",
-   "season": 2,
-   "new_series": false,
-   "type": "Animation",
-   "genres": [
-    "Comedy",
-    "Adult"
-   ],
-   "network": "Paramount+",
-   "premiered": "2025-03-06",
-   "summary": "Set in 1993 North Philadelphia, the adult animated series Lil Kev follows 12-year-old Kevin Hart, whose wild imagination and unshakable optimism constantly collide with his neighborhood's harsh realities. At the same time, his no-nonsense mother Nancy juggles night shifts as an E.R. nurse while waging a one-woman war to keep Kev on track – no easy feat with his mischievous older brother Robert bla",
-   "url": "https://www.tvmaze.com/shows/82295/lil-kev",
-   "official": "https://www.bet.plus/shows/lil-kev"
-  },
   {
    "date": "2026-12-10",
    "show": "The Murder of JonBenét Ramsey",
@@ -378,6 +347,23 @@
    "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have. ",
    "url": "https://www.tvmaze.com/shows/56741/untold",
    "official": "https://www.netflix.com/untoldcollection"
+  },
+  {
+   "date": "2026-12-24",
+   "show": "Emily in Paris",
+   "season": 6,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ],
+   "network": "Netflix",
+   "premiered": "2020-10-02",
+   "summary": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
+   "url": "https://www.tvmaze.com/shows/41632/emily-in-paris",
+   "official": "https://www.netflix.com/title/81037371"
   }
  ]
 }
