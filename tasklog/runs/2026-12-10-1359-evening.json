@@ -1,0 +1,98 @@
+{
+ "time": "2026-12-10T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-10T09:58:52+00:00",
+ "looked_at": [
+  {
+   "subject": "why are people talking about lobster salad",
+   "from": "stories:high",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: ABC, TMZ, HuffPost, Washington Post объяснили 8–9.12; взяли как позднюю — сюжет high и растёт (+3), это вирусный спор, а не новость; няню не называем, обвинения в её адрес не пересказываем",
+   "slug": "why-is-everyone-talking-about-lobster-salad"
+  },
+  {
+   "subject": "what does alan jackson have",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье реального человека"
+  },
+  {
+   "subject": "panem today panem tomorrow panem forever",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "липсинк TikTok с ~3.12, 50 млн просмотров (Virlo), объяснение только у Growthcurve 9.12, KYM и СМИ нет; в радаре сигнала нет",
+   "slug": "what-is-the-panem-today-panem-tomorrow-trend"
+  },
+  {
+   "subject": "he looks like a thumb (bad haircut)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "звук TikTok с 18.11, пик 4.12, 9–10.12 новых видео 0; в радаре нет"
+  },
+  {
+   "subject": "i can't be nikki soulmates / they're gonna kill everyone / night we met POV",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "звуки TikTok из списка Virlo, в радаре нет, объяснений мало"
+  },
+  {
+   "subject": "snow leopard paws at you",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "у KYM уже есть статья и гид; в радаре нет; лимит поздних отдан lobster salad"
+  },
+  {
+   "subject": "365 buttons",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "мем января 2026"
+  },
+  {
+   "subject": "why are people commenting washington",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "объяснения по-прежнему нет, growth -1; пункт в «сегодня» остаётся"
+  },
+  {
+   "subject": "sfpwm / inshallah now / mj is alive / niche now / noahs ark / wired earbuds / end of the world / fly high cash / free britney / nerf miner / nice try diddy",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "разобраны в прошлых запусках, нового нет"
+  },
+  {
+   "subject": "singularity ai / federal hemp ban / cloudflare / iger / tiktok settlement / tiktok moving banner / infinite token",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "термины, политика, сервисы, игровая механика"
+  },
+  {
+   "subject": "gta 6 is dying / interest rate / daca / filibuster / lido deck / bta / tim allen / bob saget",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игра (есть наши стр.), деньги, политика, словарь, люди"
+  }
+ ],
+ "today": [
+  "nicky hilton lobster salad",
+  "panem today panem tomorrow",
+  "merch slang",
+  "pord",
+  "greeter in gilla",
+  "the everhalls",
+  "i want a burger hee-hee",
+  "talking john dog virus",
+  "home alone ai trend",
+  "washington comments on instagram (unclear)"
+ ]
+}
