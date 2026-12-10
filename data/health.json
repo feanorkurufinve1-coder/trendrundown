@@ -365,7 +365,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-10T12:17:22+00:00",
+   "at": "2026-12-10T18:32:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-10T12:31:52+00:00",
+   "at": "2026-12-10T18:32:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -437,7 +437,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-10T12:17:03+00:00",
+   "at": "2026-12-10T18:32:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -473,9 +473,9 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-10T12:17:09+00:00",
+   "at": "2026-12-10T18:32:11+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -665,7 +665,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-10T12:17:15+00:00",
+   "at": "2026-12-10T18:32:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -833,7 +833,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-10T12:16:57+00:00",
+   "at": "2026-12-10T18:31:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -889,8 +889,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 51,
+  "URL is unknown to Google": 52,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 2
+  "Discovered - currently not indexed": 1
  }
 }
