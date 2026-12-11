@@ -164,6 +164,9 @@
 Проверка: через 3–7 дней после даты сверить с Trends CSV и Search Console — угадали или нет, записать урок сюда.
 
 ## Уроки
+- 11 дек, вечер (health.json: 71 URL — в индексе 1, 16 Crawled – not indexed, 8 Discovered, 46 неизвестны Google; GA 10 дек: ChatGPT 75 сеансов / 67 чел. — рекорд, Google 3):
+  - ChatGPT за 7 дней: живая «сегодня» 95 (главный вход), /trends 56, biggest-memes-of-2026 51, greeter-in-gilla 51 (тренд; первые, KYM/СМИ нет), обзор среды 9 дек 39 (за 2 дня — быстрее всех обзоров), обзор 6 дек 22, home-alone-ai 22 (первыми не были, но крупных СМИ не было), i-want-a-burger 18 (первые, medium), pord 6 (за 1 день). Поздние merch и lobster salad — пока 0 из ChatGPT (только прямые). Первые объяснения + живые подборки по-прежнему дают почти весь рост.
+  - Радар 11 дек (09:58 UTC, тот же, что утром): 2 high — закон о THC и награда НФЛ (не тренды); верх candidates — обычные слова с «slang» (quietly, vulnerable, ratio…). Взяли «My 2026 exit song» (новый формат Virlo, в радаре нет, статей нет — первые) и «is the Grinch his name, species or job» (2 новые подсказки 9–10 дек, сезонный спор).
 - 10 дек, вечер (health.json: 64 URL — в индексе 1, 16 Crawled – not indexed, 2 Discovered, 45 неизвестны Google; GA 9 дек: ChatGPT 63 сеанса / 52 чел. — рекорд, Google 4):
   - ChatGPT за 7 дней: живая «сегодня» 80 (главный вход), /trends 61, biggest-memes-of-2026 52, greeter-in-gilla 46 (тренд; первые, KYM/СМИ нет), обзор 6 дек 22, обзор 2 дек 18, tiktok-trends 18, обзор 9 дек 16 (за 1 день), home-alone-ai 15, i-want-a-burger 11. Свежие страницы, где мы были первыми, и обзоры дают ИИ-читателей; поздние merch (9 дек) и everhalls — пока 0 из ChatGPT.
   - Радар 10 дек (09:59 UTC): 2 high — «lobster salad» (вирусный спор вокруг подкаста Ники Хилтон, растёт +3) и здоровье Алана Джексона (табу). Lobster salad взяли как позднюю (СМИ 8–9 дек). Panem-тренд TikTok (с ~3 дек, 50 млн просмотров) радар не видел — нашли через Virlo/Growthcurve; KYM пока нет.
