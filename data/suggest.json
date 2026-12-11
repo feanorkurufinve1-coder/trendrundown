@@ -24987,15 +24987,15 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-10T22:46:39+00:00",
+  "time": "2026-12-11T22:46:48+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
     "pordenone italy",
     "pordenone",
-    "pordier at war",
     "prodigy",
+    "pordier at war",
     "pord meaning",
     "wordle",
     "product recall",
@@ -25005,8 +25005,8 @@
    ],
    "what is pord": [
     "what is pord",
-    "what is porridge",
     "what is pord temperature",
+    "what is porridge",
     "what is porridge made of",
     "what is porridge made out of",
     "what is porridge oats",
@@ -25035,6 +25035,10 @@
    ],
    [
     "2026-12-10",
+    true
+   ],
+   [
+    "2026-12-11",
     true
    ]
   ]
@@ -25260,7 +25264,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-10T22:46:41+00:00",
+  "time": "2026-12-11T22:46:49+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -25276,6 +25280,10 @@
   "history": [
    [
     "2026-12-10",
+    true
+   ],
+   [
+    "2026-12-11",
     true
    ]
   ]
