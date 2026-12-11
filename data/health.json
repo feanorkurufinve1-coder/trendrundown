@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T14:46:53+00:00",
+ "checked": "2026-12-11T15:02:08+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-11T08:46:59+00:00",
+   "at": "2026-12-11T15:01:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -113,7 +113,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-11T08:47:05+00:00",
+   "at": "2026-12-11T15:01:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -569,9 +569,9 @@
   },
   {
    "url": "/x/what-is-the-panem-today-panem-tomorrow-trend",
-   "at": "2026-12-11T08:47:11+00:00",
+   "at": "2026-12-11T15:02:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -905,7 +905,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-lobster-salad",
-   "at": "2026-12-11T08:47:18+00:00",
+   "at": "2026-12-11T15:02:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -925,8 +925,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 48,
+  "URL is unknown to Google": 49,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 7
  }
 }
