@@ -869,9 +869,9 @@
   },
   {
    "url": "/x/why-is-everyone-commenting-washington",
-   "at": "2026-12-11T04:46:59+00:00",
+   "at": "2026-12-11T11:01:55+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -901,8 +901,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 47,
+  "URL is unknown to Google": 48,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 6
  }
 }
