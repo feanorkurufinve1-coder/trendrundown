@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T14:10:29+00:00",
+ "checked": "2026-12-11T14:46:53+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-11T08:32:00+00:00",
+   "at": "2026-12-11T14:46:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
