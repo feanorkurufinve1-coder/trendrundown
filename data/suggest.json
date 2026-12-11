@@ -24831,7 +24831,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-10T14:05:36+00:00",
+  "time": "2026-12-11T14:10:30+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24856,25 +24856,29 @@
    [
     "2026-12-10",
     false
+   ],
+   [
+    "2026-12-11",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-10T14:05:38+00:00",
+  "time": "2026-12-11T14:10:33+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
-    "merchant of venice",
-    "merchandise",
-    "merch",
-    "merchant",
-    "merchants favor wow forever",
     "merchant seaman",
-    "merchant marine academy",
-    "merchandiser jobs",
-    "merchant mariner jobs"
+    "merch",
+    "merchandise",
+    "merchants millpond state park",
+    "merchant",
+    "merchant of venice",
+    "merchant and trade",
+    "merchants millpond",
+    "merchandiser jobs"
    ],
    "what is merch": [
     "what is merchandising",
@@ -24920,6 +24924,10 @@
    ],
    [
     "2026-12-10",
+    true
+   ],
+   [
+    "2026-12-11",
     true
    ]
   ]
@@ -24978,7 +24986,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-10T14:05:39+00:00",
+  "time": "2026-12-11T14:10:36+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": false,
   "suggest": {
@@ -25013,11 +25021,15 @@
    [
     "2026-12-10",
     false
+   ],
+   [
+    "2026-12-11",
+    false
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-10T14:05:41+00:00",
+  "time": "2026-12-11T14:10:38+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25033,6 +25045,10 @@
   "history": [
    [
     "2026-12-10",
+    true
+   ],
+   [
+    "2026-12-11",
     true
    ]
   ]
@@ -25189,6 +25205,63 @@
    [
     "2026-12-10",
     true
+   ]
+  ]
+ },
+ "is-the-grinch-his-name-species-or-job": {
+  "time": "2026-12-11T14:10:32+00:00",
+  "query": "is the grinch his name species or job",
+  "in_suggest": true,
+  "suggest": {
+   "is the grinch his name, species or job?": [
+    "is the grinch his name species or job",
+    "does the grinch have a first name",
+    "is the grinch an animal or human",
+    "does the grinch's dog have a name"
+   ],
+   "what is is the grinch his name, species or job?": [
+    "is the grinch his name species or job"
+   ],
+   "is the grinch his name species or job": [
+    "is the grinch his name species or job",
+    "does the grinch have a first name",
+    "is the grinch an animal or human",
+    "does the grinch's dog have a name"
+   ],
+   "grinch his name species job": [
+    "is grinch his name species or job"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-11",
+    true
+   ]
+  ]
+ },
+ "what-is-the-my-2026-exit-song-trend": {
+  "time": "2026-12-11T14:10:35+00:00",
+  "query": "what is the my 2026 exit song trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"my 2026 exit song\"": [
+    "my 2026 exit song",
+    "exit music meaning",
+    "exit to exit lyrics",
+    "country ceremony exit songs"
+   ],
+   "what is \"my 2026 exit song\"": [
+    "what is my 2026 exit song",
+    "where is exit 19",
+    "exit music meaning"
+   ],
+   "what is the my 2026 exit song trend": [],
+   "my 2026 exit song trend": []
+  },
+  "history": [
+   [
+    "2026-12-11",
+    false
    ]
   ]
  }

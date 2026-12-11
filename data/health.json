@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T13:46:55+00:00",
+ "checked": "2026-12-11T14:10:29+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-11T08:01:52+00:00",
+   "at": "2026-12-11T14:10:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-11T08:01:58+00:00",
+   "at": "2026-12-11T14:10:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -246,6 +246,18 @@
   {
    "url": "/x/is-leonida-a-real-place",
    "at": "2026-12-11T10:42:25+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/is-the-grinch-his-name-species-or-job",
+   "at": "2026-12-11T14:09:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -532,6 +544,18 @@
    "userCanonical": "https://trendrundown.com/x/what-is-the-jason-two-apples-meme"
   },
   {
+   "url": "/x/what-is-the-my-2026-exit-song-trend",
+   "at": "2026-12-11T14:09:57+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-my-moon-my-man-trend",
    "at": "2026-12-11T14:02:27+00:00",
    "verdict": "NEUTRAL",
@@ -569,7 +593,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2026-12-11T08:02:17+00:00",
+   "at": "2026-12-11T14:10:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -785,7 +809,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-11T08:02:04+00:00",
+   "at": "2026-12-11T14:10:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -857,7 +881,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2026-12-11T08:02:10+00:00",
+   "at": "2026-12-11T14:10:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -901,7 +925,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 46,
+  "URL is unknown to Google": 48,
   "Crawled - currently not indexed": 16,
   "Discovered - currently not indexed": 8
  }
