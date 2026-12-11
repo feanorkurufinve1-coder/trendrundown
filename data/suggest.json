@@ -5589,25 +5589,25 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-10T06:47:33+00:00",
+  "time": "2026-12-11T07:02:25+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
     "uncommon goods",
     "unc football",
+    "unclaimed baggage",
     "uncle buck",
     "unc basketball",
     "uncle nearest",
-    "uncle buck cast",
     "uncrustables",
+    "uncle buck cast",
     "unc",
-    "uncle nearest whiskey",
     "uncanny valley"
    ],
    "what is unc": [
-    "what is uncanny valley",
     "what is uncured ham",
+    "what is uncanny valley",
     "what is uncured bacon",
     "what is unc",
     "what is unconditional love",
@@ -5631,10 +5631,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-27",
-    true
-   ],
    [
     "2026-11-28",
     true
@@ -5685,6 +5681,10 @@
    ],
    [
     "2026-12-10",
+    true
+   ],
+   [
+    "2026-12-11",
     true
    ]
   ]
