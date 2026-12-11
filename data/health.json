@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T04:33:27+00:00",
+ "checked": "2026-12-11T04:46:59+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -869,9 +869,9 @@
   },
   {
    "url": "/x/why-is-everyone-commenting-washington",
-   "at": "2026-12-10T22:46:38+00:00",
+   "at": "2026-12-11T04:46:59+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -901,8 +901,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 47,
+  "URL is unknown to Google": 46,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 8
  }
 }
