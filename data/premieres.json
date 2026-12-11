@@ -1,82 +1,7 @@
 {
- "made": "2026-12-10T14:47:27+00:00",
+ "made": "2026-12-11T03:03:39+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-10",
-   "show": "The Murder of JonBenét Ramsey",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-10",
-   "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramse",
-   "url": "https://www.tvmaze.com/shows/79407/the-murder-of-jonbenet-ramsey",
-   "official": "https://www.netflix.com/title/82925778"
-  },
-  {
-   "date": "2026-12-10",
-   "show": "Who The Hell Is Hamish?",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "network": "Paramount+",
-   "premiered": "2026-12-10",
-   "summary": "Who The Hell Is Hamish? is inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him. The charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something",
-   "url": "https://www.tvmaze.com/shows/94765/who-the-hell-is-hamish",
-   "official": null
-  },
-  {
-   "date": "2026-12-10",
-   "show": "The Trip",
-   "season": 5,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Comedy",
-    "Food",
-    "Travel"
-   ],
-   "network": "Now",
-   "premiered": "2010-11-01",
-   "summary": "Michael Winterbottom's acclaimed gastronomic sitcom starring Steve Coogan and Rob Brydon.",
-   "url": "https://www.tvmaze.com/shows/5033/the-trip",
-   "official": "https://www.sky.com/watch/the-trip"
-  },
-  {
-   "date": "2026-12-10",
-   "show": "The Game Awards",
-   "season": 2026,
-   "new_series": false,
-   "type": "Award Show",
-   "genres": [],
-   "network": "YouTube",
-   "premiered": "2014-12-05",
-   "summary": "The Game Awards is an annual awards ceremony honoring achievements in the video game industry. Established in 2014, the shows are produced and hosted by game journalist Geoff Keighley, who worked on its predecessor, the Spike Video Game Awards, for over ten years. With the permission of Spike, he worked with several video game companies to create the show. In addition to the awards, the Game Award",
-   "url": "https://www.tvmaze.com/shows/33928/the-game-awards",
-   "official": "https://thegameawards.com/"
-  },
-  {
-   "date": "2026-12-10",
-   "show": "Raising Chelsea",
-   "season": 2,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "Disney+",
-   "premiered": "2026-04-02",
-   "summary": "Follow he nation's favourite 'nearly parents', Jamie Laing and Sophie Habboo, as they embrace their latest challenge and greatest joy to date... parenthood.",
-   "url": "https://www.tvmaze.com/shows/91109/raising-chelsea",
-   "official": null
-  },
   {
    "date": "2026-12-11",
    "show": "Garfield",
@@ -395,6 +320,51 @@
    "summary": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
    "url": "https://www.tvmaze.com/shows/41632/emily-in-paris",
    "official": "https://www.netflix.com/title/81037371"
+  },
+  {
+   "date": "2026-12-25",
+   "show": "Harry Potter",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Fantasy",
+    "Supernatural"
+   ],
+   "network": "HBO Max",
+   "premiered": "2026-12-25",
+   "summary": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+   "url": "https://www.tvmaze.com/shows/68803/harry-potter",
+   "official": "https://www.hbomax.com/shows/harry-potter/9d3f89d6-da94-4780-88d1-d12a36887992"
+  },
+  {
+   "date": "2026-12-25",
+   "show": "Knight Rider: Declassified",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "WheelHouse TV",
+   "premiered": "2026-12-25",
+   "summary": "A 5-part, 5-hour documentary premiere event featuring new, never-before-seen interviews with the cast, creators, and crew who brought the iconic series to life. From the creation of KITT to the untold realities behind the scenes and the legacy that followed, this is the most comprehensive look ever produced at one of television's most enduring legends.",
+   "url": "https://www.tvmaze.com/shows/92081/knight-rider-declassified",
+   "official": "https://wheelhousetv.com/krdeclassified"
+  },
+  {
+   "date": "2026-12-25",
+   "show": "Disney Parks Magical Christmas Day Parade",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [
+    "Children",
+    "Music"
+   ],
+   "network": "ABC",
+   "premiered": "1983-12-25",
+   "summary": "Disney Parks Unforgettable Christmas Celebration is an annual special that airs on Christmas day each year on ABC. Not surprisingly, the talent pool for Disney's 27th annual Christmas bash skews young, with slated performers Debby Ryan (Suite Life on Deck); 10-year-old soprano Jackie Evancho; Amber Riley (Glee); Selena Gomez (Wizards of Waverly Place); American Idol Lee DeWyze; and R&amp;B star Se",
+   "url": "https://www.tvmaze.com/shows/10782/disney-parks-magical-christmas-day-parade",
+   "official": "https://abc.com/news/f8bcc114-c2b6-440f-9609-60aee1a9450f/category/1138628"
   }
  ]
 }
