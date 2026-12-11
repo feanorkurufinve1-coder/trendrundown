@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T06:32:07+00:00",
+ "checked": "2026-12-11T07:16:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-11T01:01:50+00:00",
+   "at": "2026-12-11T07:16:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
