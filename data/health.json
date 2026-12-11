@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T11:16:56+00:00",
+ "checked": "2026-12-11T11:47:09+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -221,7 +221,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-06",
-   "at": "2026-12-11T05:31:52+00:00",
+   "at": "2026-12-11T11:47:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -389,9 +389,9 @@
   },
   {
    "url": "/x/what-does-pord-mean",
-   "at": "2026-12-11T05:31:58+00:00",
+   "at": "2026-12-11T11:47:09+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -901,8 +901,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 48,
+  "URL is unknown to Google": 47,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 6
+  "Discovered - currently not indexed": 7
  }
 }
