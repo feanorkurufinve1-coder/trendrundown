@@ -1,203 +1,287 @@
 {
- "made": "2026-12-10T23:31:46+00:00",
- "day": "2026-12-09",
+ "made": "2026-12-11T05:31:59+00:00",
+ "day": "2026-12-10",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Alan Jackson",
-   "views": 262426,
-   "before": 8655,
-   "ratio": 30.3,
-   "url": "https://en.wikipedia.org/wiki/Alan_Jackson"
-  },
-  {
-   "article": "Phil Collins",
-   "views": 84529,
-   "before": 14729,
-   "ratio": 5.7,
-   "url": "https://en.wikipedia.org/wiki/Phil_Collins"
-  },
-  {
-   "article": "Jack Clayton (cricketer)",
-   "views": 84157,
+   "article": "Eamonn Holmes",
+   "views": 490657,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jack_Clayton_%28cricketer%29"
+   "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
   },
   {
-   "article": "Ben Cleveland",
-   "views": 78533,
+   "article": "Gadi Eisenkot",
+   "views": 263558,
+   "before": 86775,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+  },
+  {
+   "article": "Don McLean",
+   "views": 192046,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ben_Cleveland"
+   "url": "https://en.wikipedia.org/wiki/Don_McLean"
   },
   {
-   "article": "Charcot–Marie–Tooth disease",
-   "views": 69739,
+   "article": "Benjamin Netanyahu",
+   "views": 158409,
+   "before": 40921,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+  },
+  {
+   "article": "Jake Dickert",
+   "views": 140057,
+   "before": 43229,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
+  },
+  {
+   "article": "Killing of JonBenét Ramsey",
+   "views": 139972,
+   "before": 19543,
+   "ratio": 7.2,
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+  },
+  {
+   "article": "Ruth Langsford",
+   "views": 96010,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease"
+   "url": "https://en.wikipedia.org/wiki/Ruth_Langsford"
   },
   {
-   "article": "TamilRockers",
-   "views": 68866,
+   "article": "Time Person of the Year",
+   "views": 85064,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/TamilRockers"
+   "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year"
   },
   {
-   "article": "2026 Tumbler Ridge shooting",
-   "views": 68216,
-   "before": 10235,
-   "ratio": 6.7,
-   "url": "https://en.wikipedia.org/wiki/2026_Tumbler_Ridge_shooting"
-  },
-  {
-   "article": "Sade (singer)",
-   "views": 67313,
+   "article": "Clear and Present Danger",
+   "views": 83503,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sade_%28singer%29"
+   "url": "https://en.wikipedia.org/wiki/Clear_and_Present_Danger"
   },
   {
-   "article": "Billy Idol",
-   "views": 47531,
+   "article": "Louis Slotin",
+   "views": 75680,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Billy_Idol"
+   "url": "https://en.wikipedia.org/wiki/Louis_Slotin"
   },
   {
-   "article": "Christian Eriksen",
-   "views": 46114,
+   "article": "Dario Amodei",
+   "views": 70818,
+   "before": 8906,
+   "ratio": 8.0,
+   "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+  },
+  {
+   "article": "The Game Awards 2026",
+   "views": 66047,
+   "before": 11461,
+   "ratio": 5.8,
+   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+  },
+  {
+   "article": "Kelsey Grammer",
+   "views": 56980,
+   "before": 10991,
+   "ratio": 5.2,
+   "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
+  },
+  {
+   "article": "Prime Minister of Israel",
+   "views": 46818,
+   "before": 8479,
+   "ratio": 5.5,
+   "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
+  },
+  {
+   "article": "Werwulf",
+   "views": 46372,
+   "before": 11580,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Werwulf"
+  },
+  {
+   "article": "Navi Pillay",
+   "views": 41429,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Christian_Eriksen"
+   "url": "https://en.wikipedia.org/wiki/Navi_Pillay"
   },
   {
-   "article": "Andrew Tate",
-   "views": 45771,
-   "before": 10896,
-   "ratio": 4.2,
-   "url": "https://en.wikipedia.org/wiki/Andrew_Tate"
+   "article": "Survivor 51",
+   "views": 39692,
+   "before": 7233,
+   "ratio": 5.5,
+   "url": "https://en.wikipedia.org/wiki/Survivor_51"
   },
   {
-   "article": "Luther Vandross",
-   "views": 45704,
+   "article": "Laljit Singh Bhullar",
+   "views": 37513,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Luther_Vandross"
+   "url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar"
   },
   {
-   "article": "James Rothschild",
-   "views": 44982,
-   "before": 14736,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/James_Rothschild"
-  },
-  {
-   "article": "Rick Rubin",
-   "views": 44968,
+   "article": "Patsy Ramsey",
+   "views": 37502,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rick_Rubin"
+   "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
   },
   {
-   "article": "Nancy Pelosi",
-   "views": 37808,
+   "article": "The Land of Nod (film)",
+   "views": 36505,
+   "before": 9581,
+   "ratio": 3.8,
+   "url": "https://en.wikipedia.org/wiki/The_Land_of_Nod_%28film%29"
+  },
+  {
+   "article": "Graneledone boreopacifica",
+   "views": 33702,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nancy_Pelosi"
+   "url": "https://en.wikipedia.org/wiki/Graneledone_boreopacifica"
   },
   {
-   "article": "Lily Collins",
-   "views": 36935,
-   "before": 10368,
+   "article": "Bouma (film)",
+   "views": 33296,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bouma_%28film%29"
+  },
+  {
+   "article": "American Pie (song)",
+   "views": 32725,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/American_Pie_%28song%29"
+  },
+  {
+   "article": "John Bennett Ramsey",
+   "views": 32618,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+  },
+  {
+   "article": "Eritrea",
+   "views": 31414,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Eritrea"
+  },
+  {
+   "article": "Thirty-eighth government of Israel",
+   "views": 31216,
+   "before": 8787,
    "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/Lily_Collins"
+   "url": "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"
   },
   {
-   "article": "Spaceballs: The New One",
-   "views": 36228,
+   "article": "Demon core",
+   "views": 28809,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Spaceballs%3A_The_New_One"
+   "url": "https://en.wikipedia.org/wiki/Demon_core"
   },
   {
-   "article": "Mel Brooks",
-   "views": 34516,
+   "article": "Sara Ali Khan",
+   "views": 25892,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mel_Brooks"
+   "url": "https://en.wikipedia.org/wiki/Sara_Ali_Khan"
   },
   {
-   "article": "George Strait",
-   "views": 32066,
+   "article": "The Amazing Race 39",
+   "views": 25787,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/George_Strait"
+   "url": "https://en.wikipedia.org/wiki/The_Amazing_Race_39"
   },
   {
-   "article": "Natalie Harp",
-   "views": 28252,
+   "article": "The Murder of JonBenét Ramsey",
+   "views": 24739,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Natalie_Harp"
+   "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey"
   },
   {
-   "article": "Neuralese",
-   "views": 27927,
+   "article": "Rita Hayworth",
+   "views": 24538,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Neuralese"
+   "url": "https://en.wikipedia.org/wiki/Rita_Hayworth"
   },
   {
-   "article": "Wu-Tang Clan",
-   "views": 27364,
+   "article": "Saif Ali Khan",
+   "views": 23181,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+   "url": "https://en.wikipedia.org/wiki/Saif_Ali_Khan"
   },
   {
-   "article": "Sicilian Baroque",
-   "views": 26459,
+   "article": "Mark Zuckerberg",
+   "views": 22979,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sicilian_Baroque"
+   "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
   },
   {
-   "article": "Mitch McConnell",
-   "views": 24577,
-   "before": 7297,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Mitch_McConnell"
-  },
-  {
-   "article": "Travis Barker",
-   "views": 21816,
+   "article": "Greg Dickerson",
+   "views": 22873,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Travis_Barker"
+   "url": "https://en.wikipedia.org/wiki/Greg_Dickerson"
   },
   {
-   "article": "Kylian Mbappé",
-   "views": 21382,
+   "article": "Priscilla Chan",
+   "views": 22786,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+   "url": "https://en.wikipedia.org/wiki/Priscilla_Chan"
   },
   {
-   "article": "Canidae",
-   "views": 21055,
+   "article": "Dead Internet theory",
+   "views": 21745,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Canidae"
+   "url": "https://en.wikipedia.org/wiki/Dead_Internet_theory"
   },
   {
-   "article": "Revenge dress",
-   "views": 20924,
+   "article": "Gulshan Devaiah",
+   "views": 21085,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Revenge_dress"
+   "url": "https://en.wikipedia.org/wiki/Gulshan_Devaiah"
+  },
+  {
+   "article": "Amrita Singh",
+   "views": 20832,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Amrita_Singh"
+  },
+  {
+   "article": "Aaron Taylor-Johnson",
+   "views": 20320,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson"
+  },
+  {
+   "article": "Skinamarink",
+   "views": 20145,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Skinamarink"
   }
  ]
 }
