@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-11T05:31:58+00:00",
+ "checked": "2026-12-11T06:17:12+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -281,7 +281,7 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-11T00:01:48+00:00",
+   "at": "2026-12-11T06:16:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -329,7 +329,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-11T00:01:54+00:00",
+   "at": "2026-12-11T06:16:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -413,7 +413,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-11T00:02:00+00:00",
+   "at": "2026-12-11T06:17:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -617,9 +617,9 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-11T00:02:06+00:00",
+   "at": "2026-12-11T06:17:12+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -901,8 +901,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 47,
+  "URL is unknown to Google": 48,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 6
  }
 }
