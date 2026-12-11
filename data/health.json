@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-10T23:31:46+00:00",
+ "checked": "2026-12-11T00:02:06+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -281,9 +281,9 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-10T17:55:58+00:00",
+   "at": "2026-12-11T00:01:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -329,9 +329,9 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-10T17:56:05+00:00",
+   "at": "2026-12-11T00:01:54+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -413,9 +413,9 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-10T17:56:11+00:00",
+   "at": "2026-12-11T00:02:00+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -617,9 +617,9 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-10T17:56:18+00:00",
+   "at": "2026-12-11T00:02:06+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -901,8 +901,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 51,
+  "URL is unknown to Google": 47,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 3
+  "Discovered - currently not indexed": 7
  }
 }
