@@ -24637,23 +24637,30 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-11T14:46:57+00:00",
+  "time": "2026-12-12T14:47:30+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
    "the greeter in gilla": [
-    "the greeter in gila",
+    "the greeter in villa picture",
+    "the greeter in villa vr",
+    "the greeter in gilla",
     "who is humpy gussy",
     "where is masons cavies",
     "who is the grand poobah"
    ],
    "what is the greeter in gilla": [
     "what is the greeter in gilla",
+    "what is the greeter in gilla vr",
     "what is a grandmillennial"
    ],
    "greeter gilla": [
-    "greeter gilla image",
-    "greeter gills"
+    "greeter gilla code",
+    "greeter gila codes",
+    "greeter gila ghost",
+    "greeter gilla sound",
+    "greeter gilla photo",
+    "greeter gilla"
    ]
   },
   "history": [
@@ -24684,11 +24691,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-11T14:46:55+00:00",
+  "time": "2026-12-12T14:47:27+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24729,11 +24740,15 @@
    [
     "2026-12-11",
     false
+   ],
+   [
+    "2026-12-12",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-11T14:46:56+00:00",
+  "time": "2026-12-12T14:47:28+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -24781,6 +24796,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
@@ -24870,7 +24889,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-11T14:46:58+00:00",
+  "time": "2026-12-12T14:47:31+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": false,
   "suggest": {
@@ -24893,6 +24912,10 @@
    ],
    [
     "2026-12-11",
+    false
+   ],
+   [
+    "2026-12-12",
     false
    ]
   ]
