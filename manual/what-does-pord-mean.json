@@ -5,8 +5,8 @@
  "query": "what does pord mean",
  "title": "What does \"pord\" mean? The made-up third temperature meme",
  "answer": "\"Pord\" is a made-up \"third temperature\" from a meme that spread online in late November and December 2026: a simple chart shows hot, cold and a mysterious green branch called pord. It means nothing on purpose, and the joke is treating it like a real, everyday word.",
- "body": "The meme is a deadpan, science-style diagram that splits temperature into three branches: hot, cold and pord. Pord is never explained. It is not \"lukewarm\" or anything in between; it is presented as a completely separate third kind of temperature, and the fun is in pretending that makes sense. People now use it like any other adjective: \"this coffee went pord,\" \"is it possible to be hot and pord at the same time?\" or \"what's the pordest thing in your fridge?\" Some just post \"feeling quite pord\" as a mood.\n\nThe earliest post meme trackers point to is an X post by the account @slinkybox on Nov. 26, 2026. The drawing then spread to Reddit, where commenters wrote mock-scientific explanations of how \"pord particles\" behave, and to meme sites. A Know Your Meme entry was submitted in early December but had not been reviewed yet when we checked, and on Dec. 9 our radar saw a new Google search, \"pord meaning,\" as people outside the original posts started running into the word.\n\nWhy now? Nonsense words that everyone agrees to use with a straight face are a classic internet joke, and a third temperature is easy to riff on with any hot or cold object. Because the meme is only about two weeks old, the way people use it may still change. For parents and teachers: it is harmless absurd humor with no hidden or rude meaning.",
- "in_the_news": "A chart naming \"pord\" as a third temperature next to hot and cold spread from X to Reddit in late November 2026, and searches for \"pord meaning\" appeared on Dec. 9.",
+ "body": "The meme is a deadpan, science-style diagram that splits temperature into three branches: hot, cold and pord. Pord is never explained. It is not \"lukewarm\" or anything in between; it is presented as a completely separate third kind of temperature, and the fun is in pretending that makes sense. People now use it like any other adjective: \"this coffee went pord,\" \"is it possible to be hot and pord at the same time?\" or \"what's the pordest thing in your fridge?\" Some just post \"feeling quite pord\" as a mood.\n\nThe drawing comes from the X account @slinkybox in late November 2026: meme trackers date the first post to Nov. 26, while the version Fast Company embedded is dated Nov. 29. The drawing then spread to Reddit, where commenters wrote mock-scientific explanations of how \"pord particles\" behave, and to meme sites. A Know Your Meme entry was submitted in early December but had not been reviewed yet when we checked, and on Dec. 9 our radar saw a new Google search, \"pord meaning,\" as people outside the original posts started running into the word.\n\nBy Dec. 11 pord had gone mainstream enough for a Fast Company write-up, and it has become the model for a whole family of jokes now called \"Third Option Theory\": \"trian,\" a third time of day that is neither day nor night, and \"pleccative\" numbers, a third kind of number next to positive and negative. The original artist has also pushed back on the obvious guesses, saying pord does not mean lukewarm or humidity. Not everyone is amused, either: a Reddit thread titled \"I hate pord\" complains that the joke is meaningless, which, for its fans, is exactly the point. More on the wider format: https://trendrundown.com/x/what-is-third-option-theory\n\nWhy now? Nonsense words that everyone agrees to use with a straight face are a classic internet joke, and a third temperature is easy to riff on with any hot or cold object. Because the meme is only about two weeks old, the way people use it may still change. For parents and teachers: it is harmless absurd humor with no hidden or rude meaning.",
+ "in_the_news": "A chart naming \"pord\" as a third temperature next to hot and cold spread from X to Reddit and TikTok in late November 2026, searches for \"pord meaning\" appeared on Dec. 9, and by Dec. 11 it had inspired a wave of \"third option\" copycat memes.",
  "faq": [
   {
    "q": "Is pord a real temperature?",
@@ -18,7 +18,11 @@
   },
   {
    "q": "Where did pord come from?",
-   "a": "The earliest post meme sites have found is from the X account @slinkybox on Nov. 26, 2026. It's not clear whether the word existed before that post."
+   "a": "From a drawing of a \"pord inclusive thermometer\" posted by the X account @slinkybox in late November 2026 (meme trackers date it to Nov. 26; the post Fast Company cited is dated Nov. 29). It's not clear whether the word existed before that."
+  },
+  {
+   "q": "Is pord the same as lukewarm?",
+   "a": "No. The artist who drew the original chart has said pord does not mean lukewarm or humidity. It is meant to be a separate third temperature that is never explained."
   },
   {
    "q": "Does pord have anything to do with Pordenone?",
@@ -26,6 +30,11 @@
   }
  ],
  "links": [
+  [
+   "Fast Company",
+   "The internet has invented a third temperature, and it's called 'pord'",
+   "https://www.fastcompany.com/91657132/the-internet-has-invented-a-third-temperature-and-its-called-pord"
+  ],
   [
    "GagBase",
    "Pord (The Third Temperature) meme origin",
@@ -54,5 +63,6 @@
  },
  "image_prompt": "Three small glass bowls on a plain white table, one glowing warm red with steam, one icy pale blue with frost, and one glowing a mysterious bright green, soft illustrated style",
  "made": "2026-12-09T22:58:00Z",
- "first": "2026-12-09T22:58:00Z"
+ "first": "2026-12-09T22:58:00Z",
+ "updated": "2026-12-12T02:55:00Z"
 }
