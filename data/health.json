@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-12T00:02:16+00:00",
+ "checked": "2026-12-12T00:47:13+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -293,7 +293,7 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-11T18:45:29+00:00",
+   "at": "2026-12-12T00:46:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -341,7 +341,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-11T18:45:35+00:00",
+   "at": "2026-12-12T00:47:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -425,7 +425,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-11T18:45:42+00:00",
+   "at": "2026-12-12T00:47:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -617,9 +617,9 @@
   },
   {
    "url": "/x/what-is-third-option-theory",
-   "at": "2026-12-11T18:45:22+00:00",
+   "at": "2026-12-12T00:46:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -653,7 +653,7 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-11T18:45:48+00:00",
+   "at": "2026-12-12T00:47:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -937,8 +937,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 46,
+  "URL is unknown to Google": 45,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 11
+  "Discovered - currently not indexed": 12
  }
 }
