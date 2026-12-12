@@ -24170,7 +24170,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-11T20:19:34+00:00",
+  "time": "2026-12-12T20:31:43+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -24229,11 +24229,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-11T20:19:30+00:00",
+  "time": "2026-12-12T20:31:39+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24310,11 +24314,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-11T20:19:32+00:00",
+  "time": "2026-12-12T20:31:41+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24383,11 +24391,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-11T20:19:33+00:00",
+  "time": "2026-12-12T20:31:42+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24405,7 +24417,6 @@
    ],
    "what is tiktok trends of 2026": [
     "what is the first tiktok trend of 2026",
-    "what is tiktok trends",
     "what is the current tiktok trend",
     "how long do tiktok trends last"
    ],
@@ -24457,6 +24468,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
