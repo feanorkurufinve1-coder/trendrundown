@@ -14357,7 +14357,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-11T13:46:57+00:00",
+  "time": "2026-12-12T13:47:06+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14375,22 +14375,20 @@
    ],
    "what is dinosaurs in mexico": [
     "what is dinosaurs in mexico",
-    "what dinosaur is in mexico right now",
-    "what is the dinosaurs in mexico meme",
     "what is the thing about dinosaurs in mexico",
     "what is happening with dinosaurs in mexico",
-    "what is up with dinosaurs in mexico",
+    "what does dinosaurs in mexico mean",
     "what is the flying dinosaur in mexico",
     "what is going on with dinosaurs in mexico",
-    "what is the news about dinosaurs in mexico",
-    "what dinosaurs lived in mexico"
+    "what dinosaurs lived in mexico",
+    "what are the dinosaurs in mexico right now",
+    "what are there dinosaurs in mexico",
+    "what dinosaurs were found in mexico"
    ],
    "why are people saying dinosaurs in mexico": [
     "why are people saying dinosaurs in mexico",
     "why are people saying there's dinosaurs in mexico",
-    "why are people saying there's dinosaurs in mexico right now",
-    "why do people say dinosaurs are in mexico",
-    "why do people say there's dinosaurs in mexico",
+    "why are people saying there are dinosaurs in mexico right now",
     "were there dinosaurs in mexico",
     "what dinosaurs were found in mexico",
     "what dinosaurs lived in mexico",
@@ -14404,10 +14402,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-28",
-    true
-   ],
    [
     "2026-11-29",
     true
@@ -14458,6 +14452,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
