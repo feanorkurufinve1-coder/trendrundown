@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-12T06:17:07+00:00",
+ "checked": "2026-12-12T07:02:25+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -341,9 +341,9 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-12T00:47:00+00:00",
+   "at": "2026-12-12T07:02:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -425,9 +425,9 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-12T00:47:07+00:00",
+   "at": "2026-12-12T07:02:12+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -653,9 +653,9 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-12T00:47:13+00:00",
+   "at": "2026-12-12T07:02:18+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -785,7 +785,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-12T01:01:46+00:00",
+   "at": "2026-12-12T07:02:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -937,8 +937,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 48,
+  "URL is unknown to Google": 51,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 9
+  "Discovered - currently not indexed": 6
  }
 }
