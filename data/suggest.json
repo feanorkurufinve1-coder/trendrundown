@@ -25389,5 +25389,66 @@
     true
    ]
   ]
+ },
+ "what-happened-to-punch-the-monkey": {
+  "time": "2026-12-12T14:04:47+00:00",
+  "query": "what happened to punch the monkey",
+  "in_suggest": true,
+  "suggest": {
+   "punch the monkey": [
+    "punch the monkey",
+    "punch the monkey died",
+    "punch the monkey cause of death",
+    "punch the monkey dead",
+    "punch the monkey death",
+    "punch the monkey how did he die",
+    "punch the monkey stuffed animal",
+    "punch the monkey reddit",
+    "punch the monkey update",
+    "punch the monkey videos"
+   ],
+   "what is punch the monkey": [
+    "what is punch the monkey",
+    "what is punch the monkey story",
+    "what is punch the monkey famous for",
+    "what is punch the monkeys cause of death",
+    "what is punch the monkey doing now",
+    "what is punch the monkey known for",
+    "what is punch the monkey up to",
+    "what is punch the monkey up to now",
+    "what is punch the monkeys real name",
+    "what is punch the monkeys birthday"
+   ],
+   "what happened to punch the monkey": [
+    "what happened to punch the monkey",
+    "what happened to punch the monkey how did he die",
+    "what happened to punch the monkey today",
+    "what happened to punch the monkey in japan",
+    "what happened to punch the monkey why did he die",
+    "what happened to punch the monkey reddit",
+    "what happened to punch the monkey mother",
+    "what happened to punch the monkey's mom",
+    "what happened to punch the monkey that he died",
+    "what happened to punch the monkey that died"
+   ],
+   "punch monkey": [
+    "punch monkey",
+    "punch monkey dead",
+    "punch monkey zoo",
+    "punch monkey cause of death",
+    "punch monkey update",
+    "punch monkey stuffed animal",
+    "punch monkey death reason",
+    "punch monkey plush",
+    "punch monkey how did he die",
+    "punch monkey japan"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-12",
+    true
+   ]
+  ]
  }
 }
