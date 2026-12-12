@@ -1,8 +1,8 @@
 """Данные для панели «Статистика TrendRundown» (артефакт Claude, тип Data).
 
 Читает то, что сайт и радар уже собирают в репозитории, и пишет 6 файлов JSON вида {rows, meta}:
-  daily.json    — по дням за 30 дней (дни по Нью-Йорку, как в Google Analytics): заходы всего, дольше 10 секунд,
-                  из ChatGPT и других ИИ, соцсетей, поиска, прямые, прочие; клики и показы в Google
+  daily.json    — по дням за 30 дней (дни по Нью-Йорку): ЖИВЫЕ ЛЮДИ без роботов — всего и по источникам (ChatGPT и ИИ,
+                  поисковики, соцсети, ссылки, прямые-читавшие), сколько читали по источникам; клики и показы в Google
   pages7.json   — страницы за 7 дней: просмотры всего и из ИИ
   sources7.json — откуда пришли за 7 дней (источник / канал)
   index.json    — сколько адресов сайта в поиске Google и почему остальные нет
@@ -54,17 +54,28 @@ def et_date(iso):
 # Дни — по Нью-Йорку, как их считает Google Analytics. День, который ещё шёл, когда GA сняли данные, неполный — не берём
 # (04.12: раньше границу брали по UTC, и вчерашний день США не попадал в утреннее обновление).
 fetched_day = et_date(ga["fetched"]) if ga.get("fetched") else date.today()
+# 12.12 (решение владельца: «роботов вообще не считаю»): считаем только ЖИВЫХ ЛЮДЕЙ. Люди (totalUsers) по каналам —
+# ChatGPT и ИИ, поисковики, соцсети, ссылки с сайтов; «прямые заходы» почти целиком роботы, поэтому из них берём только
+# тех, кто читал (сеансы дольше 10 секунд). «Читали» — сеансы дольше 10 секунд (или 2+ страницы) по каналам.
 CH = {"AI Assistant": "ai", "Organic Social": "social", "Organic Search": "search", "Direct": "direct"}
-ZERO = {"ai": 0, "social": 0, "search": 0, "direct": 0, "other": 0, "total": 0, "engaged": 0}
+ZERO = {"live": 0, "ai": 0, "search": 0, "social": 0, "links": 0, "direct_read": 0,
+        "read": 0, "read_ai": 0, "read_search": 0, "read_social": 0, "read_links": 0}
 days = {}
 for r in ga.get("by_day_channel") or []:
     d = "%s-%s-%s" % (r[0][:4], r[0][4:6], r[0][6:8])
     if d >= fetched_day.isoformat():
         continue
     row = days.setdefault(d, {"date": d, **ZERO})
-    row[CH.get(r[1], "other")] += int(r[2])
-    row["total"] += int(r[2])
-    row["engaged"] += int(r[3])                          # сеансы дольше 10 секунд (или 2+ страницы) — живые читатели
+    ch = CH.get(r[1], "links")
+    eng, users = int(r[3]), int(r[4])
+    if ch == "direct":                                   # роботы не считаются: только читавшие
+        row["direct_read"] += eng
+        row["live"] += eng
+    else:
+        row[ch] += users
+        row["read_" + ch] += eng
+        row["live"] += users
+    row["read"] += eng
 gsc = topics.get("gsc_days") or {}
 end = fetched_day - timedelta(days=1)
 daily = []
@@ -75,7 +86,7 @@ for i in range(29, -1, -1):
     row["gsc_clicks"] = int(t[0]) if t else None        # Search Console отстаёт на 2–3 дня: нет данных — пусто, не ноль
     row["gsc_impr"] = int(t[1]) if t else None
     daily.append(row)
-write("daily.json", daily, "data/topics.json: ga.by_day_channel (сеансы и сеансы дольше 10 с по дням Нью-Йорка), "
+write("daily.json", daily, "data/topics.json: ga.by_day_channel (живые люди и читавшие по каналам, без роботов из прямых заходов; дни Нью-Йорка), "
       "gsc_days (клики, показы); получено из GA: " + str(ga.get("fetched")))
 
 # --- наши страницы
