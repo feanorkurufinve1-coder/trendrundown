@@ -293,9 +293,9 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-12T00:46:54+00:00",
+   "at": "2026-12-12T06:47:10+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -617,9 +617,9 @@
   },
   {
    "url": "/x/what-is-third-option-theory",
-   "at": "2026-12-12T00:46:48+00:00",
+   "at": "2026-12-12T06:47:04+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -937,8 +937,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 46,
+  "URL is unknown to Google": 48,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 11
+  "Discovered - currently not indexed": 9
  }
 }
