@@ -1,51 +1,7 @@
 {
- "made": "2026-12-11T15:17:19+00:00",
+ "made": "2026-12-12T03:32:53+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-11",
-   "show": "Garfield",
-   "season": 1,
-   "new_series": true,
-   "type": "Animation",
-   "genres": [
-    "Comedy",
-    "Children"
-   ],
-   "network": "Paramount+",
-   "premiered": "2026-12-11",
-   "summary": "Garfield, the series, is inspired by Jim Davis' original comic strip and features the chonky feline at his finest, most sarcastic and lackadaisical.",
-   "url": "https://www.tvmaze.com/shows/90747/garfield",
-   "official": null
-  },
-  {
-   "date": "2026-12-11",
-   "show": "Timberlake",
-   "season": 1,
-   "new_series": true,
-   "type": "Documentary",
-   "genres": [],
-   "network": "Apple TV",
-   "premiered": "2026-12-11",
-   "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
-   "url": "https://www.tvmaze.com/shows/95928/timberlake",
-   "official": "https://tv.apple.com/us/show/timberlake/umc.cmc.4v3f5oodan8l5jvjcj6lo8j34"
-  },
-  {
-   "date": "2026-12-11",
-   "show": "College Football Awards",
-   "season": 2026,
-   "new_series": false,
-   "type": "Award Show",
-   "genres": [
-    "Sports"
-   ],
-   "network": "ESPN",
-   "premiered": "1991-12-07",
-   "summary": "The College Football Awards began with the inaugural presentation on 7 December 1991. In this annual event winners of several major NCAA college football awards are announced. There is a total of 11 awards that are present each year during this live telecast: Maxwell Award (most outstanding player), Chuck Bednarik Award (defensive player of the year), Biletnikoff Award (most outstanding wide recei",
-   "url": "https://www.tvmaze.com/shows/9883/college-football-awards",
-   "official": "http://espn.go.com/college-football/awards"
-  },
   {
    "date": "2026-12-12",
    "show": "Heisman Trophy Presentation",
@@ -365,6 +321,19 @@
    "summary": "Disney Parks Unforgettable Christmas Celebration is an annual special that airs on Christmas day each year on ABC. Not surprisingly, the talent pool for Disney's 27th annual Christmas bash skews young, with slated performers Debby Ryan (Suite Life on Deck); 10-year-old soprano Jackie Evancho; Amber Riley (Glee); Selena Gomez (Wizards of Waverly Place); American Idol Lee DeWyze; and R&amp;B star Se",
    "url": "https://www.tvmaze.com/shows/10782/disney-parks-magical-christmas-day-parade",
    "official": "https://abc.com/news/f8bcc114-c2b6-440f-9609-60aee1a9450f/category/1138628"
+  },
+  {
+   "date": "2026-12-26",
+   "show": "Bad Girls Club: Unfinished Business",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [],
+   "network": "Fandango",
+   "premiered": "2026-12-26",
+   "summary": "Bad Girls Club: Unfinished Business is a two-episode unscripted special event hosted by Bad Girls Club icon Tanisha Thomas. The special event reunites six unforgettable personalities from Season 7 of the iconic Bad Girls Club franchise, Fandango's most-watched season: Angie Castillo, Judi Jackson, Priscilla Mennella, Shelly Hickman, Stasi Townsend, and Tiara Hodge. Nearly a decade after the origin",
+   "url": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
+   "official": null
   }
  ]
 }
