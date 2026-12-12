@@ -13590,7 +13590,7 @@
   ]
  },
  "embassy-of-finland-canberra-meme": {
-  "time": "2026-12-11T17:16:47+00:00",
+  "time": "2026-12-12T17:17:12+00:00",
   "query": "what is the embassy of finland in canberra meme",
   "in_suggest": true,
   "suggest": {
@@ -13632,10 +13632,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    true
-   ],
-   [
     "2026-11-29",
     true
    ],
@@ -13686,11 +13682,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-11-15": {
-  "time": "2026-12-11T17:16:48+00:00",
+  "time": "2026-12-12T17:17:13+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -13709,10 +13709,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    false
-   ],
-   [
     "2026-11-29",
     false
    ],
@@ -13762,6 +13758,10 @@
    ],
    [
     "2026-12-11",
+    false
+   ],
+   [
+    "2026-12-12",
     false
    ]
   ]
@@ -13874,7 +13874,7 @@
   ]
  },
  "what-does-microsoft-364-mean": {
-  "time": "2026-12-11T17:16:49+00:00",
+  "time": "2026-12-12T17:17:14+00:00",
   "query": "what does microsoft 364 mean",
   "in_suggest": true,
   "suggest": {
@@ -13884,21 +13884,21 @@
     "microsoft 3645",
     "microsoft 364 admin center",
     "microsoft 364 cost",
-    "microsoft 364 copilot",
     "microsoft 364 meme",
+    "microsoft 364 copilot",
     "microsoft 364 personal",
-    "microsoft 364 family subscription",
-    "microsoft 3645 login"
+    "microsoft 3645 login",
+    "microsoft 364 family subscription"
    ],
    "what is microsoft 364": [
     "what is microsoft 364",
-    "what is microsoft 364 family",
     "what is microsoft 364 joke",
     "what is microsoft 364 personal",
     "what is microsoft 364 basic",
     "what is microsoft 364 meme",
     "what is microsoft 364 copilot",
     "what is microsoft 364 mean",
+    "what is microsoft 364 family",
     "what is microsoft 3645",
     "what is microsoft 364 subscription"
    ],
@@ -13912,10 +13912,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-28",
-    true
-   ],
    [
     "2026-11-29",
     true
@@ -13967,11 +13963,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "what-does-my-kid-mean-slang-guide": {
-  "time": "2026-12-11T17:16:50+00:00",
+  "time": "2026-12-12T17:17:16+00:00",
   "query": "teen slang 2026",
   "in_suggest": true,
   "suggest": {
@@ -13992,10 +13992,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    true
-   ],
-   [
     "2026-11-29",
     true
    ],
@@ -14045,6 +14041,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
