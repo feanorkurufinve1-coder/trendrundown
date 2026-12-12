@@ -1,287 +1,371 @@
 {
- "made": "2026-12-11T18:01:56+00:00",
- "day": "2026-12-10",
+ "made": "2026-12-12T03:16:45+00:00",
+ "day": "2026-12-11",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Eamonn Holmes",
-   "views": 490657,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
-  },
-  {
-   "article": "Gadi Eisenkot",
-   "views": 263558,
-   "before": 86775,
-   "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-  },
-  {
-   "article": "Don McLean",
-   "views": 192046,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Don_McLean"
-  },
-  {
-   "article": "Benjamin Netanyahu",
-   "views": 158409,
-   "before": 40921,
-   "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
-  },
-  {
-   "article": "Jake Dickert",
-   "views": 140057,
-   "before": 43229,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
-  },
-  {
-   "article": "Killing of JonBenét Ramsey",
-   "views": 139972,
-   "before": 19543,
-   "ratio": 7.2,
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-  },
-  {
-   "article": "Ruth Langsford",
-   "views": 96010,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ruth_Langsford"
-  },
-  {
-   "article": "Time Person of the Year",
-   "views": 85064,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year"
-  },
-  {
-   "article": "Clear and Present Danger",
-   "views": 83503,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Clear_and_Present_Danger"
-  },
-  {
-   "article": "Louis Slotin",
-   "views": 75680,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Louis_Slotin"
-  },
-  {
-   "article": "Dario Amodei",
-   "views": 70818,
-   "before": 8906,
-   "ratio": 8.0,
-   "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
-  },
-  {
    "article": "The Game Awards 2026",
-   "views": 66047,
-   "before": 11461,
-   "ratio": 5.8,
+   "views": 403393,
+   "before": 66047,
+   "ratio": 6.1,
    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
   },
   {
-   "article": "Kelsey Grammer",
-   "views": 56980,
-   "before": 10991,
-   "ratio": 5.2,
-   "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
-  },
-  {
-   "article": "Prime Minister of Israel",
-   "views": 46818,
-   "before": 8479,
-   "ratio": 5.5,
-   "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
-  },
-  {
-   "article": "Werwulf",
-   "views": 46372,
-   "before": 11580,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Werwulf"
-  },
-  {
-   "article": "Navi Pillay",
-   "views": 41429,
+   "article": "Punch (monkey)",
+   "views": 164041,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Navi_Pillay"
+   "url": "https://en.wikipedia.org/wiki/Punch_%28monkey%29"
   },
   {
-   "article": "Survivor 51",
-   "views": 39692,
-   "before": 7233,
-   "ratio": 5.5,
-   "url": "https://en.wikipedia.org/wiki/Survivor_51"
+   "article": "Manni L. Perez",
+   "views": 155217,
+   "before": 18824,
+   "ratio": 8.2,
+   "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
   },
   {
-   "article": "Laljit Singh Bhullar",
-   "views": 37513,
+   "article": "The Game Awards",
+   "views": 89739,
+   "before": 15696,
+   "ratio": 5.7,
+   "url": "https://en.wikipedia.org/wiki/The_Game_Awards"
+  },
+  {
+   "article": "Dylan Rourke",
+   "views": 80749,
+   "before": 11645,
+   "ratio": 6.9,
+   "url": "https://en.wikipedia.org/wiki/Dylan_Rourke"
+  },
+  {
+   "article": "Zaire Wade",
+   "views": 76133,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar"
+   "url": "https://en.wikipedia.org/wiki/Zaire_Wade"
   },
   {
-   "article": "Patsy Ramsey",
-   "views": 37502,
+   "article": "Dwyane Wade",
+   "views": 63588,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+   "url": "https://en.wikipedia.org/wiki/Dwyane_Wade"
   },
   {
-   "article": "The Land of Nod (film)",
-   "views": 36505,
-   "before": 9581,
+   "article": "2027 FIFA Women's World Cup",
+   "views": 55116,
+   "before": 8006,
+   "ratio": 6.9,
+   "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup"
+  },
+  {
+   "article": "Big Walk",
+   "views": 53700,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Big_Walk"
+  },
+  {
+   "article": "The Simpsons: Hit & Run",
+   "views": 50358,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Simpsons%3A_Hit_%26_Run"
+  },
+  {
+   "article": "BioShock",
+   "views": 49979,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/BioShock"
+  },
+  {
+   "article": "The Game Award for Game of the Year",
+   "views": 49933,
+   "before": 7371,
+   "ratio": 6.8,
+   "url": "https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year"
+  },
+  {
+   "article": "2027 PDC World Darts Championship",
+   "views": 42922,
+   "before": 13290,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "article": "The Game Awards 2025",
+   "views": 41952,
+   "before": 8663,
+   "ratio": 4.8,
+   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2025"
+  },
+  {
+   "article": "Meredith Baxter",
+   "views": 41870,
+   "before": 7469,
+   "ratio": 5.6,
+   "url": "https://en.wikipedia.org/wiki/Meredith_Baxter"
+  },
+  {
+   "article": "Michael McDonald (musician)",
+   "views": 39935,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Michael_McDonald_%28musician%29"
+  },
+  {
+   "article": "BioShock (series)",
+   "views": 38624,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/BioShock_%28series%29"
+  },
+  {
+   "article": "Goldie Hawn",
+   "views": 38543,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Goldie_Hawn"
+  },
+  {
+   "article": "Geoff Keighley",
+   "views": 36711,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Geoff_Keighley"
+  },
+  {
+   "article": "Ethel Caterham",
+   "views": 36655,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ethel_Caterham"
+  },
+  {
+   "article": "The Witcher IV",
+   "views": 35770,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Witcher_IV"
+  },
+  {
+   "article": "Justin Timberlake",
+   "views": 35136,
+   "before": 9123,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+  },
+  {
+   "article": "MF Doom",
+   "views": 33524,
+   "before": 8783,
    "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/The_Land_of_Nod_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/MF_Doom"
   },
   {
-   "article": "Graneledone boreopacifica",
-   "views": 33702,
+   "article": "Kirk Cousins",
+   "views": 33164,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Graneledone_boreopacifica"
+   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
   },
   {
-   "article": "Bouma (film)",
-   "views": 33296,
+   "article": "Ujjwal Nikam",
+   "views": 32063,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bouma_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Ujjwal_Nikam"
   },
   {
-   "article": "American Pie (song)",
-   "views": 32725,
+   "article": "Orbitals (video game)",
+   "views": 31755,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/American_Pie_%28song%29"
+   "url": "https://en.wikipedia.org/wiki/Orbitals_%28video_game%29"
   },
   {
-   "article": "John Bennett Ramsey",
-   "views": 32618,
+   "article": "John Doe (film)",
+   "views": 31517,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+   "url": "https://en.wikipedia.org/wiki/John_Doe_%28film%29"
   },
   {
-   "article": "Eritrea",
-   "views": 31414,
+   "article": "Dan Meuser",
+   "views": 30173,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Eritrea"
+   "url": "https://en.wikipedia.org/wiki/Dan_Meuser"
   },
   {
-   "article": "Thirty-eighth government of Israel",
-   "views": 31216,
-   "before": 8787,
-   "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"
-  },
-  {
-   "article": "Demon core",
-   "views": 28809,
+   "article": "Lady Gaga",
+   "views": 29482,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Demon_core"
+   "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
   },
   {
-   "article": "Sara Ali Khan",
-   "views": 25892,
+   "article": "Justice (band)",
+   "views": 28639,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sara_Ali_Khan"
+   "url": "https://en.wikipedia.org/wiki/Justice_%28band%29"
   },
   {
-   "article": "The Amazing Race 39",
-   "views": 25787,
+   "article": "Crystal Dynamics",
+   "views": 27877,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Amazing_Race_39"
+   "url": "https://en.wikipedia.org/wiki/Crystal_Dynamics"
   },
   {
-   "article": "The Murder of JonBenét Ramsey",
-   "views": 24739,
+   "article": "Shinji Mikami",
+   "views": 27729,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey"
+   "url": "https://en.wikipedia.org/wiki/Shinji_Mikami"
   },
   {
-   "article": "Rita Hayworth",
-   "views": 24538,
+   "article": "Lucia Caminos",
+   "views": 27101,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rita_Hayworth"
+   "url": "https://en.wikipedia.org/wiki/Lucia_Caminos"
   },
   {
-   "article": "Saif Ali Khan",
-   "views": 23181,
+   "article": "Phantom Blade Zero",
+   "views": 26493,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Saif_Ali_Khan"
+   "url": "https://en.wikipedia.org/wiki/Phantom_Blade_Zero"
   },
   {
-   "article": "Mark Zuckerberg",
-   "views": 22979,
+   "article": "Robert de Chesney",
+   "views": 25445,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
+   "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney"
   },
   {
-   "article": "Greg Dickerson",
-   "views": 22873,
+   "article": "Nayyi Navelli",
+   "views": 25323,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Greg_Dickerson"
+   "url": "https://en.wikipedia.org/wiki/Nayyi_Navelli"
   },
   {
-   "article": "Priscilla Chan",
-   "views": 22786,
+   "article": "Jonathan Nolan",
+   "views": 24672,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Priscilla_Chan"
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Nolan"
   },
   {
-   "article": "Dead Internet theory",
-   "views": 21745,
+   "article": "Joaquín Papa",
+   "views": 24571,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dead_Internet_theory"
+   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Papa"
   },
   {
-   "article": "Gulshan Devaiah",
-   "views": 21085,
+   "article": "Balantidiasis",
+   "views": 24479,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gulshan_Devaiah"
+   "url": "https://en.wikipedia.org/wiki/Balantidiasis"
   },
   {
-   "article": "Amrita Singh",
-   "views": 20832,
+   "article": "Ace Attorney",
+   "views": 23497,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Amrita_Singh"
+   "url": "https://en.wikipedia.org/wiki/Ace_Attorney"
   },
   {
-   "article": "Aaron Taylor-Johnson",
-   "views": 20320,
+   "article": "Judas (video game)",
+   "views": 23430,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson"
+   "url": "https://en.wikipedia.org/wiki/Judas_%28video_game%29"
   },
   {
-   "article": "Skinamarink",
-   "views": 20145,
+   "article": "Armored Core",
+   "views": 22577,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Skinamarink"
+   "url": "https://en.wikipedia.org/wiki/Armored_Core"
+  },
+  {
+   "article": "Bad Day (2026 film)",
+   "views": 22405,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bad_Day_%282026_film%29"
+  },
+  {
+   "article": "Secret Level",
+   "views": 22314,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Secret_Level"
+  },
+  {
+   "article": "Injustice 3",
+   "views": 22159,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Injustice_3"
+  },
+  {
+   "article": "Jason Duval",
+   "views": 21675,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jason_Duval"
+  },
+  {
+   "article": "Weapons (2025 film)",
+   "views": 21417,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Weapons_%282025_film%29"
+  },
+  {
+   "article": "Kirstie Alley",
+   "views": 20759,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kirstie_Alley"
+  },
+  {
+   "article": "International Conference to Review the Global Vision of the Holocaust",
+   "views": 20737,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/International_Conference_to_Review_the_Global_Vision_of_the_Holocaust"
+  },
+  {
+   "article": "Johnny Carson",
+   "views": 20552,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Johnny_Carson"
+  },
+  {
+   "article": "The Duskbloods",
+   "views": 20502,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Duskbloods"
+  },
+  {
+   "article": "House House",
+   "views": 20277,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/House_House"
   }
  ]
 }
