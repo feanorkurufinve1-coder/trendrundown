@@ -1,0 +1,19 @@
+{"time": "2026-12-12T22:37:00Z", "task": "early", "radar_made": "2026-12-12T20:06:57+00:00",
+ "looked_at": [
+  {"subject": "what is hemp / what is thc", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "закон о конопле — наркотики и политика"},
+  {"subject": "is the infinite token real (fortnite)", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "игровой слух; Insider Gaming, Beebom, esports.gg объяснили 9–10.12"},
+  {"subject": "walter camp award / game awards", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "спорт и награды"},
+  {"subject": "why are people saying not to send your kids to school", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам"},
+  {"subject": "what is the weird route in deltarune", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "прохождение игры"},
+  {"subject": "what is the only crop grown in all 50 states", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "бытовой вопрос-викторина"},
+  {"subject": "why are people saying marlon is dead", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "шутка стримера 2.12, уже объяснили KYM и др."},
+  {"subject": "marlon / xbox boycott / deltarune tomorrow / bring back bullying / chobani / coryxkenshin / iowa football / trend christmas / f trae young / fauci / delete tiktok / diabolical reddit / mlk", "from": "early", "decision": "skipped", "reason": "person_news", "note": "разобраны в прошлых запусках: политика, люди, бренды, спорт, игры; нового сигнала нет"},
+  {"subject": "viral cough", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только старый мем cough dance и заметки о простуде; нового мема не видно"},
+  {"subject": "viral ohio highway sign", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "нашёл только старые шуточные знаки ODOT (январь), свежего вирусного знака не видно"},
+  {"subject": "what does gmc stand for meme", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "расшифровка марки; мема не нашёл"},
+  {"subject": "chat gpt / psa / cbd / tnt / phd / hbcu / suv / ios stand for", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "известные сокращения"},
+  {"subject": "frank martin rant / holly rowe / paul mccartney / brendan dassey / maya jama / gotye doechii / hugo lloris", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди и новости"},
+  {"subject": "he wanna pay full price (snl)", "from": "search", "decision": "skipped", "reason": "weak", "note": "звук с 8.11, по Virlo угасает (0 авторов с 9.12)"},
+  {"subject": "panem today panem tomorrow", "from": "search", "decision": "updated", "reason": "updated", "note": "новые цифры Virlo 12.12: 355 авторов за неделю, ~95 млн просмотров, старт 3.12, пик 7.12", "slug": "what-is-the-panem-today-panem-tomorrow-trend"}
+ ],
+ "today": ["punch the monkey died", "my 2026 exit song", "grinch name species or job", "third option theory", "nicky hilton lobster salad", "fortnite is over (ai backlash)", "panem today panem tomorrow", "merch slang", "pord", "about to lose my tempura"]}
