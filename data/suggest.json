@@ -21187,7 +21187,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-11T15:32:43+00:00",
+  "time": "2026-12-12T15:47:05+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21218,10 +21218,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    true
-   ],
-   [
     "2026-11-29",
     true
    ],
@@ -21272,11 +21268,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-11T15:32:49+00:00",
+  "time": "2026-12-12T15:47:10+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -21297,10 +21297,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    true
-   ],
-   [
     "2026-11-29",
     true
    ],
@@ -21351,27 +21347,26 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-11T15:32:51+00:00",
+  "time": "2026-12-12T15:47:12+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
    "\"prepare for 90 days\" blackout rumor": [],
    "what is \"prepare for 90 days\" blackout rumor": [],
    "why are people saying prepare for 90 days": [
-    "why are people saying prepare for 90 days",
-    "why are people saying to prepare for a 90 day blackout"
+    "why are people saying prepare for 90 days"
    ],
    "people saying prepare 90 days": []
   },
   "history": [
-   [
-    "2026-11-28",
-    true
-   ],
    [
     "2026-11-29",
     true
@@ -21422,6 +21417,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
@@ -21755,21 +21754,21 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-11T15:32:41+00:00",
+  "time": "2026-12-12T15:47:03+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
    "my moon my man trend": [
     "my moon my man trend",
-    "my moon my man trend tiktok",
     "my moon my man trend meaning",
+    "my moon my man trend tiktok",
     "my moon my man trend song",
-    "my moon my man trend explained",
     "my moon my man trend tiktok song",
+    "my moon my man trend instagram",
     "my moon my man trend tiktok meaning",
-    "my moon my man trend what does it mean",
-    "my moon my man trend explanation",
-    "my moon my man meaning"
+    "my moon my man meaning",
+    "can the moon change your mood",
+    "most attractive moon signs"
    ],
    "what is my moon my man trend": [
     "what is my moon my man trend",
@@ -21778,10 +21777,10 @@
     "is my moon my man trending",
     "my moon my man trend song",
     "my moon my man instagram trend",
-    "my moon my man trend tiktok song",
     "my moon my man trend youtube",
-    "my moon my man trend significato",
-    "my moon my men trend"
+    "my moon my men trend",
+    "my moon my man trend bedeutung deutsch",
+    "my moon my man trend significado"
    ],
    "what is the my moon my man trend": [
     "what is the my moon my man trend",
@@ -21790,17 +21789,13 @@
     "is my moon my man trending",
     "my moon my man trend song",
     "my moon my man instagram trend",
-    "my moon my man trend tiktok song",
     "my moon my man trend youtube",
-    "my moon my man trend significato",
-    "my moon my men trend"
+    "my moon my men trend",
+    "my moon my man trend bedeutung deutsch",
+    "my moon my man trend significado"
    ]
   },
   "history": [
-   [
-    "2026-11-28",
-    true
-   ],
    [
     "2026-11-29",
     true
@@ -21851,6 +21846,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
@@ -22136,7 +22135,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-11T15:32:37+00:00",
+  "time": "2026-12-12T15:47:00+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -22150,10 +22149,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-28",
-    true
-   ],
    [
     "2026-11-29",
     true
@@ -22205,11 +22200,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-11T15:32:44+00:00",
+  "time": "2026-12-12T15:47:06+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": false,
   "suggest": {
@@ -22235,10 +22234,6 @@
   },
   "history": [
    [
-    "2026-11-28",
-    true
-   ],
-   [
     "2026-11-29",
     true
    ],
@@ -22288,6 +22283,10 @@
    ],
    [
     "2026-12-11",
+    false
+   ],
+   [
+    "2026-12-12",
     false
    ]
   ]
@@ -22629,7 +22628,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-11T15:32:33+00:00",
+  "time": "2026-12-12T15:46:56+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22697,6 +22696,10 @@
    ],
    [
     "2026-12-11",
+    false
+   ],
+   [
+    "2026-12-12",
     false
    ]
   ]
@@ -23038,7 +23041,7 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-11T15:32:36+00:00",
+  "time": "2026-12-12T15:46:59+00:00",
   "query": "new slang november 2026",
   "in_suggest": true,
   "suggest": {
@@ -23098,11 +23101,15 @@
    [
     "2026-12-11",
     true
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-11T15:32:46+00:00",
+  "time": "2026-12-12T15:47:07+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -23110,7 +23117,9 @@
    "what is fortnite \"out of time\" chapter 7 finale": [],
    "why are people saying fortnite is ending": [
     "why are people saying fortnite is ending",
+    "why do people say fortnite is ending",
     "why are people saying fortnite chapters are ending",
+    "why do people keep saying fortnite is ending",
     "why is fortnite not fun anymore",
     "why is fortnite not popular anymore",
     "why is fortnite not good anymore"
@@ -23171,6 +23180,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
@@ -23467,7 +23480,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-11T15:32:39+00:00",
+  "time": "2026-12-12T15:47:01+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23519,11 +23532,15 @@
    [
     "2026-12-11",
     false
+   ],
+   [
+    "2026-12-12",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-11T15:32:47+00:00",
+  "time": "2026-12-12T15:47:09+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23581,6 +23598,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
@@ -23728,7 +23749,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-02": {
-  "time": "2026-12-11T15:32:35+00:00",
+  "time": "2026-12-12T15:46:58+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -23784,6 +23805,10 @@
    ],
    [
     "2026-12-11",
+    false
+   ],
+   [
+    "2026-12-12",
     false
    ]
   ]
@@ -23884,15 +23909,18 @@
   ]
  },
  "what-is-the-jason-two-apples-meme": {
-  "time": "2026-12-11T15:32:40+00:00",
+  "time": "2026-12-12T15:47:02+00:00",
   "query": "what is the jason two apples meme",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "jason two apples meme": [
-    "jason 2 apples meme",
+    "jason two apples meme",
     "types of apples at trader joe's"
    ],
-   "what is jason two apples meme": [],
+   "what is jason two apples meme": [
+    "jason two apples meme",
+    "what is a mad apple"
+   ],
    "what is the jason two apples meme": []
   },
   "history": [
@@ -23935,6 +23963,10 @@
    [
     "2026-12-11",
     false
+   ],
+   [
+    "2026-12-12",
+    true
    ]
   ]
  },
@@ -24432,7 +24464,7 @@
   ]
  },
  "why-are-people-saying-you-cant-steal-cars-in-gta-6": {
-  "time": "2026-12-11T15:32:52+00:00",
+  "time": "2026-12-12T15:47:13+00:00",
   "query": "why are people saying you can't steal cars in gta 6",
   "in_suggest": true,
   "suggest": {
@@ -24502,6 +24534,10 @@
    ],
    [
     "2026-12-11",
+    true
+   ],
+   [
+    "2026-12-12",
     true
    ]
   ]
