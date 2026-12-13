@@ -24556,7 +24556,7 @@
   ]
  },
  "biggest-internet-trends-of-2026": {
-  "time": "2026-12-12T11:47:20+00:00",
+  "time": "2026-12-13T12:01:58+00:00",
   "query": "biggest internet trends of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24611,11 +24611,15 @@
    [
     "2026-12-12",
     true
+   ],
+   [
+    "2026-12-13",
+    true
    ]
   ]
  },
  "most-viral-moments-of-2026": {
-  "time": "2026-12-12T11:47:21+00:00",
+  "time": "2026-12-13T12:02:00+00:00",
   "query": "most viral moments of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24681,6 +24685,10 @@
    ],
    [
     "2026-12-12",
+    true
+   ],
+   [
+    "2026-12-13",
     true
    ]
   ]
