@@ -25299,7 +25299,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-12T18:02:10+00:00",
+  "time": "2026-12-13T18:17:15+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -25336,11 +25336,15 @@
    [
     "2026-12-12",
     true
+   ],
+   [
+    "2026-12-13",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-12T18:02:11+00:00",
+  "time": "2026-12-13T18:17:16+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -25361,25 +25365,29 @@
    [
     "2026-12-12",
     false
+   ],
+   [
+    "2026-12-13",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-12T18:02:12+00:00",
+  "time": "2026-12-13T18:17:17+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
    "maxxing": [
     "maxxing",
     "maxxing meaning",
-    "maxxing word of the year",
-    "maxxing trend",
     "maxxing peptides",
     "maxxing or maxing",
     "maxxing definition",
     "maxxing meaning slang",
     "maxxing meme",
-    "maxxing content"
+    "maxxing urban dictionary",
+    "maxxing peptide company",
+    "maxxing slang"
    ],
    "what is maxxing": [
     "what is maxxing",
@@ -25406,11 +25414,15 @@
    [
     "2026-12-12",
     true
+   ],
+   [
+    "2026-12-13",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-12T18:02:13+00:00",
+  "time": "2026-12-13T18:17:18+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -25462,6 +25474,10 @@
    ],
    [
     "2026-12-12",
+    true
+   ],
+   [
+    "2026-12-13",
     true
    ]
   ]
