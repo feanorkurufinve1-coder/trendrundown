@@ -1,371 +1,329 @@
 {
- "made": "2026-12-12T21:32:09+00:00",
- "day": "2026-12-11",
+ "made": "2026-12-13T03:32:35+00:00",
+ "day": "2026-12-12",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "The Game Awards 2026",
-   "views": 403393,
-   "before": 66047,
-   "ratio": 6.1,
-   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   "article": "Anthony Joshua",
+   "views": 440358,
+   "before": 109759,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
   },
   {
-   "article": "Punch (monkey)",
-   "views": 164041,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Punch_%28monkey%29"
+   "article": "Tyson Fury",
+   "views": 384550,
+   "before": 113078,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
   },
   {
-   "article": "Manni L. Perez",
-   "views": 155217,
-   "before": 18824,
-   "ratio": 8.2,
-   "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+   "article": "Martin Bakole",
+   "views": 231750,
+   "before": 29493,
+   "ratio": 7.9,
+   "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
   },
   {
-   "article": "The Game Awards",
-   "views": 89739,
-   "before": 15696,
-   "ratio": 5.7,
-   "url": "https://en.wikipedia.org/wiki/The_Game_Awards"
-  },
-  {
-   "article": "Dylan Rourke",
-   "views": 80749,
-   "before": 11645,
-   "ratio": 6.9,
-   "url": "https://en.wikipedia.org/wiki/Dylan_Rourke"
-  },
-  {
-   "article": "Zaire Wade",
-   "views": 76133,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Zaire_Wade"
-  },
-  {
-   "article": "Dwyane Wade",
-   "views": 63588,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dwyane_Wade"
-  },
-  {
-   "article": "2027 FIFA Women's World Cup",
-   "views": 55116,
-   "before": 8006,
-   "ratio": 6.9,
-   "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women%27s_World_Cup"
-  },
-  {
-   "article": "Big Walk",
-   "views": 53700,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Big_Walk"
-  },
-  {
-   "article": "The Simpsons: Hit & Run",
-   "views": 50358,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Simpsons%3A_Hit_%26_Run"
-  },
-  {
-   "article": "BioShock",
-   "views": 49979,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/BioShock"
-  },
-  {
-   "article": "The Game Award for Game of the Year",
-   "views": 49933,
-   "before": 7371,
+   "article": "Deontay Wilder",
+   "views": 215453,
+   "before": 31604,
    "ratio": 6.8,
-   "url": "https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year"
+   "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
   },
   {
-   "article": "2027 PDC World Darts Championship",
-   "views": 42922,
-   "before": 13290,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "article": "Wrestlepalooza (2026)",
+   "views": 206907,
+   "before": 48033,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
   },
   {
-   "article": "The Game Awards 2025",
-   "views": 41952,
-   "before": 8663,
-   "ratio": 4.8,
-   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2025"
-  },
-  {
-   "article": "Meredith Baxter",
-   "views": 41870,
-   "before": 7469,
-   "ratio": 5.6,
-   "url": "https://en.wikipedia.org/wiki/Meredith_Baxter"
-  },
-  {
-   "article": "Michael McDonald (musician)",
-   "views": 39935,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michael_McDonald_%28musician%29"
-  },
-  {
-   "article": "BioShock (series)",
-   "views": 38624,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/BioShock_%28series%29"
-  },
-  {
-   "article": "Goldie Hawn",
-   "views": 38543,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Goldie_Hawn"
-  },
-  {
-   "article": "Geoff Keighley",
-   "views": 36711,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Geoff_Keighley"
-  },
-  {
-   "article": "Ethel Caterham",
-   "views": 36655,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ethel_Caterham"
-  },
-  {
-   "article": "The Witcher IV",
-   "views": 35770,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Witcher_IV"
-  },
-  {
-   "article": "Justin Timberlake",
-   "views": 35136,
-   "before": 9123,
+   "article": "Oleksandr Usyk",
+   "views": 171394,
+   "before": 44190,
    "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+   "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
   },
   {
-   "article": "MF Doom",
-   "views": 33524,
-   "before": 8783,
+   "article": "John Nellis",
+   "views": 85612,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/John_Nellis"
+  },
+  {
+   "article": "Daniel Dubois",
+   "views": 75893,
+   "before": 17491,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/Daniel_Dubois"
+  },
+  {
+   "article": "MGI All Stars 2nd Edition",
+   "views": 58948,
+   "before": 8473,
+   "ratio": 7.0,
+   "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition"
+  },
+  {
+   "article": "Army–Navy Game",
+   "views": 57403,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game"
+  },
+  {
+   "article": "Beau Greaves",
+   "views": 53459,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+  },
+  {
+   "article": "Rosie Huntington-Whiteley",
+   "views": 52825,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Rosie_Huntington-Whiteley"
+  },
+  {
+   "article": "Joseph Parker",
+   "views": 52692,
+   "before": 8351,
+   "ratio": 6.3,
+   "url": "https://en.wikipedia.org/wiki/Joseph_Parker"
+  },
+  {
+   "article": "Jason Statham",
+   "views": 51998,
+   "before": 10085,
+   "ratio": 5.2,
+   "url": "https://en.wikipedia.org/wiki/Jason_Statham"
+  },
+  {
+   "article": "UFC 335",
+   "views": 51907,
+   "before": 13742,
    "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/MF_Doom"
+   "url": "https://en.wikipedia.org/wiki/UFC_335"
   },
   {
-   "article": "Kirk Cousins",
-   "views": 33164,
+   "article": "Chris Rea",
+   "views": 50737,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
+   "url": "https://en.wikipedia.org/wiki/Chris_Rea"
   },
   {
-   "article": "Ujjwal Nikam",
-   "views": 32063,
+   "article": "Delta Goodrem",
+   "views": 50243,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ujjwal_Nikam"
+   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
   },
   {
-   "article": "Orbitals (video game)",
-   "views": 31755,
+   "article": "Al Leong",
+   "views": 48901,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Orbitals_%28video_game%29"
+   "url": "https://en.wikipedia.org/wiki/Al_Leong"
   },
   {
-   "article": "John Doe (film)",
-   "views": 31517,
+   "article": "Punch the Monkey",
+   "views": 47510,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Doe_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
   },
   {
-   "article": "Dan Meuser",
-   "views": 30173,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dan_Meuser"
+   "article": "Jake Lang",
+   "views": 44861,
+   "before": 9685,
+   "ratio": 4.6,
+   "url": "https://en.wikipedia.org/wiki/Jake_Lang"
   },
   {
-   "article": "Lady Gaga",
-   "views": 29482,
+   "article": "2026 Barič explosion",
+   "views": 41858,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+   "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
   },
   {
-   "article": "Justice (band)",
-   "views": 28639,
+   "article": "Kaya Scodelario",
+   "views": 41449,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Justice_%28band%29"
+   "url": "https://en.wikipedia.org/wiki/Kaya_Scodelario"
   },
   {
-   "article": "Crystal Dynamics",
-   "views": 27877,
+   "article": "Serbia",
+   "views": 39554,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Crystal_Dynamics"
+   "url": "https://en.wikipedia.org/wiki/Serbia"
   },
   {
-   "article": "Shinji Mikami",
-   "views": 27729,
+   "article": "Andrew Ridgeley",
+   "views": 35010,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shinji_Mikami"
+   "url": "https://en.wikipedia.org/wiki/Andrew_Ridgeley"
   },
   {
-   "article": "Lucia Caminos",
-   "views": 27101,
+   "article": "Indiana Jones and the Dial of Destiny",
+   "views": 32307,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lucia_Caminos"
+   "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Dial_of_Destiny"
   },
   {
-   "article": "Phantom Blade Zero",
-   "views": 26493,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Phantom_Blade_Zero"
+   "article": "Gotye",
+   "views": 32050,
+   "before": 8458,
+   "ratio": 3.8,
+   "url": "https://en.wikipedia.org/wiki/Gotye"
   },
   {
-   "article": "Robert de Chesney",
-   "views": 25445,
+   "article": "Strictly Come Dancing series 24",
+   "views": 31516,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Robert_de_Chesney"
+   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
   },
   {
-   "article": "Nayyi Navelli",
-   "views": 25323,
+   "article": "Dmitry Bivol",
+   "views": 30803,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nayyi_Navelli"
+   "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol"
   },
   {
-   "article": "Jonathan Nolan",
-   "views": 24672,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jonathan_Nolan"
+   "article": "Our Lady of Guadalupe",
+   "views": 30324,
+   "before": 9219,
+   "ratio": 3.3,
+   "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe"
   },
   {
-   "article": "Joaquín Papa",
-   "views": 24571,
+   "article": "Turki Al-Sheikh",
+   "views": 29641,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Papa"
+   "url": "https://en.wikipedia.org/wiki/Turki_Al-Sheikh"
   },
   {
-   "article": "Balantidiasis",
-   "views": 24479,
+   "article": "Brian Kelly (American football coach)",
+   "views": 29574,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Balantidiasis"
+   "url": "https://en.wikipedia.org/wiki/Brian_Kelly_%28American_football_coach%29"
   },
   {
-   "article": "Ace Attorney",
-   "views": 23497,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ace_Attorney"
+   "article": "Tyson Fury vs. Anthony Joshua",
+   "views": 27784,
+   "before": 8652,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Anthony_Joshua"
   },
   {
-   "article": "Judas (video game)",
-   "views": 23430,
+   "article": "Anna Malygon",
+   "views": 27728,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Judas_%28video_game%29"
+   "url": "https://en.wikipedia.org/wiki/Anna_Malygon"
   },
   {
-   "article": "Armored Core",
-   "views": 22577,
+   "article": "Barič",
+   "views": 26813,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Armored_Core"
+   "url": "https://en.wikipedia.org/wiki/Bari%C4%8D"
   },
   {
-   "article": "Bad Day (2026 film)",
-   "views": 22405,
+   "article": "Guy Ritchie",
+   "views": 26250,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bad_Day_%282026_film%29"
+   "url": "https://en.wikipedia.org/wiki/Guy_Ritchie"
   },
   {
-   "article": "Secret Level",
-   "views": 22314,
+   "article": "Zhilei Zhang",
+   "views": 26051,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Secret_Level"
+   "url": "https://en.wikipedia.org/wiki/Zhilei_Zhang"
   },
   {
-   "article": "Injustice 3",
-   "views": 22159,
+   "article": "Jeff Monken",
+   "views": 25149,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Injustice_3"
+   "url": "https://en.wikipedia.org/wiki/Jeff_Monken"
   },
   {
-   "article": "Jason Duval",
-   "views": 21675,
+   "article": "Paul George",
+   "views": 24607,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jason_Duval"
+   "url": "https://en.wikipedia.org/wiki/Paul_George"
   },
   {
-   "article": "Weapons (2025 film)",
-   "views": 21417,
+   "article": "Doechii",
+   "views": 23502,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Weapons_%282025_film%29"
+   "url": "https://en.wikipedia.org/wiki/Doechii"
   },
   {
-   "article": "Kirstie Alley",
-   "views": 20759,
+   "article": "Tabitha Stoecker",
+   "views": 23463,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kirstie_Alley"
+   "url": "https://en.wikipedia.org/wiki/Tabitha_Stoecker"
   },
   {
-   "article": "International Conference to Review the Global Vision of the Holocaust",
-   "views": 20737,
+   "article": "Matias Fernandez-Pardo",
+   "views": 23241,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/International_Conference_to_Review_the_Global_Vision_of_the_Holocaust"
+   "url": "https://en.wikipedia.org/wiki/Matias_Fernandez-Pardo"
   },
   {
-   "article": "Johnny Carson",
-   "views": 20552,
+   "article": "Andy Ruiz Jr.",
+   "views": 22791,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Johnny_Carson"
+   "url": "https://en.wikipedia.org/wiki/Andy_Ruiz_Jr."
   },
   {
-   "article": "The Duskbloods",
-   "views": 20502,
+   "article": "Olivia de Havilland",
+   "views": 21685,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Duskbloods"
+   "url": "https://en.wikipedia.org/wiki/Olivia_de_Havilland"
   },
   {
-   "article": "House House",
-   "views": 20277,
+   "article": "Hinkle Fieldhouse",
+   "views": 20850,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/House_House"
+   "url": "https://en.wikipedia.org/wiki/Hinkle_Fieldhouse"
+  },
+  {
+   "article": "Anxiety (Doechii song)",
+   "views": 20315,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Anxiety_%28Doechii_song%29"
+  },
+  {
+   "article": "Fabio Wardley",
+   "views": 20123,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Fabio_Wardley"
   }
  ]
 }
