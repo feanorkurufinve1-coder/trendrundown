@@ -25174,21 +25174,21 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-12T22:46:58+00:00",
+  "time": "2026-12-13T23:02:08+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
     "pordenone italy",
     "pordenone",
-    "pord meaning",
     "prodigy",
+    "pord meaning",
     "pordier at war",
     "pord temperature",
-    "portos",
-    "porder batrol",
-    "product recall",
-    "porda"
+    "porsche",
+    "pordiosero significado",
+    "pordenone italy map",
+    "porder batrol"
    ],
    "what is pord": [
     "what is pord",
@@ -25204,7 +25204,6 @@
    ],
    "what does pord mean": [
     "what does pord mean",
-    "what does pord mean slang",
     "what does pord mean temperature",
     "what does port mean",
     "what does port mean as a root word",
@@ -25212,7 +25211,8 @@
     "what does port mean in minecraft",
     "what does port mean in gaming",
     "what does port mean on a ship",
-    "what does port mean in french"
+    "what does port mean in french",
+    "what does port mean in networking"
    ]
   },
   "history": [
@@ -25230,6 +25230,10 @@
    ],
    [
     "2026-12-12",
+    true
+   ],
+   [
+    "2026-12-13",
     true
    ]
   ]
@@ -25503,7 +25507,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-12T22:46:59+00:00",
+  "time": "2026-12-13T23:02:09+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -25528,6 +25532,10 @@
    ],
    [
     "2026-12-12",
+    true
+   ],
+   [
+    "2026-12-13",
     true
    ]
   ]
