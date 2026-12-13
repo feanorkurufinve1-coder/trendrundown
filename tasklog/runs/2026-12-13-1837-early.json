@@ -1,0 +1,14 @@
+{"time": "2026-12-13T18:37:00Z", "task": "early", "radar_made": "2026-12-13T12:06:29+00:00",
+ "looked_at": [
+  {"subject": "what is ivy soldier", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "форма Army к матчу Army–Navy — спорт (радар не обновлялся с 12:06 UTC, данные те же, что в вечернем запуске)"},
+  {"subject": "what is hemp / what is thc", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "закон о конопле — наркотики и политика"},
+  {"subject": "is the infinite token real (fortnite)", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "игровой слух 9–10.12, уже объяснён, рост +2"},
+  {"subject": "what is the bmf title", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "титул UFC — спорт; та же группа в question_groups ×15"},
+  {"subject": "what is the only crop grown in all 50 states", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "вопрос-викторина"},
+  {"subject": "boycott xbox / marlon / bring back bullying / iowa football / chobani / coryxkenshin / trend christmas / delete tiktok / diabolical reddit / deltarune tomorrow / mlk / us us us / ai is taking over", "from": "early", "decision": "skipped", "reason": "person_news", "note": "те же ранние тренды, разобраны в прошлых запусках; kym_new пуст"},
+  {"subject": "tiktok monkrot", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "повторный поиск — ничего, только старые мемы про обезьян и monk mode"},
+  {"subject": "why is everyone upset / tiktok star dies / viral animals that died / santa con / santa's phone number", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "размыто, новости о людях, Punch (уже есть страница) или сезонное"},
+  {"subject": "jen affleck / virat kohli / bmf / retro 11 / whitecaps / calvin johnson / tony dorsett / mick jagger snl / al leong", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт, кроссовки, словарь — не интернет-тренды"},
+  {"subject": "new tiktok trend (search, virlo december)", "from": "search", "decision": "skipped", "reason": "weak", "note": "нового тренда, которого нет в живых подборках, не нашёл; живые страницы не трогал — радар и день в США (вс 13.12) не изменились"}
+ ],
+ "today": ["it's 2016 again", "punch the monkey died", "my 2026 exit song", "grinch name species or job", "third option theory", "lobster salad (after apology)", "fortnite is over (ai backlash)", "panem today panem tomorrow", "pord", "about to lose my tempura"]}
