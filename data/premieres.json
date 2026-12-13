@@ -1,22 +1,7 @@
 {
- "made": "2026-12-12T15:47:59+00:00",
+ "made": "2026-12-13T04:02:37+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-12",
-   "show": "Heisman Trophy Presentation",
-   "season": 2026,
-   "new_series": false,
-   "type": "Award Show",
-   "genres": [
-    "Sports"
-   ],
-   "network": "ABC",
-   "premiered": "1977-12-08",
-   "summary": "The Heisman Trophy Presentation is an annual event that awards the greatest trophy in NCAA College Football history to the athlete designated as the most outstanding college football player in all of North America for the current season. Known initially as the DAC Trophy, it was first presented on 9 December 1935. Following the death of John Heisman in 1936, the DAC Trophy was renamed the Heisman ",
-   "url": "https://www.tvmaze.com/shows/8983/heisman-trophy-presentation",
-   "official": "http://espn.go.com/college-football/heisman/"
-  },
   {
    "date": "2026-12-13",
    "show": "White House Christmas",
@@ -334,6 +319,49 @@
    "summary": "Bad Girls Club: Unfinished Business is a two-episode unscripted special event hosted by Bad Girls Club icon Tanisha Thomas. The special event reunites six unforgettable personalities from Season 7 of the iconic Bad Girls Club franchise, Fandango's most-watched season: Angie Castillo, Judi Jackson, Priscilla Mennella, Shelly Hickman, Stasi Townsend, and Tiara Hodge. Nearly a decade after the origin",
    "url": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
    "official": null
+  },
+  {
+   "date": "2026-12-27",
+   "show": "Fixer Upper: Chip Bought a Mansion",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "DIY"
+   ],
+   "network": "Magnolia Network",
+   "premiered": "2026-12-27",
+   "summary": "Fixer Upper: Chip Bought a Mansion take viewers inside every step of the transformation as Chip and Jo navigate unexpected setbacks, budget challenges and the unique opportunities that come with renovating a property of this scale. In the premiere, the couple hosts a pre-renovation open house to gather feedback from realtors and the community as they develop a plan for the massive project ahead. T",
+   "url": "https://www.tvmaze.com/shows/95132/fixer-upper-chip-bought-a-mansion",
+   "official": null
+  },
+  {
+   "date": "2026-12-27",
+   "show": "Home Town",
+   "season": 11,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "DIY"
+   ],
+   "network": "HGTV",
+   "premiered": "2017-03-21",
+   "summary": "Erin and Ben Napier love their small Home Town of Laurel, Mississippi, especially the old historical houses. Using found materials and old textiles; they're keeping the character of these classic homes, but giving them modern and affordable updates. From Erin's imaginative hand sketches to Ben's custom handiwork, this couple is bringing Laurel's homes back to life, and making sure their small town",
+   "url": "https://www.tvmaze.com/shows/12135/home-town",
+   "official": "http://www.hgtv.com/shows/home-town"
+  },
+  {
+   "date": "2026-12-27",
+   "show": "Kennedy Center Honors",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "CBS",
+   "premiered": "1978-12-28",
+   "summary": "Since opening in 1971, the Kennedy Center has continued its efforts to fulfill his vision-presenting the greatest performers and performances from across America and around the world, nurturing new works and young artists, and serving the nation as a leader in arts education.",
+   "url": "https://www.tvmaze.com/shows/6865/kennedy-center-honors",
+   "official": "http://www.cbs.com/shows/kennedy_center_honors/"
   }
  ]
 }
