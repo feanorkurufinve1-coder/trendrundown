@@ -1,0 +1,18 @@
+{"time": "2026-12-13T02:37:00Z", "task": "early", "radar_made": "2026-12-13T00:07:00+00:00",
+ "looked_at": [
+  {"subject": "what is hemp / what is thc", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "закон о конопле — наркотики и политика"},
+  {"subject": "is the infinite token real (fortnite)", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "игровой слух, объяснён 9–10.12, сигнал слабеет"},
+  {"subject": "why are people saying not to send your kids to school", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "слухи об угрозах школам"},
+  {"subject": "what is the weird route in deltarune", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "прохождение игры"},
+  {"subject": "what is the only crop grown in all 50 states", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "вопрос-викторина"},
+  {"subject": "why are people saying marlon is dead", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "шутка стримера 2.12, уже объяснили KYM и др."},
+  {"subject": "why are people saying fortnite is over", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "уже пункт в «сегодня» (протест против ИИ в Fortnite); отдельной страницы нет, есть старая why-are-people-saying-fortnite-is-ending"},
+  {"subject": "marlon / boycott xbox / deltarune tomorrow / ai is taking over / bring back bullying / iowa football / chobani / coryxkenshin / trend christmas / delete tiktok / diabolical reddit / mlk / us us us", "from": "early", "decision": "skipped", "reason": "person_news", "note": "те же ранние тренды, что в прошлых запусках: люди, бренды, политика, спорт, игры; «us us us» — мема по-прежнему не нашёл"},
+  {"subject": "why is everyone saying keys keys keys", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "это мем «O Algo Keys» (ветка Jupiter 2011), игра слов вокруг призыва к самоубийству"},
+  {"subject": "why is everyone saying it's kinda chic", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "тренд с августа 2026, давно объяснён"},
+  {"subject": "why is everyone saying it's 2016 again", "from": "new_phrases", "decision": "skipped", "reason": "late", "note": "тренд «2026 is the new 2016» с января, есть статья в Википедии"},
+  {"subject": "what does it mean when someone says everything is everything", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "давняя фраза, нового мема не видно"},
+  {"subject": "viral walmart pajamas / walmart garland", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "товары"},
+  {"subject": "lobster salad (Nicky Hilton)", "from": "search", "decision": "updated", "reason": "updated", "note": "добавлено извинение Хилтон 10.12 (ABC News, The National Desk), Forbes; поправлены answer, faq, «сегодня» и мемы", "slug": "why-is-everyone-talking-about-lobster-salad"}
+ ],
+ "today": ["punch the monkey died", "my 2026 exit song", "grinch name species or job", "third option theory", "lobster salad (after apology)", "fortnite is over (ai backlash)", "panem today panem tomorrow", "merch slang", "pord", "about to lose my tempura"]}
