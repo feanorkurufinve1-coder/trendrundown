@@ -25030,7 +25030,7 @@
   ]
  },
  "what-is-the-everhalls": {
-  "time": "2026-12-13T23:17:15+00:00",
+  "time": "2026-12-14T23:32:04+00:00",
   "query": "what is the everhalls",
   "in_suggest": true,
   "suggest": {
@@ -25052,13 +25052,13 @@
    "everhalls": [
     "everhalls",
     "everhalls movie",
+    "everhalls by glumlot",
     "everhalls song",
     "everhalls ai video",
     "everhalls ai",
     "everhalls gif",
-    "everhalls by glumlot",
-    "everhalls movie 1970",
     "everhalls music",
+    "everhalls movie 1970",
     "everhalls meadow run"
    ]
   },
@@ -25089,6 +25089,10 @@
    ],
    [
     "2026-12-13",
+    true
+   ],
+   [
+    "2026-12-14",
     true
    ]
   ]
