@@ -1,0 +1,105 @@
+{
+ "time": "2026-12-14T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-14T12:06:36+00:00",
+ "looked_at": [
+  {
+   "subject": "viral black and white photo",
+   "from": "stories:high",
+   "decision": "written",
+   "reason": "written",
+   "note": "ИИ-портрет в ч/б (декабрьский вариант — цветные гирлянды, шаблон CapCut 7.12); KYM/СМИ нет",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "what is the bmf title",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "титул UFC — спорт"
+  },
+  {
+   "subject": "viral seaport cheese wheel scandal",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: Boston Globe 8–9.12, Boston 25, Daily Beast; новая подсказка 14.12 — ещё спрашивают",
+   "slug": "what-is-the-seaport-cheese-wheel-scandal"
+  },
+  {
+   "subject": "why do they call it oven",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "kym_new — старая запись KYM, мем 2013/2019, давно объяснён; повода для возврата не нашёл"
+  },
+  {
+   "subject": "liberty biberty",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "разобран в прошлых запусках"
+  },
+  {
+   "subject": "delete tiktok / diabolical reddit / deltarune tomorrow / mlk / us us us / ai is taking over / the number 13 / crypto is dead / nicole kidman / marlon is death",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "разобраны в запусках 13–14.12, нового нет"
+  },
+  {
+   "subject": "herpes is a parasite / bruce willis passed away / ella langley is maga",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слух о смерти реального человека, политика"
+  },
+  {
+   "subject": "what is the lollipop ghost / what is the alien gambit / tiktok wrapped con / what is jawing",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск ничего не дал"
+  },
+  {
+   "subject": "why are people lighting candles today / boycotting harry potter / upset with pink / verity is bad / jailbreaking ps5",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия/памятная дата, политика, люди, фильм, взлом"
+  },
+  {
+   "subject": "ivy soldier / hemp / thc / infinite token / xbox boycott / not send kids to school / null on instagram / mcdonald's gold card / meteor shower",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "спорт, закон о конопле, игровой слух уже объяснён, политика, угрозы школам, сбой приложения, товар, погода/небо"
+  },
+  {
+   "subject": "viral animals that died",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "по сути смерть Punch — есть наша страница"
+  },
+  {
+   "subject": "Know Your Meme Meme of the Year 2026",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "идёт голосование, итогов нет — добавить в итоги года, когда объявят"
+  }
+ ],
+ "today": [
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "it's 2016 again",
+  "punch the monkey died",
+  "my 2026 exit song",
+  "grinch name species or job",
+  "third option theory",
+  "lobster salad (after apology)",
+  "fortnite is over (ai backlash)",
+  "pord"
+ ]
+}
