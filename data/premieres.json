@@ -1,48 +1,7 @@
 {
- "made": "2026-12-13T16:03:31+00:00",
+ "made": "2026-12-14T04:17:46+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-13",
-   "show": "White House Christmas",
-   "season": 2026,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "HGTV",
-   "premiered": "1998-12-20",
-   "summary": "White House Christmas is an HGTV original annual special that began airing in 1998. The host since 2009 has been HGTV's own Genevieve Gorder who gives us a behind-the-scenes look at the White House as its staff prepares the residence for the upcoming holiday season. The host takes a tour of the President's home, while meeting with the First Lady and interviewing decorators, artisans, pastry chefs,",
-   "url": "https://www.tvmaze.com/shows/10095/white-house-christmas",
-   "official": "http://www.hgtv.com/shows/white-house-christmas-2014/a-spectacular-white-house-christmas-pictures"
-  },
-  {
-   "date": "2026-12-13",
-   "show": "Late Night Law",
-   "season": 4,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "A&E",
-   "premiered": "2026-06-01",
-   "summary": "Ride along as officers face the dangers and decisions that define the night shift.",
-   "url": "https://www.tvmaze.com/shows/92484/late-night-law",
-   "official": "https://play.aetv.com/shows/late-night-law"
-  },
-  {
-   "date": "2026-12-13",
-   "show": "Martin Scorsese Presents: The Saints",
-   "season": 3,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "History"
-   ],
-   "network": "Fox Nation",
-   "premiered": "2024-11-17",
-   "summary": "Explores the lives and sacrifices of historical saints like Joan of Arc, Francis of Assisi, John the Baptist, Thomas Becket, Mary Magdalene, Moses the Black, Sebastian, and Maximillian Kolbe, highlighting their acts.",
-   "url": "https://www.tvmaze.com/shows/80671/martin-scorsese-presents-the-saints",
-   "official": "https://nation.foxnews.com/martin-scorsese-presents-the-saints-nation/"
-  },
   {
    "date": "2026-12-14",
    "show": "90 Day: Florida",
@@ -362,6 +321,50 @@
    "summary": "Since opening in 1971, the Kennedy Center has continued its efforts to fulfill his vision-presenting the greatest performers and performances from across America and around the world, nurturing new works and young artists, and serving the nation as a leader in arts education.",
    "url": "https://www.tvmaze.com/shows/6865/kennedy-center-honors",
    "official": "http://www.cbs.com/shows/kennedy_center_honors/"
+  },
+  {
+   "date": "2026-12-28",
+   "show": "Rescue 911",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [],
+   "network": "Discovery",
+   "premiered": "2026-12-28",
+   "summary": "A bold reimagining of the hit 1990s television series with an all-new format, Rescue 911 plunges viewers into the second-by-second drama of real-life emergencies from the instant a 911 call is answered. Told entirely through firsthand accounts and raw footage from cell phones, surveillance cameras, bodycams, and more, each episode captures the life-or-death moments when every decision matters, eve",
+   "url": "https://www.tvmaze.com/shows/95607/rescue-911",
+   "official": null
+  },
+  {
+   "date": "2026-12-28",
+   "show": "Maine Cabin Masters",
+   "season": 14,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "DIY"
+   ],
+   "network": "Magnolia Network",
+   "premiered": "2016-02-23",
+   "summary": "In Maine Cabin Masters, builder Chase Morrill is teaming up with his sister, brother-in-law and best friend to save and transform abandoned cabins buried deep in the remote woods of Maine. From historic cottages nearly a century old, to camp cabins in need of some major TLC, they'll give these properties the facelift they've needed for decades. And, you never know what you might find when you go f",
+   "url": "https://www.tvmaze.com/shows/23972/maine-cabin-masters",
+   "official": "https://mainecabinmasters.com/episode-guide/"
+  },
+  {
+   "date": "2026-12-28",
+   "show": "One Night in Idaho: The College Murders",
+   "season": 2,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Crime",
+    "History"
+   ],
+   "network": "Prime Video",
+   "premiered": "2025-07-11",
+   "summary": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho. With exclusive and intimate access to figures closest to the victims, One Night in Idaho: The College Murders explores the emotional twists and turns of this American tragedy and its continued fallout.",
+   "url": "https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders",
+   "official": "https://www.amazon.com/dp/B0F1KCBBCT"
   }
  ]
 }
