@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-14T07:01:47+00:00",
+ "checked": "2026-12-14T07:20:00+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -149,7 +149,7 @@
   },
   {
    "url": "/x/biggest-memes-of-2026",
-   "at": "2026-12-14T01:02:06+00:00",
+   "at": "2026-12-14T07:18:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -185,7 +185,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-22",
-   "at": "2026-12-14T01:03:47+00:00",
+   "at": "2026-12-14T07:20:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -197,7 +197,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-29",
-   "at": "2026-12-14T01:03:41+00:00",
+   "at": "2026-12-14T07:19:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -209,7 +209,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-14T01:02:44+00:00",
+   "at": "2026-12-14T07:18:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -257,7 +257,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-14T01:03:15+00:00",
+   "at": "2026-12-14T07:19:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -281,7 +281,7 @@
   },
   {
    "url": "/x/is-the-zombie-apocalypse-real",
-   "at": "2026-12-14T01:03:28+00:00",
+   "at": "2026-12-14T07:19:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -317,9 +317,9 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2026-12-14T01:03:03+00:00",
+   "at": "2026-12-14T07:19:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -329,9 +329,9 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-14T01:02:12+00:00",
+   "at": "2026-12-14T07:18:23+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -341,7 +341,7 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-14T01:02:18+00:00",
+   "at": "2026-12-14T07:18:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-14T01:02:37+00:00",
+   "at": "2026-12-14T07:18:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -461,7 +461,7 @@
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
-   "at": "2026-12-14T01:02:31+00:00",
+   "at": "2026-12-14T07:18:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -557,7 +557,7 @@
   },
   {
    "url": "/x/what-is-the-jason-two-apples-meme",
-   "at": "2026-12-14T01:02:50+00:00",
+   "at": "2026-12-14T07:19:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -629,9 +629,9 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-14T01:02:25+00:00",
+   "at": "2026-12-14T07:18:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -665,7 +665,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-14T01:01:59+00:00",
+   "at": "2026-12-14T07:18:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/why-are-people-heading-to-cinemas-in-cat-ears",
-   "at": "2026-12-14T01:03:22+00:00",
+   "at": "2026-12-14T07:19:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -749,9 +749,9 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-14T01:03:09+00:00",
+   "at": "2026-12-14T07:19:21+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -905,7 +905,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-12-14T01:02:56+00:00",
+   "at": "2026-12-14T07:19:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -929,9 +929,9 @@
   },
   {
    "url": "/x/why-is-everyone-commenting-washington",
-   "at": "2026-12-14T01:03:34+00:00",
+   "at": "2026-12-14T07:19:47+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -973,8 +973,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 51,
+  "URL is unknown to Google": 48,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 9
+  "Discovered - currently not indexed": 12
  }
 }
