@@ -14358,12 +14358,13 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-13T14:02:07+00:00",
+  "time": "2026-12-14T14:05:23+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
    "dinosaurs in mexico": [
     "dinosaurs in mexico",
+    "dinosaurs in mexico 2026",
     "dinosaurs in mexico right now",
     "dinosaurs in mexico meme",
     "dinosaurs in mexico is it real",
@@ -14371,8 +14372,7 @@
     "dinosaurs in mexico news",
     "dinosaurs in mexico video",
     "dinosaurs in mexico recent",
-    "dinosaurs in mexico sighting",
-    "dinosaurs in mexico 2026 news"
+    "dinosaurs in mexico sighting"
    ],
    "what is dinosaurs in mexico": [
     "what is dinosaurs in mexico",
@@ -14403,10 +14403,6 @@
    ]
   },
   "history": [
-   [
-    "2026-11-30",
-    true
-   ],
    [
     "2026-12-01",
     true
@@ -14457,6 +14453,10 @@
    ],
    [
     "2026-12-13",
+    true
+   ],
+   [
+    "2026-12-14",
     true
    ]
   ]
@@ -25775,6 +25775,64 @@
   "history": [
    [
     "2026-12-13",
+    true
+   ]
+  ]
+ },
+ "what-is-the-seaport-cheese-wheel-scandal": {
+  "time": "2026-12-14T14:05:20+00:00",
+  "query": "viral seaport cheese wheel scandal",
+  "in_suggest": true,
+  "suggest": {
+   "snowport cheese wheel pasta ragu video": [],
+   "what is snowport cheese wheel pasta ragu video": [],
+   "viral seaport cheese wheel scandal": [
+    "viral seaport cheese wheel scandal",
+    "is cheese wheel pasta sanitary"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-14",
+    true
+   ]
+  ]
+ },
+ "what-is-the-viral-black-and-white-photo-trend": {
+  "time": "2026-12-14T14:05:21+00:00",
+  "query": "viral black and white photo",
+  "in_suggest": true,
+  "suggest": {
+   "viral black and white photo trend": [],
+   "what is viral black and white photo trend": [],
+   "viral black and white photo": [
+    "viral black and white photo",
+    "viral black and white photo prompt",
+    "viral black and white photo booth",
+    "viral black and white family photo prompt",
+    "viral black and white couple photo prompt",
+    "viral chatgpt black and white photo prompt",
+    "viral black and white couple photos",
+    "viral black and white ai photo",
+    "viral black and white family photos",
+    "what is a black and white photo"
+   ],
+   "viral black white photo": [
+    "viral black and white photo prompt",
+    "viral black and white photo booth",
+    "viral black and white photo",
+    "viral black and white family photo prompt",
+    "viral black and white couple photo prompt",
+    "viral chatgpt black and white photo prompt",
+    "viral black and white couple photos",
+    "viral black and white ai photo",
+    "viral black and white family photos",
+    "what color is the dress viral photo"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-14",
     true
    ]
   ]
