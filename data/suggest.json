@@ -25668,57 +25668,57 @@
   ]
  },
  "what-happened-to-punch-the-monkey": {
-  "time": "2026-12-13T14:08:29+00:00",
+  "time": "2026-12-14T14:16:50+00:00",
   "query": "what happened to punch the monkey",
   "in_suggest": true,
   "suggest": {
    "punch the monkey": [
     "punch the monkey",
     "punch the monkey died",
-    "punch the monkey dead",
     "punch the monkey cause of death",
+    "punch the monkey dead",
+    "punch the monkey funeral",
     "punch the monkey stuffed animal",
     "punch the monkey death",
     "punch the monkey story",
-    "punch the monkey funeral",
-    "punch the monkey how did he die",
-    "punch the monkey videos"
+    "punch the monkey videos",
+    "punch the monkey plush"
    ],
    "what is punch the monkey": [
     "what is punch the monkey",
     "what is punch the monkey story",
     "what is punch the monkey cause of death",
-    "what is punch the monkey famous for",
+    "what is punch the monkey doing now",
     "what is punch the monkey up to",
     "what is punch the monkey up to now",
-    "what is punch the monkey doing now",
-    "what is punch the monkey stuffed animal name",
+    "what is punch the monkey famous for",
     "what is punch the monkeys real name",
-    "what is punch the monkeys birthday"
+    "what is punch the monkeys birthday",
+    "what is punch the monkey doing"
    ],
    "what happened to punch the monkey": [
     "what happened to punch the monkey",
     "what happened to punch the monkey how did he die",
-    "what happened to punch the monkey why did he die",
-    "what happened to punch the monkey mom",
     "what happened to punch the monkey in japan",
+    "what happened to punch the monkey's mom",
     "what happened to punch the monkey reddit",
+    "what happened to punch the monkey why did he die",
     "what happened to punch the monkey mother",
-    "what happened to punch the monkey recently",
-    "what happened to punch the monkey parents",
-    "what happened to punch the monkey today"
+    "what happened to punch the monkey now",
+    "what happened to punch the monkey today",
+    "what happened to punch the monkey stuffed animal"
    ],
    "punch monkey": [
     "punch monkey",
-    "punch monkey dead",
     "punch monkey cause of death",
-    "punch monkey plush",
-    "punch monkey zoo",
+    "punch monkey dead",
+    "punch monkey stuffed animal",
     "punch monkey funeral",
-    "punch monkey story",
-    "punch monkey update",
+    "punch monkey plush",
+    "punch monkey died",
+    "punch monkey japan",
     "punch monkey toy",
-    "punch monkey attack"
+    "punch monkey story"
    ]
   },
   "history": [
@@ -25729,11 +25729,15 @@
    [
     "2026-12-13",
     true
+   ],
+   [
+    "2026-12-14",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-13": {
-  "time": "2026-12-13T14:08:28+00:00",
+  "time": "2026-12-14T14:16:48+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25754,11 +25758,15 @@
    [
     "2026-12-13",
     false
+   ],
+   [
+    "2026-12-14",
+    false
    ]
   ]
  },
  "why-is-everyone-saying-its-2016-again": {
-  "time": "2026-12-13T14:08:31+00:00",
+  "time": "2026-12-14T14:16:51+00:00",
   "query": "why is everyone saying it's 2016 again",
   "in_suggest": true,
   "suggest": {
@@ -25775,6 +25783,10 @@
   "history": [
    [
     "2026-12-13",
+    true
+   ],
+   [
+    "2026-12-14",
     true
    ]
   ]
