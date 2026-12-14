@@ -1,329 +1,322 @@
 {
- "made": "2026-12-13T22:17:58+00:00",
- "day": "2026-12-12",
+ "made": "2026-12-14T04:32:50+00:00",
+ "day": "2026-12-13",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Anthony Joshua",
-   "views": 440358,
-   "before": 109759,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
-  },
-  {
-   "article": "Tyson Fury",
-   "views": 384550,
-   "before": 113078,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
-  },
-  {
-   "article": "Martin Bakole",
-   "views": 231750,
-   "before": 29493,
-   "ratio": 7.9,
-   "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
-  },
-  {
-   "article": "Deontay Wilder",
-   "views": 215453,
-   "before": 31604,
-   "ratio": 6.8,
-   "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
-  },
-  {
-   "article": "Wrestlepalooza (2026)",
-   "views": 206907,
-   "before": 48033,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
-  },
-  {
-   "article": "Oleksandr Usyk",
-   "views": 171394,
-   "before": 44190,
-   "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
-  },
-  {
-   "article": "John Nellis",
-   "views": 85612,
+   "article": "Lee Majors",
+   "views": 735726,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Nellis"
-  },
-  {
-   "article": "Daniel Dubois",
-   "views": 75893,
-   "before": 17491,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Daniel_Dubois"
-  },
-  {
-   "article": "MGI All Stars 2nd Edition",
-   "views": 58948,
-   "before": 8473,
-   "ratio": 7.0,
-   "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition"
-  },
-  {
-   "article": "Army–Navy Game",
-   "views": 57403,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game"
-  },
-  {
-   "article": "Beau Greaves",
-   "views": 53459,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
-  },
-  {
-   "article": "Rosie Huntington-Whiteley",
-   "views": 52825,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rosie_Huntington-Whiteley"
-  },
-  {
-   "article": "Joseph Parker",
-   "views": 52692,
-   "before": 8351,
-   "ratio": 6.3,
-   "url": "https://en.wikipedia.org/wiki/Joseph_Parker"
-  },
-  {
-   "article": "Jason Statham",
-   "views": 51998,
-   "before": 10085,
-   "ratio": 5.2,
-   "url": "https://en.wikipedia.org/wiki/Jason_Statham"
+   "url": "https://en.wikipedia.org/wiki/Lee_Majors"
   },
   {
    "article": "UFC 335",
-   "views": 51907,
-   "before": 13742,
-   "ratio": 3.8,
+   "views": 211554,
+   "before": 51907,
+   "ratio": 4.1,
    "url": "https://en.wikipedia.org/wiki/UFC_335"
   },
   {
-   "article": "Chris Rea",
-   "views": 50737,
+   "article": "Deen Castronovo",
+   "views": 150053,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chris_Rea"
+   "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
   },
   {
-   "article": "Delta Goodrem",
-   "views": 50243,
+   "article": "Diego Lopes (fighter)",
+   "views": 131677,
+   "before": 10358,
+   "ratio": 12.7,
+   "url": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29"
+  },
+  {
+   "article": "Dick Van Dyke",
+   "views": 130299,
+   "before": 16392,
+   "ratio": 7.9,
+   "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+  },
+  {
+   "article": "Farrah Fawcett",
+   "views": 105455,
+   "before": 9370,
+   "ratio": 11.3,
+   "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
+  },
+  {
+   "article": "Karen Velez",
+   "views": 104816,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+   "url": "https://en.wikipedia.org/wiki/Karen_Velez"
   },
   {
-   "article": "Al Leong",
-   "views": 48901,
+   "article": "Slayyyter",
+   "views": 93621,
+   "before": 12937,
+   "ratio": 7.2,
+   "url": "https://en.wikipedia.org/wiki/Slayyyter"
+  },
+  {
+   "article": "Alex Pereira",
+   "views": 82706,
+   "before": 9199,
+   "ratio": 9.0,
+   "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+  },
+  {
+   "article": "Jeremiah Smith (American football)",
+   "views": 77831,
+   "before": 10255,
+   "ratio": 7.6,
+   "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_%28American_football%29"
+  },
+  {
+   "article": "Virat Kohli",
+   "views": 72817,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Al_Leong"
+   "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
   },
   {
-   "article": "Punch the Monkey",
-   "views": 47510,
+   "article": "Charles Oliveira",
+   "views": 68881,
+   "before": 11695,
+   "ratio": 5.9,
+   "url": "https://en.wikipedia.org/wiki/Charles_Oliveira"
+  },
+  {
+   "article": "Sergei Pavlovich",
+   "views": 60607,
+   "before": 10842,
+   "ratio": 5.6,
+   "url": "https://en.wikipedia.org/wiki/Sergei_Pavlovich"
+  },
+  {
+   "article": "Rick Sanchez",
+   "views": 53627,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
+   "url": "https://en.wikipedia.org/wiki/Rick_Sanchez"
   },
   {
-   "article": "Jake Lang",
-   "views": 44861,
-   "before": 9685,
-   "ratio": 4.6,
-   "url": "https://en.wikipedia.org/wiki/Jake_Lang"
+   "article": "Robert De Niro",
+   "views": 50339,
+   "before": 12548,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Robert_De_Niro"
   },
   {
-   "article": "2026 Barič explosion",
-   "views": 41858,
+   "article": "Jessica Lange",
+   "views": 48472,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+   "url": "https://en.wikipedia.org/wiki/Jessica_Lange"
   },
   {
-   "article": "Kaya Scodelario",
-   "views": 41449,
+   "article": "Paul Martin",
+   "views": 47922,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kaya_Scodelario"
+   "url": "https://en.wikipedia.org/wiki/Paul_Martin"
   },
   {
-   "article": "Serbia",
-   "views": 39554,
+   "article": "Lindsay Wagner",
+   "views": 44828,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Serbia"
+   "url": "https://en.wikipedia.org/wiki/Lindsay_Wagner"
   },
   {
-   "article": "Andrew Ridgeley",
-   "views": 35010,
+   "article": "Chen Le-han",
+   "views": 40807,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andrew_Ridgeley"
+   "url": "https://en.wikipedia.org/wiki/Chen_Le-han"
   },
   {
-   "article": "Indiana Jones and the Dial of Destiny",
-   "views": 32307,
+   "article": "Bigg Boss (Malayalam TV series) season 8",
+   "views": 38188,
+   "before": 9903,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Malayalam_TV_series%29_season_8"
+  },
+  {
+   "article": "Bobbie the Wonder Dog",
+   "views": 37773,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Dial_of_Destiny"
+   "url": "https://en.wikipedia.org/wiki/Bobbie_the_Wonder_Dog"
   },
   {
-   "article": "Gotye",
-   "views": 32050,
-   "before": 8458,
-   "ratio": 3.8,
-   "url": "https://en.wikipedia.org/wiki/Gotye"
-  },
-  {
-   "article": "Strictly Come Dancing series 24",
-   "views": 31516,
+   "article": "Journey (band)",
+   "views": 37733,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
+   "url": "https://en.wikipedia.org/wiki/Journey_%28band%29"
   },
   {
-   "article": "Dmitry Bivol",
-   "views": 30803,
+   "article": "The Six Million Dollar Man",
+   "views": 37188,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol"
+   "url": "https://en.wikipedia.org/wiki/The_Six_Million_Dollar_Man"
   },
   {
-   "article": "Our Lady of Guadalupe",
-   "views": 30324,
-   "before": 9219,
+   "article": "Dave Keuning",
+   "views": 36492,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dave_Keuning"
+  },
+  {
+   "article": "Erislandy Lara",
+   "views": 35789,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Erislandy_Lara"
+  },
+  {
+   "article": "Heisman Trophy",
+   "views": 34282,
+   "before": 9164,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Heisman_Trophy"
+  },
+  {
+   "article": "Charles Johnson (fighter)",
+   "views": 32630,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Charles_Johnson_%28fighter%29"
+  },
+  {
+   "article": "Tim Tszyu",
+   "views": 30764,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tim_Tszyu"
+  },
+  {
+   "article": "Maillardet's automaton",
+   "views": 28954,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Maillardet%27s_automaton"
+  },
+  {
+   "article": "Vicky Pruim",
+   "views": 28776,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Vicky_Pruim"
+  },
+  {
+   "article": "Rohit Sharma",
+   "views": 28090,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+  },
+  {
+   "article": "Italian yuan",
+   "views": 26656,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Italian_yuan"
+  },
+  {
+   "article": "Daisy May Cooper",
+   "views": 26312,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Daisy_May_Cooper"
+  },
+  {
+   "article": "G20",
+   "views": 26133,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/G20"
+  },
+  {
+   "article": "Brandon Moreno",
+   "views": 25343,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Brandon_Moreno"
+  },
+  {
+   "article": "The Fall Guy",
+   "views": 24886,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Fall_Guy"
+  },
+  {
+   "article": "Brock Purdy",
+   "views": 24767,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
+  },
+  {
+   "article": "King Green",
+   "views": 23508,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/King_Green"
+  },
+  {
+   "article": "Ryan O'Neal",
+   "views": 23414,
+   "before": 7191,
    "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Guadalupe"
+   "url": "https://en.wikipedia.org/wiki/Ryan_O%27Neal"
   },
   {
-   "article": "Turki Al-Sheikh",
-   "views": 29641,
+   "article": "Joe Burrow",
+   "views": 23305,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Turki_Al-Sheikh"
+   "url": "https://en.wikipedia.org/wiki/Joe_Burrow"
   },
   {
-   "article": "Brian Kelly (American football coach)",
-   "views": 29574,
+   "article": "The Railway Children (1970 film)",
+   "views": 22699,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brian_Kelly_%28American_football_coach%29"
+   "url": "https://en.wikipedia.org/wiki/The_Railway_Children_%281970_film%29"
   },
   {
-   "article": "Tyson Fury vs. Anthony Joshua",
-   "views": 27784,
-   "before": 8652,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Tyson_Fury_vs._Anthony_Joshua"
-  },
-  {
-   "article": "Anna Malygon",
-   "views": 27728,
+   "article": "Harry Kane",
+   "views": 21029,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anna_Malygon"
+   "url": "https://en.wikipedia.org/wiki/Harry_Kane"
   },
   {
-   "article": "Barič",
-   "views": 26813,
+   "article": "Darian Mensah",
+   "views": 20764,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bari%C4%8D"
+   "url": "https://en.wikipedia.org/wiki/Darian_Mensah"
   },
   {
-   "article": "Guy Ritchie",
-   "views": 26250,
+   "article": "Michelle Triola Marvin",
+   "views": 20722,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Guy_Ritchie"
+   "url": "https://en.wikipedia.org/wiki/Michelle_Triola_Marvin"
   },
   {
-   "article": "Zhilei Zhang",
-   "views": 26051,
+   "article": "Brandon Clarke",
+   "views": 20612,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Zhilei_Zhang"
-  },
-  {
-   "article": "Jeff Monken",
-   "views": 25149,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jeff_Monken"
-  },
-  {
-   "article": "Paul George",
-   "views": 24607,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paul_George"
-  },
-  {
-   "article": "Doechii",
-   "views": 23502,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Doechii"
-  },
-  {
-   "article": "Tabitha Stoecker",
-   "views": 23463,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tabitha_Stoecker"
-  },
-  {
-   "article": "Matias Fernandez-Pardo",
-   "views": 23241,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matias_Fernandez-Pardo"
-  },
-  {
-   "article": "Andy Ruiz Jr.",
-   "views": 22791,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andy_Ruiz_Jr."
-  },
-  {
-   "article": "Olivia de Havilland",
-   "views": 21685,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Olivia_de_Havilland"
-  },
-  {
-   "article": "Hinkle Fieldhouse",
-   "views": 20850,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hinkle_Fieldhouse"
-  },
-  {
-   "article": "Anxiety (Doechii song)",
-   "views": 20315,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anxiety_%28Doechii_song%29"
-  },
-  {
-   "article": "Fabio Wardley",
-   "views": 20123,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Fabio_Wardley"
+   "url": "https://en.wikipedia.org/wiki/Brandon_Clarke"
   }
  ]
 }
