@@ -25260,21 +25260,21 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-13T23:02:08+00:00",
+  "time": "2026-12-14T23:16:45+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
     "pordenone italy",
     "pordenone",
-    "prodigy",
     "pord meaning",
+    "prodigy",
     "pordier at war",
     "pord temperature",
+    "product recall",
     "porsche",
     "pordiosero significado",
-    "pordenone italy map",
-    "porder batrol"
+    "pordenone italy map"
    ],
    "what is pord": [
     "what is pord",
@@ -25320,6 +25320,10 @@
    ],
    [
     "2026-12-13",
+    true
+   ],
+   [
+    "2026-12-14",
     true
    ]
   ]
@@ -25617,7 +25621,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-13T23:02:09+00:00",
+  "time": "2026-12-14T23:16:47+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -25646,6 +25650,10 @@
    ],
    [
     "2026-12-13",
+    true
+   ],
+   [
+    "2026-12-14",
     true
    ]
   ]
