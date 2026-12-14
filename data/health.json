@@ -4,20 +4,20 @@
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-14T10:46:49.277Z",
-   "lastDownloaded": "2026-12-14T10:46:52.894Z",
+   "lastSubmitted": "2026-12-14T14:16:47.320Z",
+   "lastDownloaded": "2026-12-14T14:16:49.626Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "71",
+     "submitted": "73",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "69",
+     "submitted": "70",
      "indexed": "0"
     }
    ]
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-14T11:01:58+00:00",
+   "at": "2026-12-14T17:17:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-14T11:16:58+00:00",
+   "at": "2026-12-14T17:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -988,7 +988,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-14T11:16:52+00:00",
+ "sm_at": "2026-12-14T17:17:03+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
