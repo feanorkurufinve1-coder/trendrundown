@@ -1,0 +1,16 @@
+{"time": "2026-12-14T18:37:00Z", "task": "early", "radar_made": "2026-12-14T16:06:44+00:00",
+ "looked_at": [
+  {"subject": "what is the bmf title", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "титул UFC — спорт"},
+  {"subject": "ivy soldier / hemp / thc / infinite token / xbox boycott / null on instagram / not send kids to school / meteor shower / mcdonald's gold card / viral animals that died", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "те же, что в запусках 13–14.12: спорт, закон, игровой слух уже объяснён, политика, сбой приложения, небо, товар; Punch — есть наша страница"},
+  {"subject": "boycott xbox / liberty biberty / delete tiktok / deltarune tomorrow / the number 13 / crypto is dead / nicole kidman / mlk / us us us / ai is taking over / marlon is death", "from": "early", "decision": "skipped", "reason": "weak", "note": "разобраны в прошлых запусках, нового нет"},
+  {"subject": "herpes is a parasite / bruce willis passed away", "from": "early", "decision": "skipped", "reason": "taboo", "note": "здоровье; слух о смерти реального человека с болезнью — личная жизнь"},
+  {"subject": "viral bucket", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только старые ролики про ведёрки Lowe's и кофейные вёдра — нового тренда не видно"},
+  {"subject": "tiktok kaiden", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "имя частного автора/подростка, тренда нет"},
+  {"subject": "for sure / quietly", "from": "candidates", "decision": "skipped", "reason": "weak", "note": "обычные слова, единичные подсказки"},
+  {"subject": "lighting candles today / free cuba / ella langley / pink / harry potter boycott / i am jane doe", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "памятная дата, политика, люди, сексуальное насилие"},
+  {"subject": "elizabeth holmes / stock trading / daryl dixon", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "человек из новостей, деньги, сериал — не интернет-тренд"},
+  {"subject": "steering wheel AI transition (Virlo, 34 автора)", "from": "search", "decision": "skipped", "reason": "weak", "note": "шаблон CapCut без поискового сигнала и без вопроса; кандидат в живую подборку TikTok, если вырастет"},
+  {"subject": "365 buttons", "from": "search", "decision": "skipped", "reason": "late", "note": "старый тренд января 2026"},
+  {"subject": "third option theory (шаг 6)", "from": "search", "decision": "updated", "reason": "updated", "note": "добавлен абзац: Daily Jagran (Индия) написала 14.12, фан-вики Fandom/NamuWiki, «trian» с августа", "slug": "what-is-third-option-theory"}
+ ],
+ "today": ["viral black and white photo", "seaport cheese wheel scandal", "it's 2016 again", "punch the monkey died", "my 2026 exit song", "grinch name species or job", "third option theory", "lobster salad (after apology)", "fortnite is over (ai backlash)", "pord"]}
