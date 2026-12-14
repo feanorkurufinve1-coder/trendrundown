@@ -1,5 +1,5 @@
 {
- "made": "2026-12-14T04:17:46+00:00",
+ "made": "2026-12-14T16:32:28+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -11,9 +11,24 @@
    "genres": [],
    "network": "TLC",
    "premiered": "2026-12-14",
-   "summary": "Loren built her life in Florida with Alexei and their three children, while Darcey and Stacey headed south as their children grew older and went off to college. Jovi and Yara followed as Yara searched for a place to truly call home, while Jasmine traded the cold of Michigan for a lifestyle closer to her Panamanian roots and Cortney was already living in Florida with her parents when she met Philli",
+   "summary": "Fan-favorite couples are both friends and neighbors, where one couple's crisis quickly becomes everyone's business.",
    "url": "https://www.tvmaze.com/shows/95539/90-day-florida",
-   "official": null
+   "official": "https://www.tlc.com/shows/90-day-florida"
+  },
+  {
+   "date": "2026-12-14",
+   "show": "CoComelon Lane",
+   "season": 8,
+   "new_series": false,
+   "type": "Animation",
+   "genres": [
+    "Children"
+   ],
+   "network": "Netflix",
+   "premiered": "2023-11-17",
+   "summary": "Join your favorite \"CoComelon\" characters on imaginative adventures as they explore feelings — and the world around them — in this story-driven series.",
+   "url": "https://www.tvmaze.com/shows/71580/cocomelon-lane",
+   "official": "https://www.netflix.com/title/81423472"
   },
   {
    "date": "2026-12-14",
@@ -29,6 +44,23 @@
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
    "url": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
    "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112"
+  },
+  {
+   "date": "2026-12-15",
+   "show": "Sunshine Girls",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "network": "Netflix",
+   "premiered": "2026-12-15",
+   "summary": "Valley Hills is a perfectly nice California suburb… unless you're like Olivia,  who has lived in New York City her whole life. When her parents split up, Olivia is suddenly the new kid at Valley High, where she meets horse girl Taylor and influencer Riley. Freshman year comes at them fast, with false starts, first kisses, and family drama — but together these unlikely best friends will find their ",
+   "url": "https://www.tvmaze.com/shows/93570/sunshine-girls",
+   "official": "https://www.netflix.com/title/82010399"
   },
   {
    "date": "2026-12-15",
