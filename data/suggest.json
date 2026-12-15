@@ -24797,7 +24797,7 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-14T15:02:43+00:00",
+  "time": "2026-12-15T15:16:47+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
@@ -24805,14 +24805,25 @@
     "the greeter in villa picture",
     "the greeter in villa vr",
     "the greeter in gilla",
-    "who is humpy gussy",
-    "where is masons cavies",
-    "who is the grand poobah"
+    "the greeter in gilla vr",
+    "is the greeter in villa real",
+    "is the greeter in villa vr real",
+    "the greeter ghost in gilla",
+    "is the greeter in villa real or fake",
+    "what is the greeter in gilla",
+    "the greeter gilla photos"
    ],
    "what is the greeter in gilla": [
     "what is the greeter in gilla",
     "what is the greeter in gilla vr",
-    "what is a grandmillennial"
+    "what does the greeter in gilla show you",
+    "what does the greeter show in villa",
+    "what does the greeter do in villa",
+    "what does the greeter do in villa vr",
+    "is the greeter in villa real",
+    "is the greeter in villa vr real",
+    "is the greeter in villa real or fake",
+    "what is the image that the greeter shows in gilla"
    ],
    "greeter gilla": [
     "greeter gilla code",
@@ -24863,11 +24874,15 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-14T15:02:40+00:00",
+  "time": "2026-12-15T15:16:44+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24920,11 +24935,15 @@
    [
     "2026-12-14",
     false
+   ],
+   [
+    "2026-12-15",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-14T15:02:41+00:00",
+  "time": "2026-12-15T15:16:46+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -24984,6 +25003,10 @@
    ],
    [
     "2026-12-14",
+    true
+   ],
+   [
+    "2026-12-15",
     true
    ]
   ]
@@ -25102,7 +25125,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-14T15:02:44+00:00",
+  "time": "2026-12-15T15:16:48+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": false,
   "suggest": {
@@ -25137,6 +25160,10 @@
    ],
    [
     "2026-12-14",
+    false
+   ],
+   [
+    "2026-12-15",
     false
    ]
   ]
