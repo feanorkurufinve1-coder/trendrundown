@@ -26168,5 +26168,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
+  "time": "2026-12-15T18:51:50+00:00",
+  "query": "what is the tell me baby do you recognize me trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"tell me baby do you recognize me\" trend": [],
+   "what is \"tell me baby do you recognize me\" trend": [],
+   "what is the tell me baby do you recognize me trend": [],
+   "tell me baby you recognize me trend": []
+  },
+  "history": [
+   [
+    "2026-12-15",
+    false
+   ]
+  ]
  }
 }
