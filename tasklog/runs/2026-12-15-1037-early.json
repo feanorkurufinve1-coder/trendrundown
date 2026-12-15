@@ -1,0 +1,140 @@
+{
+ "time": "2026-12-15T10:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-15T08:25:01+00:00",
+ "looked_at": [
+  {
+   "subject": "why is everyone larping chess",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "подсказка с 14.12; шутка про «шахматных позёров», крупных объяснений нет — только ветка на форуме Chess.com; повод — мем «I hate chess», чемпионат мира (10.12) и матч GothamChess–Witty Alien 13.12 (18–2). Туда же в faq вошла «what is the alien gambit», которую раньше отбрасывали как unclear",
+   "slug": "why-is-everyone-larping-chess"
+  },
+  {
+   "subject": "why are people talking about buckets / viral bucket",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "4 варианта, +3 за сутки; поздний (Kotaku, Boing Boing, CBC, RNZ — 14–15.12) и это товар; по правилу 4б поздний не берём, когда есть свежий — шахматы. Обновил в «сегодня», есть в мемах"
+  },
+  {
+   "subject": "what does john ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, старое уголовное дело"
+  },
+  {
+   "subject": "is the hunt for gollum real",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новый фильм — кино, не интернет-тренд"
+  },
+  {
+   "subject": "why are people leaving wcco news",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала — новости о людях"
+  },
+  {
+   "subject": "infinite token / hemp / thc / ivy soldier / null on instagram / bmf title / deltarune / crop / dr doom / avengers plot / two hearts gta 6 / logo remover",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "разобраны в прошлых запусках, роста почти нет: игры, законы, спорт, кино"
+  },
+  {
+   "subject": "bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "травля, ролики с несовершеннолетними"
+  },
+  {
+   "subject": "new chatgpt trend",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "чёрно-белое фото",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "liberty biberty / herpes is a parasite / bruce willis / ella langley / free cuba / zone 2",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слухи о людях, политика; liberty biberty — реклама; zone 2 — бег; нового нет"
+  },
+  {
+   "subject": "birdcage slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "7 вариантов; поиск нового мема не показал, похоже на значение татуировки"
+  },
+  {
+   "subject": "chatgpt skydive",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "19 вариантов, похоже на программу OpenAI — продукт, не мем; отдельно не проверял"
+  },
+  {
+   "subject": "kevin hart / dwayne johnson / dionne warwick / monica crowley / james marsden / john cena classic",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о знаменитостях"
+  },
+  {
+   "subject": "silo / klara and the sun / annihilation / phantom thread / hunt for gollum / mtg commander / nullity / candide / pestle / pshaw / palo santo / g20 / tampa airport / jaguars / black and blue dress",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, кроссворды, спорт, словарные слова; платье — мем 2015 года"
+  },
+  {
+   "subject": "ten commandments",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия"
+  },
+  {
+   "subject": "ahh almost almost (Jynxzi)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Yahoo объяснил ещё 25.11, в радаре сигнала нет"
+  },
+  {
+   "subject": "sonion",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "мем с февраля 2026, есть в KYM, в радаре сигнала нет"
+  },
+  {
+   "subject": "steering wheel AI transition",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: 34 автора; описание нашлось — поставил в подборку TikTok, отдельной страницы не стоит"
+  }
+ ],
+ "today": [
+  "internet will shut down in 42 hours",
+  "viral bucket (multipail)",
+  "larping chess",
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "it's 2016 again",
+  "punch the monkey died",
+  "grinch name species or job",
+  "third option theory",
+  "fortnite is over (ai backlash)"
+ ]
+}
