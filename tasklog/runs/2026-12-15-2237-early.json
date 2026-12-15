@@ -1,0 +1,141 @@
+{
+ "time": "2026-12-15T22:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-15T20:07:00+00:00",
+ "looked_at": [
+  {
+   "subject": "don't ever tell her she's too large",
+   "from": "early",
+   "decision": "written",
+   "reason": "written",
+   "note": "новая запись KYM (kym_new), 3 подсказки 15.12; meme.com объяснил 15.12, страница KYM есть, СМИ не нашёл. Страницу KYM открыть не удалось, подробности — по одному источнику, meme.com",
+   "slug": "what-is-the-dont-ever-tell-her-shes-too-large-meme"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "8 вариантов, +8; сотрудники местного телеканала"
+  },
+  {
+   "subject": "what is the federal ban on thc",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "закон, не интернет-тренд"
+  },
+  {
+   "subject": "what does john ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, уголовное дело"
+  },
+  {
+   "subject": "why is everyone cancelling justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек"
+  },
+  {
+   "subject": "viral black and white photo",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть наша страница",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "why are people talking about buckets",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть наша страница, +3 за сутки",
+   "slug": "why-is-everyone-talking-about-buckets"
+  },
+  {
+   "subject": "infinite token / hemp / ivy soldier / avengers plot / hunt for gollum / logo remover / amazon return / bmf title / openai skydive / deltarune / two hearts gta 6 / crop",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игры, законы, кино, товары, продукт OpenAI; infinite token объяснён СМИ 9–10.12; заново не проверял"
+  },
+  {
+   "subject": "viral ari instagram",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "2 варианта, похоже на имя автора; поиском не проверял"
+  },
+  {
+   "subject": "tiktok trend dance",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "танец Wimpy Kid, KYM 10.12; уже в подборке мемов"
+  },
+  {
+   "subject": "liberty biberty / herpes / bruce willis / ella langley / free cuba / timberlake / zone 2 / chipotle / new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "реклама, здоровье, слухи о людях, политика, бренды; new chatgpt — чёрно-белое фото, есть страница; заново не проверял"
+  },
+  {
+   "subject": "viral kids christmas concert / program video",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "дети; по прошлому разбору — ребёнок пинает другого"
+  },
+  {
+   "subject": "what does furniture and eight have in common",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова ничего не дал"
+  },
+  {
+   "subject": "what is a chicken marriage",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск нового мема не показал"
+  },
+  {
+   "subject": "viral ufo burger / viral word game / tiktok pasta",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одиночные подсказки, поиском не проверял"
+  },
+  {
+   "subject": "skydive / cad / fbi / gps / bts / gap / bce / kpi / hitter / whip / birdcage / fire meaning",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "продукт OpenAI, сокращения, старый сленг"
+  },
+  {
+   "subject": "mar a lago g20 / dionne warwick / otto warmbier / james marsden / jacky liang / mark harmon / jaguars / ufc / housing / legends",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "политика, знаменитости, новости, спорт, экономика"
+  }
+ ],
+ "today": [
+  "viral bucket (bucket 2)",
+  "don't ever tell her she's too large",
+  "internet will shut down in 42 hours",
+  "no christmas in 2026",
+  "losing our baby faces together",
+  "tell me baby do you recognize me",
+  "larping chess",
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "third option theory"
+ ]
+}
