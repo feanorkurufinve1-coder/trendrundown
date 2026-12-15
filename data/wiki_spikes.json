@@ -1,322 +1,168 @@
 {
- "made": "2026-12-14T22:49:00+00:00",
- "day": "2026-12-13",
+ "made": "2026-12-15T05:02:42+00:00",
+ "day": "2026-12-14",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Lee Majors",
-   "views": 735726,
+   "article": "The Lord of the Rings: The Hunt for Gollum",
+   "views": 130078,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lee_Majors"
-  },
-  {
-   "article": "UFC 335",
-   "views": 211554,
-   "before": 51907,
-   "ratio": 4.1,
-   "url": "https://en.wikipedia.org/wiki/UFC_335"
-  },
-  {
-   "article": "Deen Castronovo",
-   "views": 150053,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
-  },
-  {
-   "article": "Diego Lopes (fighter)",
-   "views": 131677,
-   "before": 10358,
-   "ratio": 12.7,
-   "url": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29"
-  },
-  {
-   "article": "Dick Van Dyke",
-   "views": 130299,
-   "before": 16392,
-   "ratio": 7.9,
-   "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
-  },
-  {
-   "article": "Farrah Fawcett",
-   "views": 105455,
-   "before": 9370,
-   "ratio": 11.3,
-   "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
-  },
-  {
-   "article": "Karen Velez",
-   "views": 104816,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Karen_Velez"
-  },
-  {
-   "article": "Slayyyter",
-   "views": 93621,
-   "before": 12937,
-   "ratio": 7.2,
-   "url": "https://en.wikipedia.org/wiki/Slayyyter"
-  },
-  {
-   "article": "Alex Pereira",
-   "views": 82706,
-   "before": 9199,
-   "ratio": 9.0,
-   "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
-  },
-  {
-   "article": "Jeremiah Smith (American football)",
-   "views": 77831,
-   "before": 10255,
-   "ratio": 7.6,
-   "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_%28American_football%29"
-  },
-  {
-   "article": "Virat Kohli",
-   "views": 72817,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
-  },
-  {
-   "article": "Charles Oliveira",
-   "views": 68881,
-   "before": 11695,
-   "ratio": 5.9,
-   "url": "https://en.wikipedia.org/wiki/Charles_Oliveira"
-  },
-  {
-   "article": "Sergei Pavlovich",
-   "views": 60607,
-   "before": 10842,
-   "ratio": 5.6,
-   "url": "https://en.wikipedia.org/wiki/Sergei_Pavlovich"
-  },
-  {
-   "article": "Rick Sanchez",
-   "views": 53627,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rick_Sanchez"
-  },
-  {
-   "article": "Robert De Niro",
-   "views": 50339,
-   "before": 12548,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Robert_De_Niro"
-  },
-  {
-   "article": "Jessica Lange",
-   "views": 48472,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jessica_Lange"
-  },
-  {
-   "article": "Paul Martin",
-   "views": 47922,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paul_Martin"
-  },
-  {
-   "article": "Lindsay Wagner",
-   "views": 44828,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lindsay_Wagner"
-  },
-  {
-   "article": "Chen Le-han",
-   "views": 40807,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chen_Le-han"
-  },
-  {
-   "article": "Bigg Boss (Malayalam TV series) season 8",
-   "views": 38188,
-   "before": 9903,
-   "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Malayalam_TV_series%29_season_8"
-  },
-  {
-   "article": "Bobbie the Wonder Dog",
-   "views": 37773,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bobbie_the_Wonder_Dog"
-  },
-  {
-   "article": "Journey (band)",
-   "views": 37733,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Journey_%28band%29"
-  },
-  {
-   "article": "The Six Million Dollar Man",
-   "views": 37188,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Six_Million_Dollar_Man"
-  },
-  {
-   "article": "Dave Keuning",
-   "views": 36492,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dave_Keuning"
-  },
-  {
-   "article": "Erislandy Lara",
-   "views": 35789,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Erislandy_Lara"
-  },
-  {
-   "article": "Heisman Trophy",
-   "views": 34282,
-   "before": 9164,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Heisman_Trophy"
-  },
-  {
-   "article": "Charles Johnson (fighter)",
-   "views": 32630,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Charles_Johnson_%28fighter%29"
-  },
-  {
-   "article": "Tim Tszyu",
-   "views": 30764,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tim_Tszyu"
-  },
-  {
-   "article": "Maillardet's automaton",
-   "views": 28954,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Maillardet%27s_automaton"
-  },
-  {
-   "article": "Vicky Pruim",
-   "views": 28776,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vicky_Pruim"
-  },
-  {
-   "article": "Rohit Sharma",
-   "views": 28090,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
-  },
-  {
-   "article": "Italian yuan",
-   "views": 26656,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Italian_yuan"
-  },
-  {
-   "article": "Daisy May Cooper",
-   "views": 26312,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Daisy_May_Cooper"
+   "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum"
   },
   {
    "article": "G20",
-   "views": 26133,
-   "before": null,
-   "ratio": null,
+   "views": 107176,
+   "before": 26133,
+   "ratio": 4.1,
    "url": "https://en.wikipedia.org/wiki/G20"
   },
   {
-   "article": "Brandon Moreno",
-   "views": 25343,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brandon_Moreno"
+   "article": "Nithya Raman",
+   "views": 60579,
+   "before": 14489,
+   "ratio": 4.2,
+   "url": "https://en.wikipedia.org/wiki/Nithya_Raman"
   },
   {
-   "article": "The Fall Guy",
-   "views": 24886,
+   "article": "Josh Allen",
+   "views": 48139,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Fall_Guy"
+   "url": "https://en.wikipedia.org/wiki/Josh_Allen"
   },
   {
-   "article": "Brock Purdy",
-   "views": 24767,
+   "article": "2026 Barič explosions",
+   "views": 37030,
+   "before": 10214,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+  },
+  {
+   "article": "Kôrêdugaw",
+   "views": 32209,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
+   "url": "https://en.wikipedia.org/wiki/K%C3%B4r%C3%AAdugaw"
   },
   {
-   "article": "King Green",
-   "views": 23508,
+   "article": "Jaxon Smith-Njigba",
+   "views": 29945,
+   "before": 8602,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba"
+  },
+  {
+   "article": "Jamie Dornan",
+   "views": 29835,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/King_Green"
+   "url": "https://en.wikipedia.org/wiki/Jamie_Dornan"
   },
   {
-   "article": "Ryan O'Neal",
-   "views": 23414,
-   "before": 7191,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Ryan_O%27Neal"
-  },
-  {
-   "article": "Joe Burrow",
-   "views": 23305,
+   "article": "Rugrats: Search for Reptar",
+   "views": 29502,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joe_Burrow"
+   "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar"
   },
   {
-   "article": "The Railway Children (1970 film)",
-   "views": 22699,
+   "article": "Willie Johnston",
+   "views": 29155,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Railway_Children_%281970_film%29"
+   "url": "https://en.wikipedia.org/wiki/Willie_Johnston"
   },
   {
-   "article": "Harry Kane",
-   "views": 21029,
+   "article": "Monica Crowley",
+   "views": 23592,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Harry_Kane"
+   "url": "https://en.wikipedia.org/wiki/Monica_Crowley"
   },
   {
-   "article": "Darian Mensah",
-   "views": 20764,
+   "article": "Jamie O'Hara (footballer)",
+   "views": 23533,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Darian_Mensah"
+   "url": "https://en.wikipedia.org/wiki/Jamie_O%27Hara_%28footballer%29"
   },
   {
-   "article": "Michelle Triola Marvin",
-   "views": 20722,
+   "article": "Haruki Muramatsu",
+   "views": 22979,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michelle_Triola_Marvin"
+   "url": "https://en.wikipedia.org/wiki/Haruki_Muramatsu"
   },
   {
-   "article": "Brandon Clarke",
-   "views": 20612,
+   "article": "Nissan Skyline",
+   "views": 22628,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brandon_Clarke"
+   "url": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+  },
+  {
+   "article": "George W. Bush shoe-throwing incident",
+   "views": 21951,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident"
+  },
+  {
+   "article": "Rob Reiner",
+   "views": 21874,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Rob_Reiner"
+  },
+  {
+   "article": "Sandy Hook Elementary School shooting",
+   "views": 21771,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+  },
+  {
+   "article": "Jordan Love",
+   "views": 21359,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jordan_Love"
+  },
+  {
+   "article": "December 14",
+   "views": 20518,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/December_14"
+  },
+  {
+   "article": "Vali Chandrasekaran",
+   "views": 20347,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Vali_Chandrasekaran"
+  },
+  {
+   "article": "Tiffani Thiessen",
+   "views": 20264,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tiffani_Thiessen"
+  },
+  {
+   "article": "Oli McBurnie",
+   "views": 20250,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Oli_McBurnie"
+  },
+  {
+   "article": "Counter-Strike surfing",
+   "views": 20222,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Counter-Strike_surfing"
   }
  ]
 }
