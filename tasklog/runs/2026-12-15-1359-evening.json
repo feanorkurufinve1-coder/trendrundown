@@ -1,0 +1,178 @@
+{
+ "time": "2026-12-15T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-15T12:06:33+00:00",
+ "looked_at": [
+  {
+   "subject": "why are people talking about buckets / viral bucket",
+   "from": "stories:high",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: Kotaku, Boing Boing, Bring Me The News 14.12, CBC, Fast Company 15.12; сюжет растёт (4 варианта, +3 за сутки), два прошлых запуска откладывали по лимиту. Писали о меме, не о покупке",
+   "slug": "why-is-everyone-talking-about-buckets"
+  },
+  {
+   "subject": "why are people saying there will be no christmas in 2026",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "в 22:37 14.12 отброшено как taboo из-за роликов на религиозную и политическую тему; новый поиск показал безобидный источник — ролики с Alexa конца декабря 2025. Крупных СМИ не нашёл. Почему слух вернулся сейчас — неясно, так и написано; религию и политику не упоминали",
+   "slug": "why-are-people-saying-there-will-be-no-christmas-in-2026"
+  },
+  {
+   "subject": "losing our baby faces together",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "нашёл в Virlo: 364 автора за неделю против 2 неделей раньше; в радаре сигнала нет; KYM и крупных СМИ в поиске не видно, только мелкие сайты-трекеры",
+   "slug": "what-is-the-losing-our-baby-faces-together-trend"
+  },
+  {
+   "subject": "why are people saying the internet is going to go down",
+   "from": "new_phrases",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "срок из поста (9:25 ET 15.12) прошёл, интернет работает — обновили ответ",
+   "slug": "why-are-people-saying-the-internet-is-going-to-go-down"
+  },
+  {
+   "subject": "diary of a wimpy kid christmas dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "танец из ролика Disney+, вирусный с 5.12, есть в Know Your Meme и Memish — поздний, а лимит поздних (1) занят ведром; в радаре только ссылка KYM у сюжета «tiktok trend dance». Можно взять в следующем запуске или в подборки"
+  },
+  {
+   "subject": "tell me baby do you recognize me / driver take me to chanel",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "Virlo: 254 и 56 авторов за неделю; слабее, чем baby faces; годятся в подборку TikTok"
+  },
+  {
+   "subject": "what does john ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, старое уголовное дело"
+  },
+  {
+   "subject": "is the hunt for gollum real",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новый фильм, не интернет-тренд"
+  },
+  {
+   "subject": "why are people leaving wcco news",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "why is everyone cancelling justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек, документальный фильм"
+  },
+  {
+   "subject": "infinite token / hemp / thc / ivy soldier / null on instagram / avengers plot / logo remover / bmf title / deltarune / two hearts gta 6 / crop",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игры, законы, спорт, кино; роста почти нет, разобраны раньше"
+  },
+  {
+   "subject": "new chatgpt trend",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "чёрно-белое фото",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "травля, несовершеннолетние"
+  },
+  {
+   "subject": "viral kids christmas concert video",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "теперь понятно, что это: ролик с детским концертом, где один ребёнок пинает другого; частные несовершеннолетние и травля — не пишем"
+  },
+  {
+   "subject": "why is everyone saying i am jane doe",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "сексуальное насилие"
+  },
+  {
+   "subject": "liberty biberty / herpes is a parasite / bruce willis / ella langley / free cuba / timberlake / zone 2",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "реклама, здоровье, слухи о людях, политика; разобраны раньше"
+  },
+  {
+   "subject": "what is fobo",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "страх стать ненужным из-за ИИ; NYT 14.12 — тема работы, а не мем"
+  },
+  {
+   "subject": "viral word game / tiktok pasta / furniture and eight",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одиночные подсказки; furniture and eight — похоже на ответ словесной игры; остальные отдельно не проверял"
+  },
+  {
+   "subject": "whip / trick / hitter / afire / candide meaning",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "старый сленг и словарные слова, часть — с пошлым смыслом"
+  },
+  {
+   "subject": "james harden / dionne warwick / monica crowley / regina king / john cena classic",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о знаменитостях"
+  },
+  {
+   "subject": "ten commandments / dsa",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия, политика"
+  },
+  {
+   "subject": "mtg commander / jfk / ps5 pro / spectrum / azure / chatgpt skydive / oracle / ios 27.3 / jaguars / shutter island",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игры, аэропорт, товары, сбои, софт, спорт, кино"
+  }
+ ],
+ "today": [
+  "viral bucket (bucket 2)",
+  "internet will shut down in 42 hours",
+  "no christmas in 2026",
+  "losing our baby faces together",
+  "larping chess",
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "it's 2016 again",
+  "punch the monkey died",
+  "third option theory"
+ ]
+}
