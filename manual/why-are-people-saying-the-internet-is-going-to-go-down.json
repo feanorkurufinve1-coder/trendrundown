@@ -1,0 +1,72 @@
+{
+ "subject": "\"The internet will shut down in 42 hours\" rumor",
+ "kind": "event",
+ "trend": true,
+ "query": "why are people saying the internet is going to go down",
+ "title": "Why are people saying the internet is going to go down? A viral hoax",
+ "answer": "People are saying the internet is going to go down because of a viral X post from Dec. 13, 2026, in which an account called Skynet claimed, \"In 42 hours, the Internet will shut down.\" There is no evidence for it: the account posts memes and crypto content, gave no source, and the internet has no single off switch.",
+ "body": "The post is one sentence long and went up on Sunday, Dec. 13, at about 3:25 p.m. ET. Counted literally, 42 hours ends on Tuesday, Dec. 15, at about 9:25 a.m. ET, which is why some posts now warn about Dec. 15. The account borrows its name and its robot picture from the villainous AI in the \"Terminator\" movies, but it has no known link to any internet provider, government or AI lab. LADbible put the post at more than 20 million views within about a day.\n\nThe timing is what made it feel real. Microsoft's Azure cloud service had a storage failure on Sunday, and Instagram, Facebook and WhatsApp went down for many users late Sunday night and early Monday. People began listing the outages under the post as if they were proof. They aren't: Microsoft traced its problem to a software bug, and Meta told CBS News that its apps were hit by a technical issue in an internal system, not a cyberattack. Both companies said service had been restored. By one published timeline, the Azure trouble had even started about three hours before the Skynet post went up.\n\nCould anyone switch off the whole internet? Not the way the post describes. The internet is thousands of separately run networks, and even its central address book, the root server system, is run by 12 independent organizations with equipment spread around the world. A big company can fail and take popular apps with it, as happened this weekend, but that is an outage, not the end of the internet.\n\nMuch of the sharing is a joke. People are asking the account to erase their student loans and credit card debt first (it answered one such request with \"OK\"), and some are openly looking forward to a day without doomscrolling. A typical version of the joke would be: \"The internet ends in 42 hours and I still have to answer this email.\" It is also a close cousin of this fall's blackout rumors, which named dates that came and went: https://trendrundown.com/x/why-are-people-saying-prepare-for-90-days\n\nFor parents: if a child is worried, the short answer is that one anonymous post with no source is not a warning. There is nothing to buy, download or pay for because of it, and any message that uses the countdown to sell you something or ask for a password is best ignored.",
+ "in_the_news": "The \"42 hours\" post spread on Dec. 14, 2026, the same day Instagram, Facebook, WhatsApp and Microsoft services were recovering from real but unrelated technical failures.",
+ "faq": [
+  {
+   "q": "Is the internet going to shut down on December 15?",
+   "a": "There is no evidence that it will. Dec. 15, 2026, at about 9:25 a.m. ET is simply where the viral post's 42-hour countdown ends. No internet provider, government agency or cybersecurity company has announced anything for that time."
+  },
+  {
+   "q": "Who said the internet will shut down in 42 hours?",
+   "a": "An X account named Skynet, after the AI in the \"Terminator\" movies. It shares memes and promotes crypto, and it offered no source or explanation for the claim."
+  },
+  {
+   "q": "Did the Instagram and Microsoft outages prove the post right?",
+   "a": "No. Microsoft blamed a bug in its Azure storage software, and Meta blamed a technical issue in an internal system and said it was not a cyberattack. Both problems were fixed, and no one has shown a link to the post."
+  },
+  {
+   "q": "Can the whole internet be turned off?",
+   "a": "Not with one switch. It is made up of thousands of independent networks. Governments have cut access inside their own countries, and a large company's failure can knock out many apps at once, but neither shuts down the internet worldwide."
+  }
+ ],
+ "links": [
+  [
+   "ShiftDelete.Net",
+   "Will the Internet Shut Down in 42 Hours? The Viral Post Is False",
+   "https://shiftdelete.net/en/internet-shut-down-42-hours-viral-x-post-false"
+  ],
+  [
+   "LADbible",
+   "Mysterious 'Skynet' post goes viral after claiming the internet will shut down in 42 hours",
+   "https://www.ladbible.com/news/world-news/skynet-post-viral-after-claiming-the-internet-will-shut-down-42-hours-312729-20261215"
+  ],
+  [
+   "Free Press Journal",
+   "'In 42 Hours, Internet Will Shut Down': Chilling Claim Goes Viral Amid Microsoft & Meta Outages",
+   "https://www.freepressjournal.in/tech/in-42-hours-internet-will-shut-down-chilling-claim-goes-viral-amid-microsoft-meta-outages-users-demand-wiping-off-debts"
+  ],
+  [
+   "CBS News",
+   "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+   "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/"
+  ],
+  [
+   "Yahoo Finance",
+   "Microsoft Fixes Azure Services After Outage",
+   "https://finance.yahoo.com/technology/articles/microsoft-fixes-azure-outage-disrupted-091321997.html"
+  ],
+  [
+   "Root Server Technical Operations Association",
+   "Root server system: operators and locations",
+   "https://www.root-servers.org"
+  ]
+ ],
+ "radar": {
+  "first": "2026-12-14",
+  "phrases": [
+   "why are people saying the internet is going to go down"
+  ],
+  "where": [
+   "google"
+  ]
+ },
+ "image_prompt": "A single small sand hourglass standing on a plain wooden desk beside one coiled blue network cable, soft evening light, soft illustrated style",
+ "made": "2026-12-15T02:46:00Z",
+ "first": "2026-12-15T02:46:00Z"
+}

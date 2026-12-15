@@ -1,0 +1,112 @@
+{
+ "time": "2026-12-15T02:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-15T00:06:39+00:00",
+ "looked_at": [
+  {
+   "subject": "why are people saying the internet is going to go down",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "вирусный ложный пост X «через 42 часа интернет отключится» (13.12, 20+ млн просмотров); поздно: 14.12 уже разобрали ShiftDelete, Free Press Journal, LADbible 15.12 — но подсказка свежая, тренд на пике, крупных разборов СМИ США не нашёл",
+   "slug": "why-are-people-saying-the-internet-is-going-to-go-down"
+  },
+  {
+   "subject": "why is everyone talking about buckets / viral bucket",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "ведро MultiPail, взлетело в Bluesky 13.12; уже Kotaku, Boing Boing, CBC, NY Post 14.12 и это товар; вторая страница разрешена только для мемов — поставил в «сегодня» и в мемы; если сюжет ещё растёт, рассмотреть страницу в следующем запуске. Запуск 18:37 отбросил его как unclear"
+  },
+  {
+   "subject": "what does burke ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, старое уголовное дело"
+  },
+  {
+   "subject": "what does being a bird mean slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "12 вариантов, но сленг с апреля 2026 (The Tab, Dazed): обидное слово о женщинах и их личной жизни; к тому же давно объяснён"
+  },
+  {
+   "subject": "larping meaning",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "давний сленг, объяснён везде"
+  },
+  {
+   "subject": "is instagram down / microsoft outage",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сбои приложений; упомянуты на странице про слух об интернете"
+  },
+  {
+   "subject": "ten commandments / active shooter bloomington / college mall",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия, стрельба"
+  },
+  {
+   "subject": "candide / gollum trailer / onside kick / parer / pestle / tampa airport / payroll / ryan williams",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кроссворды, кино, спорт, аэропорт, услуги"
+  },
+  {
+   "subject": "liberty biberty / herpes is a parasite / bruce willis / ella langley / free cuba",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "реклама, здоровье, слух о человеке, политика — разобраны раньше"
+  },
+  {
+   "subject": "new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "это ч/б фото",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "ivy soldier / hemp / thc / infinite token / null on instagram / bmf title / deltarune / crop / meteor / mcdonald's gold card / candles / pink / timberlake",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "разобраны в запусках 13–14.12, нового нет"
+  },
+  {
+   "subject": "bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "травля, ролики с несовершеннолетними"
+  },
+  {
+   "subject": "what is the lollipop ghost / what is jawing",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова ничего нового не дал"
+  }
+ ],
+ "today": [
+  "internet will shut down in 42 hours",
+  "viral bucket (multipail)",
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "it's 2016 again",
+  "punch the monkey died",
+  "grinch name species or job",
+  "third option theory",
+  "lobster salad (after apology)",
+  "fortnite is over (ai backlash)"
+ ]
+}
