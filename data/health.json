@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-15T02:48:42+00:00",
+ "checked": "2026-12-15T03:32:21+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -245,9 +245,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-13",
-   "at": "2026-12-14T21:16:59+00:00",
+   "at": "2026-12-15T03:31:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-14T21:16:53+00:00",
+   "at": "2026-12-15T03:31:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-14T21:17:11+00:00",
+   "at": "2026-12-15T03:32:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -701,9 +701,9 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-14T21:17:18+00:00",
+   "at": "2026-12-15T03:32:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -833,7 +833,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-14T21:17:24+00:00",
+   "at": "2026-12-15T03:32:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -977,7 +977,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-14T21:17:05+00:00",
+   "at": "2026-12-15T03:32:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1009,8 +1009,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 49,
+  "URL is unknown to Google": 47,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 16
  }
 }
