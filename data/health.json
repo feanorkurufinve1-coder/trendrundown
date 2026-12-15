@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-15T17:03:09+00:00",
+ "checked": "2026-12-15T17:32:32+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-15T11:17:08+00:00",
+   "at": "2026-12-15T17:32:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-15T11:17:15+00:00",
+   "at": "2026-12-15T17:32:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -581,9 +581,9 @@
   },
   {
    "url": "/x/what-is-the-my-2026-exit-song-trend",
-   "at": "2026-12-15T11:17:02+00:00",
+   "at": "2026-12-15T17:31:54+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2026-12-15T11:17:33+00:00",
+   "at": "2026-12-15T17:32:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -797,7 +797,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-bad",
-   "at": "2026-12-15T11:17:40+00:00",
+   "at": "2026-12-15T17:32:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -881,7 +881,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-15T11:17:21+00:00",
+   "at": "2026-12-15T17:32:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -977,7 +977,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2026-12-15T11:17:27+00:00",
+   "at": "2026-12-15T17:32:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1057,8 +1057,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 55,
+  "URL is unknown to Google": 56,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 12
+  "Discovered - currently not indexed": 11
  }
 }
