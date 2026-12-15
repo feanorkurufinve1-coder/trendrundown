@@ -57,7 +57,9 @@ fetched_day = et_date(ga["fetched"]) if ga.get("fetched") else date.today()
 # 12.12 (решение владельца: «роботов вообще не считаю»): считаем только ЖИВЫХ ЛЮДЕЙ. Люди (totalUsers) по каналам —
 # ChatGPT и ИИ, поисковики, соцсети, ссылки с сайтов; «прямые заходы» почти целиком роботы, поэтому из них берём только
 # тех, кто читал (сеансы дольше 10 секунд). «Читали» — сеансы дольше 10 секунд (или 2+ страницы) по каналам.
-CH = {"AI Assistant": "ai", "Organic Social": "social", "Organic Search": "search", "Direct": "direct"}
+# 15.12: «Unassigned» (источник неизвестен) считаем как прямые — только читавших: 14.12 туда пришло ~490 заходов,
+# читали из них 13%, и без этого правила панель показывала 793 «живых».
+CH = {"AI Assistant": "ai", "Organic Social": "social", "Organic Search": "search", "Direct": "direct", "Unassigned": "direct"}
 ZERO = {"live": 0, "ai": 0, "search": 0, "social": 0, "links": 0, "direct_read": 0,
         "read": 0, "read_ai": 0, "read_search": 0, "read_social": 0, "read_links": 0}
 days = {}
