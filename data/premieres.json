@@ -1,50 +1,7 @@
 {
- "made": "2026-12-14T16:32:28+00:00",
+ "made": "2026-12-15T04:33:19+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-14",
-   "show": "90 Day: Florida",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "TLC",
-   "premiered": "2026-12-14",
-   "summary": "Fan-favorite couples are both friends and neighbors, where one couple's crisis quickly becomes everyone's business.",
-   "url": "https://www.tvmaze.com/shows/95539/90-day-florida",
-   "official": "https://www.tlc.com/shows/90-day-florida"
-  },
-  {
-   "date": "2026-12-14",
-   "show": "CoComelon Lane",
-   "season": 8,
-   "new_series": false,
-   "type": "Animation",
-   "genres": [
-    "Children"
-   ],
-   "network": "Netflix",
-   "premiered": "2023-11-17",
-   "summary": "Join your favorite \"CoComelon\" characters on imaginative adventures as they explore feelings — and the world around them — in this story-driven series.",
-   "url": "https://www.tvmaze.com/shows/71580/cocomelon-lane",
-   "official": "https://www.netflix.com/title/81423472"
-  },
-  {
-   "date": "2026-12-14",
-   "show": "Here Come the Irish",
-   "season": 3,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "Sports"
-   ],
-   "network": "Peacock",
-   "premiered": "2024-08-29",
-   "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
-   "url": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
-   "official": "https://www.peacocktv.com/watch-online/tv/here-come-the-irish/5149715014807649112"
-  },
   {
    "date": "2026-12-15",
    "show": "Sunshine Girls",
@@ -397,6 +354,52 @@
    "summary": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho. With exclusive and intimate access to figures closest to the victims, One Night in Idaho: The College Murders explores the emotional twists and turns of this American tragedy and its continued fallout.",
    "url": "https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders",
    "official": "https://www.amazon.com/dp/B0F1KCBBCT"
+  },
+  {
+   "date": "2026-12-29",
+   "show": "Quitters",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "network": "Angel Studios",
+   "premiered": "2026-12-29",
+   "summary": "In an addiction recovery center, a soccer mom learns to come to terms with her opioid addiction through the help of an eclectic group of patients and counselors.",
+   "url": "https://www.tvmaze.com/shows/96460/quitters",
+   "official": null
+  },
+  {
+   "date": "2026-12-29",
+   "show": "Fixer to Fabulous",
+   "season": 8,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "DIY"
+   ],
+   "network": "HGTV",
+   "premiered": "2019-10-22",
+   "summary": "Dave and Jenny Marrs embrace small-town America by renovating classic homes in and around their hometown of Bentonville, Arkansas. This resourceful and creative couple transforms historic houses in desperate need of an update and turns them into charming forever homes.",
+   "url": "https://www.tvmaze.com/shows/44656/fixer-to-fabulous",
+   "official": "https://www.hgtv.com/shows/fixer-to-fabulous"
+  },
+  {
+   "date": "2026-12-29",
+   "show": "American Masters",
+   "season": 41,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Music"
+   ],
+   "network": "PBS",
+   "premiered": "1986-06-23",
+   "summary": "Now in its 30th year, American Masters has produced an exceptional library of more than 160 television programs, bringing unique originality and perspective to exploring the lives and illuminating the creative journeys of our most enduring writers, musicians, visual and performing artists, dramatists and filmmakers – those who have \"left an indelible impression on our cultural landscape\". Balancin",
+   "url": "https://www.tvmaze.com/shows/3524/american-masters",
+   "official": "http://www.pbs.org/show/american-masters/"
   }
  ]
 }
