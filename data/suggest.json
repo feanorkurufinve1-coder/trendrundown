@@ -26040,5 +26040,78 @@
     true
    ]
   ]
+ },
+ "what-is-the-losing-our-baby-faces-together-trend": {
+  "time": "2026-12-15T14:30:14+00:00",
+  "query": "what is the losing our baby faces together trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"losing our baby faces together\" trend": [],
+   "what is \"losing our baby faces together\" trend": [],
+   "what is the losing our baby faces together trend": [],
+   "losing our baby faces together trend": []
+  },
+  "history": [
+   [
+    "2026-12-15",
+    false
+   ]
+  ]
+ },
+ "why-are-people-saying-there-will-be-no-christmas-in-2026": {
+  "time": "2026-12-15T14:30:15+00:00",
+  "query": "why are people saying there will be no christmas in 2026",
+  "in_suggest": true,
+  "suggest": {
+   "\"no christmas in 2026\" rumor": [],
+   "what is \"no christmas in 2026\" rumor": [],
+   "why are people saying there will be no christmas in 2026": [
+    "why are people saying there will be no christmas in 2026"
+   ],
+   "people saying there will be no christmas 2026": [
+    "why are people saying there will be no christmas 2026",
+    "why is alexa saying there will be no christmas 2026",
+    "what if christmas didn't come this year"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-15",
+    true
+   ]
+  ]
+ },
+ "why-is-everyone-talking-about-buckets": {
+  "time": "2026-12-15T14:30:17+00:00",
+  "query": "why is everyone talking about buckets",
+  "in_suggest": true,
+  "suggest": {
+   "viral bucket": [
+    "viral bucket",
+    "viral bucket video",
+    "viral bucket bag",
+    "viral bucket ice cream",
+    "viral bucket of cookies",
+    "viral bucket hat",
+    "viral bucket biryani",
+    "viral bucket coffee",
+    "viral bucket of cookies nyc",
+    "tiktok viral bucket bag"
+   ],
+   "what is viral bucket": [
+    "what is the viral fruit bucket",
+    "what is viral content"
+   ],
+   "why is everyone talking about buckets": [
+    "why is everyone talking about buckets"
+   ],
+   "everyone talking about buckets": []
+  },
+  "history": [
+   [
+    "2026-12-15",
+    true
+   ]
+  ]
  }
 }
