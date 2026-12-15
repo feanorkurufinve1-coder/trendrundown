@@ -25308,7 +25308,7 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-14T23:16:45+00:00",
+  "time": "2026-12-15T23:17:44+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
@@ -25316,13 +25316,13 @@
     "pordenone italy",
     "pordenone",
     "pord meaning",
-    "prodigy",
     "pordier at war",
+    "prodigy",
     "pord temperature",
+    "portos",
+    "porder batrol",
     "product recall",
-    "porsche",
-    "pordiosero significado",
-    "pordenone italy map"
+    "porda"
    ],
    "what is pord": [
     "what is pord",
@@ -25372,6 +25372,10 @@
    ],
    [
     "2026-12-14",
+    true
+   ],
+   [
+    "2026-12-15",
     true
    ]
   ]
@@ -25693,7 +25697,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-14T23:16:47+00:00",
+  "time": "2026-12-15T23:17:45+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -25702,10 +25706,17 @@
    "why is everyone commenting washington": [
     "why is everyone commenting washington",
     "why is everyone commenting washington on instagram",
+    "why is everybody commenting washington",
+    "why are people commenting washington",
+    "why are people commenting washington on instagram",
+    "why are people commenting washington on posts",
     "why did washington dislike political parties",
     "why did washington hate political parties"
    ],
-   "everyone commenting washington": []
+   "everyone commenting washington": [
+    "why's everyone commenting washington",
+    "why is everyone commenting washington on instagram"
+   ]
   },
   "history": [
    [
@@ -25726,6 +25737,10 @@
    ],
    [
     "2026-12-14",
+    true
+   ],
+   [
+    "2026-12-15",
     true
    ]
   ]
