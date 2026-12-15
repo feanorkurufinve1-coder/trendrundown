@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-15T17:32:32+00:00",
+ "checked": "2026-12-15T18:47:02+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -689,7 +689,7 @@
   },
   {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
-   "at": "2026-12-15T12:32:29+00:00",
+   "at": "2026-12-15T18:47:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -857,7 +857,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-15T12:32:16+00:00",
+   "at": "2026-12-15T18:46:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -869,9 +869,9 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-15T12:32:23+00:00",
+   "at": "2026-12-15T18:46:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1057,8 +1057,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 57,
+  "URL is unknown to Google": 56,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 10
+  "Discovered - currently not indexed": 11
  }
 }
