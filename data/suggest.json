@@ -25969,5 +25969,28 @@
     true
    ]
   ]
+ },
+ "why-are-people-saying-the-internet-is-going-to-go-down": {
+  "time": "2026-12-15T02:48:44+00:00",
+  "query": "why are people saying the internet is going to go down",
+  "in_suggest": true,
+  "suggest": {
+   "\"the internet will shut down in 42 hours\" rumor": [],
+   "what is \"the internet will shut down in 42 hours\" rumor": [],
+   "why are people saying the internet is going to go down": [
+    "why are people saying the internet is going to go down",
+    "why does the internet keep going down",
+    "why did the internet go down",
+    "could the internet ever go down",
+    "why the internet down"
+   ],
+   "people saying internet going go down": []
+  },
+  "history": [
+   [
+    "2026-12-15",
+    true
+   ]
+  ]
  }
 }
