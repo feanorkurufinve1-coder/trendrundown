@@ -1,0 +1,184 @@
+{
+ "time": "2026-12-15T18:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-15T16:06:36+00:00",
+ "looked_at": [
+  {
+   "subject": "tell me baby do you recognize me",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 269 авторов за неделю против 0 неделей раньше; в радаре сигнала нет; KYM, СМИ и других объяснений поиск не показал. Источник по сути один — Virlo. По дням пик был 12.12 (83 автора), дальше меньше — возможно, тренд уже у пика",
+   "slug": "what-is-the-tell-me-baby-do-you-recognize-me-trend"
+  },
+  {
+   "subject": "diary of a wimpy kid christmas dance",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM 10.12; в радаре только ссылка KYM у «tiktok trend dance», отдельных вопросов нет; по 4б поздний не берём, когда есть свежий. Поставил в подборку мемов"
+  },
+  {
+   "subject": "driver take me to chanel",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "57 авторов, шутка с весны 2025; поставил в подборку TikTok"
+  },
+  {
+   "subject": "what does john ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, старое уголовное дело"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "7 вариантов, +7, но это сотрудники местного телеканала"
+  },
+  {
+   "subject": "is the hunt for gollum real",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "трейлер фильма; он же — группа вопросов ×18"
+  },
+  {
+   "subject": "why is everyone cancelling justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек, документальный фильм"
+  },
+  {
+   "subject": "why are people talking about buckets",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "5 вариантов, +4 за сутки; странице несколько часов; поднял на 1-е место в мемах",
+   "slug": "why-is-everyone-talking-about-buckets"
+  },
+  {
+   "subject": "viral black and white photo",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "5 вариантов, +1",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "чёрно-белое фото",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "infinite token / hemp / thc / ivy soldier / avengers plot / null on instagram / logo remover / bmf title / deltarune / two hearts gta 6 / crop",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "разобраны раньше, роста почти нет; infinite token уже объяснили СМИ"
+  },
+  {
+   "subject": "bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "травля, несовершеннолетние"
+  },
+  {
+   "subject": "liberty biberty / herpes is a parasite / bruce willis / ella langley / free cuba / timberlake / zone 2",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "реклама, здоровье, слухи о людях, политика, бег; сегодня заново не проверял"
+  },
+  {
+   "subject": "tiktok monkrot",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "VR-хоррор MonkRot — игра"
+  },
+  {
+   "subject": "tiktok the clock man",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ответ кроссворда 12.12"
+  },
+  {
+   "subject": "what is the lollipop ghost / viral word game",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "искал снова: нового мема не видно"
+  },
+  {
+   "subject": "what does furniture and eight have in common",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск источника не дал, похоже на загадку"
+  },
+  {
+   "subject": "joe buck and troy aikman",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортивные комментаторы"
+  },
+  {
+   "subject": "chatgpt skydive",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "9+5 вариантов, продукт OpenAI; отдельно не проверял"
+  },
+  {
+   "subject": "nba / url / rna / osha / sos / wag / crm / simile / whip / metal / hitter",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сокращения, словарные слова, старый сленг"
+  },
+  {
+   "subject": "bucky irving / dionne warwick / colin farrell / regina king",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о знаменитостях"
+  },
+  {
+   "subject": "ten commandments / g20 / mar a lago",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия, политика"
+  },
+  {
+   "subject": "yellow snot / tfr / ios 27.3 / jaguars",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "здоровье, авиация, софт, спорт"
+  }
+ ],
+ "today": [
+  "viral bucket (bucket 2)",
+  "internet will shut down in 42 hours",
+  "no christmas in 2026",
+  "losing our baby faces together",
+  "tell me baby do you recognize me",
+  "larping chess",
+  "viral black and white photo",
+  "seaport cheese wheel scandal",
+  "it's 2016 again",
+  "third option theory"
+ ]
+}
