@@ -25992,5 +25992,32 @@
     true
    ]
   ]
+ },
+ "why-is-everyone-larping-chess": {
+  "time": "2026-12-15T10:49:42+00:00",
+  "query": "why is everyone larping chess",
+  "in_suggest": true,
+  "suggest": {
+   "\"larping chess\" trend": [],
+   "what is \"larping chess\" trend": [],
+   "why is everyone larping chess": [
+    "why is everyone larping chess",
+    "why is everyone larping chess now",
+    "why is everyone playing chess",
+    "why is everyone playing chess now"
+   ],
+   "everyone larping chess": [
+    "why is everyone larping chess",
+    "why is everyone larping chess now",
+    "has every possible chess game been played",
+    "why is everyone playing chess"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-15",
+    true
+   ]
+  ]
  }
 }
