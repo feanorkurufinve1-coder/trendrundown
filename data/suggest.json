@@ -24190,7 +24190,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-14T20:47:07+00:00",
+  "time": "2026-12-15T20:47:28+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -24261,11 +24261,15 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-14T20:47:04+00:00",
+  "time": "2026-12-15T20:47:24+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24354,11 +24358,15 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-14T20:47:05+00:00",
+  "time": "2026-12-15T20:47:25+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24439,11 +24447,15 @@
    [
     "2026-12-14",
     true
+   ],
+   [
+    "2026-12-15",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-14T20:47:06+00:00",
+  "time": "2026-12-15T20:47:26+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24524,6 +24536,10 @@
    ],
    [
     "2026-12-14",
+    true
+   ],
+   [
+    "2026-12-15",
     true
    ]
   ]
