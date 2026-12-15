@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-15T22:46:34+00:00",
+ "checked": "2026-12-15T22:48:35+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -437,7 +437,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-15T16:46:58+00:00",
+   "at": "2026-12-15T22:48:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
