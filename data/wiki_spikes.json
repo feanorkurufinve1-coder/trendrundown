@@ -1,168 +1,175 @@
 {
- "made": "2026-12-15T23:47:32+00:00",
- "day": "2026-12-14",
+ "made": "2026-12-16T06:02:36+00:00",
+ "day": "2026-12-15",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "The Lord of the Rings: The Hunt for Gollum",
-   "views": 130078,
+   "article": "Avengers: Doomsday",
+   "views": 595017,
+   "before": 193043,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+   "article": "King (2026 film)",
+   "views": 108216,
+   "before": 23744,
+   "ratio": 4.6,
+   "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+  },
+  {
+   "article": "Raoni Metuktire",
+   "views": 85061,
+   "before": 9232,
+   "ratio": 9.2,
+   "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
+  },
+  {
+   "article": "Killing of Alex Pretti",
+   "views": 49919,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum"
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
   },
   {
-   "article": "G20",
-   "views": 107176,
-   "before": 26133,
-   "ratio": 4.1,
-   "url": "https://en.wikipedia.org/wiki/G20"
-  },
-  {
-   "article": "Nithya Raman",
-   "views": 60579,
-   "before": 14489,
-   "ratio": 4.2,
-   "url": "https://en.wikipedia.org/wiki/Nithya_Raman"
-  },
-  {
-   "article": "Josh Allen",
-   "views": 48139,
+   "article": "Earth's inner core",
+   "views": 41737,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Josh_Allen"
+   "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
   },
   {
-   "article": "2026 Barič explosions",
-   "views": 37030,
-   "before": 10214,
-   "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
-  },
-  {
-   "article": "Kôrêdugaw",
-   "views": 32209,
+   "article": "Lip plate",
+   "views": 40604,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/K%C3%B4r%C3%AAdugaw"
+   "url": "https://en.wikipedia.org/wiki/Lip_plate"
   },
   {
-   "article": "Jaxon Smith-Njigba",
-   "views": 29945,
-   "before": 8602,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba"
-  },
-  {
-   "article": "Jamie Dornan",
-   "views": 29835,
+   "article": "Trevor Lawrence",
+   "views": 38327,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jamie_Dornan"
+   "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
   },
   {
-   "article": "Rugrats: Search for Reptar",
-   "views": 29502,
+   "article": "Mason Rudolph (American football)",
+   "views": 37316,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar"
+   "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
   },
   {
-   "article": "Willie Johnston",
-   "views": 29155,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Willie_Johnston"
+   "article": "Alan Cumming",
+   "views": 34289,
+   "before": 9152,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Alan_Cumming"
   },
   {
-   "article": "Monica Crowley",
-   "views": 23592,
+   "article": "Brian Eaton",
+   "views": 32015,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Monica_Crowley"
+   "url": "https://en.wikipedia.org/wiki/Brian_Eaton"
   },
   {
-   "article": "Jamie O'Hara (footballer)",
-   "views": 23533,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jamie_O%27Hara_%28footballer%29"
+   "article": "Andrew Upton",
+   "views": 29920,
+   "before": 7700,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/Andrew_Upton"
   },
   {
-   "article": "Haruki Muramatsu",
-   "views": 22979,
+   "article": "Abhay Verma",
+   "views": 29041,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Haruki_Muramatsu"
+   "url": "https://en.wikipedia.org/wiki/Abhay_Verma"
   },
   {
-   "article": "Nissan Skyline",
-   "views": 22628,
+   "article": "Cream stew",
+   "views": 27972,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nissan_Skyline"
+   "url": "https://en.wikipedia.org/wiki/Cream_stew"
   },
   {
-   "article": "George W. Bush shoe-throwing incident",
-   "views": 21951,
+   "article": "The Voice (American TV series) season 30",
+   "views": 27591,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident"
+   "url": "https://en.wikipedia.org/wiki/The_Voice_%28American_TV_series%29_season_30"
   },
   {
-   "article": "Rob Reiner",
-   "views": 21874,
+   "article": "Zilla Fatu",
+   "views": 26442,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rob_Reiner"
+   "url": "https://en.wikipedia.org/wiki/Zilla_Fatu"
   },
   {
-   "article": "Sandy Hook Elementary School shooting",
-   "views": 21771,
+   "article": "Sherrod Brown",
+   "views": 23010,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+   "url": "https://en.wikipedia.org/wiki/Sherrod_Brown"
   },
   {
-   "article": "Jordan Love",
-   "views": 21359,
+   "article": "Shivon Zilis",
+   "views": 22783,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jordan_Love"
+   "url": "https://en.wikipedia.org/wiki/Shivon_Zilis"
   },
   {
-   "article": "December 14",
-   "views": 20518,
+   "article": "Adolf Eichmann",
+   "views": 22549,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December_14"
+   "url": "https://en.wikipedia.org/wiki/Adolf_Eichmann"
   },
   {
-   "article": "Vali Chandrasekaran",
-   "views": 20347,
+   "article": "Bucky Irving",
+   "views": 22320,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vali_Chandrasekaran"
+   "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
   },
   {
-   "article": "Tiffani Thiessen",
-   "views": 20264,
+   "article": "Susan Buffett",
+   "views": 21455,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tiffani_Thiessen"
+   "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
   },
   {
-   "article": "Oli McBurnie",
-   "views": 20250,
+   "article": "Charlie Manby",
+   "views": 20864,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Oli_McBurnie"
+   "url": "https://en.wikipedia.org/wiki/Charlie_Manby"
   },
   {
-   "article": "Counter-Strike surfing",
-   "views": 20222,
+   "article": "Moon",
+   "views": 20772,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Counter-Strike_surfing"
+   "url": "https://en.wikipedia.org/wiki/Moon"
+  },
+  {
+   "article": "Siddharth Anand",
+   "views": 20655,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Siddharth_Anand"
+  },
+  {
+   "article": "Only Murders in the Building season 6",
+   "views": 20510,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building_season_6"
   }
  ]
 }
