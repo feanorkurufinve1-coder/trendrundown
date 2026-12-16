@@ -1,39 +1,7 @@
 {
- "made": "2026-12-15T16:47:38+00:00",
+ "made": "2026-12-16T05:02:25+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-15",
-   "show": "Sunshine Girls",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Family",
-    "Romance"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-15",
-   "summary": "Valley Hills is a perfectly nice California suburb… unless you're like Olivia,  who has lived in New York City her whole life. When her parents split up, Olivia is suddenly the new kid at Valley High, where she meets horse girl Taylor and influencer Riley. Freshman year comes at them fast, with false starts, first kisses, and family drama — but together these unlikely best friends will find their ",
-   "url": "https://www.tvmaze.com/shows/93570/sunshine-girls",
-   "official": "https://www.netflix.com/title/82010399"
-  },
-  {
-   "date": "2026-12-15",
-   "show": "Inside the College Football Playoff",
-   "season": 8,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "Sports"
-   ],
-   "network": "ESPN+",
-   "premiered": "2019-12-23",
-   "summary": "An all-access series gives viewers a glimpse into each of the top four teams' preparation leading up to and through the semifinals and national championship.",
-   "url": "https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff",
-   "official": "https://www.espn.com/watch/catalog/590dc3f9-139f-4adf-9954-6d4380e4138f/inside-the-college-football-playoff"
-  },
   {
    "date": "2026-12-16",
    "show": "Beast Games",
@@ -400,6 +368,68 @@
    "summary": "Now in its 30th year, American Masters has produced an exceptional library of more than 160 television programs, bringing unique originality and perspective to exploring the lives and illuminating the creative journeys of our most enduring writers, musicians, visual and performing artists, dramatists and filmmakers – those who have \"left an indelible impression on our cultural landscape\". Balancin",
    "url": "https://www.tvmaze.com/shows/3524/american-masters",
    "official": "http://www.pbs.org/show/american-masters/"
+  },
+  {
+   "date": "2026-12-30",
+   "show": "Wife Swap: The Real Housewives Edition",
+   "season": 2,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Bravo",
+   "premiered": "2025-10-21",
+   "summary": "Based on the hit global format, each standalone episode follows a different Real Housewife and real wife as they navigate swapping their everyday comforts and luxuries to fully immerse themselves in a vastly different familial experience. Through unexpected conflicts, eye-opening moments and emotional breakthroughs, the journey challenges everything they thought they knew about themselves and the ",
+   "url": "https://www.tvmaze.com/shows/87186/wife-swap-the-real-housewives-edition",
+   "official": "https://www.bravotv.com/wife-swap-the-real-housewives-edition"
+  },
+  {
+   "date": "2026-12-30",
+   "show": "Expedition Unknown",
+   "season": 18,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "History"
+   ],
+   "network": "Discovery",
+   "premiered": "2015-01-08",
+   "summary": "In the hit series Expedition Unknown, Travel Channel's witty explorer Josh Gates seeks answers to some of the world's most captivating unsolved stories and legends. Gates is on a mission to find the truth behind each iconic legend, digging through years of historical evidence, facts and myths. Leaving no stone unturned, his adventures take him around the globe as he immerses himself in the core lo",
+   "url": "https://www.tvmaze.com/shows/612/expedition-unknown",
+   "official": "https://www.discovery.com/shows/expedition-unknown"
+  },
+  {
+   "date": "2026-12-30",
+   "show": "The Later Daters",
+   "season": 2,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Romance"
+   ],
+   "network": "Netflix",
+   "premiered": "2024-11-29",
+   "summary": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.",
+   "url": "https://www.tvmaze.com/shows/80841/the-later-daters",
+   "official": "https://www.netflix.com/title/81665880"
+  },
+  {
+   "date": "2026-12-30",
+   "show": "Anne Rice's Mayfair Witches",
+   "season": 3,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "network": "AMC+",
+   "premiered": "2023-01-05",
+   "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+   "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
+   "official": "https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404"
   }
  ]
 }
