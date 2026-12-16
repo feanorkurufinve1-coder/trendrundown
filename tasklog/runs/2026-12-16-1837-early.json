@@ -1,0 +1,163 @@
+{
+ "time": "2026-12-16T18:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-16T16:06:37+00:00",
+ "looked_at": [
+  {
+   "subject": "theater going insane (ИИ-кинозал)",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 69 авторов, новый за неделю; объясняет только сайт ИИ-шаблонов, KYM и СМИ в поиске не видел. Сами видео не открылись; в радаре сигнала нет, рамки radar нет",
+   "slug": "what-is-the-theater-going-insane-trend"
+  },
+  {
+   "subject": "unicorn toothpaste glow",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 65 авторов против 2, 36,6 млн просмотров; других объяснений поиск не показал. Источник по сути один — Virlo, видео не открылись; в радаре сигнала нет",
+   "slug": "what-is-the-unicorn-toothpaste-trend"
+  },
+  {
+   "subject": "what does the voice winner get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "what is the plot of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "фильм и отзывы; мем с репликой уже есть"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "what does bgc mean in the grinch meme",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "3 варианта, +2; ещё два поиска расшифровку не дали (только Bad Girls Club без связи с Гринчем). Проверить снова"
+  },
+  {
+   "subject": "why are people saying robert pattinson is vessel",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "новая подсказка 16.12; фанатская теория, что актёр — скрытый под маской певец Sleep Token. Нашёл только старый пост в X; это утверждение о реальном человеке. Следить, будет ли рост"
+  },
+  {
+   "subject": "what is the gingerbread code",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "выяснил: похоже на коды игры Steal an Egg в Roblox"
+  },
+  {
+   "subject": "why is everyone saying not to go to school tomorrow",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "слухи об угрозах школам; свежих надёжных опровержений не нашёл"
+  },
+  {
+   "subject": "what is the richest girl in school had a crush on you",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "похоже на сюжет ролика YouTube; поиском не проверял"
+  },
+  {
+   "subject": "why is everyone saying goodbye fortnite",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "+3; есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "why is everyone saying lobster salad",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-is-everyone-talking-about-lobster-salad"
+  },
+  {
+   "subject": "leaving my old self in 2026 / rainbow breath",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "ИИ-шаблоны TikTok начала декабря, 45 и 75 авторов за неделю по данным сайта шаблонов; можно взять ближе к Новому году"
+  },
+  {
+   "subject": "hemp / thc / infinite token / gollum / ios 27.3 / amazon return / meteor shower / national park / snow squall / jjk edit",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, игры, кино, софт, погода; заново не проверял"
+  },
+  {
+   "subject": "john ramsey / justin timberlake",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "ozempic / bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "тело, травля"
+  },
+  {
+   "subject": "herpes / kelly clarkson / bruce willis / ella langley / free cuba / timberlake / bucky irving / jeremiah smith / zone 2",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слухи о людях, политика, спорт; заново не проверял"
+  },
+  {
+   "subject": "tote bag / chipotle / werwulf / new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "товары, бренд, кино; чёрно-белое фото уже есть"
+  },
+  {
+   "subject": "russell brand / charleston shooting / mary moriarty / obama crimea / marchand / daniel ortega",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, новости, политика, спорт"
+  },
+  {
+   "subject": "snow squall / tapirs / hitter / whip / slinky / birdcage / wayne's / kart / ufc rankings / horoscope",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "погода, словарь, кроссворды, старый сленг, спорт"
+  }
+ ],
+ "today": [
+  "theater going insane",
+  "unicorn toothpaste",
+  "google headbop",
+  "doomsday you like that",
+  "eye trend",
+  "viral bucket (bucket 2)",
+  "steering wheel transition",
+  "patrick rabbit",
+  "don't ever tell her she's too large",
+  "viral black and white photo"
+ ]
+}
