@@ -26125,7 +26125,7 @@
   ]
  },
  "why-is-everyone-larping-chess": {
-  "time": "2026-12-15T10:49:42+00:00",
+  "time": "2026-12-16T10:58:19+00:00",
   "query": "why is everyone larping chess",
   "in_suggest": true,
   "suggest": {
@@ -26147,6 +26147,10 @@
   "history": [
    [
     "2026-12-15",
+    true
+   ],
+   [
+    "2026-12-16",
     true
    ]
   ]
@@ -26295,6 +26299,78 @@
     "what is the patrick rabbit meme",
     "is the patrick rabbit meme ai",
     "how is jessica rabbit a rabbit"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-16",
+    true
+   ]
+  ]
+ },
+ "what-is-the-doomsday-you-like-that-trend": {
+  "time": "2026-12-16T10:58:16+00:00",
+  "query": "what is the doomsday you like that trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"doomsday. you like that?\" trend": [],
+   "what is \"doomsday. you like that?\" trend": [],
+   "what is the doomsday you like that trend": [],
+   "doomsday you like that trend": []
+  },
+  "history": [
+   [
+    "2026-12-16",
+    false
+   ]
+  ]
+ },
+ "what-is-the-eye-trend-on-tiktok": {
+  "time": "2026-12-16T10:58:18+00:00",
+  "query": "what is the eye trend on tiktok",
+  "in_suggest": true,
+  "suggest": {
+   "the eye trend": [
+    "the eye trend",
+    "the eye trend on tiktok",
+    "the eye trend filter",
+    "his eyes trend",
+    "your eyes trend",
+    "the fox eye trend",
+    "the eye wallpaper trend",
+    "the lazy eye trend",
+    "the eye picture trend",
+    "ocean eyes trend"
+   ],
+   "what is the eye trend": [
+    "what is the eye trend",
+    "what is the eye trend on tiktok",
+    "what is the eye trend song",
+    "what is the eye contact trend",
+    "what is the fox eye trend",
+    "what is the eye maxxing trend",
+    "ocean eyes trend",
+    "what is the eye roll trend",
+    "what is the lazy eye trend",
+    "what is the healing eye trend"
+   ],
+   "what is the eye trend on tiktok": [
+    "what is the eye trend on tiktok",
+    "what is the ocean eyes trend on tiktok",
+    "how to do the eye trend on tiktok",
+    "what is a trend on tiktok"
+   ],
+   "eye trend tiktok": [
+    "eye trend tiktok",
+    "eye trend tiktok song",
+    "eye trend tiktok couple",
+    "eye trend tiktok filter",
+    "eye trend tiktok picture",
+    "eye trend tiktok boy",
+    "eye trend tiktok edit",
+    "eye trend tiktok wallpaper",
+    "eye trend tiktok t shirt",
+    "eye trend tiktok tutorial"
    ]
   },
   "history": [
