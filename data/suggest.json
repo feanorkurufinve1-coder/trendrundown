@@ -25542,7 +25542,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-15T18:47:03+00:00",
+  "time": "2026-12-16T18:52:33+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -25591,11 +25591,15 @@
    [
     "2026-12-15",
     true
+   ],
+   [
+    "2026-12-16",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-15T18:47:05+00:00",
+  "time": "2026-12-16T18:52:35+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -25628,25 +25632,29 @@
    [
     "2026-12-15",
     false
+   ],
+   [
+    "2026-12-16",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-15T18:47:06+00:00",
+  "time": "2026-12-16T18:52:35+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
    "maxxing": [
-    "maxxing meaning",
     "maxxing",
+    "maxxing meaning",
+    "maxxing or maxing",
+    "maxxing vs maxing",
     "maxxing word of the year",
     "maxxing trend",
     "maxxing peptides",
-    "maxxing or maxing",
     "maxxing definition",
-    "maxxing meme",
     "maxxing meaning slang",
-    "maxxing urban dictionary"
+    "maxxing meme"
    ],
    "what is maxxing": [
     "what is maxxing",
@@ -25685,11 +25693,15 @@
    [
     "2026-12-15",
     true
+   ],
+   [
+    "2026-12-16",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-15T18:47:07+00:00",
+  "time": "2026-12-16T18:52:40+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -25753,6 +25765,10 @@
    ],
    [
     "2026-12-15",
+    true
+   ],
+   [
+    "2026-12-16",
     true
    ]
   ]
@@ -26324,7 +26340,7 @@
   ]
  },
  "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
-  "time": "2026-12-15T18:51:50+00:00",
+  "time": "2026-12-16T18:52:37+00:00",
   "query": "what is the tell me baby do you recognize me trend",
   "in_suggest": false,
   "suggest": {
@@ -26336,6 +26352,10 @@
   "history": [
    [
     "2026-12-15",
+    false
+   ],
+   [
+    "2026-12-16",
     false
    ]
   ]
@@ -26524,6 +26544,38 @@
    "steering wheel transition trend": [],
    "what is steering wheel transition trend": [],
    "what is the steering wheel transition trend": []
+  },
+  "history": [
+   [
+    "2026-12-16",
+    false
+   ]
+  ]
+ },
+ "what-is-the-theater-going-insane-trend": {
+  "time": "2026-12-16T18:52:38+00:00",
+  "query": "what is the theater going insane trend",
+  "in_suggest": false,
+  "suggest": {
+   "theater going insane trend": [],
+   "what is theater going insane trend": [],
+   "what is the theater going insane trend": []
+  },
+  "history": [
+   [
+    "2026-12-16",
+    false
+   ]
+  ]
+ },
+ "what-is-the-unicorn-toothpaste-trend": {
+  "time": "2026-12-16T18:52:39+00:00",
+  "query": "what is the unicorn toothpaste trend",
+  "in_suggest": false,
+  "suggest": {
+   "unicorn toothpaste trend": [],
+   "what is unicorn toothpaste trend": [],
+   "what is the unicorn toothpaste trend": []
   },
   "history": [
    [
