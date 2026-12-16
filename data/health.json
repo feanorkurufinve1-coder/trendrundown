@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-16T01:47:19+00:00",
+ "checked": "2026-12-16T02:51:07+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -185,7 +185,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-22",
-   "at": "2026-12-15T20:47:17+00:00",
+   "at": "2026-12-16T02:51:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -197,7 +197,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-29",
-   "at": "2026-12-15T20:47:10+00:00",
+   "at": "2026-12-16T02:50:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -221,7 +221,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-06",
-   "at": "2026-12-15T20:47:23+00:00",
+   "at": "2026-12-16T02:51:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -281,7 +281,7 @@
   },
   {
    "url": "/x/is-the-zombie-apocalypse-real",
-   "at": "2026-12-15T20:46:57+00:00",
+   "at": "2026-12-16T02:50:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -628,6 +628,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-patrick-rabbit-meme",
+   "at": "2026-12-16T02:50:30+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-ram-altman-meme",
    "at": "2026-12-15T23:16:58+00:00",
    "verdict": "NEUTRAL",
@@ -761,7 +773,7 @@
   },
   {
    "url": "/x/why-are-people-heading-to-cinemas-in-cat-ears",
-   "at": "2026-12-15T20:33:32+00:00",
+   "at": "2026-12-16T02:50:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1013,9 +1025,9 @@
   },
   {
    "url": "/x/why-is-everyone-commenting-washington",
-   "at": "2026-12-15T20:47:04+00:00",
+   "at": "2026-12-16T02:50:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1081,8 +1093,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 59,
+  "URL is unknown to Google": 61,
   "Crawled - currently not indexed": 16,
-  "Discovered - currently not indexed": 10
+  "Discovered - currently not indexed": 9
  }
 }
