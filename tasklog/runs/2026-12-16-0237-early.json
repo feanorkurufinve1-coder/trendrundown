@@ -1,0 +1,161 @@
+{
+ "time": "2026-12-16T02:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-16T00:06:30+00:00",
+ "looked_at": [
+  {
+   "subject": "patrick rabbit / petryk kapustochka",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: meme.com 3.12, есть запись KYM (дату не проверил, страница не открылась), украинские СМИ 9–15.12; крупных СМИ США в поиске не видел. 10.12 мы отбросили его как weak («в радаре запросов нет») — ошибка: сейчас есть ремикс и танец, MakeViral насчитал 288 тыс. видео за 10 дней (проверить независимо не удалось). В радаре сигнала нет и сейчас, рамки radar нет. Автор — ребёнок: имя и здоровье не упоминаем",
+   "slug": "what-is-the-patrick-rabbit-meme"
+  },
+  {
+   "subject": "uh i wore a tie (grinch)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "поздний: KYM, meme.com 3.12, Pop Creep; лимит поздних занят. Поставил в подборку мемов; можно взять отдельной страницей до Рождества"
+  },
+  {
+   "subject": "i'm with you slow motion (avril lavigne)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Virlo: 175 авторов, +103%, но уже объяснили meme.com, New Engen, On4t; лимит поздних занят; в подборке TikTok дополнил"
+  },
+  {
+   "subject": "i can't be nikki / who's that soft launch / she say do you love me / sweater on december 3rd / drill 'em down / we'll feed you when / christmas dances",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: все угасают или в архиве"
+  },
+  {
+   "subject": "copy the monkey challenge",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "только New Engen; других объяснений и цифр не нашёл"
+  },
+  {
+   "subject": "what is the winner of the voice get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "9 вариантов, +7; сотрудники местного телеканала"
+  },
+  {
+   "subject": "what does john ramsey do now",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди, уголовное дело"
+  },
+  {
+   "subject": "why is everyone cancelling justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек"
+  },
+  {
+   "subject": "why are people talking about buckets",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "+3 за сутки, страница вышла 15.12",
+   "slug": "why-is-everyone-talking-about-buckets"
+  },
+  {
+   "subject": "hemp / thc / infinite token / amazon return / aikman–buck / two hearts gta 6 / avengers / meteor shower / gollum / openai skydive / deltarune",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, игры, кино, спорт, товары; заново не проверял"
+  },
+  {
+   "subject": "alan jackson / ozempic / bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "болезни, тело, травля"
+  },
+  {
+   "subject": "tiktok trend dance",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "танец Wimpy Kid, KYM; уже в подборке мемов"
+  },
+  {
+   "subject": "liberty biberty / herpes / bruce willis / ella langley / free cuba / timberlake / zone 2 / new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "реклама, здоровье, слухи о людях, политика; new chatgpt — чёрно-белое фото, есть страница; заново не проверял"
+  },
+  {
+   "subject": "why is everyone saying i am jane doe",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "кампания вокруг дела о насилии"
+  },
+  {
+   "subject": "what does furniture and eight have in common",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова ничего не дал"
+  },
+  {
+   "subject": "viral word game",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск ничего конкретного не показал"
+  },
+  {
+   "subject": "viral mono / wreath salad / ufo burger / tote bags / fobo",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одиночные подсказки, поиском не проверял"
+  },
+  {
+   "subject": "huzz / metal / hitter / whip / birdcage / slinky / snow squall / t-shirt / 5 letter words / ufc rankings",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "старый сленг, словарь, кроссворды, погода, спорт"
+  },
+  {
+   "subject": "g20 mar a lago / lillard / warwick / marsden / charleston shooting / jaguars",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "политика, знаменитости, новости, спорт"
+  }
+ ],
+ "today": [
+  "viral bucket (bucket 2)",
+  "patrick rabbit",
+  "don't ever tell her she's too large",
+  "internet will shut down in 42 hours",
+  "no christmas in 2026",
+  "losing our baby faces together",
+  "tell me baby do you recognize me",
+  "larping chess",
+  "viral black and white photo",
+  "seaport cheese wheel scandal"
+ ]
+}
