@@ -1,0 +1,53 @@
+{
+ "subject": "Google headbop trend",
+ "kind": "term",
+ "trend": true,
+ "query": "what is the google headbop trend",
+ "title": "What is the Google headbop trend? AI cartoons that nod to the beat",
+ "answer": "The \"Google headbop\" is a December 2026 TikTok trend in which people upload a picture of a character, pet or friend to Google's AI Mode and ask for a \"vector animation\" of it bopping its head to a beat. They screen-record the result and add music, usually a bass-heavy phonk track.",
+ "body": "What you see in the videos: a flat, cartoon-style character on a dark background, shoulders still, head nodding hard on every beat. Underneath there are often sliders for things like tempo and bounce, because Google's AI builds a small interactive animation rather than a finished video. Moving the sliders on camera has become part of the show. A typical caption would be \"I gave Google my cat and it gave me a DJ.\"\n\nHow people make one: they sign in to Google, open AI Mode, attach a clear picture and type a short request for an interactive vector animation of the character doing a headbop. There is no download button, so they record the screen, crop the clip and add a sound in TikTok or CapCut. Results vary from try to try. Sometimes the AI answers with a block of code instead of a picture that moves; guides suggest choosing the Canvas option or asking for an \"interactive visual\" instead. AI Mode isn't offered to every account or in every country.\n\nWhere it came from: headbop edits are older than the Google version. Anime fans have made them by hand for years, moving a cut-out head frame by frame, and the look came back this fall with rows of fighter jets and meme cats nodding in a line. The Google shortcut is much newer. The earliest post that one guide could find is a tutorial from Dec. 12, 2026, and by Dec. 14 the most-watched clip it found had about 1.3 million views. It isn't clear who had the idea first, and the trend is so new that the style may still change.\n\nNot everyone is a fan: some animators say the AI versions can't match hand-made edits, so it's fair to label yours as AI-made. Also use only pictures of yourself or of people who agree, and be careful with look-alike \"headbop maker\" sites that ask for payment. They aren't run by Google.",
+ "in_the_news": "Tutorials for the Google headbop began spreading on TikTok on Dec. 12, 2026, and copies and \"headbop maker\" websites followed within days.",
+ "faq": [
+  {
+   "q": "How do you make a Google headbop?",
+   "a": "Sign in to Google, open AI Mode, upload one clear picture and ask for an interactive vector animation of the character bopping its head to a beat. Then screen-record the result, crop it and add a sound in TikTok or CapCut."
+  },
+  {
+   "q": "Why does Google give me code instead of a headbop animation?",
+   "a": "AI Mode sometimes writes out the code of the animation without running it. Guides suggest choosing Canvas, asking for an \"interactive visual,\" and checking that you are signed in with English as your language."
+  },
+  {
+   "q": "What song is used for the headbop trend?",
+   "a": "There is no single song. Most clips use slowed phonk or Brazilian funk with a heavy, steady beat. Google's animation has no sound, so creators add it themselves."
+  },
+  {
+   "q": "Is the Google headbop an official Google feature?",
+   "a": "No. It is a trick people found for Google's AI Mode, not a tool that Google released under that name."
+  }
+ ],
+ "links": [
+  [
+   "Atlas Cloud",
+   "How to Make the Google Headbop: 1 Prompt, No Editing App",
+   "https://www.atlascloud.ai/blog/tips/google-headbop"
+  ],
+  [
+   "Headbop.me",
+   "Google AI Headbop: The Prompt, the Steps and a Free Maker",
+   "https://headbop.me/google-ai-headbop"
+  ],
+  [
+   "MakeViral",
+   "Headbop AI Trend (history of the format)",
+   "https://www.makeviral.ai/templates/headbop-ai-trend"
+  ],
+  [
+   "TikTok",
+   "Google interactive vector animation trend: tutorial",
+   "https://www.tiktok.com/@jitendrakumarpuri7/video/7718838271287102733"
+  ]
+ ],
+ "image_prompt": "A single pair of plain black headphones resting on an empty purple tabletop with soft colorful sound waves curving around them, soft illustrated style",
+ "made": "2026-12-16T14:09:15Z",
+ "first": "2026-12-16T14:09:15Z"
+}

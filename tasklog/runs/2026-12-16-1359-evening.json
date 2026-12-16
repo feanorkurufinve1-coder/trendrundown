@@ -1,0 +1,171 @@
+{
+ "time": "2026-12-16T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-16T12:06:42+00:00",
+ "looked_at": [
+  {
+   "subject": "google headbop / google vector animation",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "первые ролики 12.12; объясняют пока только сайты ИИ-инструментов, KYM и крупных СМИ в поиске нет. В радаре сигнала нет, рамки radar нет. Нашёл случайно по хэштегам в выдаче про другой тренд",
+   "slug": "what-is-the-google-headbop-trend"
+  },
+  {
+   "subject": "steering wheel AI transition (teri shoshon mein)",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 37 авторов против 0; есть только сайты ИИ-шаблонов, KYM/СМИ нет. Утром отложен как limit. В радаре сигнала нет",
+   "slug": "what-is-the-steering-wheel-transition-trend"
+  },
+  {
+   "subject": "обзор среды 14–16.12",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "6 трендов с понедельника",
+   "slug": "internet-trends-this-week-2026-12-16"
+  },
+  {
+   "subject": "punch — meme of the year (meme.com)",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "Inquirer 16.12; добавил в мемы года, победителя Know Your Meme ещё нет",
+   "slug": "biggest-memes-of-2026"
+  },
+  {
+   "subject": "what does the voice winner get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "8 вариантов, +6; телешоу"
+  },
+  {
+   "subject": "what is the plot of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "фильм; мем с репликой уже есть отдельной страницей"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "what does bgc mean in the grinch meme",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "3 варианта, +2; ещё три поиска расшифровку не дали. Проверить снова — похоже на настоящий мем"
+  },
+  {
+   "subject": "viral (kids) christmas program video",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "4 варианта за 14–16.12; поиск показывает ролик, где ребёнка пинают на школьном концерте: несовершеннолетние. Точно ли это он — не подтвердил"
+  },
+  {
+   "subject": "navibug my friend confessed",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "kym_new; спор вокруг ориентации и личных отношений блогера"
+  },
+  {
+   "subject": "uh i wore a tie (grinch)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "поздний (KYM, meme.com); свежих подсказок в радаре нет, пик — начало декабря; есть в подборке мемов"
+  },
+  {
+   "subject": "ahh almost almost",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM и Mashable ещё в ноябре; в радаре запросов нет"
+  },
+  {
+   "subject": "what is the gingerbread code",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова ничего не дал"
+  },
+  {
+   "subject": "viral explainers claude",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск ничего конкретного не показал"
+  },
+  {
+   "subject": "viral tote bag trend",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "товары"
+  },
+  {
+   "subject": "is the infinite token real",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "слух Fortnite, СМИ разобрали 9–10.12; growth -2"
+  },
+  {
+   "subject": "why is everyone saying goodbye fortnite",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "herpes / kelly clarkson / bruce willis / ella langley / free cuba / timberlake / bucky irving / jeremiah smith",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слухи о людях, политика, спорт; заново не проверял"
+  },
+  {
+   "subject": "new chatgpt / zone 2 / chipotle",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "чёрно-белое фото уже есть; спорт; бренд"
+  },
+  {
+   "subject": "hemp / thc / john ramsey / gollum / ios 27.3 / meteor shower / ozempic / bullying / snow squall / deltarune / national park / amazon",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, новости, кино, софт, погода, тело, травля"
+  },
+  {
+   "subject": "boycott xbox / lobster salad",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "бойкот бренда; lobster salad — есть страница"
+  }
+ ],
+ "today": [
+  "google headbop",
+  "steering wheel transition",
+  "viral bucket (bucket 2)",
+  "doomsday you like that",
+  "eye trend",
+  "patrick rabbit",
+  "don't ever tell her she's too large",
+  "no christmas in 2026",
+  "viral black and white photo",
+  "larping chess"
+ ]
+}
