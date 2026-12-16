@@ -1,0 +1,154 @@
+{
+ "time": "2026-12-16T22:46:20Z",
+ "task": "early",
+ "radar_made": "2026-12-16T20:06:41+00:00",
+ "looked_at": [
+  {
+   "subject": "17 products / he has no idea I'm wearing 17 products",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 178 авторов против 0; объясняет только meme.com (16.12), KYM и СМИ в поиске не видел. Сами видео не открылись; в радаре сигнала нет, рамки radar нет",
+   "slug": "what-is-the-17-products-trend-on-tiktok"
+  },
+  {
+   "subject": "driver take me to chanel",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 50 авторов против 3, 97 млн просмотров; других объяснений нового формата не видел. Чей голос в звуке — не подтверждено, так и написано. В радаре сигнала нет",
+   "slug": "what-is-the-driver-take-me-to-chanel-trend"
+  },
+  {
+   "subject": "evil gotham chess",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "есть запись KYM (не открылась) и meme.com 15.12; взлёт 8–11.12, запросов в радаре нет. Поставил в подборку мемов"
+  },
+  {
+   "subject": "sent for a hotdog / mija regalame un besito / tricycle crashes into a tree",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "ИИ-шаблоны 15–16.12 с сайта шаблонов, 27–35 роликов в сутки; поиск по hotdog объяснения не дал, остальные не искал"
+  },
+  {
+   "subject": "leaving my old self in 2026",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "28 ИИ-роликов в сутки; взял более сильные, можно взять ближе к Новому году"
+  },
+  {
+   "subject": "what does the voice winner get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "what is the plot of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "фильм и отзывы; мем с репликой уже есть"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "why is everyone saying goodbye fortnite",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "6 вариантов, +5; сюжет смешанный (GTA 6, футболист), про Fortnite есть страница"
+  },
+  {
+   "subject": "what does bgc mean in the grinch meme",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "3 варианта, +2; ещё один поиск расшифровку не дал. Проверить снова"
+  },
+  {
+   "subject": "why are people saying robert pattinson is vessel",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по-прежнему одна подсказка; фанатская догадка о реальном человеке, свежих обсуждений не нашёл"
+  },
+  {
+   "subject": "what is the flat strip on a towel for",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "бытовой вопрос, СМИ объяснили ещё в 2025"
+  },
+  {
+   "subject": "hemp / thc / infinite token / gollum / ios 27.3 / amazon return / meteor shower / jjk edit / la cascara motel / richest girl",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, игры, кино, софт; заново не проверял"
+  },
+  {
+   "subject": "john ramsey / justin timberlake / bucky irving",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "ozempic / bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "тело, травля"
+  },
+  {
+   "subject": "herpes / kelly clarkson / bruce willis / ella langley / free cuba / timberlake / bucky irving / jeremiah smith / zone 2",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слухи о людях, политика, спорт; заново не проверял"
+  },
+  {
+   "subject": "tote bag / chipotle / werwulf / new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "товары, бренд, кино; чёрно-белое фото уже есть"
+  },
+  {
+   "subject": "joe judge / anthony mackie / willem dafoe / e jean carroll / bucky irving / mary moriarty / obama crimea / west ashley / nancy mace / sean tucker",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, новости, политика, спорт"
+  },
+  {
+   "subject": "ach / iep / bmi / tapir / wayne's / esquire / oscars shortlist",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сокращения, словарь, кино"
+  }
+ ],
+ "today": [
+  "theater going insane",
+  "17 products",
+  "unicorn toothpaste",
+  "doomsday you like that",
+  "google headbop",
+  "eye trend",
+  "driver take me to chanel",
+  "blue bucket",
+  "don't ever tell her she's too large",
+  "black and white photo"
+ ]
+}
