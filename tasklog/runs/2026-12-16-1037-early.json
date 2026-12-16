@@ -1,0 +1,155 @@
+{
+ "time": "2026-12-16T10:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-16T08:24:39+00:00",
+ "looked_at": [
+  {
+   "subject": "eye trend (help me / he's cute / he's annoying)",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Virlo: 188 авторов за неделю против 1; других объяснений поиск не показал, KYM открыть не удалось. Источник по сути один — Virlo, сами видео не открылись; в радаре сигнала нет",
+   "slug": "what-is-the-eye-trend-on-tiktok"
+  },
+  {
+   "subject": "doomsday you like that / not really (Downey–Paltrow)",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: indy100 и Geo 14.12, Comic Sands 15.12; KYM в поиске не видел. Растёт: 211 авторов за неделю против 0, пик пока 14.12. В радаре сигнала именно про эту фразу нет, рамки radar нет",
+   "slug": "what-is-the-doomsday-you-like-that-trend"
+  },
+  {
+   "subject": "what does the voice winner get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "10 вариантов, +6; сотрудники местного телеканала"
+  },
+  {
+   "subject": "what does bgc mean in the grinch",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "3 варианта, +2, есть вариант «…grinch meme»; два поиска расшифровку не дали. Проверить ещё раз в следующих запусках"
+  },
+  {
+   "subject": "why are people saying doomsday is bad",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "5 вариантов, +3; отзывы о фильме, не мем"
+  },
+  {
+   "subject": "what is the gingerbread code",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "подсказка YouTube 16.12; один поиск ничего не дал"
+  },
+  {
+   "subject": "what is a chicken marriage",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова показал только рецепт marry me chicken"
+  },
+  {
+   "subject": "hemp / thc / infinite token / gollum / ios 27.3 / amazon return / meteor shower / aikman–buck / national park / deltarune",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, игры, кино, софт, спорт; заново не проверял"
+  },
+  {
+   "subject": "john ramsey / justin timberlake",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "ozempic / bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "тело, травля"
+  },
+  {
+   "subject": "new trend jjk edit",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "2 варианта, поиском не проверял"
+  },
+  {
+   "subject": "tiktok trend dance",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "танец Wimpy Kid, KYM; уже в подборке мемов"
+  },
+  {
+   "subject": "herpes / kelly clarkson / bruce willis / ella langley / free cuba / timberlake / zone 2 / bucky irving / chipotle / tote bag / avengers doomsday / new chatgpt",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "здоровье, слухи о людях, политика; tote bag — товар, chipotle — бренд, avengers — кино, new chatgpt — чёрно-белое фото, есть страница; заново не проверял"
+  },
+  {
+   "subject": "kevin hart the rock / marchand / charleston shooting / mar a lago / obama crimea / jensen huang / unt football",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, новости, политика, спорт"
+  },
+  {
+   "subject": "luke 15",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия"
+  },
+  {
+   "subject": "snow squall / mcu / 5 letter words / planet fitness / hitter / kgb / whip / ufc / hail mary / esquire / birdcage / afire / slinky / black panther",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "погода, сокращения, старый сленг, кино, кроссворды"
+  },
+  {
+   "subject": "steering wheel ai transition",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "Virlo: 37 авторов; страница не открылась"
+  },
+  {
+   "subject": "punch the monkey — мем года meme.com",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "meme.com поставил Punch на 1-е место; страницу не дополнял — вечернему заданию в итоги года",
+   "slug": "what-happened-to-punch-the-monkey"
+  }
+ ],
+ "today": [
+  "viral bucket (bucket 2)",
+  "doomsday you like that",
+  "eye trend",
+  "patrick rabbit",
+  "don't ever tell her she's too large",
+  "tell me baby do you recognize me",
+  "losing our baby faces together",
+  "no christmas in 2026",
+  "viral black and white photo",
+  "larping chess"
+ ]
+}
