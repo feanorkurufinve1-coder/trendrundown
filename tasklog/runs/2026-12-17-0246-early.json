@@ -1,0 +1,163 @@
+{
+ "time": "2026-12-17T02:46:51Z",
+ "task": "early",
+ "radar_made": "2026-12-17T00:07:39+00:00",
+ "looked_at": [
+  {
+   "subject": "i want a hamburger please sir",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "нашёл в списке TrendTemplate: 23 аккаунта и 540 тыс. просмотров за сутки; объясняют только сайты ИИ-шаблонов, KYM и СМИ в поиске не видел. Видео не открылись; в радаре сигнала нет, рамки radar нет",
+   "slug": "what-is-the-i-want-a-hamburger-please-sir-meme"
+  },
+  {
+   "subject": "leaving my old self in 2026",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "28 аккаунтов в сутки, шаблон использован 73 тыс. раз к 14.12; объясняют только сайты шаблонов. В радаре сигнала нет",
+   "slug": "what-is-the-leaving-my-old-self-in-2026-trend"
+  },
+  {
+   "subject": "ai saberspark raised fist",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "новая заявка KYM (kym_new), страница не открылась, TikTok и X тоже; ИИ-картинка реального ютубера. Проверить снова"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "161 автор за неделю, но в звуке мат, а за текущую неделю постов уже меньше (54 против 63); есть meme.com"
+  },
+  {
+   "subject": "avril lavigne i'm with you slow motion",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "объяснили Yahoo/Parade 15.12, meme.com, New Engen; в радаре сигнала нет, счёт текущей недели уже падает"
+  },
+  {
+   "subject": "sicnorp",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM, meme.com, ThePrint 12.12; разобран внутри страницы Third Option Theory",
+   "slug": "what-is-third-option-theory"
+  },
+  {
+   "subject": "sent for a hotdog / tricycle crash / mija regalame un besito / rainbow breath",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "ИИ-шаблоны, взял более понятные"
+  },
+  {
+   "subject": "what does the voice winner get",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "what is the plot of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "фильм и отзывы; мем с репликой уже есть"
+  },
+  {
+   "subject": "why is everyone saying goodbye fortnite",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "+5, сюжет смешанный; про Fortnite есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "what does bgc mean in the grinch",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "3 варианта, +2; ещё один поиск расшифровку не дал"
+  },
+  {
+   "subject": "why are people saying robert pattinson is vessel",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одна подсказка, догадка о реальном человеке; заново не проверял"
+  },
+  {
+   "subject": "why is everyone saying keys keys keys / la cascara motel / richest girl / jjk edit / gollum / dune / amazon return / happy meal / thc",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игры, кино, товары, законы; заново не проверял"
+  },
+  {
+   "subject": "john ramsey / justin timberlake / bucky irving",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "ozempic / bring back bullying / yellow phlegm",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "тело, травля, здоровье"
+  },
+  {
+   "subject": "kelly clarkson / timberlake / jeremiah smith / bucky irving",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "слухи о людях, спорт"
+  },
+  {
+   "subject": "chipotle / tote bag / werwulf",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, товары, кино"
+  },
+  {
+   "subject": "e jean carroll / olivia quinn / kim yo jong / joe judge / tiffany henyard / willem dafoe / obama crimea / lyondellbasell / sean tucker",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, новости, политика, спорт"
+  },
+  {
+   "subject": "survivor / tapir / wayne's / seeds / reseed / edible arrangements / galileo / esquire / doomsday / dune 3",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "расписание, словарь, бизнес, кино"
+  }
+ ],
+ "today": [
+  "theater going insane",
+  "i want a hamburger please sir",
+  "17 products",
+  "doomsday you like that",
+  "leaving my old self in 2026",
+  "eye trend",
+  "driver take me to chanel",
+  "blue bucket",
+  "don't ever tell her she's too large",
+  "black and white photo"
+ ]
+}
