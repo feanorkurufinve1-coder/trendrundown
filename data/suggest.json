@@ -26558,7 +26558,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-16T14:11:45+00:00",
+  "time": "2026-12-17T14:13:36+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -26566,11 +26566,13 @@
    "what is internet trends, dec. 14–16, 2026": [],
    "what's trending on the internet this week": [
     "trending on the internet this week",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "whats trending right now"
    ],
    "what's trending internet this week": [
     "what is trending online this week",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "what's trending on tv right now"
    ]
@@ -26579,11 +26581,15 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-16T14:11:46+00:00",
+  "time": "2026-12-17T14:13:38+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
@@ -26595,11 +26601,15 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-16T14:11:48+00:00",
+  "time": "2026-12-17T14:13:41+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -26610,6 +26620,10 @@
   "history": [
    [
     "2026-12-16",
+    false
+   ],
+   [
+    "2026-12-17",
     false
    ]
   ]
@@ -26782,6 +26796,76 @@
    [
     "2026-12-17",
     true
+   ]
+  ]
+ },
+ "what-does-24-25-26-mean": {
+  "time": "2026-12-17T14:13:37+00:00",
+  "query": "what does 24/25/26 mean",
+  "in_suggest": true,
+  "suggest": {
+   "24/25/26": [
+    "= 0.0369230769",
+    "24/25/26",
+    "24/25/26 date"
+   ],
+   "what is 24/25/26": [
+    "= 0.0369230769"
+   ],
+   "what does 24/25/26 mean": [
+    "what does 24/25/26 mean",
+    "what does luke 24 25 26 mean",
+    "what does matthew 25 24-26 mean",
+    "what does proverbs 26 24-25 mean",
+    "what does 26 26 26 mean"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-17",
+    true
+   ]
+  ]
+ },
+ "what-is-the-jingle-bell-brazil-dance": {
+  "time": "2026-12-17T14:13:39+00:00",
+  "query": "what is the jingle bell brazil dance",
+  "in_suggest": true,
+  "suggest": {
+   "jingle bell brazil dance": [
+    "jingle bell brazil dance",
+    "jingle bell rock brazil dance"
+   ],
+   "what is jingle bell brazil dance": [
+    "jingle bell brazil dance",
+    "what are brazilian dances",
+    "what is jingle dress dancing",
+    "what is the national dance of brazil",
+    "origin of the jingle dress dance",
+    "what is brazilian dance called"
+   ],
+   "what is the jingle bell brazil dance": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    true
+   ]
+  ]
+ },
+ "what-is-the-rainbow-breath-trend": {
+  "time": "2026-12-17T14:13:40+00:00",
+  "query": "what is the rainbow breath trend",
+  "in_suggest": false,
+  "suggest": {
+   "rainbow breath trend": [],
+   "what is rainbow breath trend": [],
+   "what is the rainbow breath trend": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    false
    ]
   ]
  }
