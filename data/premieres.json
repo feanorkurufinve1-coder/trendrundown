@@ -1,20 +1,7 @@
 {
- "made": "2026-12-16T17:03:22+00:00",
+ "made": "2026-12-17T05:17:44+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-16",
-   "show": "Beast Games",
-   "season": 3,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "Prime Video",
-   "premiered": "2024-12-19",
-   "summary": "From the groundbreaking mind of MrBeast comes a new, record-breaking competition series. A staggering 1,000 players compete in nail-biting, physical, mental, and social challenges, for a chance to win a whopping $5 million dollar cash prize. Week by week, players will use their strength and wit to stay in the game, with the hope of being the multi-million-dollar winner.",
-   "url": "https://www.tvmaze.com/shows/75430/beast-games",
-   "official": "https://www.amazon.com/Beast-Games-Season-1/dp/B0CZ7S3N9Y"
-  },
   {
    "date": "2026-12-17",
    "show": "Unaccustomed Earth",
@@ -430,6 +417,79 @@
    "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
    "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
    "official": "https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404"
+  },
+  {
+   "date": "2026-12-31",
+   "show": "The Day",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "network": "Paramount+",
+   "premiered": "2026-12-31",
+   "summary": "The Day is a propulsive edge-of-your-seat thriller unfolding across a single, gripping day. When police stumble across a bank robbery mid-heist, the criminals barricade themselves inside, and a terrifying siege begins.The series opens from the police perspective, led by hostage negotiator Sylvia \"Vox\" Voxley, as she battles time and rising pressure to save the hostages. But as the crisis hurtles t",
+   "url": "https://www.tvmaze.com/shows/91281/the-day",
+   "official": null
+  },
+  {
+   "date": "2026-12-31",
+   "show": "New Year's Eve Live with Anderson Cooper and Andy Cohen",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "CNN",
+   "premiered": "2001-12-31",
+   "summary": "New Year's Eve Live with Anderson Cooper and Andy Cohen is an annual program broadcast on CNN. It originates live from Times Square in New York City. It covers the traditional ball drop live, but also reports on other New Year's Eve celebrations across the country and around the world. It is a competing program to similar shows such as New Year's Rockin' Eve, All American New Year and New Year's E",
+   "url": "https://www.tvmaze.com/shows/11017/new-years-eve-live-with-anderson-cooper-and-andy-cohen",
+   "official": "https://www.cnncreativemarketing.com/project/cnn-new-years-eve/"
+  },
+  {
+   "date": "2026-12-31",
+   "show": "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "ABC",
+   "premiered": "1972-12-31",
+   "summary": "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest  is an annual television special that airs every New Year's Eve on ABC. The special broadcasts from New York City's Times Square, and prominently features coverage of its annual ball drop event, along with live and pre-recorded musical performances by popular musicians from Times Square and Hollywood, respectively. Its creator and namesake was",
+   "url": "https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest",
+   "official": "https://abc.com/shows/new-years-rockin-eve"
+  },
+  {
+   "date": "2026-12-31",
+   "show": "New Year's Eve Live: Nashville's Big Bash",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [
+    "Music"
+   ],
+   "network": "CBS",
+   "premiered": "2022-12-31",
+   "summary": "Originating from downtown Nashville across multiple locations, the star-studded special will be packed with high-energy performances celebrating the excitement and anticipation of a new year.Music City has built an outstanding reputation for throwing the most musical New Year's celebration and country's biggest party. The five-hour celebration features nearly 50 performances from locations across ",
+   "url": "https://www.tvmaze.com/shows/63875/new-years-eve-live-nashvilles-big-bash",
+   "official": null
+  },
+  {
+   "date": "2026-12-31",
+   "show": "A Toast to...",
+   "season": 2026,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [
+    "Family",
+    "Music"
+   ],
+   "network": "NBC",
+   "premiered": "2014-12-31",
+   "summary": "A Toast to... is a new NBC annual celebration of the past year that began airing in 2014. Kathie Lee Gifford and Hoda Kotb are kicking off the New Year's Eve celebration with \"A Toast to 2016!\" - the ultimate year-end look at the buzziest stories and events over the last twelve months. An all-star cast of celebrities recount the most talked about moments and mishaps that made for an unforgettable ",
+   "url": "https://www.tvmaze.com/shows/23457/a-toast-to",
+   "official": "https://www.nbcnews.com/dateline/video/sneak-peek-a-toast-to-2022-157930565950"
   }
  ]
 }
