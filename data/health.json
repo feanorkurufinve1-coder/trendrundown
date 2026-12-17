@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-17T20:47:16+00:00",
+ "checked": "2026-12-17T21:17:05+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -670,9 +670,9 @@
   },
   {
    "url": "/x/what-is-the-i-want-a-hamburger-please-sir-meme",
-   "at": "2026-12-17T15:02:07+00:00",
+   "at": "2026-12-17T21:16:59+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -718,9 +718,9 @@
   },
   {
    "url": "/x/what-is-the-leaving-my-old-self-in-2026-trend",
-   "at": "2026-12-17T15:02:14+00:00",
+   "at": "2026-12-17T21:17:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1302,9 +1302,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 70,
+  "URL is unknown to Google": 68,
   "Crawled - currently not indexed": 17,
-  "Discovered - currently not indexed": 16,
+  "Discovered - currently not indexed": 18,
   "error": 1
  }
 }
