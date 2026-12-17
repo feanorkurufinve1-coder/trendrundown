@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-17T10:32:25+00:00",
+ "checked": "2026-12-17T10:49:03+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -496,6 +496,18 @@
    "userCanonical": "https://trendrundown.com/x/what-is-the-2011-jupiter-incident"
   },
   {
+   "url": "/x/what-is-the-ai-saberspark-meme",
+   "at": "2026-12-17T10:48:57+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-born-from-culture-trend",
    "at": "2026-12-17T05:31:47+00:00",
    "verdict": "NEUTRAL",
@@ -560,6 +572,18 @@
    "at": "2026-12-17T05:17:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
+   "at": "2026-12-17T10:49:03+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1225,7 +1249,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 66,
+  "URL is unknown to Google": 68,
   "Crawled - currently not indexed": 17,
   "Discovered - currently not indexed": 14
  }
