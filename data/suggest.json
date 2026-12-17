@@ -26679,5 +26679,47 @@
     false
    ]
   ]
+ },
+ "what-is-the-i-want-a-hamburger-please-sir-meme": {
+  "time": "2026-12-17T02:48:31+00:00",
+  "query": "what is the i want a hamburger please sir meme",
+  "in_suggest": true,
+  "suggest": {
+   "\"i want a hamburger, please sir\" meme": [
+    "i want a hamburger please sir meme"
+   ],
+   "what is \"i want a hamburger, please sir\" meme": [
+    "i want a hamburger please sir meme"
+   ],
+   "what is the i want a hamburger please sir meme": [
+    "i want a hamburger please sir meme"
+   ],
+   "i want hamburger please sir meme": [
+    "i want a hamburger please sir meme"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-17",
+    true
+   ]
+  ]
+ },
+ "what-is-the-leaving-my-old-self-in-2026-trend": {
+  "time": "2026-12-17T02:48:32+00:00",
+  "query": "what is the leaving my old self in 2026 trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"leaving my old self in 2026\" trend": [],
+   "what is \"leaving my old self in 2026\" trend": [],
+   "what is the leaving my old self in 2026 trend": [],
+   "leaving my old self 2026 trend": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    false
+   ]
+  ]
  }
 }

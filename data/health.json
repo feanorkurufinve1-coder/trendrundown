@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-17T02:32:30+00:00",
+ "checked": "2026-12-17T02:48:29+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -640,6 +640,18 @@
    "userCanonical": "https://trendrundown.com/x/what-is-the-i-want-a-burger-hehe-meme"
   },
   {
+   "url": "/x/what-is-the-i-want-a-hamburger-please-sir-meme",
+   "at": "2026-12-17T02:48:23+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-jason-two-apples-meme",
    "at": "2026-12-16T21:32:49+00:00",
    "verdict": "NEUTRAL",
@@ -650,6 +662,18 @@
    "lastCrawlTime": "2026-12-04T15:22:02Z",
    "googleCanonical": "https://trendrundown.com/x/what-is-the-jason-two-apples-meme",
    "userCanonical": "https://trendrundown.com/x/what-is-the-jason-two-apples-meme"
+  },
+  {
+   "url": "/x/what-is-the-leaving-my-old-self-in-2026-trend",
+   "at": "2026-12-17T02:48:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
@@ -1201,7 +1225,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 72,
+  "URL is unknown to Google": 74,
   "Crawled - currently not indexed": 17,
   "Discovered - currently not indexed": 6
  }
