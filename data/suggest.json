@@ -25631,7 +25631,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-16T18:52:33+00:00",
+  "time": "2026-12-17T19:01:50+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -25684,11 +25684,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-16T18:52:35+00:00",
+  "time": "2026-12-17T19:01:51+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -25725,25 +25729,29 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-16T18:52:35+00:00",
+  "time": "2026-12-17T19:01:52+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
    "maxxing": [
     "maxxing",
     "maxxing meaning",
-    "maxxing or maxing",
-    "maxxing vs maxing",
     "maxxing word of the year",
     "maxxing trend",
     "maxxing peptides",
+    "maxxing or maxing",
     "maxxing definition",
     "maxxing meaning slang",
-    "maxxing meme"
+    "maxxing meme",
+    "maxxing peptide company"
    ],
    "what is maxxing": [
     "what is maxxing",
@@ -25786,11 +25794,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-16T18:52:40+00:00",
+  "time": "2026-12-17T19:01:56+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -25858,6 +25870,10 @@
    ],
    [
     "2026-12-16",
+    true
+   ],
+   [
+    "2026-12-17",
     true
    ]
   ]
@@ -26485,7 +26501,7 @@
   ]
  },
  "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
-  "time": "2026-12-16T18:52:37+00:00",
+  "time": "2026-12-17T19:01:53+00:00",
   "query": "what is the tell me baby do you recognize me trend",
   "in_suggest": false,
   "suggest": {
@@ -26501,6 +26517,10 @@
    ],
    [
     "2026-12-16",
+    false
+   ],
+   [
+    "2026-12-17",
     false
    ]
   ]
@@ -26728,7 +26748,7 @@
   ]
  },
  "what-is-the-theater-going-insane-trend": {
-  "time": "2026-12-16T18:52:38+00:00",
+  "time": "2026-12-17T19:01:54+00:00",
   "query": "what is the theater going insane trend",
   "in_suggest": false,
   "suggest": {
@@ -26740,11 +26760,15 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    false
    ]
   ]
  },
  "what-is-the-unicorn-toothpaste-trend": {
-  "time": "2026-12-16T18:52:39+00:00",
+  "time": "2026-12-17T19:01:55+00:00",
   "query": "what is the unicorn toothpaste trend",
   "in_suggest": false,
   "suggest": {
@@ -26755,6 +26779,10 @@
   "history": [
    [
     "2026-12-16",
+    false
+   ],
+   [
+    "2026-12-17",
     false
    ]
   ]
