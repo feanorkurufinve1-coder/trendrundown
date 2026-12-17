@@ -24837,21 +24837,21 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-16T15:18:55+00:00",
+  "time": "2026-12-17T15:32:24+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
    "the greeter in gilla": [
-    "the greeter in villa picture",
-    "the greeter in villa vr",
-    "the greeter in gilla image",
     "the greeter in gilla",
+    "the greeter in villa vr",
+    "the greeter in villa picture",
     "the greeter in gilla vr",
     "is the greeter in villa real",
     "is the greeter in villa vr real",
     "the greeter ghost in gilla",
     "is the greeter in villa real or fake",
-    "what is the greeter in gilla"
+    "what is the greeter in gilla",
+    "the greeter gilla photos"
    ],
    "what is the greeter in gilla": [
     "what is the greeter in gilla",
@@ -24866,14 +24866,15 @@
     "what is the image that the greeter shows in gilla"
    ],
    "greeter gilla": [
-    "greeter gila codes",
-    "greeter gila ghost",
-    "greeter gilla code",
-    "greeter gilla photo",
-    "greeter gilla sound",
     "greeter gilla ghost",
     "greeter gilla",
-    "greeter gilla image"
+    "greeter gila",
+    "greeter gilla sound",
+    "greeter gilla code",
+    "greeter gilla photo",
+    "greeter gilla girl",
+    "greeter gilla image",
+    "greeter gilla pictures"
    ]
   },
   "history": [
@@ -24924,11 +24925,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-16T15:18:53+00:00",
+  "time": "2026-12-17T15:32:21+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -24936,11 +24941,13 @@
    "what is internet trends, nov. 30–dec. 6, 2026": [],
    "what's trending on the internet this week": [
     "trending on the internet this week",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "whats trending right now"
    ],
    "what's trending internet this week": [
     "what is trending online this week",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "what's trending on tv right now"
    ]
@@ -24989,11 +24996,15 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-16T15:18:54+00:00",
+  "time": "2026-12-17T15:32:23+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -25061,6 +25072,10 @@
    ],
    [
     "2026-12-16",
+    true
+   ],
+   [
+    "2026-12-17",
     true
    ]
   ]
@@ -25203,11 +25218,13 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-16T15:18:56+00:00",
+  "time": "2026-12-17T15:32:25+00:00",
   "query": "what is the home alone ai trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "home alone ai trend": [],
+   "home alone ai trend": [
+    "home alone ai trend"
+   ],
    "what is home alone ai trend": [],
    "what is the home alone ai trend": []
   },
@@ -25247,6 +25264,10 @@
    [
     "2026-12-16",
     false
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
