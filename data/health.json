@@ -161,7 +161,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-17T14:48:03+00:00",
+   "at": "2026-12-17T21:01:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -173,7 +173,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-15",
-   "at": "2026-12-17T14:49:01+00:00",
+   "at": "2026-12-17T21:02:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -233,7 +233,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-09",
-   "at": "2026-12-17T14:48:16+00:00",
+   "at": "2026-12-17T21:02:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -257,7 +257,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-16",
-   "at": "2026-12-17T14:48:42+00:00",
+   "at": "2026-12-17T21:02:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -298,7 +298,7 @@
   },
   {
    "url": "/x/most-viral-moments-of-2026",
-   "at": "2026-12-17T14:47:57+00:00",
+   "at": "2026-12-17T21:01:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -394,7 +394,7 @@
   },
   {
    "url": "/x/what-does-merch-mean-in-slang",
-   "at": "2026-12-17T14:48:23+00:00",
+   "at": "2026-12-17T21:02:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -598,7 +598,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-gta-5-trend",
-   "at": "2026-12-17T14:48:29+00:00",
+   "at": "2026-12-17T21:02:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -610,7 +610,7 @@
   },
   {
    "url": "/x/what-is-the-google-headbop-trend",
-   "at": "2026-12-17T14:48:48+00:00",
+   "at": "2026-12-17T21:02:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -658,7 +658,7 @@
   },
   {
    "url": "/x/what-is-the-i-want-a-burger-hehe-meme",
-   "at": "2026-12-17T14:48:10+00:00",
+   "at": "2026-12-17T21:01:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -838,9 +838,9 @@
   },
   {
    "url": "/x/what-is-the-steering-wheel-transition-trend",
-   "at": "2026-12-17T14:48:55+00:00",
+   "at": "2026-12-17T21:02:40+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1066,7 +1066,7 @@
   },
   {
    "url": "/x/why-are-people-saying-hulk-is-on-dooms-side",
-   "at": "2026-12-17T14:48:35+00:00",
+   "at": "2026-12-17T21:02:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1302,9 +1302,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 69,
+  "URL is unknown to Google": 70,
   "Crawled - currently not indexed": 17,
-  "Discovered - currently not indexed": 17,
+  "Discovered - currently not indexed": 16,
   "error": 1
  }
 }

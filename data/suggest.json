@@ -24209,17 +24209,19 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-16T21:01:49+00:00",
+  "time": "2026-12-17T21:02:51+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
    "what's trending on the internet today": [
     "what's trending on the internet today",
+    "what's trending on the internet",
     "what's trending on tv right now",
     "what is trending in the market right now"
    ],
    "what is what's trending on the internet today": [
     "what is trending on the internet today",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "whats trending right now"
    ],
@@ -24227,16 +24229,13 @@
     "what's trending online today",
     "what's trending online today in the world",
     "what's trending on internet today",
+    "what's trending on the internet",
     "what is trending in the market right now",
     "what's trending on tv right now",
     "most popular thing on the internet right now"
    ]
   },
   "history": [
-   [
-    "2026-12-03",
-    true
-   ],
    [
     "2026-12-04",
     true
@@ -24288,11 +24287,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-16T21:01:45+00:00",
+  "time": "2026-12-17T21:02:48+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24335,10 +24338,6 @@
   },
   "history": [
    [
-    "2026-12-03",
-    true
-   ],
-   [
     "2026-12-04",
     true
    ],
@@ -24389,11 +24388,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-16T21:01:46+00:00",
+  "time": "2026-12-17T21:02:49+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24428,10 +24431,6 @@
   },
   "history": [
    [
-    "2026-12-03",
-    true
-   ],
-   [
     "2026-12-04",
     true
    ],
@@ -24482,11 +24481,15 @@
    [
     "2026-12-16",
     true
+   ],
+   [
+    "2026-12-17",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-16T21:01:47+00:00",
+  "time": "2026-12-17T21:02:50+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24522,10 +24525,6 @@
   },
   "history": [
    [
-    "2026-12-03",
-    true
-   ],
-   [
     "2026-12-04",
     true
    ],
@@ -24575,6 +24574,10 @@
    ],
    [
     "2026-12-16",
+    true
+   ],
+   [
+    "2026-12-17",
     true
    ]
   ]
