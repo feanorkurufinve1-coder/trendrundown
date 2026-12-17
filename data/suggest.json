@@ -26967,5 +26967,38 @@
     false
    ]
   ]
+ },
+ "what-is-the-la-bamba-subway-trend": {
+  "time": "2026-12-17T18:50:46+00:00",
+  "query": "what is the la bamba subway trend",
+  "in_suggest": false,
+  "suggest": {
+   "la bamba subway trend": [],
+   "what is la bamba subway trend": [],
+   "what is the la bamba subway trend": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    false
+   ]
+  ]
+ },
+ "what-is-the-sent-for-a-hotdog-trend": {
+  "time": "2026-12-17T18:50:48+00:00",
+  "query": "what is the sent for a hotdog trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"sent for a hotdog\" trend": [],
+   "what is \"sent for a hotdog\" trend": [],
+   "what is the sent for a hotdog trend": [],
+   "sent hotdog trend": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    false
+   ]
+  ]
  }
 }
