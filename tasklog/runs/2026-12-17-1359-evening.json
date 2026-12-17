@@ -1,0 +1,213 @@
+{
+ "time": "2026-12-17T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-17T12:07:00+00:00",
+ "looked_at": [
+  {
+   "subject": "what does 24/25/26 mean / christmas is 24 25 26",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "2 новые подсказки 16–17.12 в двух видах запросов, программа не собрала их в сюжет; объяснений, KYM и СМИ в поиске нет — первые",
+   "slug": "what-does-24-25-26-mean"
+  },
+  {
+   "subject": "jingle bell brazil dance",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: RouteNote 2.12, On4t 13.12 и сайты ИИ-шаблонов; KYM и крупных СМИ в поиске не видел. 49,9 тыс. новых видео в сутки (+2%), пик к праздникам. В радаре сигнала нет",
+   "slug": "what-is-the-jingle-bell-brazil-dance"
+  },
+  {
+   "subject": "rainbow breath / yo ho ho ho",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "ИИ-эффект с 6.12, раньше дважды отложен как limit; объясняют только сайты, продающие эффект, цифры их — в тексте так и сказано. В радаре сигнала нет",
+   "slug": "what-is-the-rainbow-breath-trend"
+  },
+  {
+   "subject": "why is everyone saying robert pattinson is everywhere",
+   "from": "new_phrases",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "2 новые подсказки 17.12; мем «берёт все роли» уже у KYM, дополнил нашу страницу",
+   "slug": "why-are-people-saying-robert-pattinson-is-gen-z"
+  },
+  {
+   "subject": "word of the year 2026 (Merriam-Webster: agency)",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "исправил нашу ошибку: сообщения 8.12 про doomscrolling оказались неверны, словарь 14.12 назвал agency (AP, X словаря)",
+   "slug": "what-is-the-word-of-the-year-2026"
+  },
+  {
+   "subject": "what is the ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет и отзывы о фильме; мем с репликой уже есть"
+  },
+  {
+   "subject": "what is doomsday rated",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "рейтинг фильма"
+  },
+  {
+   "subject": "why are people leaving wcco",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "сотрудники местного телеканала"
+  },
+  {
+   "subject": "what is the epstein transparency act",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "политика, уголовное дело"
+  },
+  {
+   "subject": "why is everyone cancelled justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек"
+  },
+  {
+   "subject": "why is everyone saying goodbye fortnite",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "сюжет смешанный (GTA 6, футболист); искал новый повод — только старое закрытие 5.12, страница есть"
+  },
+  {
+   "subject": "gen z slang dialect nyt",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кроссворд NYT"
+  },
+  {
+   "subject": "why are people talking about buckets",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница"
+  },
+  {
+   "subject": "what does bgc mean in the grinch",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "нашёл ролик TikTok 13.12 «With a… BGC», но он не открылся; расшифровки нет. Проверить снова"
+  },
+  {
+   "subject": "bicep heart",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "откровенный формат; к тому же KYM и Yahoo объяснили в ноябре"
+  },
+  {
+   "subject": "soy adicto al peligro / me dicen ponchito",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблон; тему корридо не проверил, возможна криминальная романтика"
+  },
+  {
+   "subject": "sent for a hotdog / mija regalame un besito",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова без объяснения"
+  },
+  {
+   "subject": "babydoll dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM уже объяснил; лимит поздних занят"
+  },
+  {
+   "subject": "wassup in a minute",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "с конца октября, 1,7 тыс. видео в сутки, спад"
+  },
+  {
+   "subject": "up house 600 balloons",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "трюк ютубера 11.12, Yahoo и Patch объяснили"
+  },
+  {
+   "subject": "what does it mean when a wine is hot gta 6",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "вопрос о прохождении игры"
+  },
+  {
+   "subject": "what does xl tg mean on a shirt",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск ничего не дал"
+  },
+  {
+   "subject": "is the bill gates letter real",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек, свежего разбора не нашёл"
+  },
+  {
+   "subject": "tiktok wrapped official",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "вопрос о сервисе; наши годовые страницы уже с итогами TikTok"
+  },
+  {
+   "subject": "chipotle / tote bag / werwulf",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, товары, кино"
+  },
+  {
+   "subject": "jeremiah smith / kelly clarkson / bucky irving / timberlake / jc chasez / vvs disband",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "the voice / john ramsey / gollum / thc / phlegm / ozempic / bullying / amazon return / krillion / fff / jjk edit",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ТВ, новости, кино, здоровье, игры; разобраны раньше, заново не проверял"
+  }
+ ],
+ "today": [
+  "24/25/26",
+  "jingle bell brazil dance",
+  "rainbow breath",
+  "doomsday you like that",
+  "theater going insane",
+  "i want a hamburger please sir",
+  "goodbye 2026 welcome 2027",
+  "blue bucket",
+  "she's too large",
+  "viral black and white photo"
+ ]
+}
