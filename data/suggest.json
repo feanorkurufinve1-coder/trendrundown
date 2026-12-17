@@ -27040,5 +27040,30 @@
     false
    ]
   ]
+ },
+ "why-is-everyone-boycotting-ferrero-rocher": {
+  "time": "2026-12-17T22:46:57+00:00",
+  "query": "why is everyone boycotting ferrero rocher",
+  "in_suggest": true,
+  "suggest": {
+   "ferrero rocher cat house boycott": [],
+   "what is ferrero rocher cat house boycott": [],
+   "why is everyone boycotting ferrero rocher": [
+    "why is everyone boycotting ferrero rocher",
+    "why are people boycotting ferrero rocher",
+    "is ferrero rocher overrated",
+    "why is ferrero rocher so addicting",
+    "what's wrong with ferrero rocher",
+    "why is ferrero rocher so popular",
+    "does ferrero rocher use child labor"
+   ],
+   "everyone boycotting ferrero rocher": []
+  },
+  "history": [
+   [
+    "2026-12-17",
+    true
+   ]
+  ]
  }
 }
