@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-17T06:32:21+00:00",
+ "checked": "2026-12-17T07:17:01+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-17T01:02:08+00:00",
+   "at": "2026-12-17T07:16:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-17T01:02:14+00:00",
+   "at": "2026-12-17T07:17:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -809,7 +809,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-17T01:02:01+00:00",
+   "at": "2026-12-17T07:16:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
