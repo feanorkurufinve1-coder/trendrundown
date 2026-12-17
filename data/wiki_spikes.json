@@ -1,175 +1,245 @@
 {
- "made": "2026-12-16T18:25:53+00:00",
- "day": "2026-12-15",
+ "made": "2026-12-17T03:32:27+00:00",
+ "day": "2026-12-16",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Avengers: Doomsday",
-   "views": 595017,
-   "before": 193043,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
-  },
-  {
-   "article": "King (2026 film)",
-   "views": 108216,
-   "before": 23744,
-   "ratio": 4.6,
-   "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
-  },
-  {
-   "article": "Raoni Metuktire",
-   "views": 85061,
-   "before": 9232,
-   "ratio": 9.2,
-   "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
-  },
-  {
-   "article": "Killing of Alex Pretti",
-   "views": 49919,
+   "article": "Ah Meng",
+   "views": 383741,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
   },
   {
-   "article": "Earth's inner core",
-   "views": 41737,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+   "article": "Anna's Archive",
+   "views": 174912,
+   "before": 55225,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
   },
   {
-   "article": "Lip plate",
-   "views": 40604,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lip_plate"
-  },
-  {
-   "article": "Trevor Lawrence",
-   "views": 38327,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
-  },
-  {
-   "article": "Mason Rudolph (American football)",
-   "views": 37316,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
-  },
-  {
-   "article": "Alan Cumming",
-   "views": 34289,
-   "before": 9152,
-   "ratio": 3.7,
-   "url": "https://en.wikipedia.org/wiki/Alan_Cumming"
-  },
-  {
-   "article": "Brian Eaton",
-   "views": 32015,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brian_Eaton"
-  },
-  {
-   "article": "Andrew Upton",
-   "views": 29920,
-   "before": 7700,
-   "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Andrew_Upton"
-  },
-  {
-   "article": "Abhay Verma",
-   "views": 29041,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Abhay_Verma"
-  },
-  {
-   "article": "Cream stew",
-   "views": 27972,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cream_stew"
-  },
-  {
-   "article": "The Voice (American TV series) season 30",
-   "views": 27591,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Voice_%28American_TV_series%29_season_30"
-  },
-  {
-   "article": "Zilla Fatu",
-   "views": 26442,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Zilla_Fatu"
-  },
-  {
-   "article": "Sherrod Brown",
-   "views": 23010,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sherrod_Brown"
-  },
-  {
-   "article": "Shivon Zilis",
-   "views": 22783,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shivon_Zilis"
-  },
-  {
-   "article": "Adolf Eichmann",
-   "views": 22549,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Adolf_Eichmann"
+   "article": "Avengers: Secret Wars",
+   "views": 163040,
+   "before": 53871,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
   },
   {
    "article": "Bucky Irving",
-   "views": 22320,
-   "before": null,
-   "ratio": null,
+   "views": 160013,
+   "before": 22320,
+   "ratio": 7.2,
    "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
   },
   {
-   "article": "Susan Buffett",
-   "views": 21455,
+   "article": "Anna Anderson",
+   "views": 61643,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Susan_Buffett"
+   "url": "https://en.wikipedia.org/wiki/Anna_Anderson"
   },
   {
-   "article": "Charlie Manby",
-   "views": 20864,
+   "article": "James McConnell (footballer, born 2004)",
+   "views": 54212,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Charlie_Manby"
+   "url": "https://en.wikipedia.org/wiki/James_McConnell_%28footballer%2C_born_2004%29"
   },
   {
-   "article": "Moon",
-   "views": 20772,
+   "article": "Magneto (film character)",
+   "views": 48920,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Moon"
+   "url": "https://en.wikipedia.org/wiki/Magneto_%28film_character%29"
   },
   {
-   "article": "Siddharth Anand",
-   "views": 20655,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Siddharth_Anand"
+   "article": "MacKenzie Scott",
+   "views": 46738,
+   "before": 10297,
+   "ratio": 4.5,
+   "url": "https://en.wikipedia.org/wiki/MacKenzie_Scott"
   },
   {
-   "article": "Only Murders in the Building season 6",
-   "views": 20510,
+   "article": "Miss Earth 2026",
+   "views": 42020,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building_season_6"
+   "url": "https://en.wikipedia.org/wiki/Miss_Earth_2026"
+  },
+  {
+   "article": "Humboldt Broncos bus crash",
+   "views": 41291,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Humboldt_Broncos_bus_crash"
+  },
+  {
+   "article": "Claudia Sheinbaum",
+   "views": 38940,
+   "before": 11838,
+   "ratio": 3.3,
+   "url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+  },
+  {
+   "article": "Lady Bird (film)",
+   "views": 38876,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Lady_Bird_%28film%29"
+  },
+  {
+   "article": "Trey Nyoni",
+   "views": 34047,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
+  },
+  {
+   "article": "Secret Wars",
+   "views": 33591,
+   "before": 7705,
+   "ratio": 4.4,
+   "url": "https://en.wikipedia.org/wiki/Secret_Wars"
+  },
+  {
+   "article": "Chris Jansing",
+   "views": 31250,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Chris_Jansing"
+  },
+  {
+   "article": "G. V. Prakash Kumar",
+   "views": 30991,
+   "before": 9258,
+   "ratio": 3.3,
+   "url": "https://en.wikipedia.org/wiki/G._V._Prakash_Kumar"
+  },
+  {
+   "article": "Peter Parker (2002 film series character)",
+   "views": 30859,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Peter_Parker_%282002_film_series_character%29"
+  },
+  {
+   "article": "Matheesha Pathirana",
+   "views": 30059,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Matheesha_Pathirana"
+  },
+  {
+   "article": "Sonny Baker",
+   "views": 29946,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sonny_Baker"
+  },
+  {
+   "article": "Pamela Smart",
+   "views": 29734,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pamela_Smart"
+  },
+  {
+   "article": "Bob Reynolds (Marvel Cinematic Universe)",
+   "views": 28444,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bob_Reynolds_%28Marvel_Cinematic_Universe%29"
+  },
+  {
+   "article": "Earth-828",
+   "views": 28374,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Earth-828"
+  },
+  {
+   "article": "Earth-10005",
+   "views": 27213,
+   "before": 7476,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Earth-10005"
+  },
+  {
+   "article": "Grand Duchess Anastasia Nikolaevna of Russia",
+   "views": 25826,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia"
+  },
+  {
+   "article": "FIFA Intercontinental Cup",
+   "views": 25401,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
+  },
+  {
+   "article": "Secret Wars (2015 comic book)",
+   "views": 25221,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Secret_Wars_%282015_comic_book%29"
+  },
+  {
+   "article": "Timothy Busfield",
+   "views": 23663,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Timothy_Busfield"
+  },
+  {
+   "article": "Spanish Legion",
+   "views": 23357,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Spanish_Legion"
+  },
+  {
+   "article": "Sandra Hüller",
+   "views": 23130,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sandra_H%C3%BCller"
+  },
+  {
+   "article": "Dan Lawrence",
+   "views": 21560,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dan_Lawrence"
+  },
+  {
+   "article": "Poll tax (Great Britain)",
+   "views": 21115,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Poll_tax_%28Great_Britain%29"
+  },
+  {
+   "article": "Jithu Madhavan",
+   "views": 20942,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jithu_Madhavan"
+  },
+  {
+   "article": "Scott Lang (Marvel Cinematic Universe)",
+   "views": 20371,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Scott_Lang_%28Marvel_Cinematic_Universe%29"
+  },
+  {
+   "article": "Gemma Hayter (darts player)",
+   "views": 20076,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gemma_Hayter_%28darts_player%29"
   }
  ]
 }
