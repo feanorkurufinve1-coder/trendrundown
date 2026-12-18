@@ -26880,7 +26880,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-17T02:48:31+00:00",
+  "time": "2026-12-18T02:54:36+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -26901,11 +26901,15 @@
    [
     "2026-12-17",
     true
+   ],
+   [
+    "2026-12-18",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-17T02:48:32+00:00",
+  "time": "2026-12-18T02:54:38+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -26917,6 +26921,10 @@
   "history": [
    [
     "2026-12-17",
+    false
+   ],
+   [
+    "2026-12-18",
     false
    ]
   ]
@@ -27087,6 +27095,23 @@
    [
     "2026-12-17",
     true
+   ]
+  ]
+ },
+ "what-is-the-please-stop-asking-santa-trend": {
+  "time": "2026-12-18T02:54:39+00:00",
+  "query": "what is the please stop asking santa trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"please stop asking santa\" trend": [],
+   "what is \"please stop asking santa\" trend": [],
+   "what is the please stop asking santa trend": [],
+   "please stop asking santa trend": []
+  },
+  "history": [
+   [
+    "2026-12-18",
+    false
    ]
   ]
  }
