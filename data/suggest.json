@@ -25304,7 +25304,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-17T14:49:03+00:00",
+  "time": "2026-12-18T15:02:15+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25359,25 +25359,29 @@
    [
     "2026-12-17",
     false
+   ],
+   [
+    "2026-12-18",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-17T14:49:06+00:00",
+  "time": "2026-12-18T15:02:18+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
-    "merch",
+    "merchant marine academy",
     "merchandise",
+    "merch",
     "merchant",
-    "merchants credit association",
+    "merchant of venice",
+    "merchant plaza",
+    "merchant seaman",
     "merchandiser jobs",
-    "merchants credit",
-    "merchants craft soda",
-    "mercantile",
-    "merchant of venice"
+    "merchants favor wow forever"
    ],
    "what is merch": [
     "what is merchandising",
@@ -25389,7 +25393,7 @@
     "what is merchants favor in wow forever",
     "what is merchant mariner credentialing",
     "what is merchant banking",
-    "what is merchandise associate"
+    "what is merchant fee"
    ],
    "what does merch mean in slang": [
     "what does merch mean in slang",
@@ -25451,6 +25455,10 @@
    ],
    [
     "2026-12-17",
+    true
+   ],
+   [
+    "2026-12-18",
     true
    ]
   ]
@@ -25535,7 +25543,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-17T14:49:09+00:00",
+  "time": "2026-12-18T15:02:21+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": false,
   "suggest": {
@@ -25546,10 +25554,10 @@
     "panem today panem tomorrow panem forever reference",
     "panem today panem tomorrow panem forever origin",
     "panem today panem tomorrow panem forever segregation",
+    "panem today panem tomorrow panem forever meme",
     "panem today panem tomorrow panem forever katniss",
-    "panem today panem tomorrow panem forever scene",
-    "panem today panem tomorrow panem forever clip",
-    "panem today panem tomorrow panem forever context"
+    "panem today panem tomorrow panem forever meaning origin",
+    "panem today panem tomorrow panem forever scene"
    ],
    "what is panem today, panem tomorrow, panem forever": [
     "panem today panem tomorrow panem forever",
@@ -25598,11 +25606,15 @@
    [
     "2026-12-17",
     false
+   ],
+   [
+    "2026-12-18",
+    false
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-17T14:49:10+00:00",
+  "time": "2026-12-18T15:02:22+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25648,6 +25660,10 @@
    ],
    [
     "2026-12-17",
+    true
+   ],
+   [
+    "2026-12-18",
     true
    ]
   ]
@@ -25957,7 +25973,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-17T14:49:04+00:00",
+  "time": "2026-12-18T15:02:16+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26010,11 +26026,15 @@
    [
     "2026-12-17",
     true
+   ],
+   [
+    "2026-12-18",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-17T14:49:07+00:00",
+  "time": "2026-12-18T15:02:19+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
@@ -26030,10 +26050,10 @@
     "country ceremony exit songs"
    ],
    "what is \"my 2026 exit song\"": [
+    "what is my 2026 exit song chat gpt",
     "what is my 2026 exit song tiktok",
     "what is my 2026 exit song and why",
     "what is my 2026 exit song based on what you know about me",
-    "what is my 2026 exit song chat gpt",
     "what is my 2026 exit song taylor swift",
     "what is my 2026 exit song",
     "what is my 2026 ending song",
@@ -26071,6 +26091,10 @@
    ],
    [
     "2026-12-17",
+    false
+   ],
+   [
+    "2026-12-18",
     false
    ]
   ]
