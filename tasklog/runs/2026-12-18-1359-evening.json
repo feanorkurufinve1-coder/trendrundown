@@ -1,0 +1,190 @@
+{
+ "time": "2026-12-18T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-18T12:06:57+00:00",
+ "looked_at": [
+  {
+   "subject": "why are people refunding doomsday tickets (5 вариантов)",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: KCCI, IBTimes UK 17.12, Lead Stories 18.12; запрос растёт 17–18.12 в пяти вариантах. Прошлые запуски относили к отзывам о фильме; взял из-за вирусного слуха про 6 млн возвратов — он не подтверждён",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "cochita consentida",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно по-испански (Telemedellín 1.12, DSN 3.12), по-английски видел только RouteNote 4.12; KYM в поиске не видел. Tokchart 18.12: 4-е место, 34 тыс. видео в сутки, +80%. В радаре сигнала нет",
+   "slug": "what-does-cochita-consentida-mean"
+  },
+  {
+   "subject": "copy the monkey / copy the elf",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "был запасным 18.12 утром; объяснили только маркетинговые списки (New Engen 11.12, Chatfuel), KYM и СМИ не видел. В радаре сигнала нет",
+   "slug": "what-is-the-copy-the-monkey-challenge"
+  },
+  {
+   "subject": "what is the ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет фильма; часть про возврат билетов вынес в отдельную страницу"
+  },
+  {
+   "subject": "what is epstein bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "политика, уголовное дело"
+  },
+  {
+   "subject": "what is the delivery protection act / house of lords",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "tiktok fine",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "штраф компании — новость о деньгах"
+  },
+  {
+   "subject": "what is the plot of secret wars",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет фильма"
+  },
+  {
+   "subject": "what does survivor open era mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "tiktok january 14 2027",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "одна подсказка 18.12, один поиск — событие не нашёл. Проверить снова: может быть срок или слух"
+  },
+  {
+   "subject": "bgc in the grinch",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "5 подсказок, поиск снова без расшифровки"
+  },
+  {
+   "subject": "jugabelle / viral kitty cat trend",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск объяснения не дал"
+  },
+  {
+   "subject": "anime jolly edits",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "KYM знает похожее Jollyposting, связь и свежий повод не подтвердил"
+  },
+  {
+   "subject": "raising canes elf on the shelf",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "тренд — унести картонную фигуру из ресторана, это кража"
+  },
+  {
+   "subject": "ethan blackwood dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "2,1 млн просмотров за сутки 17.12, источник по-прежнему не найден"
+  },
+  {
+   "subject": "one day i will be just a memory",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблон про исчезновение, 13 аккаунтов в сутки; объяснение только у продавца эффекта"
+  },
+  {
+   "subject": "soba que soba",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Virlo: 25 авторов против 192 неделю назад"
+  },
+  {
+   "subject": "what languages do you speak",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "безобидный формат, с 26.11, описан в трёх списках. Запасной кандидат"
+  },
+  {
+   "subject": "avril lavigne slow motion",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "172 автора, +1%; объяснён многими"
+  },
+  {
+   "subject": "goodbye to fortnite / fortnite is gone",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница"
+  },
+  {
+   "subject": "bucky irving / jeremiah smith / jc chasez / harper murray",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "chipotle / silver palace / werwulf / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, игра, кино; отдельно не проверял"
+  },
+  {
+   "subject": "justin timberlake / wcco",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "voice winner / veto / doomsday rated / wine is hot / snoopy beanie / deferred / ibn / jjk edit / sickness / nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ТВ, словарь, кино, игра, товар, учёба, здоровье; заново не проверял"
+  }
+ ],
+ "today": [
+  "doomsday refunds",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "fairs",
+  "ferrero rocher boycott",
+  "doomsday you like that",
+  "please stop asking santa",
+  "jingle bell brazil dance",
+  "goodbye 2026 welcome 2027"
+ ]
+}
