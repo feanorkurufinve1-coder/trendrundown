@@ -1,0 +1,211 @@
+{
+ "time": "2026-12-18T02:52:42Z",
+ "task": "early",
+ "radar_made": "2026-12-18T00:06:23+00:00",
+ "looked_at": [
+  {
+   "subject": "please stop asking santa",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "сигнала в радаре нет, нашёл сам; объяснили только маркетинговые сайты (New Engen 11.12, Memish 14.12, Hook Studio 15.12, Buffer 17.12), KYM и СМИ в поиске не видел; перед Рождеством",
+   "slug": "what-is-the-please-stop-asking-santa-trend"
+  },
+  {
+   "subject": "viral bucket pail / viral five gallon bucket",
+   "from": "new_phrases",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "2 новые подсказки 17.12; добавлены сроки производства (Axios 17.12), цена (Racket), охват (MPR)",
+   "slug": "why-is-everyone-talking-about-buckets"
+  },
+  {
+   "subject": "anime jolly edits",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "новая заявка KYM без подсказок; страница KYM не открылась (нет разрешения), поиск и TikTok объяснения не дали. Проверить снова"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: 142 автора за неделю, но 17.12 всего 2 новых; в звуке мат (прошлый запуск)"
+  },
+  {
+   "subject": "avril lavigne i'm with you slow motion",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "172 автора, +1% — уже не растёт; объяснили многие"
+  },
+  {
+   "subject": "i'm so sorry i lied",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "+1200% у MakeTrendAI, но это тренд Хэллоуина, много объяснений"
+  },
+  {
+   "subject": "tsundere hmph",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "с октября, спад 22%; объяснения есть"
+  },
+  {
+   "subject": "2026 accomplishment cake",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "повтор прошлогоднего; Daily Dot, Her Campus, HuffPost объяснили"
+  },
+  {
+   "subject": "copy the monkey / copy the elf",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "New Engen и Chatfuel, 1–2 строки; KYM и СМИ нет. Запасной кандидат"
+  },
+  {
+   "subject": "what languages do you speak / soba que soba / a study i just made up",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "упоминания в списках; подробно не разбирал"
+  },
+  {
+   "subject": "bgc in the grinch",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "ролик TikTok не открыл; есть похожая расшифровка Bad Girls Club у KYM, связь не подтверждена"
+  },
+  {
+   "subject": "why is everyone named jalen",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "песня марта 2026 (Complex), нового повода не нашёл"
+  },
+  {
+   "subject": "viral food pantry for deer",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "трансляция из Мэна, NPR и Washington Post ещё в декабре 2025"
+  },
+  {
+   "subject": "is the home alone mcdonald's meal real",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "настоящий рекламный набор"
+  },
+  {
+   "subject": "viral kitty cat trend / why is everyone crazy this week / jugabelle",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "по одной подсказке; поиск нового тренда не показал"
+  },
+  {
+   "subject": "ethan blackwood dance / aini dan dimas",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "источник танца по-прежнему не найден"
+  },
+  {
+   "subject": "doomsday rated / plot of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "отзывы и рейтинг фильма; мем с репликой уже есть"
+  },
+  {
+   "subject": "delivery protection act / epstein bill / house of lords",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "bucky irving",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортсмен"
+  },
+  {
+   "subject": "justin timberlake / wcco / sara duterte",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди и новости"
+  },
+  {
+   "subject": "bring back bullying",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "травля детей"
+  },
+  {
+   "subject": "wine is hot / gollum / thc / fff / jjk edit / the voice / tiktok fine / job market / sickness / gen z slang dialect nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игры, кино, законы, ТВ, новости; отдельно не проверял"
+  },
+  {
+   "subject": "goodbye to fortnite / fortnite is gone",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "bucky irving / jeremiah smith / jc chasez / harper murray",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "infinity vision / chipotle / werwulf / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино и бренды; отдельно не проверял"
+  },
+  {
+   "subject": "jason momoa / clay higgins / shiloh jolie",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди"
+  },
+  {
+   "subject": "fort lauderdale airport / t mobile / veto / redrum / nba expansion draft / house of lords / doomsday ending / frye / senate vote / europa conference league / south park",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сбои, словарь, спорт, политика, кино"
+  }
+ ],
+ "today": [
+  "24/25/26",
+  "ferrero rocher boycott",
+  "doomsday you like that",
+  "please stop asking santa",
+  "jingle bell brazil dance",
+  "sent for a hotdog",
+  "la bamba subway",
+  "goodbye 2026 welcome 2027",
+  "blue bucket",
+  "viral black and white photo"
+ ]
+}

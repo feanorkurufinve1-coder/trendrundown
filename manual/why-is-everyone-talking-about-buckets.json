@@ -5,7 +5,7 @@
  "query": "why is everyone talking about buckets",
  "title": "Why is everyone talking about buckets? The viral \"Bucket 2\" meme",
  "answer": "Everyone is talking about buckets because a 54-second demo of the MultiPail, a blue five-gallon bucket with a built-in dustpan edge, paint tray and pour spout, went viral on Bluesky on Dec. 13, 2026. Fans nicknamed it \"Bucket 2\" and turned their excitement over a simple, useful object into a meme.",
- "body": "The clip was filmed at a hardware trade show in September. In it, inventor Carter Nelson, 26, of Minnesota, walks through six things his bucket does that a standard one doesn't: a flat edge that works as a dustpan, a tray for a paint roller, a spout, a grip on the bottom, measurement marks and a shape that keeps stacked buckets from sticking together. A Bluesky user posted it just after 7 p.m. Central time on Sunday, Dec. 13. Nelson told Bring Me The News that his phone started blowing up about an hour later.\n\nThe joke is the size of the reaction. People greeted a pail the way tech fans greet a new phone. Bluesky's own main account simply posted the word \"bucket,\" actor George Takei declared it standard equipment on Starfleet vessels, and the company joined in with \"Forget the singularity. We got a new bucket.\" To use the meme yourself, you might say \"I don't need an upgrade, I have Bucket 2\" or \"Finally, a product launch I understand.\"\n\nWhy a bucket, and why now? Many of the posts make the same point: it does something useful and needs no app, no subscription and no AI. Kotaku and other outlets read the craze as a sign of fatigue with complicated gadgets. The bucket itself isn't brand-new. Nelson traces the idea to 2017, when his father, a plumber, wondered why a bucket couldn't have a flat lip for sweeping, and about 100,000 had already been sold before the video took off.\n\nThe attention had real effects. Amazon's stock, which the company described as about two months' worth, sold out by Monday, and the next batch is expected in mid- to late February. One practical note: when something sells out this quickly, be careful with unfamiliar shops and sellers that suddenly claim to have it.",
+ "body": "The clip was filmed at a hardware trade show in September. In it, inventor Carter Nelson, 26, of Minnesota, walks through six things his bucket does that a standard one doesn't: a flat edge that works as a dustpan, a tray for a paint roller, a spout, a grip on the bottom, measurement marks and a shape that keeps stacked buckets from sticking together. A Bluesky user posted it just after 7 p.m. Central time on Sunday, Dec. 13. Nelson told Bring Me The News that his phone started blowing up about an hour later.\n\nThe joke is the size of the reaction. People greeted a pail the way tech fans greet a new phone. Bluesky's own main account simply posted the word \"bucket,\" actor George Takei declared it standard equipment on Starfleet vessels, and the company joined in with \"Forget the singularity. We got a new bucket.\" To use the meme yourself, you might say \"I don't need an upgrade, I have Bucket 2\" or \"Finally, a product launch I understand.\"\n\nWhy a bucket, and why now? Many of the posts make the same point: it does something useful and needs no app, no subscription and no AI. Kotaku and other outlets read the craze as a sign of fatigue with complicated gadgets. The bucket itself isn't brand-new. Nelson traces the idea to 2017, when his father, a plumber, wondered why a bucket couldn't have a flat lip for sweeping, and about 100,000 had already been sold before the video took off.\n\nThe attention had real effects. Amazon's stock, which the company described as about two months' worth, sold out by Monday, and the inventor first said to expect the next batch in mid- to late February. One practical note: when something sells out this quickly, be careful with unfamiliar shops and sellers that suddenly claim to have it.\n\nUpdate, Dec. 17: The pail is still hard to find, and the wait may be a little longer than first thought. Axios reports that production is moving from Tennessee to Muscatine, Iowa, and should pick up again in February or March. Some hardware stores may still get a few: a worker at an Ace store in the Twin Cities told Axios that a shipment was expected this week. The inventor says the usual price is about $12 or $13, so a much higher price online may be mostly shipping or a reseller's markup. The story has also moved well beyond Bluesky, with coverage from NPR and The New York Times, and the company's Bluesky account has gained more than 15,000 followers since Sunday, according to MPR News.",
  "in_the_news": "The bucket video spread from Bluesky to X, TikTok and national news sites on Dec. 14 and 15, 2026, and new searches about it were still appearing on our radar on Tuesday.",
  "faq": [
   {
@@ -22,7 +22,11 @@
   },
   {
    "q": "Is the viral bucket sold out?",
-   "a": "It sold out on Amazon within about a day. The inventor told Bring Me The News that the next batch is expected in mid- to late February 2027."
+   "a": "Yes, on Amazon, where it sold out within about a day. The inventor first pointed to mid- to late February 2027 for the next batch, and Axios reported on Dec. 17 that production should ramp up in February or March. Some hardware stores may still have a few."
+  },
+  {
+   "q": "How much does the viral bucket cost?",
+   "a": "About $12 or $13 at the usual retail price. Listings above $20 have mostly reflected shipping costs, according to the Minneapolis site Racket."
   }
  ],
  "links": [
@@ -45,6 +49,21 @@
    "Boing Boing",
    "Everyone goes nuts for a bucket",
    "https://boingboing.net/2026/12/14/everyone-goes-nuts-for-a-bucket.html"
+  ],
+  [
+   "Axios Twin Cities",
+   "Carter Nelson's blue MultiPail buckets have everyone buzzing",
+   "https://www.axios.com/local/twin-cities/2026/12/17/multipail-bucket-minnesota-pitch-man"
+  ],
+  [
+   "MPR News",
+   "Minnesota inventor goes viral for MultiPail, a new take on the bucket",
+   "https://www.mprnews.org/story/2026/12/17/minnesota-inventor-goes-viral-for-multipail-a-new-take-on-the-bucket"
+  ],
+  [
+   "Racket",
+   "An Interview With MultiPail Inventor Carter Nelson",
+   "https://racketmn.com/viral-mn-made-bucket-to-make-life-worthwhile-an-interview-with-multipail-inventor-carter-nelson"
   ]
  ],
  "radar": {
@@ -61,5 +80,6 @@
  },
  "image_prompt": "A single plain blue plastic bucket standing on a clean wooden workshop floor beside a small wooden broom, soft daylight, realistic photo style",
  "made": "2026-12-15T14:27:32Z",
- "first": "2026-12-15T14:27:32Z"
+ "first": "2026-12-15T14:27:32Z",
+ "updated": "2026-12-18T02:52:42Z"
 }
