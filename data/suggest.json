@@ -27601,5 +27601,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-what-languages-do-you-speak-trend": {
+  "time": "2026-12-18T18:46:41+00:00",
+  "query": "what is the what languages do you speak trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"what languages do you speak?\" trend": [],
+   "what is \"what languages do you speak?\" trend": [],
+   "what is the what languages do you speak trend": [],
+   "languages you speak trend": []
+  },
+  "history": [
+   [
+    "2026-12-18",
+    false
+   ]
+  ]
  }
 }

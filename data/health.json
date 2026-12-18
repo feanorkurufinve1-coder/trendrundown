@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-18T18:33:45+00:00",
+ "checked": "2026-12-18T18:46:39+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1048,6 +1048,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-what-languages-do-you-speak-trend",
+   "at": "2026-12-18T18:46:39+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-word-of-the-year-2026",
    "at": "2026-12-18T17:02:30+00:00",
    "verdict": "NEUTRAL",
@@ -1477,7 +1489,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 83,
+  "URL is unknown to Google": 84,
   "Crawled - currently not indexed": 17,
   "Discovered - currently not indexed": 18
  }
