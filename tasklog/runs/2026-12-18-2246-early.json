@@ -1,0 +1,176 @@
+{
+ "time": "2026-12-18T22:46:14Z",
+ "task": "early",
+ "radar_made": "2026-12-18T20:06:41+00:00",
+ "looked_at": [
+  {
+   "subject": "jimmy neutron wassup dance / wassup in a minute",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: KYM и meme.com (середина декабря); ролик от 7.12, meme.com пишет, что ещё в тренде, 6-е место в его списке 18.12. Танец-основа с октября. В радаре сигнала нет",
+   "slug": "what-is-the-jimmy-neutron-wassup-dance"
+  },
+  {
+   "subject": "where did all your money go",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "формат с картой, с 16.10; описали New Engen, Buffer, Chatfuel; ~9 тыс. Reels, вопросов в радаре нет, в основном реклама магазинов"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "119 авторов за неделю (Virlo), но в звуке грубое оскорбление женщины; к тому же -42%"
+  },
+  {
+   "subject": "tiktok january 14 2027",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "наконец понятно: с 14.01.2027 у TikTok новые условия и политика данных. Это новость о компании; нашёл только ТАСС 16.12 и пост в X, второго надёжного источника нет"
+  },
+  {
+   "subject": "evil gotham chess",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "есть KYM и meme.com, разбирали раньше, запросов в радаре нет"
+  },
+  {
+   "subject": "same person btw",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "21 автор (Virlo 17.12), формат старый — ролики есть с 2025 года"
+  },
+  {
+   "subject": "who's that soft launch",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Virlo: -77% за неделю"
+  },
+  {
+   "subject": "viral biscoff christmas crack",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "рецепт, одна подсказка; свежего вирусного ролика поиск не показал"
+  },
+  {
+   "subject": "viral kitty cat trend / jugabelle / tiktok rewind / viral pig pillow",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в этот раз отдельно не искал; первые два раньше искали без результата"
+  },
+  {
+   "subject": "video of girl kicking / bullying boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "дети и травля"
+  },
+  {
+   "subject": "doomsday refunds (новые варианты)",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "epstein bill / veto / delivery protection act / house of lords / tiktok fine",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика, законы, деньги"
+  },
+  {
+   "subject": "ending of avengers doomsday / next marvel movie / survivor open era",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино и телешоу"
+  },
+  {
+   "subject": "justin timberlake",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек"
+  },
+  {
+   "subject": "bucky irving / wcco",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди и новости"
+  },
+  {
+   "subject": "voice winner / doomsday rated / wine is hot / deferred / ibn / jjk edit / secret wars / nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ТВ, кино, игра, учёба; заново не проверял"
+  },
+  {
+   "subject": "goodbye to fortnite / fortnite is gone",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "jeremiah smith / jc chasez / harper murray",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "chipotle / silver palace / werwulf / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, игра, кино; отдельно не проверял"
+  },
+  {
+   "subject": "roberto martinez / ming tsai / richard allen / tuberville / eddy pineiro / oliver stark",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди"
+  },
+  {
+   "subject": "what does 67 mean",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "давний мем, объяснён всеми"
+  },
+  {
+   "subject": "расшифровки egot, apa, vpn, psi, btu, dei, hov, obgyn / аэропорт / micron / iphone settlement / security clearance / santa real / doomsday credits",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "словарь, новости, деньги, кино"
+  }
+ ],
+ "today": [
+  "doomsday refunds",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "jimmy neutron wassup dance",
+  "fairs",
+  "ferrero rocher boycott",
+  "doomsday you like that",
+  "please stop asking santa",
+  "goodbye 2026 welcome 2027"
+ ]
+}
