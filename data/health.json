@@ -137,13 +137,13 @@
   },
   {
    "url": "/x/biggest-internet-trends-of-2026",
-   "at": "2026-12-18T15:17:28+00:00",
+   "at": "2026-12-18T21:32:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-12-05T13:32:11Z",
+   "lastCrawlTime": "2026-12-18T21:24:13Z",
    "googleCanonical": "https://trendrundown.com/x/biggest-internet-trends-of-2026",
    "userCanonical": "https://trendrundown.com/x/biggest-internet-trends-of-2026"
   },
@@ -917,9 +917,9 @@
   },
   {
    "url": "/x/what-is-the-please-stop-asking-santa-trend",
-   "at": "2026-12-18T15:17:15+00:00",
+   "at": "2026-12-18T21:31:53+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1325,7 +1325,7 @@
   },
   {
    "url": "/x/why-are-people-saying-robert-pattinson-is-gen-z",
-   "at": "2026-12-18T15:17:21+00:00",
+   "at": "2026-12-18T21:31:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1489,8 +1489,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 81,
+  "URL is unknown to Google": 80,
   "Crawled - currently not indexed": 17,
-  "Discovered - currently not indexed": 21
+  "Discovered - currently not indexed": 22
  }
 }
