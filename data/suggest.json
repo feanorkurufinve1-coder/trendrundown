@@ -26397,15 +26397,15 @@
   ]
  },
  "why-is-everyone-larping-chess": {
-  "time": "2026-12-17T11:01:46+00:00",
+  "time": "2026-12-18T11:01:51+00:00",
   "query": "why is everyone larping chess",
   "in_suggest": true,
   "suggest": {
    "\"larping chess\" trend": [],
    "what is \"larping chess\" trend": [],
    "why is everyone larping chess": [
-    "why is everyone larping chess",
     "why is everyone larping chess now",
+    "why is everyone larping chess",
     "why is everyone playing chess",
     "why is everyone playing chess now"
    ],
@@ -26427,6 +26427,10 @@
    ],
    [
     "2026-12-17",
+    true
+   ],
+   [
+    "2026-12-18",
     true
    ]
   ]
@@ -26633,7 +26637,7 @@
   ]
  },
  "what-is-the-doomsday-you-like-that-trend": {
-  "time": "2026-12-17T11:01:43+00:00",
+  "time": "2026-12-18T11:01:47+00:00",
   "query": "what is the doomsday you like that trend",
   "in_suggest": false,
   "suggest": {
@@ -26650,11 +26654,15 @@
    [
     "2026-12-17",
     false
+   ],
+   [
+    "2026-12-18",
+    false
    ]
   ]
  },
  "what-is-the-eye-trend-on-tiktok": {
-  "time": "2026-12-17T11:01:45+00:00",
+  "time": "2026-12-18T11:01:49+00:00",
   "query": "what is the eye trend on tiktok",
   "in_suggest": true,
   "suggest": {
@@ -26708,6 +26716,10 @@
    ],
    [
     "2026-12-17",
+    true
+   ],
+   [
+    "2026-12-18",
     true
    ]
   ]
