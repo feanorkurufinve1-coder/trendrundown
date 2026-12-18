@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-18T22:46:53+00:00",
+ "checked": "2026-12-18T22:48:47+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -820,6 +820,18 @@
    "userCanonical": "https://trendrundown.com/x/what-is-the-jason-two-apples-meme"
   },
   {
+   "url": "/x/what-is-the-jimmy-neutron-wassup-dance",
+   "at": "2026-12-18T22:48:47+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-jingle-bell-brazil-dance",
    "at": "2026-12-18T21:17:19+00:00",
    "verdict": "NEUTRAL",
@@ -1489,7 +1501,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 78,
+  "URL is unknown to Google": 79,
   "Crawled - currently not indexed": 17,
   "Discovered - currently not indexed": 24
  }

@@ -27251,14 +27251,13 @@
   ]
  },
  "why-is-everyone-boycotting-ferrero-rocher": {
-  "time": "2026-12-17T22:46:57+00:00",
+  "time": "2026-12-18T22:48:50+00:00",
   "query": "why is everyone boycotting ferrero rocher",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "ferrero rocher cat house boycott": [],
    "what is ferrero rocher cat house boycott": [],
    "why is everyone boycotting ferrero rocher": [
-    "why is everyone boycotting ferrero rocher",
     "why are people boycotting ferrero rocher",
     "is ferrero rocher overrated",
     "why is ferrero rocher so addicting",
@@ -27272,6 +27271,10 @@
    [
     "2026-12-17",
     true
+   ],
+   [
+    "2026-12-18",
+    false
    ]
   ]
  },
@@ -27655,6 +27658,23 @@
    "what is \"what languages do you speak?\" trend": [],
    "what is the what languages do you speak trend": [],
    "languages you speak trend": []
+  },
+  "history": [
+   [
+    "2026-12-18",
+    false
+   ]
+  ]
+ },
+ "what-is-the-jimmy-neutron-wassup-dance": {
+  "time": "2026-12-18T22:48:48+00:00",
+  "query": "what is the jimmy neutron wassup dance",
+  "in_suggest": false,
+  "suggest": {
+   "jimmy neutron \"wassup\" dance": [],
+   "what is jimmy neutron \"wassup\" dance": [],
+   "what is the jimmy neutron wassup dance": [],
+   "jimmy neutron wassup dance": []
   },
   "history": [
    [

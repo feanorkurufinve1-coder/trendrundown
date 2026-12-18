@@ -1,5 +1,5 @@
 {
- "made": "2026-12-18T22:46:53+00:00",
+ "made": "2026-12-18T22:48:47+00:00",
  "days": [
   "2026-12-15",
   "2026-12-16",
@@ -7,12 +7,44 @@
  ],
  "pages": [
   {
+   "page": "/x/rot-weiss-essen",
+   "clicks_3d": 0,
+   "impr_3d": 3,
+   "pos": 3.2,
+   "by_day": {
+    "2026-12-15": 0,
+    "2026-12-17": 0
+   },
+   "manual": false
+  },
+  {
    "page": "/t/alexandra-eala",
    "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 2.0,
+   "impr_3d": 2,
+   "pos": 3.5,
    "by_day": {
-    "2026-12-15": 0
+    "2026-12-15": 0,
+    "2026-12-17": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/keaton-wagler",
+   "clicks_3d": 0,
+   "impr_3d": 2,
+   "pos": 6.5,
+   "by_day": {
+    "2026-12-17": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/wnba-finals-game-6",
+   "clicks_3d": 0,
+   "impr_3d": 2,
+   "pos": 2.5,
+   "by_day": {
+    "2026-12-17": 0
    },
    "manual": false
   },
@@ -28,16 +60,6 @@
   },
   {
    "page": "/x/collin-sexton",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 2.0,
-   "by_day": {
-    "2026-12-15": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/rot-weiss-essen",
    "clicks_3d": 0,
    "impr_3d": 1,
    "pos": 2.0,
