@@ -1,0 +1,177 @@
+{
+ "time": "2026-12-18T10:56:15Z",
+ "task": "early",
+ "radar_made": "2026-12-18T08:24:51+00:00",
+ "looked_at": [
+  {
+   "subject": "what do fairs mean in slang",
+   "from": "question_groups",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: KYM и Yahoo объяснили ещё в июне 2026, 14.12 KYM поставил слово №3 в сленге года; но сегодня в Google Trends 13 вариантов, 12 новых. Сильного свежего кандидата не было",
+   "slug": "what-does-fairs-mean-in-slang"
+  },
+  {
+   "subject": "my 2027 intro song",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "парная игра к «exit song»; один гид Media.io 16.12, сигнала в радаре нет — отдельную страницу не делал, дополнил страницу exit song (и нашёл ролик от 22.12.2025: идея прошлогодняя)",
+   "slug": "what-is-the-my-2026-exit-song-trend"
+  },
+  {
+   "subject": "hand scanner video fail",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "запись KYM про ролик марта 2024 года, нового повода нет"
+  },
+  {
+   "subject": "arabic rap battles",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "заявка KYM без подсказок; подробно не проверял"
+  },
+  {
+   "subject": "pet revenge smash phone",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблон с 1.12, 26 авторов за неделю; в радаре вопросов нет, описали сайты шаблонов. Запасной кандидат"
+  },
+  {
+   "subject": "mi versión barrio",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "испаноязычный ИИ-шаблон с 1.12, 13–30 авторов; английских вопросов нет"
+  },
+  {
+   "subject": "same person btw / one day i will be just a memory / annoyed baboon / why the burger speakin",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "только названия в списках трекеров, понятного объяснения не нашёл"
+  },
+  {
+   "subject": "ethan blackwood dance / aini dan dimas",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "источник по-прежнему не найден"
+  },
+  {
+   "subject": "i'm so sorry i lied",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "+5259% у MakeTrendAI, но с почти нуля; тренд Хэллоуина"
+  },
+  {
+   "subject": "avengers doomsday plot / refund / rated / bad",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "отзывы о фильме и возврат билетов, уже объяснили СМИ (Yahoo, IBTimes); мем с репликой есть"
+  },
+  {
+   "subject": "epstein bill / delivery protection act / house of lords / tiktok fine / veto",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, политика, деньги"
+  },
+  {
+   "subject": "bucky irving",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортсмен"
+  },
+  {
+   "subject": "survivor open era",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "justin timberlake / wcco / sara duterte",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди и новости"
+  },
+  {
+   "subject": "the voice / wine is hot / snoopy beanie / deferred / ibn / jjk edit / sickness / gen z slang dialect nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ТВ, игра, товар, учёба, словарь, кроссворд; заново не проверял"
+  },
+  {
+   "subject": "robert pattinson taking jobs / everywhere",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "дополнена 17.12",
+   "slug": "why-are-people-saying-robert-pattinson-is-gen-z"
+  },
+  {
+   "subject": "lucia from gta 6 is trans / video of girl bullying boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "личная тема; дети и травля"
+  },
+  {
+   "subject": "goodbye to fortnite / fortnite is gone",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "jeremiah smith / jc chasez / harper murray",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "chipotle / silver palace / werwulf / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, игра, кино; отдельно не проверял"
+  },
+  {
+   "subject": "nsync / viola davis / anderson cooper / rich eisen / clay higgins / vanessa kirby / tammy bruce / tuberville",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди"
+  },
+  {
+   "subject": "secret wars / south park / redrum / east of eden / frye / micron / social media regulation",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, словарь, деньги, учёба"
+  }
+ ],
+ "today": [
+  "24/25/26",
+  "fairs",
+  "ferrero rocher boycott",
+  "doomsday you like that",
+  "please stop asking santa",
+  "jingle bell brazil dance",
+  "sent for a hotdog",
+  "la bamba subway",
+  "goodbye 2026 welcome 2027",
+  "blue bucket"
+ ]
+}
