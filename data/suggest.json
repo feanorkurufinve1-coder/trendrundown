@@ -27211,5 +27211,85 @@
     true
    ]
   ]
+ },
+ "what-does-cochita-consentida-mean": {
+  "time": "2026-12-18T14:11:25+00:00",
+  "query": "what does cochita consentida mean",
+  "in_suggest": false,
+  "suggest": {
+   "\"cochita consentida\"": [
+    "conchita consentida letra",
+    "cochita consentida meaning",
+    "conchita consentida lyrics english",
+    "cochita consentida lyrics english",
+    "conchita consentida nico salas letra",
+    "conchita consentida meaning",
+    "conchita consentida",
+    "cochita consentida cancion",
+    "cochita consentida nico",
+    "conchita consentida de nico salas"
+   ],
+   "what is \"cochita consentida\"": [],
+   "what does cochita consentida mean": [],
+   "cochita consentida": [
+    "cochita consentida",
+    "conchita consentida letra",
+    "conchita consentida lyrics english",
+    "conchita consentida nico salas letra",
+    "conchita consentida meaning",
+    "cochita consentida meaning",
+    "cochita consentida lyrics english",
+    "cochita consentida cancion",
+    "cochita consentida nico",
+    "conchita consentida de nico salas"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-18",
+    false
+   ]
+  ]
+ },
+ "what-is-the-copy-the-monkey-challenge": {
+  "time": "2026-12-18T14:11:26+00:00",
+  "query": "what is the copy the monkey challenge",
+  "in_suggest": false,
+  "suggest": {
+   "\"copy the monkey\" challenge": [],
+   "what is \"copy the monkey\" challenge": [],
+   "what is the copy the monkey challenge": [],
+   "copy monkey challenge": []
+  },
+  "history": [
+   [
+    "2026-12-18",
+    false
+   ]
+  ]
+ },
+ "why-are-people-refunding-doomsday-tickets": {
+  "time": "2026-12-18T14:11:27+00:00",
+  "query": "why are people refunding doomsday tickets",
+  "in_suggest": true,
+  "suggest": {
+   "\"doomsday refund\" trend": [],
+   "what is \"doomsday refund\" trend": [],
+   "why are people refunding doomsday tickets": [
+    "why are people refunding doomsday tickets",
+    "why are people refunding doomsday tickets in china",
+    "are nfl tickets refundable",
+    "why are disney tickets non refundable"
+   ],
+   "people refunding doomsday tickets": [
+    "people refunding doomsday tickets"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-18",
+    true
+   ]
+  ]
  }
 }
