@@ -1,0 +1,177 @@
+{
+ "time": "2026-12-18T18:45:22Z",
+ "task": "early",
+ "radar_made": "2026-12-18T16:07:23+00:00",
+ "looked_at": [
+  {
+   "subject": "what languages do you speak",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "был запасным утром 18.12; описали только маркетинговые гиды (SGE 2.12, Later 11.12, Buffer 17.12), KYM и СМИ в поиске не видел. Сигнала в радаре нет",
+   "slug": "what-is-the-what-languages-do-you-speak-trend"
+  },
+  {
+   "subject": "where did all your money go",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "формат с картой и звоночками, с октября, ~9 тыс. Reels (Chatfuel); запасной кандидат"
+  },
+  {
+   "subject": "like i don't have a business to run",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "замечен 11.12, один пример на 303 тыс. просмотров; подробно описал только Chatfuel. Проверить снова"
+  },
+  {
+   "subject": "dimas at aini dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "TrendTemplate 18.12: 31 аккаунт, 825 тыс. просмотров за сутки; нашёл только страницу Media.io (её не открывал), источник танца не установлен"
+  },
+  {
+   "subject": "voy a llevarte pa pr / soy adicto al peligro / bouncy heart crazy hip / happywan / muse video 2",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблоны TrendTemplate 18.12; отдельно не проверял"
+  },
+  {
+   "subject": "pimpwalk entrance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "название с пошлым смыслом"
+  },
+  {
+   "subject": "g20 summit memes",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика (Virlo 18.12)"
+  },
+  {
+   "subject": "tiktok january 14 2027",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "второй поиск снова без события"
+  },
+  {
+   "subject": "viral kitty cat trend",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск нового тренда не показал"
+  },
+  {
+   "subject": "video of girl bullying / kicking boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "дети и травля"
+  },
+  {
+   "subject": "doomsday refunds",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "новые варианты вопроса 18.12; страница вышла сегодня",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "not buying / mad at ferrero rocher",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "why-is-everyone-boycotting-ferrero-rocher"
+  },
+  {
+   "subject": "epstein bill / veto / delivery protection act / house of lords / tiktok fine",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика, законы, деньги"
+  },
+  {
+   "subject": "ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет фильма"
+  },
+  {
+   "subject": "survivor open era",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "телешоу"
+  },
+  {
+   "subject": "justin timberlake / bucky irving / wcco",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди и новости"
+  },
+  {
+   "subject": "voice winner / doomsday rated / wine is hot / snoopy beanie / deferred / ibn / jjk edit / secret wars / sickness / nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "ТВ, кино, игра, товар, учёба; заново не проверял"
+  },
+  {
+   "subject": "goodbye to fortnite / fortnite is gone",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница; нового повода поиск не показал",
+   "slug": "why-are-people-saying-fortnite-is-ending"
+  },
+  {
+   "subject": "bucky irving / jeremiah smith / jc chasez / harper murray",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, спорт, музыка"
+  },
+  {
+   "subject": "chipotle / silver palace / werwulf / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "бренд, игра, кино; отдельно не проверял"
+  },
+  {
+   "subject": "tammy bruce / tuberville / oliver stark / eddy pineiro",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди"
+  },
+  {
+   "subject": "japan earthquake / fort lauderdale airport / расшифровки ada, ofc, kpi, dna, llc, rsv, gop / veto / apple settlement / epstein act / handmaid's tale / octal / secret wars / netflix / prudence / ncaa volleyball / thor / phonic / doomsday credits",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новости, словарь, деньги, спорт, кино"
+  }
+ ],
+ "today": [
+  "doomsday refunds",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "fairs",
+  "ferrero rocher boycott",
+  "doomsday you like that",
+  "what languages do you speak",
+  "please stop asking santa",
+  "goodbye 2026 welcome 2027"
+ ]
+}
