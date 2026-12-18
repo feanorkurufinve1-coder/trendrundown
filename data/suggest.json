@@ -26938,7 +26938,7 @@
   ]
  },
  "what-is-the-ai-saberspark-meme": {
-  "time": "2026-12-17T10:49:04+00:00",
+  "time": "2026-12-18T10:59:00+00:00",
   "query": "what is the ai saberspark meme",
   "in_suggest": true,
   "suggest": {
@@ -26954,11 +26954,15 @@
    [
     "2026-12-17",
     true
+   ],
+   [
+    "2026-12-18",
+    true
    ]
   ]
  },
  "what-is-the-goodbye-2026-welcome-2027-trend": {
-  "time": "2026-12-17T10:49:06+00:00",
+  "time": "2026-12-18T10:59:01+00:00",
   "query": "what is the goodbye 2026 welcome 2027 trend",
   "in_suggest": true,
   "suggest": {
@@ -26974,6 +26978,10 @@
   "history": [
    [
     "2026-12-17",
+    true
+   ],
+   [
+    "2026-12-18",
     true
    ]
   ]
@@ -27120,6 +27128,67 @@
    [
     "2026-12-18",
     false
+   ]
+  ]
+ },
+ "what-does-fairs-mean-in-slang": {
+  "time": "2026-12-18T10:58:58+00:00",
+  "query": "what does fairs mean in slang",
+  "in_suggest": true,
+  "suggest": {
+   "fairs": [
+    "fairs",
+    "fairs texas",
+    "fairs california",
+    "fairs near me",
+    "fairs meme",
+    "fairs meaning",
+    "fairs meaning slang",
+    "fairs in ct this weekend",
+    "fairs near me this weekend",
+    "fairs in ct"
+   ],
+   "what is fairs": [
+    "what is fairs",
+    "what is fairs meme",
+    "what is fairs slang",
+    "what is fairs meaning",
+    "what is fairshake",
+    "what is fairs in spanish",
+    "what is fairsquare",
+    "what is fairs meme mean",
+    "what is fair skin",
+    "what is fairs 👌"
+   ],
+   "what does fairs mean in slang": [
+    "what does fairs mean in slang",
+    "what does fairs mean in slang tiktok",
+    "what does fairs mean in slang urban dictionary",
+    "what does fairs mean in slang 2026",
+    "what does fairs mean in slang us",
+    "what does fairs mean in slang meme",
+    "what do fairs mean in slang",
+    "what does fares mean in slang",
+    "what does fairs mean in uk slang",
+    "what does fairs 👌 mean in slang"
+   ],
+   "fairs slang": [
+    "fairs slang",
+    "fairs slang meaning",
+    "fairs slang origin",
+    "fairs slang def",
+    "fairs slang term",
+    "fairs slang meme",
+    "fairs slang tiktok",
+    "fairs slang meaning tiktok",
+    "fairs slang uk",
+    "fairs slang urban dictionary"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-18",
+    true
    ]
   ]
  }
