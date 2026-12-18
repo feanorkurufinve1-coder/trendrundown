@@ -1,67 +1,7 @@
 {
- "made": "2026-12-17T17:34:01+00:00",
+ "made": "2026-12-18T05:47:33+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-17",
-   "show": "Unaccustomed Earth",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-17",
-   "summary": "Inspired by the internationally beloved bestseller of the same name, Unaccustomed Earth is an epic, soapy drama about a tight-knit immigrant community navigating love, desire, and belonging. When a star-crossed romance between a devoted wife and her long-lost love comes to light, a scandalous affair is born and new battle lines are drawn in the elite, insular Indian American community of Cambridge",
-   "url": "https://www.tvmaze.com/shows/84274/unaccustomed-earth",
-   "official": "https://www.netflix.com/title/81594947"
-  },
-  {
-   "date": "2026-12-17",
-   "show": "Ted: The Animated Series",
-   "season": 1,
-   "new_series": true,
-   "type": "Animation",
-   "genres": [
-    "Comedy",
-    "Fantasy"
-   ],
-   "network": "Peacock",
-   "premiered": "2026-12-17",
-   "summary": "Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking up twelve years after the conclusion of the last movie, John and his thunder-buddy Ted are neighbors, both with families of their own and dead-end jobs. The series follows these two lovable stoners as they enable each other's bad ideas about marriage, parenting and the challenges of adult life.",
-   "url": "https://www.tvmaze.com/shows/84576/ted-the-animated-series",
-   "official": null
-  },
-  {
-   "date": "2026-12-17",
-   "show": "iHeartRadio Jingle Ball",
-   "season": 2026,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [
-    "Music"
-   ],
-   "network": "ABC",
-   "premiered": "2013-12-18",
-   "summary": "The annual iHeartRadio Jingle Ball Tour Presented by Capital One - the seasons iconic live music event - captures the music and holiday spirit with performances by this year's biggest artists.",
-   "url": "https://www.tvmaze.com/shows/4957/iheartradio-jingle-ball",
-   "official": "https://www.iheart.com/jingle-ball/"
-  },
-  {
-   "date": "2026-12-17",
-   "show": "The Real Housewives of New Jersey",
-   "season": 15,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "Bravo",
-   "premiered": "2009-05-12",
-   "summary": "There won't be any lazy days of summer with Bravo Media's The Real Housewives of New Jersey, returning for its much anticipated seventh season. Teresa Giudiceand Melissa Gorga are joined by new Housewives, Dolores Catania and Siggy Flicker, along with the return of a true Jersey veteran, Jacqueline Laurita. Also appearing this season are sisters Kathy Wakile and Rosie Pierri.This season, Teresa lo",
-   "url": "https://www.tvmaze.com/shows/521/the-real-housewives-of-new-jersey",
-   "official": "http://www.bravotv.com/the-real-housewives-of-new-jersey"
-  },
   {
    "date": "2026-12-18",
    "show": "Breaking Alcatraz: New Evidence",
@@ -147,6 +87,23 @@
    "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have. ",
    "url": "https://www.tvmaze.com/shows/56741/untold",
    "official": "https://www.netflix.com/untoldcollection"
+  },
+  {
+   "date": "2026-12-21",
+   "show": "Anne Rice's Mayfair Witches",
+   "season": 3,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "network": "AMC+",
+   "premiered": "2023-01-05",
+   "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+   "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
+   "official": "https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404"
   },
   {
    "date": "2026-12-24",
@@ -402,23 +359,6 @@
    "official": "https://www.netflix.com/title/81665880"
   },
   {
-   "date": "2026-12-30",
-   "show": "Anne Rice's Mayfair Witches",
-   "season": 3,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "network": "AMC+",
-   "premiered": "2023-01-05",
-   "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
-   "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
-   "official": "https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404"
-  },
-  {
    "date": "2026-12-31",
    "show": "The Day",
    "season": 1,
@@ -490,6 +430,48 @@
    "summary": "A Toast to... is a new NBC annual celebration of the past year that began airing in 2014. Kathie Lee Gifford and Hoda Kotb are kicking off the New Year's Eve celebration with \"A Toast to 2016!\" - the ultimate year-end look at the buzziest stories and events over the last twelve months. An all-star cast of celebrities recount the most talked about moments and mishaps that made for an unforgettable ",
    "url": "https://www.tvmaze.com/shows/23457/a-toast-to",
    "official": "https://www.nbcnews.com/dateline/video/sneak-peek-a-toast-to-2022-157930565950"
+  },
+  {
+   "date": "2027-01-01",
+   "show": "The Twin",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "network": "Netflix",
+   "premiered": "2027-01-01",
+   "summary": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, strugglin",
+   "url": "https://www.tvmaze.com/shows/75360/the-twin",
+   "official": "https://www.netflix.com/title/81699678"
+  },
+  {
+   "date": "2027-01-01",
+   "show": "Mark Rober's SCHOOLED!",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [],
+   "network": "Netflix",
+   "premiered": "2027-01-01",
+   "summary": "Mark Rober welcomes bright young minds to the ultimate school of imagination and invention to compete for college money and a CrunchLabs apprenticeship.",
+   "url": "https://www.tvmaze.com/shows/96267/mark-robers-schooled",
+   "official": "https://www.netflix.com/title/83078444 "
+  },
+  {
+   "date": "2027-01-01",
+   "show": "Belle Collective",
+   "season": 9,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Oprah Winfrey Network",
+   "premiered": "2021-01-15",
+   "summary": "Belle Collective centers on the personal and professional lives of five successful, glamourous boss women who are redefining what it means to be a southern belle in Jackson, Mississippi. These dynamic women represent Mississippi's finest Black female entrepreneurs, determined to break ceilings–glass and otherwise–while shredding long-held stereotypes of the South. They must set aside their differe",
+   "url": "https://www.tvmaze.com/shows/53017/belle-collective",
+   "official": "http://www.oprah.com/app/belle-collective.html"
   }
  ]
 }
