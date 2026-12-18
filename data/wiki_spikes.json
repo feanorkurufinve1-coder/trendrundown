@@ -1,245 +1,238 @@
 {
- "made": "2026-12-17T22:17:38+00:00",
- "day": "2026-12-16",
+ "made": "2026-12-18T04:33:41+00:00",
+ "day": "2026-12-17",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Ah Meng",
-   "views": 383741,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+   "article": "Howard Lutnick",
+   "views": 153606,
+   "before": 13960,
+   "ratio": 11.0,
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
   },
   {
-   "article": "Anna's Archive",
-   "views": 174912,
-   "before": 55225,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
-  },
-  {
-   "article": "Avengers: Secret Wars",
-   "views": 163040,
-   "before": 53871,
-   "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
-  },
-  {
-   "article": "Bucky Irving",
-   "views": 160013,
-   "before": 22320,
+   "article": "Library Genesis",
+   "views": 116417,
+   "before": 16247,
    "ratio": 7.2,
-   "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
+   "url": "https://en.wikipedia.org/wiki/Library_Genesis"
   },
   {
-   "article": "Anna Anderson",
-   "views": 61643,
+   "article": "Harvest now, decrypt later",
+   "views": 110187,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anna_Anderson"
+   "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
   },
   {
-   "article": "James McConnell (footballer, born 2004)",
-   "views": 54212,
+   "article": "Survivor 51",
+   "views": 92633,
+   "before": 8735,
+   "ratio": 10.6,
+   "url": "https://en.wikipedia.org/wiki/Survivor_51"
+  },
+  {
+   "article": "Sara Duterte",
+   "views": 86664,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_McConnell_%28footballer%2C_born_2004%29"
+   "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
   },
   {
-   "article": "Magneto (film character)",
-   "views": 48920,
+   "article": "Tommy Tuberville",
+   "views": 65371,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Magneto_%28film_character%29"
+   "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
   },
   {
-   "article": "MacKenzie Scott",
-   "views": 46738,
-   "before": 10297,
-   "ratio": 4.5,
-   "url": "https://en.wikipedia.org/wiki/MacKenzie_Scott"
-  },
-  {
-   "article": "Miss Earth 2026",
-   "views": 42020,
+   "article": "Asa Tribe",
+   "views": 63176,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Miss_Earth_2026"
+   "url": "https://en.wikipedia.org/wiki/Asa_Tribe"
   },
   {
-   "article": "Humboldt Broncos bus crash",
-   "views": 41291,
+   "article": "House of Lords",
+   "views": 58481,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Humboldt_Broncos_bus_crash"
+   "url": "https://en.wikipedia.org/wiki/House_of_Lords"
   },
   {
-   "article": "Claudia Sheinbaum",
-   "views": 38940,
-   "before": 11838,
+   "article": "Impeachment trial of Sara Duterte",
+   "views": 57299,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
+  },
+  {
+   "article": "Mohamed Simakan",
+   "views": 47305,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan"
+  },
+  {
+   "article": "Epstein Files Transparency Act",
+   "views": 43799,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act"
+  },
+  {
+   "article": "Nancy Mace",
+   "views": 34500,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Nancy_Mace"
+  },
+  {
+   "article": "Jeffrey Epstein",
+   "views": 34146,
+   "before": 9918,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+  },
+  {
+   "article": "SMS Schleswig-Holstein",
+   "views": 32924,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein"
+  },
+  {
+   "article": "Dan Ewing",
+   "views": 31146,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dan_Ewing"
+  },
+  {
+   "article": "Killing of Jacky Liang",
+   "views": 27689,
+   "before": 9091,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang"
+  },
+  {
+   "article": "John Kennedy (Louisiana politician)",
+   "views": 26581,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/John_Kennedy_%28Louisiana_politician%29"
+  },
+  {
+   "article": "Real Ávila CF",
+   "views": 25942,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Real_%C3%81vila_CF"
+  },
+  {
+   "article": "Aaron Gordon",
+   "views": 25928,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "article": "Tom McClintock",
+   "views": 25647,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tom_McClintock"
+  },
+  {
+   "article": "Vice President of the Philippines",
+   "views": 25127,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines"
+  },
+  {
+   "article": "Epstein files",
+   "views": 24441,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Epstein_files"
+  },
+  {
+   "article": "Harvey Goldsmith",
+   "views": 24076,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Harvey_Goldsmith"
+  },
+  {
+   "article": "Blue Film (2025 film)",
+   "views": 23811,
+   "before": 7289,
    "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+   "url": "https://en.wikipedia.org/wiki/Blue_Film_%282025_film%29"
   },
   {
-   "article": "Lady Bird (film)",
-   "views": 38876,
+   "article": "Fleetwood Town F.C.",
+   "views": 22867,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lady_Bird_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
   },
   {
-   "article": "Trey Nyoni",
-   "views": 34047,
+   "article": "Stark Solutions",
+   "views": 22589,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
+   "url": "https://en.wikipedia.org/wiki/Stark_Solutions"
   },
   {
-   "article": "Secret Wars",
-   "views": 33591,
-   "before": 7705,
-   "ratio": 4.4,
-   "url": "https://en.wikipedia.org/wiki/Secret_Wars"
-  },
-  {
-   "article": "Chris Jansing",
-   "views": 31250,
+   "article": "Failure to launch",
+   "views": 22485,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chris_Jansing"
+   "url": "https://en.wikipedia.org/wiki/Failure_to_launch"
   },
   {
-   "article": "G. V. Prakash Kumar",
-   "views": 30991,
-   "before": 9258,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/G._V._Prakash_Kumar"
-  },
-  {
-   "article": "Peter Parker (2002 film series character)",
-   "views": 30859,
+   "article": "Tadami Line",
+   "views": 22229,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Peter_Parker_%282002_film_series_character%29"
+   "url": "https://en.wikipedia.org/wiki/Tadami_Line"
   },
   {
-   "article": "Matheesha Pathirana",
-   "views": 30059,
+   "article": "Worlds End (2026)",
+   "views": 22049,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matheesha_Pathirana"
+   "url": "https://en.wikipedia.org/wiki/Worlds_End_%282026%29"
   },
   {
-   "article": "Sonny Baker",
-   "views": 29946,
+   "article": "Epstein Files Transparency Act II",
+   "views": 20693,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sonny_Baker"
+   "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act_II"
   },
   {
-   "article": "Pamela Smart",
-   "views": 29734,
+   "article": "Ana Correia da Veiga",
+   "views": 20633,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Pamela_Smart"
+   "url": "https://en.wikipedia.org/wiki/Ana_Correia_da_Veiga"
   },
   {
-   "article": "Bob Reynolds (Marvel Cinematic Universe)",
-   "views": 28444,
+   "article": "Thomas Massie",
+   "views": 20505,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bob_Reynolds_%28Marvel_Cinematic_Universe%29"
+   "url": "https://en.wikipedia.org/wiki/Thomas_Massie"
   },
   {
-   "article": "Earth-828",
-   "views": 28374,
+   "article": "American Pie (film)",
+   "views": 20319,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Earth-828"
-  },
-  {
-   "article": "Earth-10005",
-   "views": 27213,
-   "before": 7476,
-   "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/Earth-10005"
-  },
-  {
-   "article": "Grand Duchess Anastasia Nikolaevna of Russia",
-   "views": 25826,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Grand_Duchess_Anastasia_Nikolaevna_of_Russia"
-  },
-  {
-   "article": "FIFA Intercontinental Cup",
-   "views": 25401,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup"
-  },
-  {
-   "article": "Secret Wars (2015 comic book)",
-   "views": 25221,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Secret_Wars_%282015_comic_book%29"
-  },
-  {
-   "article": "Timothy Busfield",
-   "views": 23663,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Timothy_Busfield"
-  },
-  {
-   "article": "Spanish Legion",
-   "views": 23357,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Spanish_Legion"
-  },
-  {
-   "article": "Sandra Hüller",
-   "views": 23130,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sandra_H%C3%BCller"
-  },
-  {
-   "article": "Dan Lawrence",
-   "views": 21560,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dan_Lawrence"
-  },
-  {
-   "article": "Poll tax (Great Britain)",
-   "views": 21115,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Poll_tax_%28Great_Britain%29"
-  },
-  {
-   "article": "Jithu Madhavan",
-   "views": 20942,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jithu_Madhavan"
-  },
-  {
-   "article": "Scott Lang (Marvel Cinematic Universe)",
-   "views": 20371,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Scott_Lang_%28Marvel_Cinematic_Universe%29"
-  },
-  {
-   "article": "Gemma Hayter (darts player)",
-   "views": 20076,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gemma_Hayter_%28darts_player%29"
+   "url": "https://en.wikipedia.org/wiki/American_Pie_%28film%29"
   }
  ]
 }
