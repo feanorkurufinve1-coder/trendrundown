@@ -1,5 +1,5 @@
 {
- "made": "2026-12-18T18:10:03+00:00",
+ "made": "2026-12-18T18:12:45+00:00",
  "pages": 354,
  "summary": {
   "kind": {
@@ -263,7 +263,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 34,
-   "age_days": 55.9,
+   "age_days": 56.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1358,7 +1358,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 22,
-   "age_days": 49.9,
+   "age_days": 50.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1373,7 +1373,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 32,
-   "age_days": 49.9,
+   "age_days": 50.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4583,7 +4583,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 9.1,
+   "age_days": 9.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
