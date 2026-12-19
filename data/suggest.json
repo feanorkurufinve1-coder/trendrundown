@@ -25513,33 +25513,33 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-18T23:33:12+00:00",
+  "time": "2026-12-19T23:46:47+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
-    "pordenone italy",
     "pord temperature",
-    "pordenone",
     "pord meaning",
-    "pordier at war",
-    "prodigy",
-    "portos",
+    "pord meme",
+    "persians",
+    "pordenone italy",
     "porder batrol",
-    "pordiosero significado",
-    "porda"
+    "prodigy",
+    "pordenone",
+    "pord temperature meme",
+    "pordier at war"
    ],
    "what is pord": [
     "what is pord",
     "what is pord temperature",
     "what is pord mean",
     "what is pord slang",
-    "what is fortnite reload",
-    "what is forbearance",
     "what is fortnite",
-    "what is force majeure",
-    "what is formaldehyde",
-    "what is forgotten island about"
+    "what is forbearance",
+    "what is force",
+    "what is fornication",
+    "what is fortnite reload",
+    "what is formaldehyde"
    ],
    "what does pord mean": [
     "what does pord mean",
@@ -25591,6 +25591,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
@@ -26010,7 +26014,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-18T23:33:14+00:00",
+  "time": "2026-12-19T23:46:48+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -26065,6 +26069,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
