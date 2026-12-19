@@ -27838,5 +27838,53 @@
     true
    ]
   ]
+ },
+ "what-is-the-i-havent-done-much-this-year-trend": {
+  "time": "2026-12-19T14:21:24+00:00",
+  "query": "what is the i haven't done much this year trend",
+  "in_suggest": true,
+  "suggest": {
+   "\"i feel like i haven't done much this year\" trend": [
+    "i feel like i haven't done much this year trend",
+    "i feel like i haven t done anything this year trend",
+    "why don't i feel like doing anything anymore",
+    "why do i feel like i don't want to do anything anymore"
+   ],
+   "what is \"i feel like i haven't done much this year\" trend": [],
+   "what is the i haven't done much this year trend": [],
+   "i haven't done much this year trend": [
+    "i haven't done much this year trend",
+    "i feel like i haven't done much this year trend"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-19",
+    true
+   ]
+  ]
+ },
+ "what-is-the-viral-bbc-interview": {
+  "time": "2026-12-19T14:21:25+00:00",
+  "query": "what is the viral bbc interview",
+  "in_suggest": true,
+  "suggest": {
+   "viral 1971 bbc interview with two schoolgirls": [],
+   "what is viral 1971 bbc interview with two schoolgirls": [],
+   "what is the viral bbc interview": [],
+   "viral bbc interview": [
+    "viral bbc interview",
+    "dad in viral bbc interview speaks out",
+    "kids from viral bbc interview",
+    "bbc interview process",
+    "bbc entry level jobs"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-19",
+    true
+   ]
+  ]
  }
 }
