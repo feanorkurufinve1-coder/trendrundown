@@ -15,7 +15,7 @@ SITE_URL = "https://trendrundown.com"
 TAGLINE = "Why it's trending — the short version"
 GA_ID = "G-F166MQDSTT"                 # код Google Analytics (G-XXXXXXX), когда появится
 # --- Реклама Google AdSense. Пока ADSENSE_CLIENT пустой — рекламы на сайте нет. ---
-ADSENSE_CLIENT = ""        # ваш код издателя из AdSense, вида "ca-pub-1234567890123456"
+ADSENSE_CLIENT = "ca-pub-8060766747904555"        # ваш код издателя из AdSense, вида "ca-pub-1234567890123456"
 AD_SLOTS = {               # номера рекламных блоков (data-ad-slot) из AdSense → Реклама → По рекламным блокам
     "in_article": "",      # страница темы: после первого абзаца сводки (тип «В статье»)
     "middle": "",          # страница темы: между «Trend data» и заголовками (тип «Медийная», адаптивный)
