@@ -1,0 +1,212 @@
+{
+ "time": "2026-12-19T18:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-19T18:11:24+00:00",
+ "looked_at": [
+  {
+   "subject": "google obsession slider",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "новый мем: первые ролики 12.12, TrendTemplate добавил 19.12 (24 аккаунта, 421 тыс. просмотров за сутки). Объясняют только сайты-продавцы шаблонов, KYM и СМИ в поиске не видел. В радаре сигнала нет. Цифры просмотров — от одного источника, так и написано",
+   "slug": "what-is-the-google-obsession-trend"
+  },
+  {
+   "subject": "tiktok january 14 2027",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "подсказка от 18.12; раньше дважды unclear и раз junk («новость компании»). Теперь это вирусный протест: 5 петиций Change.org за 18–19.12 (мелкие, до ~260 подписей), проверка Bolivia Verifica, Mon Carnet, KBK. Объяснений крупных англоязычных СМИ не нашёл. На грани новости — взял из-за слухов «закрывают/мошенники». Условия самого TikTok открыть не дали; касается ли США — не подтверждено, так и написано",
+   "slug": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "subject": "circle bug dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "волна с 29.11; Virlo: 2 автора за неделю против 51 — затух. Упустили в начале декабря"
+  },
+  {
+   "subject": "7 deadly sins art trend",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "вирусный рисунок-тест с 8.12, но тема религиозная"
+  },
+  {
+   "subject": "diary of a wimpy kid christmas dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM 10.12, в этом запуске есть свежие темы"
+  },
+  {
+   "subject": "jamaican barber hand over face",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo 38 авторов (было 35), второго источника поиск снова не дал; остаётся в списке TikTok"
+  },
+  {
+   "subject": "don moretti mafia boss dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "TrendTemplate с 17.12, 28 аккаунтов; нашёл только сайты-генераторы, не открывал. Проверить"
+  },
+  {
+   "subject": "dejame sobre los labios un pedacito",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "TrendTemplate с 18.12, 33 аккаунта, 538 тыс.; отдельно не искал. Проверить"
+  },
+  {
+   "subject": "muse video 2 / happywan / one day i will be just a memory / voy a llevarte pa pr",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в TrendTemplate только названия; отдельно не искал"
+  },
+  {
+   "subject": "pimpwalk entrance / middle finger jump dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пошлое название / неприличный жест"
+  },
+  {
+   "subject": "girls version of gta 6",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Gulf News, KYM рядом; взял более свежее"
+  },
+  {
+   "subject": "tiktok rewind",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск дал обучалки и страницы TikTok"
+  },
+  {
+   "subject": "viral vault san antonio",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "магазин косметики"
+  },
+  {
+   "subject": "what does zara drip old money mean / viral biscoff christmas crack / why are people buying pokemon cards",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной подсказке, отдельно не искал"
+  },
+  {
+   "subject": "viral video of girl kicking boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "похоже на несовершеннолетних"
+  },
+  {
+   "subject": "viral video jake dickert speeches",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "тренер, спорт"
+  },
+  {
+   "subject": "what does doomsday mean / refunds",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страница от 18.12, моложе 2 дней",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "ending of avengers doomsday / doomsday rated",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет и отзывы о фильме"
+  },
+  {
+   "subject": "house of lords / overriding a veto / farm bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика и законы"
+  },
+  {
+   "subject": "epstein bill / delivery protection act / richard star act / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и штрафы"
+  },
+  {
+   "subject": "justin timberlake / bucky irving",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "viral black and white photo prompt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "xd infinity vision / infinite anchor / the voice / happy meal toy / jjk edit / gen z slang dialect nyt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, игра, ТВ, товар, кроссворд"
+  },
+  {
+   "subject": "infinity vision / veto of the epstein bill / silver palace / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, политика, игра"
+  },
+  {
+   "subject": "harper murray / bucky irving",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортсмены"
+  },
+  {
+   "subject": "roberto martinez / richard allen / madison brooks / cory mills / pedro pascal / hila klein / quinn ewers / genevieve bujold / matt entz / turbo richard",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди и новости"
+  },
+  {
+   "subject": "sop / msrp / fumble / egot / ariel / lapels / simp / farm bill / jjk season 4 / krampus / i can see you / snowfall / mls cup / sinkhole in brooklyn",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "словарь, кино, спорт, местные новости"
+  }
+ ],
+ "today": [
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "haven't done much this year",
+  "doomsday refunds",
+  "google obsession slider",
+  "lucia glasses gta 6",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "ferrero rocher boycott"
+ ]
+}
