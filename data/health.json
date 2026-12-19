@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-19T00:01:53+00:00",
+ "checked": "2026-12-19T00:17:42+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -305,15 +305,15 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-18T18:09:19+00:00",
+   "at": "2026-12-19T00:16:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:18:40Z",
+   "googleCanonical": "https://trendrundown.com/x/most-viral-challenges-of-2026",
+   "userCanonical": "https://trendrundown.com/x/most-viral-challenges-of-2026"
   },
   {
    "url": "/x/most-viral-moments-of-2026",
@@ -365,15 +365,15 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-18T18:09:25+00:00",
+   "at": "2026-12-19T00:17:03+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:07:35Z",
+   "googleCanonical": "https://trendrundown.com/x/new-years-eve-tiktok-trends",
+   "userCanonical": "https://trendrundown.com/x/new-years-eve-tiktok-trends"
   },
   {
    "url": "/x/tiktok-trends-of-2026",
@@ -401,39 +401,39 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-18T18:09:31+00:00",
+   "at": "2026-12-19T00:17:09+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:57:29Z",
+   "googleCanonical": "https://trendrundown.com/x/what-are-the-new-years-resolution-trends-for-2027",
+   "userCanonical": "https://trendrundown.com/x/what-are-the-new-years-resolution-trends-for-2027"
   },
   {
    "url": "/x/what-are-the-spotify-wrapped-2026-memes",
-   "at": "2026-12-18T18:09:38+00:00",
+   "at": "2026-12-19T00:17:15+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:46:24Z",
+   "googleCanonical": "https://trendrundown.com/x/what-are-the-spotify-wrapped-2026-memes",
+   "userCanonical": "https://trendrundown.com/x/what-are-the-spotify-wrapped-2026-memes"
   },
   {
    "url": "/x/what-did-americans-google-most-in-2026",
-   "at": "2026-12-18T18:09:44+00:00",
+   "at": "2026-12-19T00:17:22+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:40:51Z",
+   "googleCanonical": "https://trendrundown.com/x/what-did-americans-google-most-in-2026",
+   "userCanonical": "https://trendrundown.com/x/what-did-americans-google-most-in-2026"
   },
   {
    "url": "/x/what-does-24-25-26-mean",
@@ -569,15 +569,15 @@
   },
   {
    "url": "/x/what-is-the-12-grapes-under-the-table-trend",
-   "at": "2026-12-18T18:09:51+00:00",
+   "at": "2026-12-19T00:17:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:51:56Z",
+   "googleCanonical": "https://trendrundown.com/x/what-is-the-12-grapes-under-the-table-trend",
+   "userCanonical": "https://trendrundown.com/x/what-is-the-12-grapes-under-the-table-trend"
   },
   {
    "url": "/x/what-is-the-17-products-trend-on-tiktok",
@@ -605,15 +605,15 @@
   },
   {
    "url": "/x/what-is-the-2027-vision-board-trend",
-   "at": "2026-12-18T18:09:57+00:00",
+   "at": "2026-12-19T00:17:35+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:29:46Z",
+   "googleCanonical": "https://trendrundown.com/x/what-is-the-2027-vision-board-trend",
+   "userCanonical": "https://trendrundown.com/x/what-is-the-2027-vision-board-trend"
   },
   {
    "url": "/x/what-is-the-ai-saberspark-meme",
@@ -1109,15 +1109,15 @@
   },
   {
    "url": "/x/what-will-be-trending-in-2027",
-   "at": "2026-12-18T18:10:03+00:00",
+   "at": "2026-12-19T00:17:42+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-18T21:13:07Z",
+   "googleCanonical": "https://trendrundown.com/x/what-will-be-trending-in-2027",
+   "userCanonical": "https://trendrundown.com/x/what-will-be-trending-in-2027"
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
@@ -1501,8 +1501,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 77,
-  "Crawled - currently not indexed": 17,
+  "URL is unknown to Google": 69,
+  "Crawled - currently not indexed": 25,
   "Discovered - currently not indexed": 26
  }
 }
