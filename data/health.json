@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-18T23:47:12+00:00",
+ "checked": "2026-12-19T00:01:53+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -713,9 +713,9 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2026-12-18T17:47:49+00:00",
+   "at": "2026-12-19T00:01:53+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1501,8 +1501,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 78,
+  "URL is unknown to Google": 77,
   "Crawled - currently not indexed": 17,
-  "Discovered - currently not indexed": 25
+  "Discovered - currently not indexed": 26
  }
 }
