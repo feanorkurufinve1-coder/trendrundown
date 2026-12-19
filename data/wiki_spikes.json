@@ -1,238 +1,217 @@
 {
- "made": "2026-12-18T23:18:49+00:00",
- "day": "2026-12-17",
+ "made": "2026-12-19T05:33:48+00:00",
+ "day": "2026-12-18",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Howard Lutnick",
-   "views": 153606,
-   "before": 13960,
-   "ratio": 11.0,
-   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
-  },
-  {
-   "article": "Library Genesis",
-   "views": 116417,
-   "before": 16247,
-   "ratio": 7.2,
-   "url": "https://en.wikipedia.org/wiki/Library_Genesis"
-  },
-  {
-   "article": "Harvest now, decrypt later",
-   "views": 110187,
+   "article": "Luigi Mangione",
+   "views": 115920,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+   "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
   },
   {
-   "article": "Survivor 51",
-   "views": 92633,
-   "before": 8735,
-   "ratio": 10.6,
-   "url": "https://en.wikipedia.org/wiki/Survivor_51"
-  },
-  {
-   "article": "Sara Duterte",
-   "views": 86664,
+   "article": "Lucille Ball",
+   "views": 52684,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
+   "url": "https://en.wikipedia.org/wiki/Lucille_Ball"
   },
   {
-   "article": "Tommy Tuberville",
-   "views": 65371,
+   "article": "Ray Gunn",
+   "views": 51096,
+   "before": 10063,
+   "ratio": 5.1,
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+  },
+  {
+   "article": "Roberto Martínez",
+   "views": 50339,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
+   "url": "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez"
   },
   {
-   "article": "Asa Tribe",
-   "views": 63176,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Asa_Tribe"
-  },
-  {
-   "article": "House of Lords",
-   "views": 58481,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/House_of_Lords"
-  },
-  {
-   "article": "Impeachment trial of Sara Duterte",
-   "views": 57299,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
-  },
-  {
-   "article": "Mohamed Simakan",
-   "views": 47305,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan"
-  },
-  {
-   "article": "Epstein Files Transparency Act",
-   "views": 43799,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act"
-  },
-  {
-   "article": "Nancy Mace",
-   "views": 34500,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nancy_Mace"
-  },
-  {
-   "article": "Jeffrey Epstein",
-   "views": 34146,
-   "before": 9918,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
-  },
-  {
-   "article": "SMS Schleswig-Holstein",
-   "views": 32924,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein"
-  },
-  {
-   "article": "Dan Ewing",
-   "views": 31146,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dan_Ewing"
-  },
-  {
-   "article": "Killing of Jacky Liang",
-   "views": 27689,
-   "before": 9091,
+   "article": "Mark Zuckerberg",
+   "views": 48606,
+   "before": 16077,
    "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang"
+   "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
   },
   {
-   "article": "John Kennedy (Louisiana politician)",
-   "views": 26581,
+   "article": "Geneviève Bujold",
+   "views": 46669,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_Kennedy_%28Louisiana_politician%29"
+   "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold"
   },
   {
-   "article": "Real Ávila CF",
-   "views": 25942,
+   "article": "Killing of Brian Thompson",
+   "views": 46111,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Real_%C3%81vila_CF"
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
   },
   {
-   "article": "Aaron Gordon",
-   "views": 25928,
+   "article": "Kurt Wagner (Marvel Cinematic Universe)",
+   "views": 41518,
+   "before": 11427,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Kurt_Wagner_%28Marvel_Cinematic_Universe%29"
+  },
+  {
+   "article": "Desi Arnaz",
+   "views": 39622,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+   "url": "https://en.wikipedia.org/wiki/Desi_Arnaz"
   },
   {
-   "article": "Tom McClintock",
-   "views": 25647,
+   "article": "Priscilla Chan",
+   "views": 39134,
+   "before": 11205,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Priscilla_Chan"
+  },
+  {
+   "article": "Nick Cannon",
+   "views": 38067,
+   "before": 10589,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+  },
+  {
+   "article": "Brock Purdy",
+   "views": 36071,
+   "before": 8648,
+   "ratio": 4.2,
+   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
+  },
+  {
+   "article": "Ranulph Fiennes",
+   "views": 36065,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tom_McClintock"
+   "url": "https://en.wikipedia.org/wiki/Ranulph_Fiennes"
   },
   {
-   "article": "Vice President of the Philippines",
-   "views": 25127,
+   "article": "For Your Eyes Only (short story collection)",
+   "views": 33621,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines"
+   "url": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_%28short_story_collection%29"
   },
   {
-   "article": "Epstein files",
-   "views": 24441,
+   "article": "Golmaal 5",
+   "views": 32566,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Epstein_files"
+   "url": "https://en.wikipedia.org/wiki/Golmaal_5"
   },
   {
-   "article": "Harvey Goldsmith",
-   "views": 24076,
+   "article": "Desi Arnaz Jr.",
+   "views": 31962,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Harvey_Goldsmith"
+   "url": "https://en.wikipedia.org/wiki/Desi_Arnaz_Jr."
   },
   {
-   "article": "Blue Film (2025 film)",
-   "views": 23811,
-   "before": 7289,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Blue_Film_%282025_film%29"
-  },
-  {
-   "article": "Fleetwood Town F.C.",
-   "views": 22867,
+   "article": "Josie Gibson",
+   "views": 31685,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
+   "url": "https://en.wikipedia.org/wiki/Josie_Gibson"
   },
   {
-   "article": "Stark Solutions",
-   "views": 22589,
+   "article": "Henry Coates",
+   "views": 30134,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stark_Solutions"
+   "url": "https://en.wikipedia.org/wiki/Henry_Coates"
   },
   {
-   "article": "Failure to launch",
-   "views": 22485,
+   "article": "Dennis Prager",
+   "views": 29231,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Failure_to_launch"
+   "url": "https://en.wikipedia.org/wiki/Dennis_Prager"
   },
   {
-   "article": "Tadami Line",
-   "views": 22229,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tadami_Line"
+   "article": "Beast (Marvel Cinematic Universe)",
+   "views": 28654,
+   "before": 7074,
+   "ratio": 4.1,
+   "url": "https://en.wikipedia.org/wiki/Beast_%28Marvel_Cinematic_Universe%29"
   },
   {
-   "article": "Worlds End (2026)",
-   "views": 22049,
+   "article": "Kirsty MacColl",
+   "views": 24449,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Worlds_End_%282026%29"
+   "url": "https://en.wikipedia.org/wiki/Kirsty_MacColl"
   },
   {
-   "article": "Epstein Files Transparency Act II",
-   "views": 20693,
+   "article": "Lucie Arnaz",
+   "views": 24405,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act_II"
+   "url": "https://en.wikipedia.org/wiki/Lucie_Arnaz"
   },
   {
-   "article": "Ana Correia da Veiga",
-   "views": 20633,
+   "article": "Udta Teer",
+   "views": 23039,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ana_Correia_da_Veiga"
+   "url": "https://en.wikipedia.org/wiki/Udta_Teer"
   },
   {
-   "article": "Thomas Massie",
-   "views": 20505,
+   "article": "Temari (toy)",
+   "views": 22698,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Thomas_Massie"
+   "url": "https://en.wikipedia.org/wiki/Temari_%28toy%29"
   },
   {
-   "article": "American Pie (film)",
-   "views": 20319,
+   "article": "Pat Vegas",
+   "views": 21931,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/American_Pie_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Pat_Vegas"
+  },
+  {
+   "article": "Christian McCaffrey",
+   "views": 21624,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Christian_McCaffrey"
+  },
+  {
+   "article": "Brain matures at 25 myth",
+   "views": 21444,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Brain_matures_at_25_myth"
+  },
+  {
+   "article": "Frisco King",
+   "views": 21161,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Frisco_King"
+  },
+  {
+   "article": "Fallon Sherrock",
+   "views": 20888,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Fallon_Sherrock"
+  },
+  {
+   "article": "Lenny Rush",
+   "views": 20789,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Lenny_Rush"
   }
  ]
 }
