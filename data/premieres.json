@@ -1,78 +1,7 @@
 {
- "made": "2026-12-18T17:48:55+00:00",
+ "made": "2026-12-19T06:03:28+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-18",
-   "show": "Breaking Alcatraz: New Evidence",
-   "season": 1,
-   "new_series": true,
-   "type": "Documentary",
-   "genres": [],
-   "network": "Discovery",
-   "premiered": "2026-12-18",
-   "summary": "When podcasters uncover evidence that John and Clarence Anglin may have survived their 1962 Alcatraz escape, they enlist cold case experts to investigate new clues and DNA evidence that could rewrite history and expose decades of government cover-up.",
-   "url": "https://www.tvmaze.com/shows/96261/breaking-alcatraz-new-evidence",
-   "official": null
-  },
-  {
-   "date": "2026-12-18",
-   "show": "Frisco King",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "network": "Paramount+",
-   "premiered": "2026-12-18",
-   "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, ",
-   "url": "https://www.tvmaze.com/shows/85216/frisco-king",
-   "official": "https://www.paramountplus.com/shows/frisco-king/"
-  },
-  {
-   "date": "2026-12-18",
-   "show": "Raising The Cannons",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "Netflix",
-   "premiered": "2026-12-18",
-   "summary": "Nick Cannon is pulling back the curtain like never before. This series dives deep past the headlines and inside his intricate world: twelve kids, six different moms, a booming career and ongoing health battles. See how he navigates his wild, blended family with humor, vulnerability and a genuine commitment to the Cannon family name, with all the heartfelt drama along the way. It's glamorous, messy",
-   "url": "https://www.tvmaze.com/shows/95753/raising-the-cannons",
-   "official": "https://www.netflix.com/title/82096356"
-  },
-  {
-   "date": "2026-12-18",
-   "show": "Living the Dream",
-   "season": 1,
-   "new_series": true,
-   "type": "Animation",
-   "genres": [
-    "Comedy"
-   ],
-   "network": "Netflix",
-   "premiered": "2026-12-18",
-   "summary": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.",
-   "url": "https://www.tvmaze.com/shows/95766/living-the-dream",
-   "official": "https://www.netflix.com/title/81682772"
-  },
-  {
-   "date": "2026-12-18",
-   "show": "Hollywood Christmas Parade",
-   "season": 2026,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "The CW",
-   "premiered": "2002-12-08",
-   "summary": "The Hollywood Christmas Parade (formerly the Hollywood Santa Parade or Santa Claus Lane Parade) is an annual parade that takes place on the Sunday after Thanksgiving in the Hollywood community in Los Angeles, California, United States. The parade follows a 3.5-mile route along Sunset Boulevard and features various celebrities among its participants. Beginning in 1928, Hollywood merchants transform",
-   "url": "https://www.tvmaze.com/shows/8934/hollywood-christmas-parade",
-   "official": "http://thehollywoodchristmasparade.org/"
-  },
   {
    "date": "2026-12-21",
    "show": "Untold",
@@ -472,6 +401,54 @@
    "summary": "Belle Collective centers on the personal and professional lives of five successful, glamourous boss women who are redefining what it means to be a southern belle in Jackson, Mississippi. These dynamic women represent Mississippi's finest Black female entrepreneurs, determined to break ceilings–glass and otherwise–while shredding long-held stereotypes of the South. They must set aside their differe",
    "url": "https://www.tvmaze.com/shows/53017/belle-collective",
    "official": "http://www.oprah.com/app/belle-collective.html"
+  },
+  {
+   "date": "2027-01-02",
+   "show": "The Rockford Files",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+   ],
+   "network": "NBC",
+   "premiered": "2027-01-02",
+   "summary": "Newly paroled after doing time for a crime he didn't commit, James Rockford returns to his life as a private investigator using his charm and wit to solve cases around Los Angeles. It doesn't take long for his quest for legitimacy to land him squarely in the crosshairs of both local police and organized crime.",
+   "url": "https://www.tvmaze.com/shows/90324/the-rockford-files",
+   "official": null
+  },
+  {
+   "date": "2027-01-02",
+   "show": "Put a Ring on It: Cheathab",
+   "season": 2,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Romance"
+   ],
+   "network": "Oprah Winfrey Network",
+   "premiered": "2026-07-31",
+   "summary": "Put a Ring on It: Cheathab follows long-term couples whose relationships have been rocked by infidelity as they move into the Miami-based \"Cheathab House\" to confront the trust issues, jealousy, and unresolved wounds threatening their futures. An emotionally charged journey of accountability, difficult choices and redemption. ",
+   "url": "https://www.tvmaze.com/shows/92994/put-a-ring-on-it-cheathab",
+   "official": null
+  },
+  {
+   "date": "2027-01-02",
+   "show": "Svengoolie",
+   "season": 33,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "network": "Me-TV",
+   "premiered": "1995-01-07",
+   "summary": "MeTV is opening up the dungeon door and unleashing... Svengoolie! Svengoolie has been the premiere horror show icon of Chicago, since multiple Emmy award winner Rich Koz became the hand-picked successor to the original Svengoolie back in the late 70s. Since then, generations of viewers have become fans of the monstrous mirth and movies that this video vampire dispenses every week over the airwaves",
+   "url": "https://www.tvmaze.com/shows/22734/svengoolie",
+   "official": "http://svengoolie.com/?page_id=5"
   }
  ]
 }
