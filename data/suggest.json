@@ -26870,7 +26870,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-18T14:13:44+00:00",
+  "time": "2026-12-19T14:16:45+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -26901,11 +26901,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-18T14:13:46+00:00",
+  "time": "2026-12-19T14:16:50+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
@@ -26925,11 +26929,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-18T14:13:49+00:00",
+  "time": "2026-12-19T14:16:53+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -26948,6 +26956,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -27188,7 +27200,7 @@
   ]
  },
  "what-does-24-25-26-mean": {
-  "time": "2026-12-18T14:13:45+00:00",
+  "time": "2026-12-19T14:16:46+00:00",
   "query": "what does 24/25/26 mean",
   "in_suggest": true,
   "suggest": {
@@ -27201,7 +27213,6 @@
     "= 0.0369230769"
    ],
    "what does 24/25/26 mean": [
-    "what does 24/25/26 mean",
     "what does luke 24 25 26 mean",
     "what does matthew 25 24-26 mean",
     "what does proverbs 26 24-25 mean",
@@ -27216,11 +27227,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-is-the-jingle-bell-brazil-dance": {
-  "time": "2026-12-18T14:13:47+00:00",
+  "time": "2026-12-19T14:16:51+00:00",
   "query": "what is the jingle bell brazil dance",
   "in_suggest": true,
   "suggest": {
@@ -27246,11 +27261,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-is-the-rainbow-breath-trend": {
-  "time": "2026-12-18T14:13:48+00:00",
+  "time": "2026-12-19T14:16:52+00:00",
   "query": "what is the rainbow breath trend",
   "in_suggest": false,
   "suggest": {
@@ -27265,6 +27284,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -27425,7 +27448,7 @@
   ]
  },
  "what-does-cochita-consentida-mean": {
-  "time": "2026-12-18T14:11:25+00:00",
+  "time": "2026-12-19T14:16:48+00:00",
   "query": "what does cochita consentida mean",
   "in_suggest": false,
   "suggest": {
@@ -27460,11 +27483,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-is-the-copy-the-monkey-challenge": {
-  "time": "2026-12-18T14:11:26+00:00",
+  "time": "2026-12-19T14:16:49+00:00",
   "query": "what is the copy the monkey challenge",
   "in_suggest": false,
   "suggest": {
@@ -27477,11 +27504,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "why-are-people-refunding-doomsday-tickets": {
-  "time": "2026-12-18T14:11:27+00:00",
+  "time": "2026-12-19T14:16:55+00:00",
   "query": "why are people refunding doomsday tickets",
   "in_suggest": true,
   "suggest": {
@@ -27489,7 +27520,6 @@
    "what is \"doomsday refund\" trend": [],
    "why are people refunding doomsday tickets": [
     "why are people refunding doomsday tickets",
-    "why are people refunding doomsday tickets in china",
     "are nfl tickets refundable",
     "why are disney tickets non refundable"
    ],
@@ -27500,6 +27530,10 @@
   "history": [
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
