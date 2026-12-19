@@ -1,0 +1,191 @@
+{
+ "time": "2026-12-19T22:55:05Z",
+ "task": "early",
+ "radar_made": "2026-12-19T22:12:48+00:00",
+ "looked_at": [
+  {
+   "subject": "don moretti mafia boss dance",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "новый ИИ-персонаж: первые крупные ролики 15.12, TrendTemplate с 17.12 (28 аккаунтов, 24,8 млн просмотров у главного ролика). Объясняют только сайты-генераторы, KYM и СМИ в поиске не видел. В радаре сигнала нет; просмотры — по чужим подсчётам",
+   "slug": "what-is-the-don-moretti-trend"
+  },
+  {
+   "subject": "what is the capital of gubbyland",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "шутка про кролика Gubby из Roblox: сам персонаж давно разобран в KYM; про «столицу» нашёл только ролик YouTube, он не открылся. Одна подсказка; если появятся ещё — писать"
+  },
+  {
+   "subject": "pleccative numbers",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM и Yahoo 8.12, ещё ~6 сайтов; в радаре запросов нет. Упустили в начале декабря"
+  },
+  {
+   "subject": "i was just a normal girl (sza)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "объяснён (on4t, promoplug); Virlo 16 авторов за неделю, мелкий"
+  },
+  {
+   "subject": "we could stay here or we could go up",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo 11 авторов за неделю"
+  },
+  {
+   "subject": "dejame sobre los labios un pedacito",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "это песня Grupo Límite «Hasta Mañana», но что делают в самих роликах, не нашёл"
+  },
+  {
+   "subject": "voy a llevarte pa pr",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблон со стиральной машиной, 26 аккаунтов и 32 тыс. просмотров за сутки"
+  },
+  {
+   "subject": "jamaican barber hand over face",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo 37 авторов, рост остановился; остаётся в списке TikTok"
+  },
+  {
+   "subject": "i want a hamburger pet",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "вариант мема, страница есть; отдельно не разбирал",
+   "slug": "what-is-the-i-want-a-hamburger-please-sir-meme"
+  },
+  {
+   "subject": "pimpwalk entrance / middle finger jump dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пошлое название / неприличный жест"
+  },
+  {
+   "subject": "muse video 2 / happywan / one day i will be just a memory / mija regalame un besito",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в TrendTemplate почти только названия; отдельно не искал"
+  },
+  {
+   "subject": "the popular girl was secretly homeless / tiktok replay / tiktok close friends",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной подсказке, отдельно не искал"
+  },
+  {
+   "subject": "viral video of girl kicking boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "похоже на несовершеннолетних"
+  },
+  {
+   "subject": "what does doomsday mean / refunds",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страница от 18.12, моложе 2 дней",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет и отзывы о фильме"
+  },
+  {
+   "subject": "house of lords / farm bill / overriding a veto",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика и законы"
+  },
+  {
+   "subject": "epstein bill / delivery protection act / doomsday rated / the voice / deferred in college / byu stadium / xd infinity vision / infinite anchor / bpm / ajena / jjk edit",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы, кино, ТВ, спорт, игра, словарь"
+  },
+  {
+   "subject": "viral black and white photo prompt",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть страница",
+   "slug": "what-is-the-viral-black-and-white-photo-trend"
+  },
+  {
+   "subject": "justin timberlake / bucky irving",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "silver palace / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игра и кино; заново не искал"
+  },
+  {
+   "subject": "harper murray / bucky irving",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортсмены"
+  },
+  {
+   "subject": "matthew mcconaughey / iowa coach / matt turner / aja wilson / matt entz / bam adebayo / kurt russell",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях"
+  },
+  {
+   "subject": "peach bowl / rei / adidas / asmr / naia / smu / vols / anthropic rattle / ferret / tnt directv / byu / mf doom / avengers post credit scene",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "спорт, сокращения, словарь, кино; отдельно не искал"
+  },
+  {
+   "subject": "munch slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "сленг с пошлым смыслом"
+  }
+ ],
+ "today": [
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "don moretti ai mafia boss",
+  "haven't done much this year",
+  "doomsday refunds",
+  "google obsession slider",
+  "lucia glasses gta 6",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26"
+ ]
+}
