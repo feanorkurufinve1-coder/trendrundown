@@ -26473,7 +26473,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-18T03:02:34+00:00",
+  "time": "2026-12-19T03:16:55+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -26497,6 +26497,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -26719,7 +26723,7 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-18T03:02:33+00:00",
+  "time": "2026-12-19T03:16:53+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
@@ -26757,6 +26761,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
