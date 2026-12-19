@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-19T08:16:51+00:00",
+ "checked": "2026-12-19T08:44:00+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-19T02:32:04+00:00",
+   "at": "2026-12-19T08:43:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/what-does-cochita-consentida-mean",
-   "at": "2026-12-19T02:32:10+00:00",
+   "at": "2026-12-19T08:43:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
-   "at": "2026-12-19T02:32:17+00:00",
+   "at": "2026-12-19T08:43:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1049,7 +1049,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-19T02:31:58+00:00",
+   "at": "2026-12-19T08:43:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1181,9 +1181,9 @@
   },
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
-   "at": "2026-12-19T02:32:23+00:00",
+   "at": "2026-12-19T08:44:00+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1513,8 +1513,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 68,
+  "URL is unknown to Google": 67,
   "Crawled - currently not indexed": 25,
-  "Discovered - currently not indexed": 28
+  "Discovered - currently not indexed": 29
  }
 }
