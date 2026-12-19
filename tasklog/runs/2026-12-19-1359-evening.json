@@ -1,0 +1,189 @@
+{
+ "time": "2026-12-19T14:19:52Z",
+ "task": "evening",
+ "radar_made": "2026-12-19T08:24:36+00:00",
+ "looked_at": [
+  {
+   "subject": "viral bbc interview (1971)",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: Upworthy 14.12, NPR 16.12, BBC, Hello 17.12; подсказка в радаре 18.12. Утром пропущено как late — взял как единственную позднюю, имена женщин не называю",
+   "slug": "what-is-the-viral-bbc-interview"
+  },
+  {
+   "subject": "i feel like i haven't done much this year / a random day in",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "Chatfuel заметил 20.11, 274 тыс. Reels с песней (+14% за неделю); объяснили маркетинговые гиды и студенческий Her Campus, KYM в поиске не видел. Сигнала в радаре нет",
+   "slug": "what-is-the-i-havent-done-much-this-year-trend"
+  },
+  {
+   "subject": "girls' version of GTA 6",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "спор и шутка с конца ноября: Gulf News, X, ИИ-шаблоны; это была бы вторая поздняя за запуск. Запасной кандидат"
+  },
+  {
+   "subject": "bicep heart",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "KYM называет откровенным форматом; к тому же объяснён в ноябре"
+  },
+  {
+   "subject": "tsundere dance / hmph",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "29 авторов за неделю (Virlo), по MakeTrendAI (16.12) -28%"
+  },
+  {
+   "subject": "tries to act nonchalant",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "MakeTrendAI 16.12: -54%, затухает"
+  },
+  {
+   "subject": "paid me no mind",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "ноябрьский звук, остывает; объяснён, в т.ч. MSN"
+  },
+  {
+   "subject": "babydoll dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM и Yahoo уже объяснили"
+  },
+  {
+   "subject": "jamaican barber hand over face",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "снова только Virlo (35 авторов), второго источника поиск не дал"
+  },
+  {
+   "subject": "accomplishment cake",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "повтор прошлогоднего; есть в новогодней подборке"
+  },
+  {
+   "subject": "fog incident 2026",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "мелькнуло как запрос TikTok; страница не открылась, поиск нашёл только старые ролики «the fog is coming»"
+  },
+  {
+   "subject": "tiktok rewind",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск дал только обучалки по эффекту перемотки"
+  },
+  {
+   "subject": "new narnia movie upset",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "споры о кино, объяснены СМИ; к тому же религиозная подоплёка"
+  },
+  {
+   "subject": "what does doomsday mean / avengers doomsday is bad / refunds",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "отзывы о фильме; страница о возврате билетов от 18.12"
+  },
+  {
+   "subject": "what is the ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет и отзывы о фильме"
+  },
+  {
+   "subject": "house of lords",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика"
+  },
+  {
+   "subject": "overriding a veto",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика"
+  },
+  {
+   "subject": "farm bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "закон"
+  },
+  {
+   "subject": "silver palace / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игра и кино; заново не искал"
+  },
+  {
+   "subject": "harper murray / bucky irving",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "спортсмены; заново не искал"
+  },
+  {
+   "subject": "epstein bill / delivery protection act / richard star act / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и штрафы"
+  },
+  {
+   "subject": "justin timberlake",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальный человек"
+  },
+  {
+   "subject": "infinite anchor fortnite / survivor open era / the voice",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игровой предмет и телешоу"
+  },
+  {
+   "subject": "bop / bolo / acme / egot / hoosier / ferret",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "давние слова и сокращения"
+  }
+ ],
+ "today": [
+  "bbc 1971 schoolgirls",
+  "haven't done much this year",
+  "doomsday refunds",
+  "lucia glasses gta 6",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "retro visuals nostalgia",
+  "fairs",
+  "ferrero rocher boycott"
+ ]
+}
