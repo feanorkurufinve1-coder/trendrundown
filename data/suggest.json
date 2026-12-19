@@ -27053,7 +27053,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-18T02:54:36+00:00",
+  "time": "2026-12-19T02:57:49+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -27078,11 +27078,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-18T02:54:38+00:00",
+  "time": "2026-12-19T02:57:51+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -27098,6 +27102,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -27303,7 +27311,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-18T02:54:39+00:00",
+  "time": "2026-12-19T02:57:52+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": false,
   "suggest": {
@@ -27315,6 +27323,10 @@
   "history": [
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -27704,6 +27716,41 @@
    [
     "2026-12-18",
     false
+   ]
+  ]
+ },
+ "what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme": {
+  "time": "2026-12-19T02:57:53+00:00",
+  "query": "retro visuals to invoke a feeling of nostalgia meme",
+  "in_suggest": true,
+  "suggest": {
+   "\"retro visuals to invoke a feeling of nostalgia\" meme": [
+    "retro visuals to invoke a feeling of nostalgia meme",
+    "retro visuals to invoke a feeling of nostalgia meme origin",
+    "retro nostalgia meaning",
+    "what is reflective nostalgia",
+    "reflective nostalgia examples"
+   ],
+   "what is \"retro visuals to invoke a feeling of nostalgia\" meme": [],
+   "retro visuals to invoke a feeling of nostalgia meme": [
+    "retro visuals to invoke a feeling of nostalgia meme",
+    "retro visuals to invoke a feeling of nostalgia meme origin",
+    "retro nostalgia meaning",
+    "what is reflective nostalgia",
+    "reflective nostalgia examples"
+   ],
+   "retro visuals invoke feeling nostalgia meme": [
+    "retro visuals to invoke a feeling of nostalgia meme",
+    "retro visuals to invoke a feeling of nostalgia meme origin",
+    "retro nostalgia meaning",
+    "what is reflective nostalgia",
+    "reflective nostalgia examples"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-19",
+    true
    ]
   ]
  }
