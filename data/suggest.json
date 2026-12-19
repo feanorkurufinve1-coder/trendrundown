@@ -25329,7 +25329,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-18T15:02:15+00:00",
+  "time": "2026-12-19T15:17:52+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25388,25 +25388,29 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-18T15:02:18+00:00",
+  "time": "2026-12-19T15:17:54+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
-    "merchant marine academy",
-    "merchandise",
-    "merch",
     "merchant",
-    "merchant of venice",
-    "merchant plaza",
+    "merchants bank",
+    "merchandise",
+    "merchants walk",
+    "merch",
     "merchant seaman",
+    "merchant marine academy",
     "merchandiser jobs",
-    "merchants favor wow forever"
+    "merchant of venice"
    ],
    "what is merch": [
     "what is merchandising",
@@ -25418,7 +25422,7 @@
     "what is merchants favor in wow forever",
     "what is merchant mariner credentialing",
     "what is merchant banking",
-    "what is merchant fee"
+    "what is merchandise associate"
    ],
    "what does merch mean in slang": [
     "what does merch mean in slang",
@@ -25435,8 +25439,8 @@
    "merch slang": [
     "merch slang",
     "merch slang meaning",
-    "merch slang origin",
     "merch slang definition",
+    "merch slang origin",
     "merch slang meaning chicago",
     "merch slang urban dictionary",
     "merch slang florida",
@@ -25484,6 +25488,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
@@ -25572,7 +25580,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-18T15:02:21+00:00",
+  "time": "2026-12-19T15:17:57+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": false,
   "suggest": {
@@ -25639,11 +25647,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-18T15:02:22+00:00",
+  "time": "2026-12-19T15:17:59+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25693,6 +25705,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
@@ -26022,7 +26038,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-18T15:02:16+00:00",
+  "time": "2026-12-19T15:17:53+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26079,11 +26095,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-18T15:02:19+00:00",
+  "time": "2026-12-19T15:17:56+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
@@ -26144,6 +26164,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
