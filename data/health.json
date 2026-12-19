@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-19T12:47:39+00:00",
+ "checked": "2026-12-19T13:02:03+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -665,7 +665,7 @@
   },
   {
    "url": "/x/what-is-the-dont-ever-tell-her-shes-too-large-meme",
-   "at": "2026-12-19T06:56:05+00:00",
+   "at": "2026-12-19T13:01:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -761,7 +761,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-19T06:55:58+00:00",
+   "at": "2026-12-19T13:01:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1085,9 +1085,9 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2026-12-19T06:56:11+00:00",
+   "at": "2026-12-19T13:02:03+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1525,8 +1525,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 80,
+  "URL is unknown to Google": 81,
   "Crawled - currently not indexed": 25,
-  "Discovered - currently not indexed": 17
+  "Discovered - currently not indexed": 16
  }
 }
