@@ -1,0 +1,161 @@
+{
+ "time": "2026-12-19T10:56:58Z",
+ "task": "early",
+ "radar_made": "2026-12-19T08:24:36+00:00",
+ "looked_at": [
+  {
+   "subject": "viral lucia glasses",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: The Tab 14.12, GameRant 15.12, Yahoo, gamer.org 17.12; но подсказка в радаре появилась сегодня. Взял мем (парикмахер, у которой все отбирают очки), а не прохождение; первого, где мы были бы раньше всех, не нашёл",
+   "slug": "what-are-the-viral-lucia-glasses-in-gta-6"
+  },
+  {
+   "subject": "jamaican barber hand over face",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: 35 авторов, рост в 17,5 раза, крупных объяснений нет — мы были бы первыми. Но источник один (Virlo), видео и слова звука открыть не дали, в радаре запросов нет. Поставил в список TikTok и faq; если появится запрос или второй источник — писать сразу"
+  },
+  {
+   "subject": "viral bbc interview (1971)",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "объяснили NPR, BBC, Upworthy, Hello; героини — реальные люди. Поставил в «сегодня» без имён"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "есть meme.com; Virlo 107 авторов, меньше прошлой недели; раньше отмечен мат в звуке"
+  },
+  {
+   "subject": "365 elevator",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "много объяснений у ИИ-сервисов, тренд остывает (TrendTemplate)"
+  },
+  {
+   "subject": "avril lavigne i'm with you / wearing vs styling / panem today",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: на пике или затухают; panem уже есть на сайте"
+  },
+  {
+   "subject": "pimpwalk entrance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пошлое название"
+  },
+  {
+   "subject": "happywan / werewolf selfie / one day i will be just a memory / muse video 2",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в TrendTemplate почти только названия; объяснений не нашёл"
+  },
+  {
+   "subject": "kitty cat trend",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "поиск снова дал только страницы-подборки TikTok без объяснения"
+  },
+  {
+   "subject": "viral video of girl kicking boy",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "похоже на несовершеннолетних, не разбирал"
+  },
+  {
+   "subject": "tiktok rewind / jugabelle",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в этот раз отдельно не искал"
+  },
+  {
+   "subject": "what does doomsday mean / refunds",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страница от 18.12, моложе 2 дней",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "ending of avengers doomsday",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сюжет кино"
+  },
+  {
+   "subject": "house of lords / overriding a veto / farm bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика и законы"
+  },
+  {
+   "subject": "epstein bill / delivery protection act / richard star act / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и штрафы"
+  },
+  {
+   "subject": "justin timberlake / bucky irving",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "реальные люди"
+  },
+  {
+   "subject": "infinite anchor fortnite / survivor open era / the voice",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игровой предмет и телешоу"
+  },
+  {
+   "subject": "silver palace / harper murray / captain america",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "игра, спортсменка, кино; отдельно не искал"
+  },
+  {
+   "subject": "bop / bolo / acme / hoosier / ferret / egot",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "давние слова и сокращения"
+  },
+  {
+   "subject": "roberto martinez / madison brooks / richard allen / cory mills / lindsay lohan / simu liu",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди и новости"
+  }
+ ],
+ "today": [
+  "doomsday refunds",
+  "bbc 1971 schoolgirls",
+  "lucia glasses gta 6",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26",
+  "jimmy neutron wassup dance",
+  "retro visuals nostalgia",
+  "fairs",
+  "ferrero rocher boycott"
+ ]
+}
