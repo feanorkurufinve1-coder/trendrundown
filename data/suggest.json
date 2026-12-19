@@ -26781,7 +26781,7 @@
   ]
  },
  "what-is-the-dont-ever-tell-her-shes-too-large-meme": {
-  "time": "2026-12-18T22:50:44+00:00",
+  "time": "2026-12-19T22:56:13+00:00",
   "query": "don't ever tell her she's too large meme",
   "in_suggest": true,
   "suggest": {
@@ -26818,6 +26818,10 @@
    ],
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
@@ -27446,7 +27450,7 @@
   ]
  },
  "why-is-everyone-boycotting-ferrero-rocher": {
-  "time": "2026-12-18T22:48:50+00:00",
+  "time": "2026-12-19T22:56:15+00:00",
   "query": "why is everyone boycotting ferrero rocher",
   "in_suggest": false,
   "suggest": {
@@ -27469,6 +27473,10 @@
    ],
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -27917,7 +27925,7 @@
   ]
  },
  "what-is-the-jimmy-neutron-wassup-dance": {
-  "time": "2026-12-18T22:48:48+00:00",
+  "time": "2026-12-19T22:56:14+00:00",
   "query": "what is the jimmy neutron wassup dance",
   "in_suggest": false,
   "suggest": {
@@ -27929,6 +27937,10 @@
   "history": [
    [
     "2026-12-18",
+    false
+   ],
+   [
+    "2026-12-19",
     false
    ]
   ]
@@ -28071,6 +28083,22 @@
    [
     "2026-12-19",
     true
+   ]
+  ]
+ },
+ "what-is-the-don-moretti-trend": {
+  "time": "2026-12-19T22:56:12+00:00",
+  "query": "what is the don moretti trend",
+  "in_suggest": false,
+  "suggest": {
+   "don moretti trend": [],
+   "what is don moretti trend": [],
+   "what is the don moretti trend": []
+  },
+  "history": [
+   [
+    "2026-12-19",
+    false
    ]
   ]
  }

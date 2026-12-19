@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-19T22:33:23+00:00",
+ "checked": "2026-12-19T22:56:11+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -666,6 +666,18 @@
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
    "at": "2026-12-19T20:47:41+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-don-moretti-trend",
+   "at": "2026-12-19T22:56:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1573,7 +1585,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 96,
+  "URL is unknown to Google": 97,
   "Crawled - currently not indexed": 26,
   "Discovered - currently not indexed": 4
  }
