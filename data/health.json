@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-18T20:17:08+00:00",
+   "at": "2026-12-19T02:32:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/what-does-cochita-consentida-mean",
-   "at": "2026-12-18T20:17:14+00:00",
+   "at": "2026-12-19T02:32:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,9 +641,9 @@
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
-   "at": "2026-12-18T20:17:21+00:00",
+   "at": "2026-12-19T02:32:17+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1037,7 +1037,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-18T20:17:01+00:00",
+   "at": "2026-12-19T02:31:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1169,9 +1169,9 @@
   },
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
-   "at": "2026-12-18T20:17:27+00:00",
+   "at": "2026-12-19T02:32:23+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
