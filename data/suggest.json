@@ -27607,7 +27607,7 @@
   ]
  },
  "most-viral-challenges-of-2026": {
-  "time": "2026-12-18T18:10:05+00:00",
+  "time": "2026-12-19T18:18:40+00:00",
   "query": "most viral challenges of 2026",
   "in_suggest": false,
   "suggest": {
@@ -27619,11 +27619,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "new-years-eve-tiktok-trends": {
-  "time": "2026-12-18T18:10:06+00:00",
+  "time": "2026-12-19T18:18:41+00:00",
   "query": "new years eve tiktok trends",
   "in_suggest": false,
   "suggest": {
@@ -27639,11 +27643,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-are-the-new-years-resolution-trends-for-2027": {
-  "time": "2026-12-18T18:10:07+00:00",
+  "time": "2026-12-19T18:18:42+00:00",
   "query": "new years resolution trends 2027",
   "in_suggest": false,
   "suggest": {
@@ -27655,11 +27663,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-are-the-spotify-wrapped-2026-memes": {
-  "time": "2026-12-18T18:10:08+00:00",
+  "time": "2026-12-19T18:18:43+00:00",
   "query": "spotify wrapped 2026 memes",
   "in_suggest": true,
   "suggest": {
@@ -27680,11 +27692,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-did-americans-google-most-in-2026": {
-  "time": "2026-12-18T18:10:09+00:00",
+  "time": "2026-12-19T18:18:45+00:00",
   "query": "what did americans google most in 2026",
   "in_suggest": false,
   "suggest": {
@@ -27708,11 +27724,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-is-the-12-grapes-under-the-table-trend": {
-  "time": "2026-12-18T18:10:11+00:00",
+  "time": "2026-12-19T18:18:46+00:00",
   "query": "what is the 12 grapes under the table trend",
   "in_suggest": true,
   "suggest": {
@@ -27758,11 +27778,15 @@
    [
     "2026-12-18",
     true
+   ],
+   [
+    "2026-12-19",
+    true
    ]
   ]
  },
  "what-is-the-2027-vision-board-trend": {
-  "time": "2026-12-18T18:10:12+00:00",
+  "time": "2026-12-19T18:18:47+00:00",
   "query": "what is the 2027 vision board trend",
   "in_suggest": false,
   "suggest": {
@@ -27774,11 +27798,15 @@
    [
     "2026-12-18",
     false
+   ],
+   [
+    "2026-12-19",
+    false
    ]
   ]
  },
  "what-will-be-trending-in-2027": {
-  "time": "2026-12-18T18:10:14+00:00",
+  "time": "2026-12-19T18:18:49+00:00",
   "query": "what will be trending in 2027",
   "in_suggest": true,
   "suggest": {
@@ -27815,6 +27843,10 @@
   "history": [
    [
     "2026-12-18",
+    true
+   ],
+   [
+    "2026-12-19",
     true
    ]
   ]
