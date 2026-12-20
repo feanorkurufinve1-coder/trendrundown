@@ -1,0 +1,165 @@
+{
+ "time": "2026-12-20T18:51:55Z",
+ "task": "early",
+ "radar_made": "2026-12-20T18:13:42+00:00",
+ "looked_at": [
+  {
+   "subject": "randy marsh dance",
+   "from": "early",
+   "decision": "written",
+   "reason": "written",
+   "note": "сигнал радара 14:13 UTC 20.12 (заявка KYM + 6 подсказок); из свежего radar.json запись уже выпала. Объяснил только meme.com (20.12), KYM не открылась",
+   "slug": "what-is-the-randy-marsh-dance-meme"
+  },
+  {
+   "subject": "hi people i have good news dance",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "запасной кандидат двух прошлых запусков: клип 29.11 (~19,9 млн), ИИ-шаблоны с середины декабря, 72 автора за неделю к 18.12. Объясняют продавцы шаблонов; связан с Don Moretti. В radar.json этого запуска сигнала нет. Волна не самая свежая",
+   "slug": "what-is-the-hi-people-i-have-good-news-dance"
+  },
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "человек и болезнь"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "38 вариантов, +8, в основном вопросы о фильме",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "tiktok jan 14",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "6 вариантов, +3; страница от 19.12, моложе 2 дней",
+   "slug": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "subject": "veto override",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика"
+  },
+  {
+   "subject": "why is everyone freaking out about stocking up",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "одна новая подсказка 20.12; похоже на слух про 90 дней, страница есть. Новых фактов один поиск не дал: статья Reader's Digest от 2.11",
+   "slug": "why-are-people-saying-prepare-for-90-days"
+  },
+  {
+   "subject": "ethan blackwood (ИИ)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "TrendTemplate 20.12: 29 аккаунтов за сутки, лучший ролик 26,1 млн, с 17.12. Два поиска не дали, что в роликах. Имя встречается в коротких драмах и чат-ботах. ПРОВЕРИТЬ в следующем запуске"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "233 видео, 21,6 млн, но дневной счёт падает (27→3 с 14 по 19.12); уже объяснили meme.com и Virlo"
+  },
+  {
+   "subject": "mi versión barrio",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "ИИ-шаблон с 1.12, испаноязычный, 13 авторов за неделю"
+  },
+  {
+   "subject": "cat transition / hoy todo cambió / double exposure portrait",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "59–75 авторов за неделю; запасные кандидаты"
+  },
+  {
+   "subject": "what is the capital of gubbyland",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "нашёл ролик YouTube с этим вопросом, но страница не открылась; что за ответ — не видно"
+  },
+  {
+   "subject": "what is the capital of o algo",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "утром связали с расизмом, заново не искал"
+  },
+  {
+   "subject": "viral pimple popping game / blackhead removal game / walmart boots / tiktok you may like suggestions weird / tiktok ai update / quitting warzone",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной-две подсказки, в этом запуске отдельно не искал"
+  },
+  {
+   "subject": "is the jupiter incident a meme",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страница есть",
+   "slug": "what-is-the-2011-jupiter-incident"
+  },
+  {
+   "subject": "epstein bill / veto / house of lords / delivery protection act / farm bill / richard star act / laken riley act / va disability",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "ending of doomsday / new marvel movie / doomsday rated / xd infinity vision / stark solutions / survivor open era / raf wrestling / infinite anchor",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, ТВ, спорт, игра"
+  },
+  {
+   "subject": "tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новость о штрафе"
+  },
+  {
+   "subject": "matthew mcconaughey / martha stewart / antti niemi / aja wilson / braylon staley / landon jackson / iowa coach / joe milton / caleb williams",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях"
+  },
+  {
+   "subject": "coda / comity / gloss / rebus / dreadnought / circuitous / portmanteau / clipper / nexus / gamut / smh / cotton bowl / boise state / amber alert",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "словарь, спорт, происшествия"
+  }
+ ],
+ "today": [
+  "randy marsh dance",
+  "recorder in the corner",
+  "talking john dog",
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "lalala pipipi",
+  "don moretti ai mafia boss",
+  "hi people i have good news dance",
+  "doomsday refunds",
+  "24/25/26"
+ ]
+}
