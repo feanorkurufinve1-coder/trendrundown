@@ -5588,39 +5588,39 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-19T08:16:52+00:00",
+  "time": "2026-12-20T08:17:14+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
-    "uncommon goods",
-    "unconventional diner",
     "uncle buck",
+    "unc vs kentucky",
+    "uncommon goods",
     "unc football",
-    "uncle julio's",
-    "uncrustables",
-    "unc",
     "unc basketball",
-    "uncle buck cast",
-    "unconventional diner menu"
+    "unclaimed property washington",
+    "uncle sam",
+    "unc",
+    "uncrustables",
+    "uncanny valley"
    ],
    "what is unc": [
     "what is uncured ham",
-    "what is unc",
     "what is uncured bacon",
     "what is uncanny valley",
+    "what is unc",
     "what is unconditional love",
     "what is uncured pepperoni",
     "what is uncured meat",
     "what is unconscious bias",
-    "what is uncw",
-    "what is unc status"
+    "what is unc status",
+    "what is uncle tom's cabin about"
    ],
    "what does unc mean": [
     "what does unc mean",
     "what does unc mean slang",
-    "what does unc mean in football",
     "what does unc mean in text",
+    "what does unc mean in the nfl",
     "what does unc mean gen z",
     "what does unc mean urban dictionary",
     "what does unc mean in gen z slang",
@@ -5630,10 +5630,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-06",
-    true
-   ],
    [
     "2026-12-07",
     true
@@ -5684,6 +5680,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
