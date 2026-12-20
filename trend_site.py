@@ -4211,6 +4211,10 @@ article p:not(.meta) a,article li a,.box a{text-decoration:underline;text-decora
 /* 06.12: страницы-списки — пункт: название заголовком, текст, «First radar signal» мелко, ссылка на подробную страницу */
 .lst{margin:4px 0 8px}
 .li{padding:0 0 12px;margin:0 0 4px;border-bottom:1px solid var(--soft)}
+.li::after{content:"";display:block;clear:both}
+.li .li-pic{float:right;width:36%;max-width:260px;margin:6px 0 10px 18px}
+.li .li-pic img,.li .li-pic img.whole{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover!important;border:1px solid var(--line)}
+@media(max-width:600px){.li .li-pic{float:none;width:100%;max-width:none;margin:4px 0 10px}}
 .li h3{margin:16px 0 6px;font-size:27px}
 .li p{margin:0 0 .55em}
 .li p.li-sig{font:italic 13px/1.4 "Old Standard TT",serif;color:var(--muted);margin:0 0 .35em}
@@ -5218,6 +5222,13 @@ def list_item_html(p, own_links):
             break
         title = re.sub(r"\.([\"”’]?)$", r"\1", title)
     parts = [f'<h3>{(E(n) + ". ") if n else ""}{E(title)}</h3>' if (title or n) else ""]
+    # 20.12 (решение владельца): у пункта — картинка нашей подробной страницы, чтобы список не был «голым текстом»
+    for s_ in dict.fromkeys(links):
+        y = EXPLAINERS.get(s_)
+        im = (y or {}).get("img", {}).get("file") if y else None
+        if im:
+            parts.append(f'<a class="li-pic" href="{E(y["slug"])}.html">{pic(im, "../", y["subject"], lazy=True)}</a>')
+            break
     parts += [f"<p>{own_links(E(q))}</p>" for q in p.split("\n\n") if q.strip()]
     if sig:
         parts.append(f'<p class="li-sig">First radar signal: {E(sig.rstrip("."))}</p>')
