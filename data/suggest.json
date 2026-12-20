@@ -26565,7 +26565,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-19T03:16:55+00:00",
+  "time": "2026-12-20T03:17:51+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -26593,6 +26593,10 @@
    ],
    [
     "2026-12-19",
+    false
+   ],
+   [
+    "2026-12-20",
     false
    ]
   ]
@@ -26839,21 +26843,21 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-19T03:16:53+00:00",
+  "time": "2026-12-20T03:17:49+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
     "patrick rabbit meme original",
+    "patrick rabbit meme song",
     "patrick rabbit meme gif",
     "patrick rabbit meme instagram",
     "patrick rabbit meme meaning",
     "patrick rabbit meme original video",
     "patrick rabbit meme sound",
     "patrick rabbit meme download",
-    "patrick rabbit meme youtube",
-    "patrick rabbit meme sticker"
+    "patrick rabbit meme youtube"
    ],
    "what is patrick rabbit meme": [
     "what is the patrick rabbit meme",
@@ -26881,6 +26885,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
