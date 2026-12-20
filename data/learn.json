@@ -1,6 +1,6 @@
 {
- "made": "2026-12-20T18:47:03+00:00",
- "pages": 359,
+ "made": "2026-12-20T18:52:14+00:00",
+ "pages": 361,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 166,
+    "pages": 168,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 72,
+    "pages": 74,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 236,
+    "pages": 238,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 359,
+    "pages": 361,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -818,7 +818,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 54.9,
+   "age_days": 55.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -848,7 +848,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 34,
-   "age_days": 54.9,
+   "age_days": 55.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -863,7 +863,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 19,
-   "age_days": 54.8,
+   "age_days": 54.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2468,7 +2468,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 52,
-   "age_days": 45.9,
+   "age_days": 46.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4118,7 +4118,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 40.7,
+   "age_days": 40.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4523,7 +4523,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 17.3,
+   "age_days": 17.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5027,6 +5027,21 @@
    "top_queries": []
   },
   {
+   "slug": "what-is-the-la-bamba-subway-trend",
+   "title": "What is the La Bamba subway trend? TikTok's AI sing-along",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 57,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "what-is-the-leaving-my-old-self-in-2026-trend",
    "title": "What is the \"Leaving my old self in 2026\" trend? The burning bridge",
    "kind": "term",
@@ -5124,6 +5139,21 @@
    "q_word": "what",
    "title_len": 67,
    "age_days": 6.2,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-sent-for-a-hotdog-trend",
+   "title": "What is the \"sent for a hotdog\" trend? A soccer slang AI joke",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 61,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
