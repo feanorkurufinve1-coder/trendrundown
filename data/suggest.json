@@ -25544,33 +25544,33 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-19T23:46:47+00:00",
+  "time": "2026-12-20T23:46:58+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
-    "pord temperature",
-    "pord meaning",
-    "pord meme",
-    "persians",
     "pordenone italy",
-    "porder batrol",
-    "prodigy",
+    "pord temperature",
     "pordenone",
-    "pord temperature meme",
-    "pordier at war"
+    "pord meaning",
+    "pordier at war",
+    "prodigy",
+    "pordiosero significado",
+    "porsche",
+    "pordiosero in english",
+    "product recall"
    ],
    "what is pord": [
     "what is pord",
     "what is pord temperature",
     "what is pord mean",
     "what is pord slang",
-    "what is fortnite",
     "what is forbearance",
-    "what is force",
+    "what is fortnite",
     "what is fornication",
-    "what is fortnite reload",
-    "what is formaldehyde"
+    "what is formaldehyde",
+    "what is force",
+    "what is force majeure"
    ],
    "what does pord mean": [
     "what does pord mean",
@@ -25626,6 +25626,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -26069,7 +26073,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-19T23:46:48+00:00",
+  "time": "2026-12-20T23:46:59+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -26078,15 +26082,20 @@
    "why is everyone commenting washington": [
     "why is everyone commenting washington on instagram",
     "why is everyone commenting washington",
-    "why is everybody commenting washington",
+    "why is everyone commenting washington on instagram posts",
+    "why is everyone commenting washington on instagram reels",
     "why are people commenting washington",
     "why are people commenting washington on posts",
-    "why did washington dislike political parties",
-    "why did washington hate political parties"
+    "why are people commenting washington everywhere",
+    "why are people commenting washington on social media",
+    "why are people commenting washington on videos",
+    "why are people commenting washington on my post"
    ],
    "everyone commenting washington": [
-    "why's everyone commenting washington",
-    "why is everyone commenting washington on instagram"
+    "why everyone commenting washington",
+    "why is everyone commenting washington on instagram",
+    "why is everyone commenting washington on instagram posts",
+    "why is everyone commenting washington on instagram reels"
    ]
   },
   "history": [
@@ -26128,6 +26137,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
