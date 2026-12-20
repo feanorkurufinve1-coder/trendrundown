@@ -14996,7 +14996,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-19T18:46:50+00:00",
+  "time": "2026-12-20T18:47:04+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -15039,10 +15039,6 @@
   },
   "history": [
    [
-    "2026-12-06",
-    true
-   ],
-   [
     "2026-12-07",
     true
    ],
@@ -15093,11 +15089,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-19T18:46:53+00:00",
+  "time": "2026-12-20T18:47:07+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15136,10 +15136,6 @@
   },
   "history": [
    [
-    "2026-12-06",
-    true
-   ],
-   [
     "2026-12-07",
     true
    ],
@@ -15190,11 +15186,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-19T18:46:54+00:00",
+  "time": "2026-12-20T18:47:09+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15215,10 +15215,6 @@
   },
   "history": [
    [
-    "2026-12-06",
-    true
-   ],
-   [
     "2026-12-07",
     true
    ],
@@ -15268,6 +15264,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -28100,7 +28100,7 @@
   ]
  },
  "what-is-the-what-languages-do-you-speak-trend": {
-  "time": "2026-12-19T18:46:51+00:00",
+  "time": "2026-12-20T18:47:06+00:00",
   "query": "what is the what languages do you speak trend",
   "in_suggest": false,
   "suggest": {
@@ -28116,6 +28116,10 @@
    ],
    [
     "2026-12-19",
+    false
+   ],
+   [
+    "2026-12-20",
     false
    ]
   ]
