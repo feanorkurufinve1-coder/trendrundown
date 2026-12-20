@@ -28424,5 +28424,49 @@
     false
    ]
   ]
+ },
+ "what-is-the-hi-people-i-have-good-news-dance": {
+  "time": "2026-12-20T18:54:30+00:00",
+  "query": "what is the hi people i have good news dance",
+  "in_suggest": false,
+  "suggest": {
+   "\"hi people, i have good news\" dance": [],
+   "what is \"hi people, i have good news\" dance": [],
+   "what is the hi people i have good news dance": [],
+   "hi people i have good news dance": []
+  },
+  "history": [
+   [
+    "2026-12-20",
+    false
+   ]
+  ]
+ },
+ "what-is-the-randy-marsh-dance-meme": {
+  "time": "2026-12-20T18:54:31+00:00",
+  "query": "what is the randy marsh dance meme",
+  "in_suggest": true,
+  "suggest": {
+   "randy marsh dance meme": [
+    "randy marsh dance meme",
+    "randy marsh dance gif",
+    "stan marsh dance gif"
+   ],
+   "what is randy marsh dance meme": [
+    "randy marsh dance meme",
+    "randy marsh sayings",
+    "randy marsh where do i begin",
+    "randy marsh quotes",
+    "when did randy marsh get funny",
+    "why randy marsh is the best"
+   ],
+   "what is the randy marsh dance meme": []
+  },
+  "history": [
+   [
+    "2026-12-20",
+    true
+   ]
+  ]
  }
 }
