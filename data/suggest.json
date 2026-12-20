@@ -26602,15 +26602,15 @@
   ]
  },
  "why-is-everyone-larping-chess": {
-  "time": "2026-12-19T11:02:08+00:00",
+  "time": "2026-12-20T11:02:19+00:00",
   "query": "why is everyone larping chess",
   "in_suggest": true,
   "suggest": {
    "\"larping chess\" trend": [],
    "what is \"larping chess\" trend": [],
    "why is everyone larping chess": [
-    "why is everyone larping chess now",
     "why is everyone larping chess",
+    "why is everyone larping chess now",
     "why is everyone playing chess",
     "why is everyone playing chess now"
    ],
@@ -26640,6 +26640,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -26894,7 +26898,7 @@
   ]
  },
  "what-is-the-doomsday-you-like-that-trend": {
-  "time": "2026-12-19T11:02:04+00:00",
+  "time": "2026-12-20T11:02:15+00:00",
   "query": "what is the doomsday you like that trend",
   "in_suggest": false,
   "suggest": {
@@ -26919,11 +26923,15 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "what-is-the-eye-trend-on-tiktok": {
-  "time": "2026-12-19T11:02:05+00:00",
+  "time": "2026-12-20T11:02:16+00:00",
   "query": "what is the eye trend on tiktok",
   "in_suggest": true,
   "suggest": {
@@ -26985,6 +26993,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -27287,7 +27299,7 @@
   ]
  },
  "what-is-the-ai-saberspark-meme": {
-  "time": "2026-12-19T11:02:02+00:00",
+  "time": "2026-12-20T11:02:13+00:00",
   "query": "what is the ai saberspark meme",
   "in_suggest": true,
   "suggest": {
@@ -27311,11 +27323,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "what-is-the-goodbye-2026-welcome-2027-trend": {
-  "time": "2026-12-19T11:02:06+00:00",
+  "time": "2026-12-20T11:02:18+00:00",
   "query": "what is the goodbye 2026 welcome 2027 trend",
   "in_suggest": true,
   "suggest": {
@@ -27339,6 +27355,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -27543,21 +27563,21 @@
   ]
  },
  "what-does-fairs-mean-in-slang": {
-  "time": "2026-12-19T11:02:01+00:00",
+  "time": "2026-12-20T11:02:12+00:00",
   "query": "what does fairs mean in slang",
   "in_suggest": true,
   "suggest": {
    "fairs": [
     "fairs",
-    "fairs texas",
-    "fairs california",
-    "fairs near me",
     "fairs meme",
+    "fairs near me",
     "fairs meaning",
     "fairs meaning slang",
-    "fairs in ct this weekend",
     "fairs near me this weekend",
-    "fairs in ct"
+    "fairs in spokane",
+    "fairs guy",
+    "fairs hand sign",
+    "fairs in washington"
    ],
    "what is fairs": [
     "what is fairs",
@@ -27603,6 +27623,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -28025,7 +28049,7 @@
   ]
  },
  "what-are-the-viral-lucia-glasses-in-gta-6": {
-  "time": "2026-12-19T10:58:31+00:00",
+  "time": "2026-12-20T11:02:11+00:00",
   "query": "what are the viral lucia glasses",
   "in_suggest": true,
   "suggest": {
@@ -28039,6 +28063,10 @@
   "history": [
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
