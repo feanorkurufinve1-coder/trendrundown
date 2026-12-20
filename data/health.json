@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-20T13:48:34+00:00",
+ "checked": "2026-12-20T14:22:07+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-20T08:17:13+00:00",
+   "at": "2026-12-20T14:21:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-20T08:19:46+00:00",
+   "at": "2026-12-20T14:21:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -268,6 +268,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/internet-trends-this-week-2026-12-20",
+   "at": "2026-12-20T14:21:17+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/is-leonida-a-real-place",
    "at": "2026-12-20T12:48:32+00:00",
    "verdict": "NEUTRAL",
@@ -282,6 +294,18 @@
   {
    "url": "/x/is-the-grinch-his-name-species-or-job",
    "at": "2026-12-20T14:18:31+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/is-the-talking-john-dog-meme-real",
+   "at": "2026-12-20T14:21:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1048,6 +1072,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-recorder-in-the-corner-trend",
+   "at": "2026-12-20T14:21:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme",
    "at": "2026-12-20T10:02:16+00:00",
    "verdict": "NEUTRAL",
@@ -1073,7 +1109,7 @@
   },
   {
    "url": "/x/what-is-the-sent-for-a-hotdog-trend",
-   "at": "2026-12-20T08:17:07+00:00",
+   "at": "2026-12-20T14:21:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1097,7 +1133,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2026-12-20T08:20:05+00:00",
+   "at": "2026-12-20T14:22:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1421,7 +1457,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-20T08:19:52+00:00",
+   "at": "2026-12-20T14:21:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1517,7 +1553,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2026-12-20T08:19:58+00:00",
+   "at": "2026-12-20T14:22:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1609,7 +1645,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 89,
+  "URL is unknown to Google": 92,
   "Crawled - currently not indexed": 27,
   "Discovered - currently not indexed": 13
  }
