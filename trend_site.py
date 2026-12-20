@@ -4258,7 +4258,7 @@ h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-tran
 .card.mini h3,.kr .card h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
 .live-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0 8px}
 .live-tile{display:flex;flex-direction:column;gap:6px;border:2px solid var(--line);padding:10px 10px 14px;text-decoration:none;color:inherit;background:var(--chip)}
-.live-tile img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);margin-bottom:2px}
+.live-tile img,.live-tile img.whole{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover!important;border:1px solid var(--line);margin-bottom:2px}
 .live-tile .num{color:#b3261e}.live-tile b{font:400 34px/1 "League Gothic","Oswald",Impact,sans-serif;text-transform:uppercase}
 .live-tile .lt-sub{font:700 12.5px/1.35 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.03em}.live-tile:hover b{text-decoration:underline}
 .ad{margin:26px 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;min-height:120px}
