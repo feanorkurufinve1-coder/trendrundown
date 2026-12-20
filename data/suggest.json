@@ -25349,7 +25349,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-19T15:17:52+00:00",
+  "time": "2026-12-20T15:31:42+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25412,24 +25412,28 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-19T15:17:54+00:00",
+  "time": "2026-12-20T15:31:45+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
     "merchant",
-    "merchants bank",
     "merchandise",
-    "merchants walk",
     "merch",
+    "merchants walk",
+    "merchants bank",
     "merchant seaman",
-    "merchant marine academy",
     "merchandiser jobs",
+    "merchant marine academy",
     "merchant of venice"
    ],
    "what is merch": [
@@ -25512,6 +25516,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -25604,7 +25612,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-19T15:17:57+00:00",
+  "time": "2026-12-20T15:31:48+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": false,
   "suggest": {
@@ -25675,11 +25683,15 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-19T15:17:59+00:00",
+  "time": "2026-12-20T15:31:49+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25733,6 +25745,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -26082,7 +26098,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-19T15:17:53+00:00",
+  "time": "2026-12-20T15:31:43+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26143,11 +26159,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-19T15:17:56+00:00",
+  "time": "2026-12-20T15:31:46+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
@@ -26212,6 +26232,10 @@
    ],
    [
     "2026-12-19",
+    false
+   ],
+   [
+    "2026-12-20",
     false
    ]
   ]
