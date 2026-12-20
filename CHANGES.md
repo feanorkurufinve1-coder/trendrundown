@@ -17,7 +17,7 @@
 ---
 
 ## 2026-12-20 — Главная по разделам; заголовки без шаблона «…, explained»
-Коммит: см. «Home page sections» в git log за 20.12 (вписывается ниже после push).
+Коммит: `9cb97f9`.
 - Главная: вместо одной ленты — «Live now» (плитки живых подборок), «Just in» (6 свежих),
   разделы «Memes & slang», «TikTok dances & challenges», «AI trends», «New Year & 2026 in review»
   с цветными метками (Meme / TikTok / AI / Roundup). В карточке заголовок в две строки: вопрос крупно,
