@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-20T19:33:11+00:00",
+ "checked": "2026-12-20T20:50:13+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1181,7 +1181,7 @@
   },
   {
    "url": "/x/what-is-the-theater-going-insane-trend",
-   "at": "2026-12-20T14:47:02+00:00",
+   "at": "2026-12-20T20:50:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1205,9 +1205,9 @@
   },
   {
    "url": "/x/what-is-the-viral-bbc-interview",
-   "at": "2026-12-20T14:46:56+00:00",
+   "at": "2026-12-20T20:50:07+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1669,8 +1669,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 96,
+  "URL is unknown to Google": 95,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 11
+  "Discovered - currently not indexed": 12
  }
 }
