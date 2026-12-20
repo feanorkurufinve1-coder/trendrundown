@@ -1,0 +1,115 @@
+{
+ "time": "2026-12-20T22:50:52Z",
+ "task": "early",
+ "radar_made": "2026-12-20T22:13:27+00:00",
+ "looked_at": [
+  {
+   "subject": "doomcat",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "заявка KYM (kym_new) 20.12, подсказки doomcat game/prints/art/doomcat1001 — похоже на ник художника или инди-игру Doom Cat на itch.io; страница KYM не открылась, мема не видно. ПРОВЕРИТЬ в следующем запуске"
+  },
+  {
+   "subject": "the scuba dance",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "старый танец: KYM разобрал 12.03.2026 (Scuba Juke, с октября 2025); у Virlo версия под «Scuba» Toofan — 10 авторов за неделю, мало"
+  },
+  {
+   "subject": "doomsday bad / doomsday is demonic",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "вопросы о фильме; «demonic» — религиозная сторона; рефанды уже покрыты",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "38 вариантов, +5, в основном вопросы о фильме",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "tiktok jan 14",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "7 вариантов, +4; страница от 19.12, моложе 2 дней",
+   "slug": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "человек и болезнь"
+  },
+  {
+   "subject": "stocking up",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "слух про 90 дней, страница есть",
+   "slug": "why-are-people-saying-prepare-for-90-days"
+  },
+  {
+   "subject": "ethan blackwood (ИИ)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "повторный поиск снова ничего не дал"
+  },
+  {
+   "subject": "virlo: theater going insane / boom clap / jamaican barber / 17 products / partying except me",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страницы есть или рассмотрены раньше; новых форматов на Virlo (20.12) нет"
+  },
+  {
+   "subject": "tgl / vhs / rotc / tsa / hosa / inri / fafo / jyt",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "расшифровки сокращений, гольф, бойз-бэнд, религия (inri)"
+  },
+  {
+   "subject": "tj watt / erin andrews / antti niemi / daniel betancourt / caleb williams / landon jackson / madsen / mbappe / mallory",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях"
+  },
+  {
+   "subject": "why is everyone mad at anthropic / viral walmart boots / tiktok ai update / quitting warzone / pimple popping game",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной подсказке; новость или товар"
+  },
+  {
+   "subject": "дополнение (шаг 6): 24/25/26, Ferrero Rocher",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "искал новое — существенного нет, страницы не менял"
+  }
+ ],
+ "today": [
+  "randy marsh dance",
+  "recorder in the corner",
+  "talking john dog",
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "lalala pipipi",
+  "don moretti ai mafia boss",
+  "hi people i have good news dance",
+  "doomsday refunds",
+  "24/25/26"
+ ],
+ "note": "живые страницы не менял: в США тот же день (вс 20.12), новых пунктов нет"
+}
