@@ -1,5 +1,5 @@
 {
- "made": "2026-12-19T18:05:23+00:00",
+ "made": "2026-12-20T06:17:26+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -449,6 +449,78 @@
    "summary": "MeTV is opening up the dungeon door and unleashing... Svengoolie! Svengoolie has been the premiere horror show icon of Chicago, since multiple Emmy award winner Rich Koz became the hand-picked successor to the original Svengoolie back in the late 70s. Since then, generations of viewers have become fans of the monstrous mirth and movies that this video vampire dispenses every week over the airwaves",
    "url": "https://www.tvmaze.com/shows/22734/svengoolie",
    "official": "http://svengoolie.com/?page_id=5"
+  },
+  {
+   "date": "2027-01-03",
+   "show": "Live from E!",
+   "season": 2027,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "E!",
+   "premiered": "2007-05-20",
+   "summary": "E! reporters provide ringside coverage of celebrity arrivals on the red carpet at Hollywood events and premieres. From the Grammys and the Emmys to the Golden Globes and the Oscars and all awards ceremonies and premieres in between, cameras keep a close eye on the flair, the fashion, the glitz and the glamour only on E!'s Live from the Red Carpet.",
+   "url": "https://www.tvmaze.com/shows/8828/live-from-e",
+   "official": "https://www.eonline.com/news/live_from_e"
+  },
+  {
+   "date": "2027-01-03",
+   "show": "Critics' Choice Awards",
+   "season": 2027,
+   "new_series": false,
+   "type": "Award Show",
+   "genres": [],
+   "network": "E!",
+   "premiered": "2000-01-24",
+   "summary": "The Critics Choice Awards are bestowed annually by the The Broadcast Film Critics Association (BFCA) and the Broadcast Television Journalists Association (BTJA) to honor the finest in cinematic and television achievement.",
+   "url": "https://www.tvmaze.com/shows/6738/critics-choice-awards",
+   "official": "http://www.criticschoice.com/critics-choice-awards/"
+  },
+  {
+   "date": "2027-01-03",
+   "show": "Worst Cooks in America",
+   "season": 31,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Food"
+   ],
+   "network": "Food Network",
+   "premiered": "2010-01-03",
+   "summary": "Chef Anne Burrell is back for a seventh season of trying to turn some of America's worst cooks into kitchen stars. This time, however, the recruits are seven celebrities who can showcase their talents on TV and in movies, but not no so much in the kitchen. Burrell competes against Worst Cooks in America newcomer Rachael Ray to see which chef can lead one contestant to make the most impressive culi",
+   "url": "https://www.tvmaze.com/shows/4869/worst-cooks-in-america",
+   "official": "http://www.foodnetwork.com/shows/worst-cooks-in-america"
+  },
+  {
+   "date": "2027-01-03",
+   "show": "When Calls the Heart",
+   "season": 14,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "network": "Hallmark Channel",
+   "premiered": "2013-10-05",
+   "summary": "When Calls the Heart is inspired by Janette Oke's bestselling book series about the Canadian West, the series tells the captivating story of Elizabeth Thatcher, a young teacher accustomed to her high society life, who receives her first classroom assignment in Coal Valley, a small coal mining town where life is simple, but often fraught with challenges. Upon arrival, Elizabeth befriends Abigail St",
+   "url": "https://www.tvmaze.com/shows/2091/when-calls-the-heart",
+   "official": "http://www.hallmarkchannel.com/when-calls-the-heart"
+  },
+  {
+   "date": "2027-01-03",
+   "show": "Married to Medicine",
+   "season": 13,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Medical"
+   ],
+   "network": "Bravo",
+   "premiered": "2013-03-24",
+   "summary": "On Married to Medicine, the ladies of Atlanta's exclusive medical inner circle Dr. Jacqueline Walters, Dr. Simone Whitmore, Dr. Heavenly Kimes, Toya Bush-Harris, Quad Webb-Lunceford and Lisa Nicole Cloud return with more patients, less patience and a few heart palpitations along the way.",
+   "url": "https://www.tvmaze.com/shows/2883/married-to-medicine",
+   "official": "http://www.bravotv.com/married-to-medicine"
   }
  ]
 }
