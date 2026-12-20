@@ -4250,6 +4250,15 @@ figure.hero figcaption{font:italic 11.5px "Old Standard TT",serif;margin-top:4px
   display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;border-top:1px solid var(--soft);padding-top:5px}
 .card .snip{margin:0;font:15px/1.6 "Literata",Georgia,serif;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .card .meta{margin-top:auto;padding-top:4px}
+.chip-s.c-memes,.chip-s.c-tiktok,.chip-s.c-ai,.chip-s.c-review{font:700 10.5px "Old Standard TT",serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;padding:1px 6px;color:#2b2723}
+.c-memes{background:#f2c94c}.c-tiktok{background:#f08fb3}.c-ai{background:#8fc1ee}.c-review{background:#9fd39a}
+h2.sec.s-memes{border-left:10px solid #f2c94c;padding-left:10px}h2.sec.s-tiktok{border-left:10px solid #f08fb3;padding-left:10px}
+h2.sec.s-ai{border-left:10px solid #8fc1ee;padding-left:10px}h2.sec.s-review{border-left:10px solid #9fd39a;padding-left:10px}
+h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-transform:none;margin-left:8px}
+.card.mini h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
+.live-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:12px 0 4px}
+.live-tile{display:flex;flex-direction:column;gap:4px;border:2px solid var(--line);padding:10px 12px;text-decoration:none;color:inherit;background:var(--chip)}
+.live-tile b{font:400 26px/1 "League Gothic","Oswald",Impact,sans-serif}.live-tile:hover b{text-decoration:underline}
 .ad{margin:26px 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;min-height:120px}
 .ad-l{font:10.5px "Old Standard TT",serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
 .tp{display:block}.tp aside{display:none}
@@ -4314,6 +4323,31 @@ def ads_head():
         return ""
     return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={E(ADSENSE_CLIENT)}" '
             f'crossorigin="anonymous"></script>')
+
+
+# 20.12 (решение владельца): разделы главной. Поле "sec" в manual/*.json (memes, tiktok, ai, review); нет поля — угадываем по словам
+SECTIONS = [("memes", "Memes & slang"), ("tiktok", "TikTok dances & challenges"), ("ai", "AI trends"),
+            ("review", "New Year & 2026 in review")]
+SEC_CHIP = {"memes": "Meme", "tiktok": "TikTok", "ai": "AI", "review": "Roundup"}
+
+
+def sec_of(x):
+    if x.get("sec") in SEC_CHIP:
+        return x["sec"]
+    slug = x.get("slug", "")
+    t = (x.get("title", "") + " " + x.get("subject", "")).lower()
+    if re.search(r"(-of-20\d\d|this-week|year-in|google-most|trending-in-20\d\d|resolution|vision-board|wrapped|new-years|grapes|biggest-)", slug):
+        return "review"
+    if re.search(r"\bai\b|chatgpt|gemini|sora|\bai-", t):
+        return "ai"
+    if re.search(r"danc|challenge|tiktok|filter|effect|lip.?sync|\bsound\b|\bpose\b|transition|sing-along", t):
+        return "tiktok"
+    return "memes"
+
+
+def split_title(t):
+    i = t.find("? ")
+    return (t[:i + 1], t[i + 2:].strip()) if i > 0 else (t, "")
 
 
 NO_ADS = {"about.html", "privacy.html", "contact.html", "404.html"}
@@ -5034,24 +5068,46 @@ def build_index(store):
         def cut(t_, n_):
             return t_ if len(t_) <= n_ else t_[:n_].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
-        def xcard(x, lead=False):
-            im = (x.get("img") or {}).get("file")
-            chip = "News" if x.get("news") else "Trend" if x.get("trend") else "Explained"
+        # 20.12 (решение владельца): главная по разделам, заголовок карточки в две строки (вопрос / короткий ответ)
+        def xcard(x, lead=False, mini=False):
+            im = None if mini else (x.get("img") or {}).get("file")
+            sec = sec_of(x)
+            chip = SEC_CHIP.get(sec, "Trend") if x.get("trend") else ("News" if x.get("news") else "Explained")
+            q_, tail_ = split_title(x["title"])
             badge = (f'Live · updated {E(fmt_et(x["made"]))}' if x.get("pinned")      # made = время последней правки
                      else f'{chip} · {E(fmt_et(x.get("first", x["made"])))}')
-            return (f'<a class="{"lead" + (" has-img" if im else "") if lead else "card"}" href="x/{E(x["slug"])}.html">'
-                    + (pic(im, "", x["subject"], lazy=not lead, sizes="(max-width: 700px) 100vw, 680px" if lead else None) if im else "")
-                    + (f'<div class="lead-txt"><span class="badge">{badge}</span>'
-                       f'<h2 class="lead-term" style="font-size:clamp(26px,4.2vw,46px);line-height:1.08">{E(x["title"])}</h2>'
-                       f'<hr class="dash" style="margin:8px 0"><p class="snip">{E(cut(x["answer"], 320))}</p></div>' if lead else
-                       f'<div class="card-top"><span class="num">{E(fmt_et(x.get("first", x["made"]), with_date=False))}</span>'
-                       f'<span class="chip-s">{chip}</span></div><h3>{E(x["title"])}</h3><p class="snip">{E(cut(x["answer"], 170))}</p>')
+            if lead:
+                return (f'<a class="lead{" has-img" if im else ""}" href="x/{E(x["slug"])}.html">'
+                        + (pic(im, "", x["subject"], lazy=False, sizes="(max-width: 700px) 100vw, 680px") if im else "")
+                        + f'<div class="lead-txt"><span class="badge">{badge}</span>'
+                        f'<h2 class="lead-term" style="font-size:clamp(26px,4.2vw,46px);line-height:1.08">{E(q_)}</h2>'
+                        + (f'<p class="lead-head">{E(tail_)}</p>' if tail_ else "")
+                        + f'<hr class="dash" style="margin:8px 0"><p class="snip">{E(cut(x["answer"], 320))}</p></div></a>')
+            return (f'<a class="card{" mini" if mini else ""}" href="x/{E(x["slug"])}.html">'
+                    + (pic(im, "", x["subject"], lazy=True) if im else "")
+                    + f'<div class="card-top"><span class="num">{E(fmt_et(x.get("first", x["made"]), with_date=mini))}</span>'
+                    f'<span class="chip-s c-{sec}">{E(chip)}</span></div><h3>{E(q_)}</h3>'
+                    + (f'<p class="head">{E(tail_)}</p>' if tail_ else "")
+                    + ("" if mini else f'<p class="snip">{E(cut(x["answer"], 150))}</p>')
                     + "</a>")
         li = 0 if fresh[0].get("pinned") else next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
         fresh = [fresh[li]] + fresh[:li] + fresh[li + 1:]
-        live_html = ('<p class="snip">Also live: ' + " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(x["subject"])}</a>' for x in lives)
-                     + '</p>') if lives else ""
-        lead_html = (xcard(fresh[0], True) + live_html + '<div class="grid">' + "".join(xcard(x) for x in fresh[1:]) + "</div>"
+        live_html = ('<h2 class="sec">Live now <small>updated every day</small></h2><div class="live-row">'
+                     + "".join(f'<a class="live-tile" href="x/{E(x["slug"])}.html"><span class="num">Live · {E(fmt_et(x.get("updated") or x["made"]))}</span>'
+                               f'<b>{E(x["subject"])}</b></a>' for x in lives) + '</div>') if lives else ""
+        shown = {x["slug"] for x in fresh[:7]}
+        sec_html = ""
+        if not any(x.get("news") for x in fresh):
+            pool = [x for x in xs_all if x.get("manual") and x.get("trend") and not x.get("live") and not x.get("pinned")
+                    and x["slug"] not in shown]
+            for key, name in SECTIONS:
+                items = [x for x in pool if sec_of(x) == key][:6]
+                if items:
+                    sec_html += (f'<h2 class="sec s-{key}">{E(name)}</h2><div class="grid">'
+                                 + "".join(xcard(x, mini=True) for x in items) + "</div>")
+        lead_html = (xcard(fresh[0], True) + live_html
+                     + ('<h2 class="sec">Just in</h2>' if len(fresh) > 1 else '')
+                     + '<div class="grid">' + "".join(xcard(x) for x in fresh[1:7]) + "</div>" + sec_html
                      + ('<h2 class="sec">Trending in the US</h2>' if top else ''))
     body = (f'<p class="tag">{E(TAGLINE)} · Updated {E(fmt_et(store.get("updated", now_iso())))}</p>'
             f'<h1 class="front">{"Latest from TrendRundown" if fresh else "Trending in the US right now"}</h1>{lead_html}{"".join(parts)}'
