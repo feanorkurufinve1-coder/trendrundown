@@ -1,5 +1,5 @@
 {
- "made": "2026-12-20T06:17:26+00:00",
+ "made": "2026-12-20T18:18:14+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -401,6 +401,23 @@
    "summary": "Belle Collective centers on the personal and professional lives of five successful, glamourous boss women who are redefining what it means to be a southern belle in Jackson, Mississippi. These dynamic women represent Mississippi's finest Black female entrepreneurs, determined to break ceilings–glass and otherwise–while shredding long-held stereotypes of the South. They must set aside their differe",
    "url": "https://www.tvmaze.com/shows/53017/belle-collective",
    "official": "http://www.oprah.com/app/belle-collective.html"
+  },
+  {
+   "date": "2027-01-01",
+   "show": "Days of Our Lives",
+   "season": 2027,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "network": "Peacock",
+   "premiered": "1965-11-08",
+   "summary": "Days of our Lives is set in the fictitious Midwestern town of Salem. The core families are the Bradys, the Hortons and the DiMeras, and the multi-layered storylines involve elements of romance, adventure, mystery, comedy and drama.Beginning on September 12, 2022, DAYS became exclusive to streaming on Peacock.",
+   "url": "https://www.tvmaze.com/shows/812/days-of-our-lives",
+   "official": "https://www.peacocktv.com/stream-tv/days-of-our-lives"
   },
   {
    "date": "2027-01-02",
