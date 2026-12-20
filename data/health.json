@@ -1,23 +1,23 @@
 {
  "v": 3,
- "checked": "2026-12-20T02:07:45+00:00",
+ "checked": "2026-12-20T02:32:18+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-19T19:46:47.353Z",
-   "lastDownloaded": "2026-12-19T19:46:48.464Z",
+   "lastSubmitted": "2026-12-19T23:01:49.761Z",
+   "lastDownloaded": "2026-12-19T23:01:51.374Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "121",
+     "submitted": "122",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "118",
+     "submitted": "119",
      "indexed": "0"
     }
    ]
@@ -833,9 +833,9 @@
   },
   {
    "url": "/x/what-is-the-i-havent-done-much-this-year-trend",
-   "at": "2026-12-19T20:26:19+00:00",
+   "at": "2026-12-20T02:32:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1097,7 +1097,7 @@
   },
   {
    "url": "/x/what-is-the-theater-going-insane-trend",
-   "at": "2026-12-19T20:26:31+00:00",
+   "at": "2026-12-20T02:32:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1121,9 +1121,9 @@
   },
   {
    "url": "/x/what-is-the-viral-bbc-interview",
-   "at": "2026-12-19T20:26:25+00:00",
+   "at": "2026-12-20T02:32:11+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1313,7 +1313,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-bad",
-   "at": "2026-12-19T20:17:13+00:00",
+   "at": "2026-12-20T02:31:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1576,7 +1576,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-19T20:26:12+00:00",
+ "sm_at": "2026-12-20T02:31:52+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -1585,8 +1585,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 94,
+  "URL is unknown to Google": 96,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 6
+  "Discovered - currently not indexed": 4
  }
 }
