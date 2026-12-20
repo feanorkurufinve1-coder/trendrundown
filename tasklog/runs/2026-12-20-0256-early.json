@@ -1,0 +1,182 @@
+{
+ "time": "2026-12-20T02:56:01Z",
+ "task": "early",
+ "radar_made": "2026-12-20T02:12:34+00:00",
+ "looked_at": [
+  {
+   "subject": "doomsday you like that",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "страница от 16.12, тренд №1 у Virlo (634–648 авторов за неделю). Добавил: 40,7 тыс. роликов со звуком (HussHuss через GSM), пик 15.12, выход фильма, кассу первого дня",
+   "slug": "what-is-the-doomsday-you-like-that-trend"
+  },
+  {
+   "subject": "tiktok eye pupil google animation",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "одна новая подсказка 19.12, возможно новая анимация через ИИ Google (родня headbop и obsession). Несколько поисков объяснения не дали, TikTok не открывается. ПРОВЕРИТЬ СНОВА — можем быть первыми"
+  },
+  {
+   "subject": "what is the capital of gubbyland",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "нашёл только ролик YouTube, он не открылся; ответ шутки неизвестен. Подсказка держится 2 дня"
+  },
+  {
+   "subject": "diddy tv opening song",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "заявка KYM (kym_new), запросов в Google 0; meme.com: монтажи заставки детского шоу с января 2026, остались внутри YouTube. KYM не открылась"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "33 варианта, +7 за сутки; страница про возвраты моложе 2 дней, цифры кассы добавил в «сегодня». Подсказка про demonic — запретная тема",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "what does overriding a veto mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика"
+  },
+  {
+   "subject": "what is the new marvel movie",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино"
+  },
+  {
+   "subject": "epstein bill / house of lords / delivery protection act / richard star act / farm bill / va disability",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "ending of doomsday / doomsday rated / xd infinity vision / survivor open era / infinite anchor / gasparilla / happy meal toy / snoopy beanie",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, ТВ, игра, спорт, товары"
+  },
+  {
+   "subject": "tiktok privacy report / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новость о штрафе, не мем; отдельно не искал"
+  },
+  {
+   "subject": "eid break",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религиозный праздник"
+  },
+  {
+   "subject": "girls' version of gta 6",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "Gulf News и другие объяснили; в радаре вопросов нет"
+  },
+  {
+   "subject": "lucia will appreciate this",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "гид KYM уже есть, страница не открылась; дату не проверил"
+  },
+  {
+   "subject": "anime eye trend",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "KYM 13.11, у Virlo в архиве"
+  },
+  {
+   "subject": "avril lavigne slow motion",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "156–159 авторов, рост 1–3%, объяснён многими"
+  },
+  {
+   "subject": "in my hood everybody crying over they ex",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "раньше отмечено оскорбление в звуке; 18.12 всего 1 новый автор"
+  },
+  {
+   "subject": "i was just a normal girl / we could stay here or we could go up / upside down makeup",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: 13, 11 и 7 авторов за неделю"
+  },
+  {
+   "subject": "jamaican barber hand over face",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "35–38 авторов, второго источника нет; остаётся в списке TikTok"
+  },
+  {
+   "subject": "what does bgc mean in the grinch",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "раньше много поисков без результата; сейчас заново не искал"
+  },
+  {
+   "subject": "tiktok rewind / tiktok replay / popular girl was secretly homeless / viral vault san antonio",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной подсказке, подробно не разбирал"
+  },
+  {
+   "subject": "matthew mcconaughey / iowa coach / aja wilson / mcdavid / matt turner / cooper kupp / turbo richard / matt entz",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях и спорте"
+  },
+  {
+   "subject": "smd slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пошлое сокращение"
+  },
+  {
+   "subject": "jarvis / m&m / fuggler / stinger / dune / tro / ddf / tnt / ferret / rattle / pingree grove / nocturne / cotton bowl / texas tech / doomsday end credit",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "сокращения, кино, спорт, словарь; отдельно не искал"
+  }
+ ],
+ "today": [
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "don moretti ai mafia boss",
+  "haven't done much this year",
+  "doomsday refunds",
+  "google obsession slider",
+  "lucia glasses gta 6",
+  "cochita consentida",
+  "copy the monkey / elf",
+  "24/25/26"
+ ]
+}
