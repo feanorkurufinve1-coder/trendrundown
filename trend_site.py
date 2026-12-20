@@ -4255,7 +4255,7 @@ figure.hero figcaption{font:italic 11.5px "Old Standard TT",serif;margin-top:4px
 h2.sec.s-memes{border-left:10px solid #f2c94c;padding-left:10px}h2.sec.s-tiktok{border-left:10px solid #f08fb3;padding-left:10px}
 h2.sec.s-ai{border-left:10px solid #8fc1ee;padding-left:10px}h2.sec.s-review{border-left:10px solid #9fd39a;padding-left:10px}
 h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-transform:none;margin-left:8px}
-.card.mini h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
+.card.mini h3,.kr .card h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
 .live-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:12px 0 4px}
 .live-tile{display:flex;flex-direction:column;gap:4px;border:2px solid var(--line);padding:10px 12px;text-decoration:none;color:inherit;background:var(--chip)}
 .live-tile b{font:400 26px/1 "League Gothic","Oswald",Impact,sans-serif}.live-tile:hover b{text-decoration:underline}
@@ -5307,8 +5307,8 @@ def build_explainer(x, topics):
 {trending_now(x) if x.get("manual") else ""}
 {main_x}
 {radar_box(x) if x.get("trend") else ''}
+{keep_reading(x, rel) if x.get("manual") and x.get("trend") else (('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else '')}
 {('<h2>What people are asking</h2>' + faq_html) if faq_html else ''}
-{('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else ''}
 {reactions_html("x/" + x["slug"])}
 {('<h2 class="sec">' + more_title + '</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in more) + '</div>') if more else ''}
 {ad("middle")}
@@ -5401,6 +5401,35 @@ def trending_now(x, k=3):
         return q + "?" if "?" in t else q
     links = " · ".join(f'<a href="{E(y["slug"])}.html">{E(_q(y["title"]))}</a>' for y in items)
     return f'<p class="now"><b>Trending now</b> {links}</p>'
+
+
+def keep_reading(x, rel=(), k=6):
+    """20.12 (решение владельца): под статьёй — другие тренды с картинками, сразу после текста (до вопросов faq).
+    Порядок: 2 похожих по теме, 2 свежих из того же раздела, остальные — самые свежие на сайте."""
+    pool = sorted([y for y in EXPLAINERS.values() if y.get("manual") and y.get("trend") and not y.get("live")
+                   and not y.get("pinned") and y["slug"] != x["slug"]],
+                  key=lambda y: y.get("first", y["made"]), reverse=True)
+    sec = sec_of(x)
+    pick = []
+    for y in list(rel)[:2] + [y for y in pool if sec_of(y) == sec][:4] + pool:
+        if y.get("trend") and not y.get("live") and not y.get("pinned") and y["slug"] != x["slug"] \
+                and y["slug"] not in {z["slug"] for z in pick}:
+            pick.append(y)
+        if len(pick) >= k:
+            break
+    if not pick:
+        return ""
+    def card(y):
+        im = (y.get("img") or {}).get("file")
+        q_, tail_ = split_title(y["title"])
+        sc = sec_of(y)
+        return (f'<a class="card" href="{E(y["slug"])}.html">'
+                + (pic(im, "../", re.split(r"\?", y["title"])[0].strip(), lazy=True) if im else "")
+                + f'<div class="card-top"><span class="num">{E(fmt_et(y.get("first", y["made"])).split(",")[0])}</span>'
+                f'<span class="chip-s c-{sc}">{E(SEC_CHIP.get(sc, "Trend"))}</span></div><h3>{E(q_)}</h3>'
+                + (f'<p class="head">{E(tail_)}</p>' if tail_ else "") + "</a>")
+    return ('<h2 class="sec">Keep reading: more trends</h2><div class="grid kr">' + "".join(card(y) for y in pick) + "</div>"
+            + '<p class="meta" style="margin-top:8px"><a href="../index.html">All the latest trends on the front page →</a></p>')
 
 
 def more_pages(x, skip=(), k=6):
