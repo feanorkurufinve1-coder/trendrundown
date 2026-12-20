@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-20T21:47:10+00:00",
+ "checked": "2026-12-20T22:02:05+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-20T15:47:40+00:00",
+   "at": "2026-12-20T22:01:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -113,7 +113,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-20T15:47:47+00:00",
+   "at": "2026-12-20T22:02:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
