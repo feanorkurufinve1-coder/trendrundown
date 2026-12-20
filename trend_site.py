@@ -4256,9 +4256,11 @@ h2.sec.s-memes{border-left:10px solid #f2c94c;padding-left:10px}h2.sec.s-tiktok{
 h2.sec.s-ai{border-left:10px solid #8fc1ee;padding-left:10px}h2.sec.s-review{border-left:10px solid #9fd39a;padding-left:10px}
 h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-transform:none;margin-left:8px}
 .card.mini h3,.kr .card h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
-.live-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:12px 0 4px}
-.live-tile{display:flex;flex-direction:column;gap:4px;border:2px solid var(--line);padding:10px 12px;text-decoration:none;color:inherit;background:var(--chip)}
-.live-tile b{font:400 26px/1 "League Gothic","Oswald",Impact,sans-serif}.live-tile:hover b{text-decoration:underline}
+.live-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0 8px}
+.live-tile{display:flex;flex-direction:column;gap:6px;border:2px solid var(--line);padding:10px 10px 14px;text-decoration:none;color:inherit;background:var(--chip)}
+.live-tile img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);margin-bottom:2px}
+.live-tile .num{color:#b3261e}.live-tile b{font:400 34px/1 "League Gothic","Oswald",Impact,sans-serif;text-transform:uppercase}
+.live-tile .lt-sub{font:700 12.5px/1.35 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.03em}.live-tile:hover b{text-decoration:underline}
 .ad{margin:26px 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;min-height:120px}
 .ad-l{font:10.5px "Old Standard TT",serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
 .tp{display:block}.tp aside{display:none}
@@ -5093,8 +5095,11 @@ def build_index(store):
         li = 0 if fresh[0].get("pinned") else next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
         fresh = [fresh[li]] + fresh[:li] + fresh[li + 1:]
         live_html = ('<h2 class="sec">Live now <small>updated every day</small></h2><div class="live-row">'
-                     + "".join(f'<a class="live-tile" href="x/{E(x["slug"])}.html"><span class="num">Live · {E(fmt_et(x.get("updated") or x["made"]))}</span>'
-                               f'<b>{E(x["subject"])}</b></a>' for x in lives) + '</div>') if lives else ""
+                     + "".join(f'<a class="live-tile" href="x/{E(x["slug"])}.html">'
+                               + (pic((x.get("img") or {})["file"], "", x["subject"], lazy=False, sizes="(max-width: 700px) 100vw, 360px")
+                                  if (x.get("img") or {}).get("file") else "")
+                               + f'<span class="num">● Live · updated {E(fmt_et(x.get("updated") or x["made"]))}</span>'
+                               f'<b>{E(x["subject"])}</b><span class="lt-sub">{E(split_title(x["title"])[1])}</span></a>' for x in lives) + '</div>') if lives else ""
         shown = {x["slug"] for x in fresh[:7]}
         sec_html = ""
         if not any(x.get("news") for x in fresh):
