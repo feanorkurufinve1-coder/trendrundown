@@ -1,41 +1,19 @@
 {
- "made": "2026-12-20T23:02:15+00:00",
+ "made": "2026-12-20T23:18:32+00:00",
  "days": [
-  "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "pages": [
   {
    "page": "/x/rot-weiss-essen",
    "clicks_3d": 0,
-   "impr_3d": 4,
-   "pos": 5.2,
-   "by_day": {
-    "2026-12-17": 0,
-    "2026-12-19": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/keaton-wagler",
-   "clicks_3d": 0,
    "impr_3d": 3,
-   "pos": 4.2,
+   "pos": 5.0,
    "by_day": {
-    "2026-12-17": 0,
-    "2026-12-19": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/wnba-finals-game-6",
-   "clicks_3d": 0,
-   "impr_3d": 3,
-   "pos": 3.8,
-   "by_day": {
-    "2026-12-17": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 0
    },
    "manual": false
   },
@@ -43,10 +21,32 @@
    "page": "/t/alexandra-eala",
    "clicks_3d": 0,
    "impr_3d": 2,
-   "pos": 6.0,
+   "pos": 7.0,
    "by_day": {
-    "2026-12-17": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/keaton-wagler",
+   "clicks_3d": 0,
+   "impr_3d": 2,
+   "pos": 2.5,
+   "by_day": {
+    "2026-12-19": 0,
+    "2026-12-20": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/wnba-finals-game-6",
+   "clicks_3d": 0,
+   "impr_3d": 2,
+   "pos": 5.0,
+   "by_day": {
+    "2026-12-19": 0,
+    "2026-12-20": 0
    },
    "manual": false
   }
