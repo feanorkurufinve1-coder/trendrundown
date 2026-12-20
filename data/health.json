@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-20T04:48:20+00:00",
+ "checked": "2026-12-20T05:01:58+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -677,9 +677,9 @@
   },
   {
    "url": "/x/what-is-the-don-moretti-trend",
-   "at": "2026-12-19T22:56:11+00:00",
+   "at": "2026-12-20T05:01:58+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1585,8 +1585,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 96,
+  "URL is unknown to Google": 95,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 4
+  "Discovered - currently not indexed": 5
  }
 }
