@@ -14357,7 +14357,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-19T14:47:26+00:00",
+  "time": "2026-12-20T15:02:04+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14371,7 +14371,7 @@
     "dinosaurs in mexico news",
     "dinosaurs in mexico video",
     "dinosaurs in mexico recent",
-    "dinosaurs in mexico 2026 news"
+    "dinosaurs in mexico sighting"
    ],
    "what is dinosaurs in mexico": [
     "what is dinosaurs in mexico",
@@ -14398,10 +14398,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-06",
-    true
-   ],
    [
     "2026-12-07",
     true
@@ -14452,6 +14448,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -26284,7 +26284,7 @@
   ]
  },
  "what-happened-to-punch-the-monkey": {
-  "time": "2026-12-19T14:47:20+00:00",
+  "time": "2026-12-20T15:01:59+00:00",
   "query": "what happened to punch the monkey",
   "in_suggest": true,
   "suggest": {
@@ -26292,13 +26292,13 @@
     "punch the monkey",
     "punch the monkey funeral",
     "punch the monkey died",
-    "punch the monkey dead",
     "punch the monkey cause of death",
+    "punch the monkey dead",
     "punch the monkey stuffed animal",
     "punch the monkey death",
     "punch the monkey update",
-    "punch the monkey update today",
-    "punch the monkey story"
+    "punch the monkey story",
+    "punch the monkey videos"
    ],
    "what is punch the monkey": [
     "what is punch the monkey",
@@ -26315,10 +26315,10 @@
    "what happened to punch the monkey": [
     "what happened to punch the monkey",
     "what happened to punch the monkey today",
-    "what happened to punch the monkey in japan",
     "what happened to punch the monkey's mother",
     "what happened to punch the monkey recently",
     "what happened to punch the monkey now",
+    "what happened to punch the monkey in japan",
     "what happened to punch the monkey stuffed animal",
     "what happened to punch the monkey in real life",
     "what has happened to punch the monkey",
@@ -26328,13 +26328,13 @@
     "punch monkey",
     "punch monkey funeral",
     "punch monkey cause of death",
+    "punch monkey zoo",
     "punch monkey dead",
     "punch monkey died",
     "punch monkey japan",
-    "punch monkey zoo",
-    "punch monkey memorial",
-    "punch monkey toy",
-    "punch monkey video"
+    "punch monkey died reason",
+    "punch monkey story",
+    "punch monkey in real life"
    ]
   },
   "history": [
@@ -26369,11 +26369,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-13": {
-  "time": "2026-12-19T14:47:19+00:00",
+  "time": "2026-12-20T15:01:57+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -26420,11 +26424,15 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "why-is-everyone-saying-its-2016-again": {
-  "time": "2026-12-19T14:47:28+00:00",
+  "time": "2026-12-20T15:02:06+00:00",
   "query": "why is everyone saying it's 2016 again",
   "in_suggest": true,
   "suggest": {
@@ -26466,11 +26474,15 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "what-is-the-seaport-cheese-wheel-scandal": {
-  "time": "2026-12-19T14:47:23+00:00",
+  "time": "2026-12-20T15:02:01+00:00",
   "query": "viral seaport cheese wheel scandal",
   "in_suggest": false,
   "suggest": {
@@ -26502,11 +26514,15 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "what-is-the-viral-black-and-white-photo-trend": {
-  "time": "2026-12-19T14:47:24+00:00",
+  "time": "2026-12-20T15:02:02+00:00",
   "query": "viral black and white photo",
   "in_suggest": true,
   "suggest": {
@@ -26560,6 +26576,10 @@
    ],
    [
     "2026-12-19",
+    true
+   ],
+   [
+    "2026-12-20",
     true
    ]
   ]
@@ -26649,7 +26669,7 @@
   ]
  },
  "what-is-the-losing-our-baby-faces-together-trend": {
-  "time": "2026-12-19T14:47:22+00:00",
+  "time": "2026-12-20T15:02:00+00:00",
   "query": "what is the losing our baby faces together trend",
   "in_suggest": false,
   "suggest": {
@@ -26678,11 +26698,15 @@
    [
     "2026-12-19",
     false
+   ],
+   [
+    "2026-12-20",
+    false
    ]
   ]
  },
  "why-are-people-saying-there-will-be-no-christmas-in-2026": {
-  "time": "2026-12-19T14:47:27+00:00",
+  "time": "2026-12-20T15:02:05+00:00",
   "query": "why are people saying there will be no christmas in 2026",
   "in_suggest": true,
   "suggest": {
@@ -26717,25 +26741,29 @@
    [
     "2026-12-19",
     true
+   ],
+   [
+    "2026-12-20",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-buckets": {
-  "time": "2026-12-19T14:47:30+00:00",
+  "time": "2026-12-20T15:02:08+00:00",
   "query": "why is everyone talking about buckets",
   "in_suggest": false,
   "suggest": {
    "viral bucket": [
     "viral bucket",
     "viral bucket bag",
-    "viral bucket pail",
     "viral bucket ice cream",
     "viral bucket of cookies",
     "viral bucket hat",
     "viral bucket biryani",
     "viral bucket coffee",
     "viral bucket of cookies nyc",
-    "tiktok viral bucket bag"
+    "tiktok viral bucket bag",
+    "viral bucket cups"
    ],
    "what is viral bucket": [
     "what is the viral fruit bucket",
@@ -26763,6 +26791,10 @@
    ],
    [
     "2026-12-19",
+    false
+   ],
+   [
+    "2026-12-20",
     false
    ]
   ]
