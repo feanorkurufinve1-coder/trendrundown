@@ -1,0 +1,178 @@
+{
+ "time": "2026-12-20T14:16:39Z",
+ "task": "evening",
+ "radar_made": "2026-12-20T10:12:41+00:00",
+ "looked_at": [
+  {
+   "subject": "recorder in the corner",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "шутка «мне не дают мяч»: песня Richard Lindesay 2023 года, баскетбольная волна с 16–19.12, 52 автора за неделю. Новую волну объясняет только Remake the Trend (продавец шаблонов); старый мем 2023 года есть в KYM. В радаре сигнала нет",
+   "slug": "what-is-the-recorder-in-the-corner-trend"
+  },
+  {
+   "subject": "is the talking john dog meme real",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: KYM и Yahoo (11.12), MemeStand (08.12), Memish. Взял как единственную позднюю: новая подсказка 20.12; отдельной страницы у нас не было, только абзац в обзоре 13.12",
+   "slug": "is-the-talking-john-dog-meme-real"
+  },
+  {
+   "subject": "обзор недели 14–20.12",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "воскресный обзор, 8 пунктов",
+   "slug": "internet-trends-this-week-2026-12-20"
+  },
+  {
+   "subject": "barking news (собака-ведущая, ИИ)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "прочитал: 37 авторов за неделю, один источник — продавец шаблонов, звук 2024 года. Запасной кандидат"
+  },
+  {
+   "subject": "hi people i have good news dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "прочитал: 72 автора, ~281 тыс. видео со звуком, но волна с 27–29.11; источник один плюс обучалка на YouTube. Запасной кандидат"
+  },
+  {
+   "subject": "jenny dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "прочитал: 36 авторов, 131 тыс. видео со звуком; новая волна старой песни с 16.11"
+  },
+  {
+   "subject": "aprovecha que estoy soltero",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "44 автора; образ реального артиста"
+  },
+  {
+   "subject": "avril lavigne slow motion / wearing vs styling / boom clap confetti / jamaican barber",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo 20.12: падают или мало авторов"
+  },
+  {
+   "subject": "tiktok jan 14",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "страница от 19.12; в обзор и «сегодня» включил",
+   "slug": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "37 вариантов, в основном о фильме; подсказка про demonic — запретная тема",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "byu football stadium",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "спорт"
+  },
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "человек и болезнь"
+  },
+  {
+   "subject": "xd infinity vision",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "формат кинозала"
+  },
+  {
+   "subject": "epstein bill / veto / house of lords / delivery protection act / farm bill / richard star act / laken riley act",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "ending of doomsday / new marvel movie / doomsday rated / stark solutions / survivor open era / happy meal toy",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, ТВ, товары"
+  },
+  {
+   "subject": "tiktok privacy report / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новость о штрафе, отдельно не искал"
+  },
+  {
+   "subject": "is the jupiter incident a meme / is the infinite token a real thing in fortnite",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "Jupiter — есть страница; Infinite Token — объяснён СМИ, заново не искал"
+  },
+  {
+   "subject": "capital of gubbyland / tiktok eye pupil google animation / viral walmart boots / you may like suggestions weird / quitting warzone",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "те же подсказки, что утром; в этом запуске заново не искал"
+  },
+  {
+   "subject": "gender filter / group dance / growth challenge",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "общие слова без ясного мема, отдельно не искал"
+  },
+  {
+   "subject": "what does bgc mean in the grinch",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "раньше много поисков без результата; заново не искал"
+  },
+  {
+   "subject": "harrison ford / matthew mcconaughey / iowa coach / caleb williams / aja wilson / landon jackson",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях"
+  },
+  {
+   "subject": "clipper / dinghy / nickel / kindergarten / bullpen",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "словарь"
+  }
+ ],
+ "today": [
+  "recorder in the corner",
+  "talking john dog",
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "lalala pipipi",
+  "don moretti ai mafia boss",
+  "human printer ai",
+  "doomsday refunds",
+  "24/25/26",
+  "lucia glasses gta 6"
+ ]
+}
