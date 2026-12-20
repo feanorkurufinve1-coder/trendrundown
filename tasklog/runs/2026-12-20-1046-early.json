@@ -1,0 +1,198 @@
+{
+ "time": "2026-12-20T10:46:53Z",
+ "task": "early",
+ "radar_made": "2026-12-20T10:12:41+00:00",
+ "looked_at": [
+  {
+   "subject": "lalala pipipi",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "песня-мем: ремикс 30.11, анимации с 5.12, живые версии с 18.12; 37 тыс. видео со звуком на 20.12 (счёт продавца шаблонов). Объясняют только сайты-генераторы и ролики, KYM и СМИ в поиске не видел. В радаре сигнала нет",
+   "slug": "what-is-the-lalala-pipipi-trend"
+  },
+  {
+   "subject": "human printer ai",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "ИИ-формат с 17.12, 57 авторов за неделю. Источник один — Remake the Trend (сайт-продавец), второго поиск не дал; так и написано. В радаре сигнала нет",
+   "slug": "what-is-the-human-printer-trend"
+  },
+  {
+   "subject": "is the talking john dog meme real",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "новая подсказка 20.12, но объяснили KYM, Yahoo (9.12), meme.com; взял две более свежие темы. Приложение настоящее (2011), вирус — шутка. Кандидат на «позднюю» страницу"
+  },
+  {
+   "subject": "recorder in the corner",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "52 автора за неделю, волна с 16.12 на старой песне Richard Lindesay; поставил в «мемы недели» без страницы. Кандидат на следующий запуск"
+  },
+  {
+   "subject": "hi people i have good news dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "72 автора, звук на ~281 тыс. видео, но волна с 29.11; кандидат"
+  },
+  {
+   "subject": "barking news",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "собака-ведущая (ИИ), 37 авторов, #barkingnews 111 млн; кандидат"
+  },
+  {
+   "subject": "aprovecha que estoy soltero / voy a llevarte pa pr",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "ИИ-шаблон со стиральной машиной по выступлению Bad Bunny, 44 автора с 16.12; образ реального артиста"
+  },
+  {
+   "subject": "one day i will be just a memory",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "8 аккаунтов за сутки; тема смерти"
+  },
+  {
+   "subject": "double exposure portrait / cat transition / ghost selfie / is this your wife / snooker shot / banquet dance / hoy todo cambio / jenny dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "есть в списке Remake the Trend за 14–20.12, отдельно не разбирал"
+  },
+  {
+   "subject": "happywan",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "это название ИИ-модели, не мем"
+  },
+  {
+   "subject": "what is the capital of gubbyland / o algo",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "серия шуток «what is the capital of …»; ролик YouTube не открылся, ответа не нашёл. O Algo связывают с расизмом — не берём"
+  },
+  {
+   "subject": "tiktok eye pupil google animation",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "похоже на смесь Anime Eye Trend (ноябрь, у Virlo в архиве) и анимаций Google; точного ответа не нашёл"
+  },
+  {
+   "subject": "why is everyone quitting warzone",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "одна подсказка, поиск дал только старые статьи об игре"
+  },
+  {
+   "subject": "tiktok you may like suggestions weird / tiktok ai update / viral walmart boots / tiktok replay",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной-две подсказки, отдельно не искал"
+  },
+  {
+   "subject": "viral trump photo",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика, отдельно не искал"
+  },
+  {
+   "subject": "tiktok jan 14",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "6 вариантов, +5 за сутки; страница от 19.12, моложе 2 дней",
+   "slug": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "37 вариантов, +9; в основном вопросы о фильме",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "byu football stadium",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "спорт"
+  },
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о человеке и болезни"
+  },
+  {
+   "subject": "xd infinity vision",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "формат кинозала"
+  },
+  {
+   "subject": "epstein bill / veto / house of lords / delivery protection act / farm bill / richard star act / laken riley act",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "законы и политика"
+  },
+  {
+   "subject": "ending of doomsday / doomsday rated / new marvel movie / stark solutions / survivor open era / happy meal toy",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кино, ТВ, товары"
+  },
+  {
+   "subject": "tiktok privacy report / tiktok fine",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новость о штрафе, отдельно не искал"
+  },
+  {
+   "subject": "harrison ford / matthew mcconaughey / iowa coach / caleb williams / aja wilson / landon jackson / danny ramirez / ted bundy / joe milton / cillian murphy",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о людях"
+  },
+  {
+   "subject": "clipper / dinghy / nickel / kindergarten / bullpen / nevus / ferret / kinder / ariel / hbcu / earthquake / doomsday movie",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "словарь, кино, землетрясения"
+  }
+ ],
+ "today": [
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "lalala pipipi",
+  "don moretti ai mafia boss",
+  "human printer ai",
+  "haven't done much this year",
+  "doomsday refunds",
+  "google obsession slider",
+  "lucia glasses gta 6",
+  "24/25/26"
+ ]
+}

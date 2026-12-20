@@ -4,13 +4,21 @@
  "trend": true,
  "live": 2,
  "query": "what are the new memes this week",
- "title": "What are the new memes this week? 10 memes (Dec. 13–19, 2026)",
- "answer": "As of Saturday, Dec. 19, 2026, the newest memes of the week are the GTA 6 hairstylist whose glasses everyone steals for Lucia; the Google obsession slider, a cartoon that goes from disgust to devotion; Don Moretti, a fictional mafia boss who dances in AI videos; the viral blue bucket people compare to AI; and Gwyneth Paltrow's \"Not really\" reply about \"Avengers: Doomsday.\"",
+ "title": "What are the new memes this week? 10 memes (Dec. 14–20, 2026)",
+ "answer": "As of Sunday, Dec. 20, 2026, the newest memes of the week are \"lalala pipipi,\" a nonsense tune with three mood swings; the GTA 6 hairstylist whose glasses everyone steals for Lucia; Don Moretti, a fictional mafia boss who dances in AI videos; \"recorder in the corner,\" a joke about being left out; and the Google obsession slider.",
  "in_the_news": "A live list of the newest memes, refreshed several times a day from our trend radar and Know Your Meme: what each meme means, where it came from and why people are sharing it this week.",
  "faq": [
   {
    "q": "What are the new memes this week?",
-   "a": "For Dec. 13–19, 2026: the GTA 6 hairstylist and the glasses players take for Lucia; Don Moretti, a dancing mafia boss invented with AI; the Google obsession slider, a cartoon crush that gets out of hand; the viral blue bucket; the \"Doomsday, you like that?\" / \"Not really\" exchange between Robert Downey Jr. and Gwyneth Paltrow; the Jimmy Neutron \"Wassup\" dance, an AI cartoon clip for showing hype; \"retro visuals to invoke a feeling of nostalgia,\" a copypasta about old-looking indie games; \"please stop asking Santa,\" a brag about being on every wish list; \"24/25/26,\" a joke date for Christmas Eve; and cats in candy displays, the joke behind the Ferrero Rocher boycott."
+   "a": "For Dec. 14–20, 2026: \"lalala pipipi,\" an angry-sad-happy mood swing set to nonsense singing; the GTA 6 hairstylist and the glasses players take for Lucia; Don Moretti, a dancing mafia boss invented with AI; \"recorder in the corner,\" a lonely little concert by someone left out of the game; the Google obsession slider, a cartoon crush that gets out of hand; the \"Doomsday, you like that?\" / \"Not really\" exchange between Robert Downey Jr. and Gwyneth Paltrow; \"retro visuals to invoke a feeling of nostalgia,\" a copypasta about old-looking indie games; \"please stop asking Santa,\" a brag about being on every wish list; \"24/25/26,\" a joke date for Christmas Eve; and cats in candy displays, the joke behind the Ferrero Rocher boycott."
+  },
+  {
+   "q": "What does the lalala pipipi meme mean?",
+   "a": "The words are nonsense. The meme shows someone's mood flipping from angry to sad to happy in a few seconds. Full explainer: https://trendrundown.com/x/what-is-the-lalala-pipipi-trend"
+  },
+  {
+   "q": "What does the \"recorder in the corner\" meme mean?",
+   "a": "It's a joke about being left out: someone quietly plays a recorder in the corner while everyone else carries on. The song is by the Australian musician Richard Lindesay."
   },
   {
    "q": "What is the GTA 6 hairstylist glasses meme?",
@@ -33,16 +41,8 @@
    "a": "It plays on having a scary, powerful friend who turns out to love dancing. The mafia boss is an AI character, not a real person. Full explainer: https://trendrundown.com/x/what-is-the-don-moretti-trend"
   },
   {
-   "q": "What does the Jimmy Neutron dance meme mean?",
-   "a": "It shows excitement. An AI video has the cartoon's characters doing the \"Wassup\" dance, and people post it when they're ready for something to start. Full explainer: https://trendrundown.com/x/what-is-the-jimmy-neutron-wassup-dance"
-  },
-  {
    "q": "What is the \"Doomsday, you like that?\" meme?",
    "a": "A podcast clip in which Robert Downey Jr. asks Gwyneth Paltrow if she likes his movie's title and she says \"Not really.\" It stands for any time your big news gets a shrug. Full explainer: https://trendrundown.com/x/what-is-the-doomsday-you-like-that-trend"
-  },
-  {
-   "q": "Why is everyone talking about buckets?",
-   "a": "A demo of the MultiPail, a five-gallon bucket with a flat dustpan edge and a pouring spout, went viral on Bluesky on Dec. 13, 2026. People turned it into a running joke about the one new product nobody is mad at. Full explainer: https://trendrundown.com/x/why-is-everyone-talking-about-buckets"
   },
   {
    "q": "What does \"retro visuals to invoke a feeling of nostalgia\" mean?",
@@ -74,11 +74,6 @@
    "https://donmorettiai.art/"
   ],
   [
-   "meme.com",
-   "Jimmy Neutron \"Wassup\" Dance: The AI TikTok Explained",
-   "https://meme.com/memes/jimmy-neutron-wassup-dance"
-  ],
-  [
    "Know Your Meme",
    "Retro Visuals To Invoke A Feeling Of Nostalgia (submitted entry)",
    "https://knowyourmeme.com/memes/retro-visuals-to-invoke-a-feeling-of-nostalgia"
@@ -89,9 +84,9 @@
    "https://socialhype.com/viral-memes-of-the-month/"
   ],
   [
-   "Buffer",
-   "13 Trending Sounds on Instagram in December 2026",
-   "https://buffer.com/resources/trending-audio-instagram/"
+   "Remake the Trend",
+   "Recorder in the Corner AI trend",
+   "https://remakethetrend.com/trends/recorder-in-the-corner-ai-trend/"
   ]
  ],
  "radar": {
@@ -99,7 +94,6 @@
   "phrases": [
    "viral lucia glasses",
    "why are people not buying ferrero rocher",
-   "viral five gallon bucket",
    "why are people saying christmas is 24 25 26"
   ],
   "where": [
@@ -107,8 +101,8 @@
   ]
  },
  "image_prompt": "Close-up of seven colorful square paper cards pinned in one row across a cork board, each card with a different cute doodle sticker: a laughing face, a cat, a thumbs up, a frog, a star, a heart and a dog, bright soft illustrated style",
- "body": "This list collects the memes people are sharing and searching for this week, with what each one means and where it came from. It is refreshed several times a day from our trend radar and Know Your Meme, and memes leave the list after about a week. TikTok sounds and challenges have their own live list: https://trendrundown.com/x/whats-trending-on-tiktok-right-now. For the biggest memes of the whole year, see https://trendrundown.com/x/biggest-memes-of-2026\n\n1. The GTA 6 hairstylist and her glasses. An unlucky salon worker is the week's breakout game character, all because of what's on her face. Her clear Rectangle Specs look great on Lucia and can't be bought, so players knock them off her, run from the police and then post mock apologies. The actress behind the role now jokes about it in her X bio. Gaming sites picked up the story around Dec. 14. First radar signal: Dec. 19. Explainer: https://trendrundown.com/x/what-are-the-viral-lucia-glasses-in-gta-6\n\n2. Don Moretti. The internet has a new imaginary tough guy, and he would like to dance. The joke is the gap between how he looks, all black suit and neck tattoos, and what he does, which is a cheerful matching routine with your aunt or your cat. The first widely shared clips date from around Dec. 15. It isn't clear who invented him, and some people call him Dante Moretti. Explainer: https://trendrundown.com/x/what-is-the-don-moretti-trend\n\n3. The obsession slider. A new way to admit you like someone far too much: a cartoon face with a bar underneath that runs from \"Disgust\" all the way to \"Obsession.\" People make the cartoon with Google's AI, and the punchline is the last stop, where the sweet smile turns unsettling. The earliest post one guide found is from Dec. 12. It isn't clear who thought of it first. Explainer: https://trendrundown.com/x/what-is-the-google-obsession-trend\n\n4. The new bucket. The internet's unlikely crush of the week is a blue pail with a flat sweeping edge and a spout. After a demo clip blew up on Bluesky on Dec. 13, people started talking about it the way tech fans talk about AI, calling the bucket \"inevitable\" and warning that it will put everyone out of work, while others joked that the designers forgot to improve the handle. First radar signal: Dec. 14. Explainer: https://trendrundown.com/x/why-is-everyone-talking-about-buckets\n\n5. \"Not really.\" Gwyneth Paltrow's two-word verdict on the title \"Avengers: Doomsday\" is the week's new way to show a total lack of interest. It comes from her Dec. 9 podcast with Robert Downey Jr., who had just asked, \"You like that?\" People caption it with siblings, dates and coworkers tuning out of a story about someone's hobby. Explainer: https://trendrundown.com/x/what-is-the-doomsday-you-like-that-trend\n\n6. Jimmy Neutron doing the \"Wassup\" dance. The week's favorite hype meme is an AI clip in which a boy genius and his friends dance like they own the place. It means \"we are extremely ready,\" whether the occasion is Christmas morning or a drive-thru run. The clip is from Dec. 7, the moves come from an October dance trend, and a real-life remake on Instagram drew more than 320,000 likes after Dec. 15. Explainer: https://trendrundown.com/x/what-is-the-jimmy-neutron-wassup-dance\n\n7. \"Retro visuals to invoke a feeling of nostalgia.\" A copypasta that reads like an art-school pitch for a video game. It usually opens with \"PS1 graphics, pixel art\" and ends in a puzzle about things that exist because they don't. Posters use it to tease games and animations that look old on purpose; some also aim it at trans game makers, since the wording appears to come from an essay about their games. Copies go back to at least Sept. 1, but Know Your Meme only just received an entry for it. First radar signal: Dec. 19. Explainer: https://trendrundown.com/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme\n\n8. \"Please stop asking Santa.\" A two-line caption meme for people who know they're good. Line one tells the world to quit putting \"an awesome\" realtor, barber or nurse on its wish list; line two complains about the elf kidnappers it has attracted. It updates an older holiday joke about the perfect man, and one trend list first spotted the job version on Dec. 7. Explainer: https://trendrundown.com/x/what-is-the-please-stop-asking-santa-trend\n\n9. \"24/25/26.\" The week's favorite fake math milestone. Posts announce, with total confidence, that this Christmas Eve falls on a date the world has never seen, and the fun is in watching people check their calendars. The trick is that \"24/25/26\" is two days and a year, not a date. A version of the joke was on X back in March, but the \"first time in history\" wording took off around Dec. 11. First radar signal: Dec. 16. Explainer: https://trendrundown.com/x/what-does-24-25-26-mean\n\n10. Cats in candy displays. If a brand leaves a cardboard stand lying around, the joke goes, a cat should be living in it. The pictures grew out of a Mexican pharmacy worker's story that an empty Ferrero Rocher display, reused as a cat playhouse, cost her her job, and companies from Scrub Daddy to an egg brand have piled on with cat boxes of their own. Ferrero says it wasn't involved in the firing. First radar signal: Dec. 17. Explainer: https://trendrundown.com/x/why-is-everyone-boycotting-ferrero-rocher",
+ "body": "This list collects the memes people are sharing and searching for this week, with what each one means and where it came from. It is refreshed several times a day from our trend radar and Know Your Meme, and memes leave the list after about a week. TikTok sounds and challenges have their own live list: https://trendrundown.com/x/whats-trending-on-tiktok-right-now. For the biggest memes of the whole year, see https://trendrundown.com/x/biggest-memes-of-2026\n\n1. \"Lalala pipipi.\" Three emotions, one ridiculous tune. The meme started as looping stickers of a game character set to a wordless bit of singing, and it now stands for any instant change of mood, from tantrum to tears to pure joy. The syllables mean nothing. The remix most people use is from Nov. 30, and real-person versions took off around Dec. 18. Explainer: https://trendrundown.com/x/what-is-the-lalala-pipipi-trend\n\n2. The GTA 6 hairstylist and her glasses. An unlucky salon worker is the week's breakout game character, all because of what's on her face. Her clear Rectangle Specs look great on Lucia and can't be bought, so players knock them off her, run from the police and then post mock apologies. The actress behind the role now jokes about it in her X bio. Gaming sites picked up the story around Dec. 14. First radar signal: Dec. 19. Explainer: https://trendrundown.com/x/what-are-the-viral-lucia-glasses-in-gta-6\n\n3. Don Moretti. The internet has a new imaginary tough guy, and he would like to dance. The joke is the gap between how he looks, all black suit and neck tattoos, and what he does, which is a cheerful matching routine with your aunt or your cat. The first widely shared clips date from around Dec. 15. It isn't clear who invented him, and some people call him Dante Moretti. Explainer: https://trendrundown.com/x/what-is-the-don-moretti-trend\n\n4. \"Recorder in the corner.\" The new mascot for being left out is a player tooting a wooden recorder beside the court while the game goes on without them. The tune is an older comic song by the Australian musician Richard Lindesay. Remake the Trend says a festival-crowd version posted on Dec. 16 got it moving again, and athletes now use it to joke that nobody ever passes them the ball. Some of the newest clips use AI to add the recorder.\n\n5. The obsession slider. A new way to admit you like someone far too much: a cartoon face with a bar underneath that runs from \"Disgust\" all the way to \"Obsession.\" People make the cartoon with Google's AI, and the punchline is the last stop, where the sweet smile turns unsettling. The earliest post one guide found is from Dec. 12. It isn't clear who thought of it first. Explainer: https://trendrundown.com/x/what-is-the-google-obsession-trend\n\n6. \"Not really.\" Gwyneth Paltrow's two-word verdict on the title \"Avengers: Doomsday\" is the week's new way to show a total lack of interest. It comes from her Dec. 9 podcast with Robert Downey Jr., who had just asked, \"You like that?\" People caption it with siblings, dates and coworkers tuning out of a story about someone's hobby. Explainer: https://trendrundown.com/x/what-is-the-doomsday-you-like-that-trend\n\n7. \"Retro visuals to invoke a feeling of nostalgia.\" A copypasta that reads like an art-school pitch for a video game. It usually opens with \"PS1 graphics, pixel art\" and ends in a puzzle about things that exist because they don't. Posters use it to tease games and animations that look old on purpose; some also aim it at trans game makers, since the wording appears to come from an essay about their games. Copies go back to at least Sept. 1, but Know Your Meme only just received an entry for it. First radar signal: Dec. 19. Explainer: https://trendrundown.com/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme\n\n8. \"24/25/26.\" The week's favorite fake math milestone. Posts announce, with total confidence, that this Christmas Eve falls on a date the world has never seen, and the fun is in watching people check their calendars. The trick is that \"24/25/26\" is two days and a year, not a date. A version of the joke was on X back in March, but the \"first time in history\" wording took off around Dec. 11. First radar signal: Dec. 16. Explainer: https://trendrundown.com/x/what-does-24-25-26-mean\n\n9. \"Please stop asking Santa.\" A two-line caption meme for people who know they're good. Line one tells the world to quit putting \"an awesome\" realtor, barber or nurse on its wish list; line two complains about the elf kidnappers it has attracted. It updates an older holiday joke about the perfect man, and one trend list first spotted the job version on Dec. 7. Explainer: https://trendrundown.com/x/what-is-the-please-stop-asking-santa-trend\n\n10. Cats in candy displays. If a brand leaves a cardboard stand lying around, the joke goes, a cat should be living in it. The pictures grew out of a Mexican pharmacy worker's story that an empty Ferrero Rocher display, reused as a cat playhouse, cost her her job, and companies from Scrub Daddy to an egg brand have piled on with cat boxes of their own. Ferrero says it wasn't involved in the firing. First radar signal: Dec. 17. Explainer: https://trendrundown.com/x/why-is-everyone-boycotting-ferrero-rocher",
  "made": "2026-12-10T17:53:14Z",
  "first": "2026-12-10T17:53:14Z",
- "updated": "2026-12-19T22:55:05Z"
+ "updated": "2026-12-20T10:46:53Z"
 }
