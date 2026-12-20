@@ -1,8 +1,15 @@
 {
- "time": "2026-12-20T14:16:39Z",
+ "time": "2026-12-20T14:19:23Z",
  "task": "evening",
- "radar_made": "2026-12-20T10:12:41+00:00",
+ "radar_made": "2026-12-20T14:13:56+00:00",
  "looked_at": [
+  {
+   "subject": "randy marsh dance",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "ПЕРВЫЙ КАНДИДАТ для следующего запуска «Ранние тренды». Радар 14:13 UTC пришёл, когда 3 страницы уже были опубликованы; поставил пунктом в «сегодня» без страницы. Заявка KYM + подсказки «meme / song / trend / poses». Суть: петля из серии South Park 2006 года под трек Sumii, YouTube 25.11, 628 тыс. просмотров; объяснил meme.com. KYM не открылась"
+  },
   {
    "subject": "recorder in the corner",
    "from": "search",
@@ -161,18 +168,25 @@
    "decision": "skipped",
    "reason": "junk",
    "note": "словарь"
+  },
+  {
+   "subject": "zorrusso gta 6 real life / viral pimple popping game / why is everyone mad at anthropic",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "машина из игры, игра и новость о компании; по первым двум один поиск ничего не дал, третью не искал"
   }
  ],
  "today": [
   "recorder in the corner",
   "talking john dog",
+  "randy marsh dance",
   "bbc 1971 schoolgirls",
   "tiktok january 14 terms",
   "lalala pipipi",
   "don moretti ai mafia boss",
   "human printer ai",
   "doomsday refunds",
-  "24/25/26",
-  "lucia glasses gta 6"
+  "24/25/26"
  ]
 }
