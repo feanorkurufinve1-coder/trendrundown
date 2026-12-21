@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-21T00:47:29+00:00",
+ "checked": "2026-12-21T01:15:31+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1085,9 +1085,9 @@
   },
   {
    "url": "/x/what-is-the-randy-marsh-dance-meme",
-   "at": "2026-12-20T18:54:29+00:00",
+   "at": "2026-12-21T01:15:31+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1669,8 +1669,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 94,
+  "URL is unknown to Google": 93,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 13
+  "Discovered - currently not indexed": 14
  }
 }
