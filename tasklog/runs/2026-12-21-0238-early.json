@@ -1,0 +1,19 @@
+{
+ "time": "2026-12-21T02:38:00Z",
+ "task": "early",
+ "radar_made": "2026-12-21T02:13:23+00:00",
+ "looked_at": [
+  {"subject": "the bye cat", "from": "early", "decision": "skipped", "reason": "unclear", "note": "заявка KYM (kym_new) 21.12, подсказка «the bye cat meme»; страница KYM не открылась, в поиске только старые гифки «bye cat» — нового мема не видно. ПРОВЕРИТЬ в следующем запуске"},
+  {"subject": "fix mojang", "from": "early", "decision": "skipped", "reason": "late", "note": "старый мем «Fix Mojang Bedrock», давно есть на KYM; одна подсказка, нового повода не видно"},
+  {"subject": "verse instead of versus / vote no / quantum computing", "from": "early", "decision": "skipped", "reason": "weak", "note": "по одной подсказке; «vote no» и квантовые компьютеры — политика/новости; verse — давняя подсказка с 14.11"},
+  {"subject": "katie zacharia", "from": "early", "decision": "skipped", "reason": "person_news", "note": "вопрос о человеке"},
+  {"subject": "what does nick cannon do", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "человек и болезнь"},
+  {"subject": "what does doomsday mean", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "38 вариантов, +5, вопросы о фильме", "slug": "why-are-people-refunding-doomsday-tickets"},
+  {"subject": "tiktok jan 14", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "7 вариантов, +4; страница от 19.12, моложе 2 дней", "slug": "what-is-happening-on-tiktok-january-14-2027"},
+  {"subject": "marvel / epstein bill / house of lords / farm bill / israel / laken riley", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "фильмы, законы, политика"},
+  {"subject": "virlo 20.12: doomsday interview / tell me baby / eye trend / unicorn toothpaste", "from": "search", "decision": "skipped", "reason": "covered", "note": "все страницы есть; новых форматов на Virlo нет"},
+  {"subject": "дополнение (шаг 6): tell me baby do you recognize me", "from": "search", "decision": "skipped", "reason": "weak", "note": "Virlo +24600%, 247 авторов — цифры того же порядка уже на странице; существенного нового нет"}
+ ],
+ "today": ["randy marsh dance", "recorder in the corner", "talking john dog", "bbc 1971 schoolgirls", "tiktok january 14 terms", "lalala pipipi", "don moretti ai mafia boss", "hi people i have good news dance", "doomsday refunds", "24/25/26"],
+ "note": "живые страницы не менял: в США тот же день (вс 20.12, 21:38 ET), новых пунктов нет"
+}
