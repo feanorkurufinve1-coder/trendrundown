@@ -269,9 +269,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-20",
-   "at": "2026-12-21T09:03:14+00:00",
+   "at": "2026-12-21T15:18:20+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -293,7 +293,7 @@
   },
   {
    "url": "/x/is-the-grinch-his-name-species-or-job",
-   "at": "2026-12-21T09:02:55+00:00",
+   "at": "2026-12-21T15:18:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -509,7 +509,7 @@
   },
   {
    "url": "/x/what-does-huss-mean",
-   "at": "2026-12-21T09:02:25+00:00",
+   "at": "2026-12-21T15:17:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -761,7 +761,7 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-21T09:01:53+00:00",
+   "at": "2026-12-21T15:16:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -965,8 +965,15 @@
   },
   {
    "url": "/x/what-is-the-la-bamba-subway-trend",
-   "at": "2026-12-21T09:03:08+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-21T15:18:14+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-lalala-pipipi-trend",
@@ -1006,7 +1013,7 @@
   },
   {
    "url": "/x/what-is-the-my-2026-exit-song-trend",
-   "at": "2026-12-21T09:03:02+00:00",
+   "at": "2026-12-21T15:18:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1018,7 +1025,7 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-12-21T09:02:49+00:00",
+   "at": "2026-12-21T15:17:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1078,7 +1085,7 @@
   },
   {
    "url": "/x/what-is-the-ram-altman-meme",
-   "at": "2026-12-21T09:02:00+00:00",
+   "at": "2026-12-21T15:17:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1347,7 +1354,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ao3-is-back",
-   "at": "2026-12-21T09:02:12+00:00",
+   "at": "2026-12-21T15:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1371,7 +1378,7 @@
   },
   {
    "url": "/x/why-are-people-saying-dinosaurs-in-mexico",
-   "at": "2026-12-21T09:02:18+00:00",
+   "at": "2026-12-21T15:17:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1407,9 +1414,9 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-woke",
-   "at": "2026-12-21T09:02:31+00:00",
+   "at": "2026-12-21T15:17:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1491,9 +1498,9 @@
   },
   {
    "url": "/x/why-are-people-saying-rip-fiona",
-   "at": "2026-12-21T09:02:43+00:00",
+   "at": "2026-12-21T15:17:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1539,7 +1546,7 @@
   },
   {
    "url": "/x/why-are-people-saying-you-cant-steal-cars-in-gta-6",
-   "at": "2026-12-21T09:02:06+00:00",
+   "at": "2026-12-21T15:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1611,7 +1618,7 @@
   },
   {
    "url": "/x/why-is-everyone-larping-chess",
-   "at": "2026-12-21T09:02:37+00:00",
+   "at": "2026-12-21T15:17:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1667,9 +1674,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 98,
+  "URL is unknown to Google": 102,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 8,
-  "error": 2
+  "Discovered - currently not indexed": 5,
+  "error": 1
  }
 }
