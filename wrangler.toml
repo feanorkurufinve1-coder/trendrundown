@@ -16,7 +16,10 @@ directory = "./site"
 binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
-run_worker_first = true          # сначала worker: он переадресует www на основной адрес
+# 21.12: было true — тогда КАЖДЫЙ запрос (страницы, картинки, роботы) шёл через worker и съедал бесплатный лимит
+# 100 000 запросов в сутки; 20.12 лимит кончился, и сайт отдавал ошибку 429. Теперь worker — только для смайликов (/api/*),
+# остальное отдаётся как статика — бесплатно и без лимита. www → без www: тег canonical + скрипт в <head> страниц.
+run_worker_first = ["/api/*"]
 
 [[durable_objects.bindings]]
 name = "REACTIONS"

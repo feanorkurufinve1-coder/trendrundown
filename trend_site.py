@@ -4427,7 +4427,7 @@ def _page(title, desc, body, path, depth, extra_head="", og_img=""):
 <meta name="robots" content="max-image-preview:large">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">{f'<meta name="p:domain_verify" content="{E(PINTEREST_VERIFY)}">' if PINTEREST_VERIFY else ''}
-<link rel="canonical" href="{E(canon)}"><link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{up}feed.xml">
+<link rel="canonical" href="{E(canon)}"><script>if(location.hostname.indexOf("www.")===0)location.replace("https://trendrundown.com"+location.pathname+location.search+location.hash)</script><link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{up}feed.xml">
 {f'<meta property="og:image" content="{E(SITE_URL + "/" + og_img)}"><meta name="twitter:card" content="summary_large_image">' if og_img else ''}<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="{"article" if path.startswith("x/") else "website"}"><meta property="og:url" content="{E(canon)}"><meta property="og:site_name" content="{SITE_NAME}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {FONT_LINKS}
