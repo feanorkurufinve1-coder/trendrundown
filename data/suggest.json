@@ -25895,7 +25895,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-20T19:18:27+00:00",
+  "time": "2026-12-21T19:18:39+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -25964,11 +25964,15 @@
    [
     "2026-12-20",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-20T19:18:28+00:00",
+  "time": "2026-12-21T19:18:40+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -26021,11 +26025,15 @@
    [
     "2026-12-20",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-20T19:18:29+00:00",
+  "time": "2026-12-21T19:18:41+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
@@ -26036,8 +26044,8 @@
     "maxxing trend",
     "maxxing or maxing",
     "maxxing definition",
-    "maxxing meme",
     "maxxing meaning slang",
+    "maxxing meme",
     "maxxing peptide company",
     "maxxing urban dictionary"
    ],
@@ -26098,11 +26106,15 @@
    [
     "2026-12-20",
     true
+   ],
+   [
+    "2026-12-21",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-20T19:18:37+00:00",
+  "time": "2026-12-21T19:18:48+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -26113,17 +26125,17 @@
     "what's trending on tiktok shop right now",
     "what's trending hashtags on tiktok right now",
     "what songs trending on tiktok right now",
-    "what is trending on tiktok right now in nigeria",
     "what is trending on tiktok right now 2026",
-    "what is trending on tiktok right now 2025",
-    "what is trending on tiktok right now in usa"
+    "what is trending on tiktok right now in nigeria",
+    "what is trending on tiktok right now in usa",
+    "what is trending on tiktok right now 2025"
    ],
    "what is what's trending on tiktok right now": [
     "what is trending on tiktok right now",
-    "what is trending on tiktok right now in nigeria",
     "what is trending on tiktok right now 2026",
-    "what is trending on tiktok right now 2025",
+    "what is trending on tiktok right now in nigeria",
     "what is trending on tiktok right now in usa",
+    "what is trending on tiktok right now 2025",
     "what is currently trending on tiktok right now",
     "what's trending on tiktok right now this week",
     "what is popular on tiktok right now",
@@ -26135,12 +26147,12 @@
     "what's trending on tiktok right now this week",
     "what's popular on tiktok right now",
     "what's trending hashtags on tiktok right now",
+    "what's the most trending tiktok right now",
     "what are some trending tiktoks right now",
     "what's trending on tiktok shop right now",
-    "what is the most trending tiktok right now",
-    "what songs trending on tiktok right now",
+    "what are trending tiktok songs right now",
     "what are trending tiktok dances right now",
-    "what is trending on tiktok right now in nigeria"
+    "what is trending on tiktok right now 2026"
    ]
   },
   "history": [
@@ -26186,6 +26198,10 @@
    ],
    [
     "2026-12-20",
+    true
+   ],
+   [
+    "2026-12-21",
     true
    ]
   ]
@@ -27065,7 +27081,7 @@
   ]
  },
  "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
-  "time": "2026-12-20T19:18:33+00:00",
+  "time": "2026-12-21T19:18:45+00:00",
   "query": "what is the tell me baby do you recognize me trend",
   "in_suggest": false,
   "suggest": {
@@ -27097,6 +27113,10 @@
    ],
    [
     "2026-12-20",
+    false
+   ],
+   [
+    "2026-12-21",
     false
    ]
   ]
@@ -27448,7 +27468,7 @@
   ]
  },
  "what-is-the-theater-going-insane-trend": {
-  "time": "2026-12-20T19:18:34+00:00",
+  "time": "2026-12-21T19:18:46+00:00",
   "query": "what is the theater going insane trend",
   "in_suggest": false,
   "suggest": {
@@ -27476,11 +27496,15 @@
    [
     "2026-12-20",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ]
  },
  "what-is-the-unicorn-toothpaste-trend": {
-  "time": "2026-12-20T19:18:36+00:00",
+  "time": "2026-12-21T19:18:47+00:00",
   "query": "what is the unicorn toothpaste trend",
   "in_suggest": false,
   "suggest": {
@@ -27507,6 +27531,10 @@
    ],
    [
     "2026-12-20",
+    false
+   ],
+   [
+    "2026-12-21",
     false
    ]
   ]
@@ -27876,7 +27904,7 @@
   ]
  },
  "what-is-the-la-bamba-subway-trend": {
-  "time": "2026-12-20T19:18:30+00:00",
+  "time": "2026-12-21T19:18:42+00:00",
   "query": "what is the la bamba subway trend",
   "in_suggest": false,
   "suggest": {
@@ -27900,11 +27928,15 @@
    [
     "2026-12-20",
     false
+   ],
+   [
+    "2026-12-21",
+    false
    ]
   ]
  },
  "what-is-the-sent-for-a-hotdog-trend": {
-  "time": "2026-12-20T19:18:32+00:00",
+  "time": "2026-12-21T19:18:43+00:00",
   "query": "what is the sent for a hotdog trend",
   "in_suggest": false,
   "suggest": {
@@ -27928,6 +27960,10 @@
    ],
    [
     "2026-12-20",
+    false
+   ],
+   [
+    "2026-12-21",
     false
    ]
   ]
