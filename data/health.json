@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-21T01:15:31+00:00",
+ "checked": "2026-12-21T01:47:47+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -329,7 +329,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-20T19:32:26+00:00",
+   "at": "2026-12-21T01:47:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -389,7 +389,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-20T19:32:33+00:00",
+   "at": "2026-12-21T01:47:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,7 +425,7 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-20T19:32:39+00:00",
+   "at": "2026-12-21T01:47:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -437,7 +437,7 @@
   },
   {
    "url": "/x/what-are-the-spotify-wrapped-2026-memes",
-   "at": "2026-12-20T19:32:46+00:00",
+   "at": "2026-12-21T01:47:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -461,7 +461,7 @@
   },
   {
    "url": "/x/what-did-americans-google-most-in-2026",
-   "at": "2026-12-20T19:32:52+00:00",
+   "at": "2026-12-21T01:47:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -617,7 +617,7 @@
   },
   {
    "url": "/x/what-is-the-12-grapes-under-the-table-trend",
-   "at": "2026-12-20T19:32:59+00:00",
+   "at": "2026-12-21T01:47:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -653,7 +653,7 @@
   },
   {
    "url": "/x/what-is-the-2027-vision-board-trend",
-   "at": "2026-12-20T19:33:05+00:00",
+   "at": "2026-12-21T01:47:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -809,9 +809,9 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2026-12-20T19:32:20+00:00",
+   "at": "2026-12-21T01:46:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1277,7 +1277,7 @@
   },
   {
    "url": "/x/what-will-be-trending-in-2027",
-   "at": "2026-12-20T19:33:11+00:00",
+   "at": "2026-12-21T01:47:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1669,8 +1669,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 92,
+  "URL is unknown to Google": 93,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 15
+  "Discovered - currently not indexed": 14
  }
 }
