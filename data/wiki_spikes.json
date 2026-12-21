@@ -1,252 +1,168 @@
 {
- "made": "2026-12-20T22:02:05+00:00",
- "day": "2026-12-19",
+ "made": "2026-12-21T15:46:51+00:00",
+ "day": "2026-12-20",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Going postal",
-   "views": 249437,
-   "before": 17807,
-   "ratio": 14.0,
-   "url": "https://en.wikipedia.org/wiki/Going_postal"
+   "article": "Bigg Boss (Hindi TV series) season 20",
+   "views": 622701,
+   "before": 66249,
+   "ratio": 9.4,
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
   },
   {
-   "article": "Tabby Stoecker",
-   "views": 114911,
+   "article": "Antti Niemi (ice hockey)",
+   "views": 159268,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
+   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"
   },
   {
-   "article": "Delta Goodrem",
-   "views": 108393,
+   "article": "Worlds End (2026)",
+   "views": 133383,
+   "before": 22049,
+   "ratio": 6.0,
+   "url": "https://en.wikipedia.org/wiki/Worlds_End_%282026%29"
+  },
+  {
+   "article": "John Tuggle",
+   "views": 106385,
+   "before": 21846,
+   "ratio": 4.9,
+   "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+  },
+  {
+   "article": "Beau Greaves",
+   "views": 89076,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
   },
   {
-   "article": "Bear Bachmeier",
-   "views": 96619,
+   "article": "Mr. Irrelevant (film)",
+   "views": 50359,
+   "before": 14362,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_%28film%29"
+  },
+  {
+   "article": "Bigg Boss (Telugu TV series) season 10",
+   "views": 49315,
+   "before": 11930,
+   "ratio": 4.1,
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Telugu_TV_series%29_season_10"
+  },
+  {
+   "article": "Birch and Swinnerton-Dyer conjecture",
+   "views": 45254,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier"
+   "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
   },
   {
-   "article": "Bigg Boss (Tamil TV series) season 10",
-   "views": 91555,
-   "before": 20180,
-   "ratio": 4.5,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Tamil_TV_series%29_season_10"
+   "article": "Josh Allen",
+   "views": 44218,
+   "before": 7611,
+   "ratio": 5.8,
+   "url": "https://en.wikipedia.org/wiki/Josh_Allen"
   },
   {
-   "article": "Virat Kohli",
-   "views": 80654,
-   "before": 17252,
-   "ratio": 4.7,
-   "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+   "article": "Bigg Boss (Hindi TV series)",
+   "views": 37728,
+   "before": 8806,
+   "ratio": 4.3,
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29"
   },
   {
-   "article": "Kirk Ferentz",
-   "views": 80254,
+   "article": "Charli XCX",
+   "views": 32979,
+   "before": 8182,
+   "ratio": 4.0,
+   "url": "https://en.wikipedia.org/wiki/Charli_XCX"
+  },
+  {
+   "article": "Sigourney Weaver",
+   "views": 31432,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz"
+   "url": "https://en.wikipedia.org/wiki/Sigourney_Weaver"
   },
   {
-   "article": "Mark Karmalita",
-   "views": 76825,
+   "article": "In Memory of Theo Faiss",
+   "views": 29463,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mark_Karmalita"
+   "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss"
   },
   {
-   "article": "Kalani Sitake",
-   "views": 74860,
+   "article": "Caleb Williams",
+   "views": 27435,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kalani_Sitake"
+   "url": "https://en.wikipedia.org/wiki/Caleb_Williams"
   },
   {
-   "article": "John Nellis",
-   "views": 70543,
-   "before": 9531,
-   "ratio": 7.4,
-   "url": "https://en.wikipedia.org/wiki/John_Nellis"
-  },
-  {
-   "article": "Katya Jones",
-   "views": 57117,
+   "article": "Devin Haney",
+   "views": 27210,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Katya_Jones"
+   "url": "https://en.wikipedia.org/wiki/Devin_Haney"
   },
   {
-   "article": "Kai Widdrington",
-   "views": 42373,
+   "article": "Qazi Touqeer",
+   "views": 27013,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kai_Widdrington"
+   "url": "https://en.wikipedia.org/wiki/Qazi_Touqeer"
   },
   {
-   "article": "John McEntee (political aide)",
-   "views": 41566,
+   "article": "Vanessa Williams",
+   "views": 25795,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/John_McEntee_%28political_aide%29"
+   "url": "https://en.wikipedia.org/wiki/Vanessa_Williams"
   },
   {
-   "article": "Strictly Come Dancing series 24",
-   "views": 39380,
+   "article": "Mr. Irrelevant",
+   "views": 24810,
+   "before": 7060,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant"
+  },
+  {
+   "article": "North American Man/Boy Love Association",
+   "views": 22567,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24"
+   "url": "https://en.wikipedia.org/wiki/North_American_Man/Boy_Love_Association"
   },
   {
-   "article": "Vancouver Whitecaps FC",
-   "views": 39377,
+   "article": "Christos Tzolis",
+   "views": 21840,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC"
+   "url": "https://en.wikipedia.org/wiki/Christos_Tzolis"
   },
   {
-   "article": "Shubman Gill",
-   "views": 38222,
+   "article": "Great Stalacpipe Organ",
+   "views": 21502,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Shubman_Gill"
+   "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
   },
   {
-   "article": "Joe Root",
-   "views": 37156,
+   "article": "Mario Cristobal",
+   "views": 20257,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joe_Root"
+   "url": "https://en.wikipedia.org/wiki/Mario_Cristobal"
   },
   {
-   "article": "Thomas Müller",
-   "views": 36046,
+   "article": "Mauricio Pochettino",
+   "views": 20042,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Thomas_M%C3%BCller"
-  },
-  {
-   "article": "Josh Heupel",
-   "views": 35738,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Josh_Heupel"
-  },
-  {
-   "article": "Curt Cignetti",
-   "views": 33082,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Curt_Cignetti"
-  },
-  {
-   "article": "Stone butch",
-   "views": 30814,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stone_butch"
-  },
-  {
-   "article": "Martinique macaw",
-   "views": 28749,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Martinique_macaw"
-  },
-  {
-   "article": "Chris Smith, Baron Smith of Finsbury",
-   "views": 28337,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chris_Smith%2C_Baron_Smith_of_Finsbury"
-  },
-  {
-   "article": "Brittany Bell",
-   "views": 26731,
-   "before": 8600,
-   "ratio": 3.1,
-   "url": "https://en.wikipedia.org/wiki/Brittany_Bell"
-  },
-  {
-   "article": "A'ja Wilson",
-   "views": 26304,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A%27ja_Wilson"
-  },
-  {
-   "article": "Hank Bachmeier",
-   "views": 25110,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hank_Bachmeier"
-  },
-  {
-   "article": "Matt Entz",
-   "views": 24794,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Matt_Entz"
-  },
-  {
-   "article": "BYU Cougars football",
-   "views": 24008,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/BYU_Cougars_football"
-  },
-  {
-   "article": "Kelly Cates",
-   "views": 22544,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kelly_Cates"
-  },
-  {
-   "article": "Arch Manning",
-   "views": 22476,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Arch_Manning"
-  },
-  {
-   "article": "Strictly Come Dancing",
-   "views": 21972,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Strictly_Come_Dancing"
-  },
-  {
-   "article": "Sachin Tendulkar",
-   "views": 20450,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
-  },
-  {
-   "article": "Brigham Young University",
-   "views": 20213,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brigham_Young_University"
-  },
-  {
-   "article": "MLS Cup",
-   "views": 20099,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/MLS_Cup"
-  },
-  {
-   "article": "Harvey Barnes",
-   "views": 20012,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Harvey_Barnes"
+   "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
   }
  ]
 }
