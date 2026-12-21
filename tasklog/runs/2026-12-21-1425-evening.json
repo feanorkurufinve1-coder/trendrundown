@@ -1,0 +1,148 @@
+{
+ "time": "2026-12-21T14:25:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-21T13:47:23+00:00",
+ "looked_at": [
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопрос о реальном человеке"
+  },
+  {
+   "subject": "what is in the college sports bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "закон, политика"
+  },
+  {
+   "subject": "what does doomsday mean",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "вопросы о фильме; рефанды уже есть",
+   "slug": "why-are-people-refunding-doomsday-tickets"
+  },
+  {
+   "subject": "fix mojang / verse instead of versus / vote no / katie zacharia",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "по одной подсказке; fix mojang — старый мем, vote no — политика, katie zacharia — человек"
+  },
+  {
+   "subject": "quantum computing / post quantum cryptography / stocking up",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "технологии/новости; stocking up уже покрыт страницей про 90 дней"
+  },
+  {
+   "subject": "vikings hat / lions helmet / skol",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "спорт"
+  },
+  {
+   "subject": "why are people cancelling claude / mad at anthropic",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "новость компании, не мем"
+  },
+  {
+   "subject": "why are we boycotting xbox / quitting warzone",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "бойкот Xbox — политический (Израиль/Палестина, Game Awards 11.12)"
+  },
+  {
+   "subject": "tiktok tako wrapped / tiktok taco",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "Tako — ИИ-помощник внутри TikTok, функция приложения, не тренд"
+  },
+  {
+   "subject": "why is everyone saying yes sir",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в поиске ничего свежего, одна подсказка"
+  },
+  {
+   "subject": "what is the gallery of babel",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "нашлись только старые проекты Library of Babel/Babelia; нового повода не видно"
+  },
+  {
+   "subject": "viral hot chocolate san leandro",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "местное кафе/товар"
+  },
+  {
+   "subject": "what does sponge cake mean in doomsday / stark solutions",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "вопросы о сюжете фильма, мема не нашёл"
+  },
+  {
+   "subject": "capital of gubbyland / popular girl secretly homeless",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "YouTube-видео для детей, ничего понятного не нашлось"
+  },
+  {
+   "subject": "Avril Lavigne I'm With You slow motion",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: Virlo видит с 31.10, The Tab — гайд 14.12; №6 у Virlo, 139 авторов за неделю, peaking; радар сигнала не дал",
+   "slug": "what-is-the-avril-lavigne-slow-motion-trend"
+  },
+  {
+   "subject": "Wearing vs Styling outfit / piggyback flip",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: форматы с сентября, падают/без вопроса в поиске"
+  },
+  {
+   "subject": "KYM Top 20 Memes of 2026 (19.12)",
+   "from": "search",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "в biggest-memes-of-2026 — faq и ссылка; статья KYM не открылась, победителя не вписали",
+   "slug": "biggest-memes-of-2026"
+  },
+  {
+   "subject": "Thragg redraws (Invincible)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "в топ-20 KYM года, но в радаре сигнала нет, KYM объяснил раньше"
+  }
+ ],
+ "today": [
+  "avril lavigne slow-mo",
+  "randy marsh dance",
+  "recorder in the corner",
+  "talking john dog",
+  "bbc 1971 schoolgirls",
+  "tiktok january 14 terms",
+  "don moretti ai mafia boss",
+  "hi people i have good news dance",
+  "doomsday refunds",
+  "24/25/26"
+ ]
+}
