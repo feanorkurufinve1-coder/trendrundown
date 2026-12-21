@@ -1,0 +1,20 @@
+{
+ "time": "2026-12-21T18:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-21T17:43:15+00:00",
+ "looked_at": [
+  {"subject": "what does nick cannon do", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "вопросы о реальном человеке"},
+  {"subject": "what is in the college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон, политика"},
+  {"subject": "what does doomsday mean / avengers doomsday is bad", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "вопросы о фильме; рефанды уже есть", "slug": "why-are-people-refunding-doomsday-tickets"},
+  {"subject": "nick cannon / fix mojang / quantum computing / vote no / katie zacharia / verse instead of versus / post quantum cryptography / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early, что и в 14:25; человек, политика, технологии, старый мем; kym_new пуст"},
+  {"subject": "vikings hat / skol / lions helmet / jack campbell", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "спорт"},
+  {"subject": "kim mulkey / frankie valli / trump accounts / irs, phi, aids, bgc", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди из новостей, деньги, давние сокращения"},
+  {"subject": "pegs meaning", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "вероятен пошлый смысл"},
+  {"subject": "what is the year of the fire goat", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "китайский гороскоп на 2027, одна подсказка, нового мема не видно"},
+  {"subject": "why is everyone saying vini out / talking about zinc / is the amazon christmas ad ai", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "футбол, здоровье, реклама бренда"},
+  {"subject": "Virlo декабрь, KYM, общий поиск", "from": "search", "decision": "skipped", "reason": "covered", "note": "новых форматов после 18.12 не видно; «I got so mad» — уже наша страница"},
+  {"subject": "Ferrero Rocher boycott", "from": "search", "decision": "updated", "reason": "updated", "note": "добавлен масштаб: ~150 млн показов 4–7.12 (DINAMIC, по The Union Star), обещания бойкота на праздники", "slug": "why-is-everyone-boycotting-ferrero-rocher"}
+ ],
+ "today": ["avril lavigne slow-mo", "randy marsh dance", "recorder in the corner", "talking john dog", "bbc 1971 schoolgirls", "tiktok january 14 terms", "don moretti ai mafia boss", "hi people i have good news dance", "doomsday refunds", "24/25/26"],
+ "note": "новых трендов в радаре нет; живые страницы не трогал — тот же день в США (пн 21.12), новых пунктов нет"
+}
