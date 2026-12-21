@@ -1,0 +1,111 @@
+{
+ "time": "2026-12-21T22:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-21T21:45:33+00:00",
+ "looked_at": [
+  {
+   "subject": "what does nick cannon do",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "вопросы о реальном человеке"
+  },
+  {
+   "subject": "what is in the college sports bill",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "закон, политика"
+  },
+  {
+   "subject": "why are people cancelling claude / why is everyone mad at anthropic",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "#DeClaude: Tom's Guide, Cybernews, Windows Report, OfficeChai написали 20–21.12; новость компании — поставлен в «сегодня»"
+  },
+  {
+   "subject": "open ai wedding (×12)",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "отчёт OpenAI об агентах-«свадьбе»: ABC, Futurism, Decrypt 20.12; это новость ИИ — поставлен в «сегодня»"
+  },
+  {
+   "subject": "zendaya sandworm dance",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "запись KYM (submissions) без подсказок; Yahoo, CinemaBlend, Parade, Her Campus писали 18–19.12 — поставлен в «сегодня» и мемы"
+  },
+  {
+   "subject": "wallace and gromit train tracks",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "давний шаблон-мем, подсказки gif/meme/scene, нового повода не видно"
+  },
+  {
+   "subject": "nick cannon / fix mojang / quantum computing / vote no / katie zacharia / verse instead of versus",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "тот же список early; человек, политика, технологии"
+  },
+  {
+   "subject": "tuck / pike meaning slang",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "вероятен пошлый смысл"
+  },
+  {
+   "subject": "what does emt stand for",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "давнее сокращение"
+  },
+  {
+   "subject": "frankie valli / jack campbell / vikings hat / skol / hannah brown / clavicular / kim mulkey",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди из новостей, спорт, личная жизнь"
+  },
+  {
+   "subject": "why is everyone saying yes sir",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "одна подсказка, поиск ничего не дал"
+  },
+  {
+   "subject": "what is the gallery of babel",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "нового тренда в поиске не видно"
+  },
+  {
+   "subject": "24/25/26 (дополнение)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "искал новое для дополнения — только те же посты и один разбор 18.12, существенного нет"
+  }
+ ],
+ "today": [
+  "avril lavigne slow-mo",
+  "randy marsh dance",
+  "dune sandworm dance",
+  "openai agents wedding",
+  "declaude",
+  "recorder in the corner",
+  "talking john dog",
+  "tiktok january 14 terms",
+  "don moretti ai mafia boss",
+  "24/25/26"
+ ],
+ "note": "новых страниц нет; «сегодня» и мемы обновлены (sandworm, OpenAI wedding, DeClaude); TikTok не трогал — новых форматов нет"
+}
