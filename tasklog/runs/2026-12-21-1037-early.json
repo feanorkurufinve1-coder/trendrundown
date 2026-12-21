@@ -1,0 +1,19 @@
+{
+ "time": "2026-12-21T10:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-21T02:13:23+00:00",
+ "looked_at": [
+  {"subject": "what does keys mean in slang", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "15 вариантов, свежая группа; «keys» = замаскированное «kys» (ветка «O Algo Keys»), призыв к самоубийству — запрет"},
+  {"subject": "the bye cat", "from": "early", "decision": "skipped", "reason": "unclear", "note": "заявка KYM; страница KYM не открылась, в поиске только старые гифки «bye bye cat» — нового мема не видно второй запуск подряд"},
+  {"subject": "what does nick cannon do", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "вопрос о человеке"},
+  {"subject": "what does doomsday mean", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "вопросы о фильме", "slug": "why-are-people-refunding-doomsday-tickets"},
+  {"subject": "tiktok jan 14", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "страница от 19.12, моложе 2 дней", "slug": "what-is-happening-on-tiktok-january-14-2027"},
+  {"subject": "why are people keeping their kids home from school tomorrow", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "слух об угрозах школам — тема насилия, без надёжных источников не пишем"},
+  {"subject": "why is everyone quitting warzone / viral walmart boots / viral pimple popping game", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "игра, товар; по одной подсказке"},
+  {"subject": "shield in marvel / breece hall / ccd / 73 yards / gsh bears", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "кино, спорт, сокращения"},
+  {"subject": "Virlo 21.12, NewEngen 18.12, Trendhaus декабрь", "from": "search", "decision": "skipped", "reason": "covered", "note": "новых форматов нет, все верхние уже на наших страницах"},
+  {"subject": "дополнение (шаг 6)", "from": "search", "decision": "skipped", "reason": "weak", "note": "радар не обновлялся с 02:13 UTC, существенно нового по страницам 2–6 дней не найдено"}
+ ],
+ "today": ["randy marsh dance", "recorder in the corner", "talking john dog", "bbc 1971 schoolgirls", "tiktok january 14 terms", "lalala pipipi", "don moretti ai mafia boss", "hi people i have good news dance", "doomsday refunds", "24/25/26"],
+ "note": "радар не обновлялся с прошлого запуска (made 02:13 UTC). Живые страницы: новый день в США (пн 21.12) — даты; TikTok — цифры Virlo на 21.12; мемы — неделя 15–21.12, убран «please stop asking Santa» (с 7.12)"
+}
