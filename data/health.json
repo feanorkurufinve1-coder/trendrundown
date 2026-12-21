@@ -221,7 +221,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-06",
-   "at": "2026-12-21T07:46:53+00:00",
+   "at": "2026-12-21T14:02:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -329,7 +329,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-21T08:01:56+00:00",
+   "at": "2026-12-21T14:03:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -389,7 +389,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-21T08:02:03+00:00",
+   "at": "2026-12-21T14:03:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,7 +425,7 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-21T08:02:09+00:00",
+   "at": "2026-12-21T14:03:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -557,7 +557,7 @@
   },
   {
    "url": "/x/what-does-pord-mean",
-   "at": "2026-12-21T07:47:18+00:00",
+   "at": "2026-12-21T14:02:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -593,7 +593,7 @@
   },
   {
    "url": "/x/what-is-happening-on-tiktok-january-14-2027",
-   "at": "2026-12-21T07:47:43+00:00",
+   "at": "2026-12-21T14:03:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -665,7 +665,7 @@
   },
   {
    "url": "/x/what-is-the-ai-saberspark-meme",
-   "at": "2026-12-21T07:47:30+00:00",
+   "at": "2026-12-21T14:02:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -773,7 +773,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2026-12-21T07:47:36+00:00",
+   "at": "2026-12-21T14:03:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -809,9 +809,9 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2026-12-21T08:01:50+00:00",
+   "at": "2026-12-21T14:03:17+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1114,7 +1114,7 @@
   },
   {
    "url": "/x/what-is-the-seaport-cheese-wheel-scandal",
-   "at": "2026-12-21T07:46:59+00:00",
+   "at": "2026-12-21T14:02:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1203,7 +1203,7 @@
   },
   {
    "url": "/x/what-is-the-viral-black-and-white-photo-trend",
-   "at": "2026-12-21T07:47:06+00:00",
+   "at": "2026-12-21T14:02:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1503,7 +1503,7 @@
   },
   {
    "url": "/x/why-are-people-saying-the-internet-is-going-to-go-down",
-   "at": "2026-12-21T07:47:24+00:00",
+   "at": "2026-12-21T14:02:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1575,7 +1575,7 @@
   },
   {
    "url": "/x/why-is-everyone-boycotting-ferrero-rocher",
-   "at": "2026-12-21T07:47:12+00:00",
+   "at": "2026-12-21T14:02:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1655,9 +1655,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 94,
+  "URL is unknown to Google": 95,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 11,
+  "Discovered - currently not indexed": 10,
   "error": 2
  }
 }
