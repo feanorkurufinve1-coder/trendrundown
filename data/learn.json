@@ -1,6 +1,6 @@
 {
- "made": "2026-12-21T22:45:12+00:00",
- "pages": 376,
+ "made": "2026-12-21T22:47:25+00:00",
+ "pages": 377,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 178,
+    "pages": 179,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 89,
+    "pages": 90,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 251,
+    "pages": 252,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 376,
+    "pages": 377,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -3998,7 +3998,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 73,
-   "age_days": 42.7,
+   "age_days": 42.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5139,6 +5139,21 @@
    "q_word": "what",
    "title_len": 62,
    "age_days": 17.2,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-jimmy-neutron-wassup-dance",
+   "title": "What is the Jimmy Neutron \"Wassup\" dance? An AI cartoon dance meme",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 66,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
