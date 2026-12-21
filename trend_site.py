@@ -4432,9 +4432,9 @@ def _page(title, desc, body, path, depth, extra_head="", og_img=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {FONT_LINKS}
 <style>{CSS}</style>{ga_snippet()}{"" if path in NO_ADS else ads_head()}{extra_head}{'<meta name="robots" content="noindex,follow">' if path.replace(".html", "") in NOINDEX and "noindex" not in extra_head else ""}</head><body><div class="wrap">
-<header class="top"><div class="mast"><div class="ear">Late Edition<b>Every Trend</b>Explained around the clock</div>
+<header class="top"><div class="mast"><div class="ear">Late Edition <b>Every Trend</b> Explained around the clock</div>
 <div><a class="brand" href="{up}index.html">The Trend Rundown</a><div class="motto">“{E(TAGLINE)}”</div></div>
-<div class="ear">Price<b>Free</b>All the trends America searches</div></div>
+<div class="ear">Price <b>Free</b> All the trends America searches</div></div>
 <div class="dateline"><span>Vol. I · No. {issue_no()}</span><span>{E(today_line())}</span><span>United States Edition · Price: Free</span></div>
 <nav><a href="{up}index.html">{"Front page" if AUTO_PAGES_OFF else "Trending now"}</a>{f'<a href="{up}news.html">News</a>' if HAS_NEWS else ''}{f'<a href="{up}cast.html">Cast guides</a>' if HAS_CAST else ''}{f'<a href="{up}trends.html">Internet trends</a>' if HAS_TRENDS else ''}{f'<a href="{up}explained.html">Explained</a>' if HAS_EXPLAINED else ''}{"".join(f'<a href="{up}c/{c}.html">{E(CATS[c])}</a>' for c in NAV_CATS)}{"" if AUTO_PAGES_OFF else f'<a href="{up}archive.html">Archive</a>'}</nav></header>
 {body}
