@@ -28725,5 +28725,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-avril-lavigne-slow-motion-trend": {
+  "time": "2026-12-21T14:40:18+00:00",
+  "query": "what is the avril lavigne slow motion trend",
+  "in_suggest": false,
+  "suggest": {
+   "avril lavigne \"i'm with you\" slow-motion trend": [],
+   "what is avril lavigne \"i'm with you\" slow-motion trend": [],
+   "what is the avril lavigne slow motion trend": [],
+   "avril lavigne slow motion trend": []
+  },
+  "history": [
+   [
+    "2026-12-21",
+    false
+   ]
+  ]
  }
 }
