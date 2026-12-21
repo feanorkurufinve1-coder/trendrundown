@@ -185,7 +185,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-22",
-   "at": "2026-12-21T07:21:08+00:00",
+   "at": "2026-12-21T13:47:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -197,7 +197,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-29",
-   "at": "2026-12-21T07:21:02+00:00",
+   "at": "2026-12-21T13:47:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -317,7 +317,7 @@
   },
   {
    "url": "/x/is-the-zombie-apocalypse-real",
-   "at": "2026-12-21T07:20:49+00:00",
+   "at": "2026-12-21T13:47:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1311,9 +1311,9 @@
   },
   {
    "url": "/x/why-are-people-heading-to-cinemas-in-cat-ears",
-   "at": "2026-12-21T07:20:43+00:00",
+   "at": "2026-12-21T13:46:57+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1587,7 +1587,7 @@
   },
   {
    "url": "/x/why-is-everyone-commenting-washington",
-   "at": "2026-12-21T07:20:55+00:00",
+   "at": "2026-12-21T13:47:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1655,9 +1655,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 93,
+  "URL is unknown to Google": 94,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 12,
+  "Discovered - currently not indexed": 11,
   "error": 2
  }
 }
