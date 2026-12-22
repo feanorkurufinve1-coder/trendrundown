@@ -1,29 +1,28 @@
 {
- "made": "2026-12-22T23:26:31+00:00",
+ "made": "2026-12-22T23:31:52+00:00",
  "days": [
-  "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "pages": [
   {
-   "page": "/x/rot-weiss-essen",
+   "page": "/t/midterm-elections-2026",
    "clicks_3d": 0,
-   "impr_3d": 3,
-   "pos": 5.0,
+   "impr_3d": 2,
+   "pos": 4.0,
    "by_day": {
-    "2026-12-19": 0,
-    "2026-12-20": 0
+    "2026-12-21": 0,
+    "2026-12-22": 0
    },
    "manual": false
   },
   {
    "page": "/t/alexandra-eala",
    "clicks_3d": 0,
-   "impr_3d": 2,
+   "impr_3d": 1,
    "pos": 7.0,
    "by_day": {
-    "2026-12-19": 0,
     "2026-12-20": 0
    },
    "manual": false
@@ -31,10 +30,19 @@
   {
    "page": "/x/keaton-wagler",
    "clicks_3d": 0,
-   "impr_3d": 2,
-   "pos": 2.5,
+   "impr_3d": 1,
+   "pos": 3.0,
    "by_day": {
-    "2026-12-19": 0,
+    "2026-12-20": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/rot-weiss-essen",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 4.0,
+   "by_day": {
     "2026-12-20": 0
    },
    "manual": false
@@ -42,21 +50,10 @@
   {
    "page": "/x/wnba-finals-game-6",
    "clicks_3d": 0,
-   "impr_3d": 2,
+   "impr_3d": 1,
    "pos": 5.0,
    "by_day": {
-    "2026-12-19": 0,
     "2026-12-20": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/t/midterm-elections-2026",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 4.0,
-   "by_day": {
-    "2026-12-21": 0
    },
    "manual": false
   },
@@ -77,6 +74,16 @@
    "pos": 2.0,
    "by_day": {
     "2026-12-21": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/james-reece",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 1.0,
+   "by_day": {
+    "2026-12-22": 0
    },
    "manual": false
   }
