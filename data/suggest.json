@@ -27245,21 +27245,20 @@
   ]
  },
  "what-is-the-dont-ever-tell-her-shes-too-large-meme": {
-  "time": "2026-12-21T23:17:22+00:00",
+  "time": "2026-12-22T23:17:29+00:00",
   "query": "don't ever tell her she's too large meme",
   "in_suggest": true,
   "suggest": {
    "don't ever tell her she's too large": [
+    "don't ever tell her she's too large",
     "don't ever tell her she's too large original video",
     "don't ever tell her she's too large original",
-    "don't ever tell her she's too large",
     "don't ever tell her she's too large cat",
     "don't ever tell her she's too large shoe size",
     "don't ever tell her she's too large meme",
     "don't ever tell her she's too large video",
     "don't ever tell her she's too large audio",
-    "dont ever tell her she's too large whatever she size shoe size",
-    "don't ever tell her she's too large whatever she size"
+    "dont ever tell her she's too large whatever she size shoe size"
    ],
    "what is don't ever tell her she's too large": [
     "don't tell her she's too large",
@@ -27301,6 +27300,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -28172,14 +28175,14 @@
   ]
  },
  "why-is-everyone-boycotting-ferrero-rocher": {
-  "time": "2026-12-21T23:17:25+00:00",
+  "time": "2026-12-22T23:17:32+00:00",
   "query": "why is everyone boycotting ferrero rocher",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "ferrero rocher cat house boycott": [],
    "what is ferrero rocher cat house boycott": [],
    "why is everyone boycotting ferrero rocher": [
-    "why are people boycotting ferrero rocher",
+    "why is everyone boycotting ferrero rocher",
     "why is mexico boycotting ferrero rocher",
     "is ferrero rocher overrated",
     "why is ferrero rocher so addicting",
@@ -28209,6 +28212,10 @@
    [
     "2026-12-21",
     false
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
@@ -28849,7 +28856,7 @@
   ]
  },
  "what-is-the-jimmy-neutron-wassup-dance": {
-  "time": "2026-12-21T23:17:24+00:00",
+  "time": "2026-12-22T23:17:30+00:00",
   "query": "what is the jimmy neutron wassup dance",
   "in_suggest": true,
   "suggest": {
@@ -28877,6 +28884,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -29101,7 +29112,7 @@
   ]
  },
  "what-is-the-don-moretti-trend": {
-  "time": "2026-12-21T23:17:21+00:00",
+  "time": "2026-12-22T23:17:28+00:00",
   "query": "what is the don moretti trend",
   "in_suggest": false,
   "suggest": {
@@ -29120,6 +29131,10 @@
    ],
    [
     "2026-12-21",
+    false
+   ],
+   [
+    "2026-12-22",
     false
    ]
   ]
