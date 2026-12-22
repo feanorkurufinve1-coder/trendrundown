@@ -56,5 +56,12 @@
  "image_prompt": "Top-down close-up of a single cheeseburger and a few french fries on a plain pink plate against a solid pastel background, soft illustrated style",
  "made": "2026-12-07T18:55:00Z",
  "first": "2026-12-07T18:55:00Z",
- "updated": "2026-12-10T02:58:00Z"
+ "updated": "2026-12-10T02:58:00Z",
+ "examples": [
+  "At a drive-thru: \"I want a burger, hee-hee\" in a soft, breathy voice.",
+  "The longer order: \"I want a burger, hee-hee, with some fries on the side.\"",
+  "A comment reply: \"Me at 2 a.m.: I want a burger, hee-hee.\"",
+  "A dance version: the line over a quick moonwalk in the kitchen.",
+  "A duet: a friend answers in the same voice, \"Would you like a drink, hee-hee?\""
+ ]
 }

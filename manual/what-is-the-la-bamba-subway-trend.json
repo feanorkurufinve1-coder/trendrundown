@@ -58,5 +58,12 @@
  },
  "image_prompt": "A single acoustic guitar resting on a plain empty orange bench against a plain pale wall, a few colorful paper streamers around it, nobody in the scene, soft illustrated style",
  "made": "2026-12-17T18:48:28Z",
- "first": "2026-12-17T18:48:28Z"
+ "first": "2026-12-17T18:48:28Z",
+ "examples": [
+  "The solo version: you hold the subway pole and belt out \"La Bamba\" while the riders clap along.",
+  "The two-seat version: one person sings and pumps his fists, the other laughs and waves.",
+  "Caption: \"Every family trip has one of each.\"",
+  "A friends version: the loud friend on the left, the shy friend on the right.",
+  "A label done right: the caption says the clip was made with an AI template."
+ ]
 }

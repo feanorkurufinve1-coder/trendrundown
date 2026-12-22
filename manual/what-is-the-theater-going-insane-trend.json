@@ -40,5 +40,12 @@
  ],
  "image_prompt": "Rows of empty red movie theater seats seen from behind, facing a single large blank glowing screen, colorful confetti and popcorn flying through the air, nobody in the scene, soft illustrated style",
  "made": "2026-12-16T18:50:53Z",
- "first": "2026-12-16T18:50:53Z"
+ "first": "2026-12-16T18:50:53Z",
+ "examples": [
+  "Caption: \"The theater when I finally answer the group chat.\" The crowd erupts as your selfie fills the screen.",
+  "Caption: \"The theater when Mom says we have food at home.\"",
+  "A pet version: the packed theater cheers for a photo of a dog or cat.",
+  "A food version: the crowd goes wild for a picture of a sandwich or a pizza.",
+  "A green-screen version: your own short video plays on the giant screen instead of a photo."
+ ]
 }

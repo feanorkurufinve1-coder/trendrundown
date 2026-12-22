@@ -66,5 +66,12 @@
  "image_prompt": "Three simple round buttons on a plain white surface, one red, one green and one glowing mysterious purple, soft illustrated style",
  "made": "2026-12-11T18:55:00Z",
  "first": "2026-12-11T18:55:00Z",
- "updated": "2026-12-14T18:55:00Z"
+ "updated": "2026-12-14T18:55:00Z",
+ "examples": [
+  "Temperature: hot, cold and \"pord.\"",
+  "A phone screen: accept, decline and a purple third button called \"sicnorp.\"",
+  "Numbers: positive, negative and \"pleccative.\"",
+  "A post such as: \"There are three ways to answer a call: accept, decline and the other one.\"",
+  "Fill in your own: light and dark, yes and no, salty and sweet, plus a made-up third word, stated as if everyone knows it."
+ ]
 }

@@ -51,5 +51,12 @@
  },
  "image_prompt": "A string of glowing multicolored Christmas lights draped over a dark chunky knit sweater on a plain black background, realistic photo style",
  "made": "2026-12-14T14:05:00Z",
- "first": "2026-12-14T14:05:00Z"
+ "first": "2026-12-14T14:05:00Z",
+ "examples": [
+  "A before-and-after slideshow: an ordinary phone selfie, then the same face as a moody black-and-white studio portrait, captioned \"Asked AI for my black-and-white era.\"",
+  "The holiday version: the whole portrait stays black and white, but a string of Christmas lights around the neck glows in full color.",
+  "A one-color-detail version: everything is monochrome except one item, such as a red sweater or a scarf.",
+  "A profile-picture swap: people post the new portrait as their holiday or year-end avatar.",
+  "A prompt-sharing post: a creator shows the text they pasted into ChatGPT or Gemini so followers can copy it."
+ ]
 }

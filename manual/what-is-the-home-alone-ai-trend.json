@@ -59,5 +59,12 @@
  "image_prompt": "A single smartphone lying on a cozy armchair next to a glowing Christmas tree in a warm living room at night, with soft snow falling outside the window, soft illustrated style",
  "made": "2026-12-08T14:25:00Z",
  "first": "2026-12-08T14:25:00Z",
- "updated": "2026-12-11T23:05:00Z"
+ "updated": "2026-12-11T23:05:00Z",
+ "examples": [
+  "The street version: two movie-style burglars grab you on a snowy New York street, then a passer-by knocks them down.",
+  "The friends version: two friends become the burglars, dancing or riding piggyback in a festive living room.",
+  "Caption: \"Me after my parents left for the airport without me.\"",
+  "A family version: each person makes their own clip and they post them together as a holiday series.",
+  "A label done right: the caption says the clip was made with an AI template."
+ ]
 }

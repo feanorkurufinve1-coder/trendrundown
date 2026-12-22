@@ -4259,7 +4259,8 @@ figure.hero figcaption{font:italic 11.5px "Old Standard TT",serif;margin-top:4px
 h2.sec.s-memes{border-left:10px solid #f2c94c;padding-left:10px}h2.sec.s-tiktok{border-left:10px solid #f08fb3;padding-left:10px}
 h2.sec.s-ai{border-left:10px solid #8fc1ee;padding-left:10px}h2.sec.s-review{border-left:10px solid #9fd39a;padding-left:10px}
 h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-transform:none;margin-left:8px}
-.card.mini h3,.kr .card h3{font-size:24px}.card.mini .head{-webkit-line-clamp:3}
+.card.mini h3,.kr .card h3{font-size:24px}
+.ex{margin:6px 0 14px;padding-left:1.4em}.ex li{margin:0 0 8px;padding-left:4px;line-height:1.5}.ex li::marker{font:400 20px "League Gothic","Oswald",Impact,sans-serif;color:#b3261e}.card.mini .head{-webkit-line-clamp:3}
 .live-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0 8px}
 .live-tile{display:flex;flex-direction:column;gap:6px;border:2px solid var(--line);padding:10px 10px 14px;text-decoration:none;color:inherit;background:var(--chip)}
 .live-tile img,.live-tile img.whole{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover!important;border:1px solid var(--line);margin-bottom:2px}
@@ -5321,8 +5322,10 @@ def build_explainer(x, topics):
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
 {trending_now(x) if x.get("manual") else ""}
+{radar_box(x) if x.get("trend") and not lst else ''}
 {main_x}
-{radar_box(x) if x.get("trend") else ''}
+{examples_html(x) if not lst else ''}
+{radar_box(x) if x.get("trend") and lst else ''}
 {keep_reading(x, rel) if x.get("manual") and x.get("trend") else (('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else '')}
 {('<h2>What people are asking</h2>' + faq_html) if faq_html else ''}
 {reactions_html("x/" + x["slug"])}
@@ -5372,6 +5375,15 @@ def build_news_index(ex):
 RADAR_LAYERS = {"google": "Google search suggestions", "youtube": "YouTube search suggestions", "reddit": "Reddit",
                 "urban": "Urban Dictionary", "kym": "Know Your Meme", "trends": "Google Trends", "bluesky": "Bluesky", "mastodon": "Mastodon",
                 "wiki": "Wikipedia"}
+
+
+def examples_html(x):
+    """22.12 (решение владельца): блок «Examples» — 3–6 коротких примеров своими словами (поле "examples" в manual/*.json).
+    ChatGPT пересказывает объяснение, а примеры люди идут смотреть на сайт."""
+    ex = [e.strip() for e in (x.get("examples") or []) if isinstance(e, str) and e.strip()][:6]
+    if not ex:
+        return ""
+    return ('<h2>Examples and ideas</h2><ol class="ex">' + "".join(f"<li>{E(e)}</li>" for e in ex) + "</ol>")
 
 
 def radar_box(x):

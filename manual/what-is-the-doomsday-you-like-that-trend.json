@@ -69,5 +69,12 @@
  "image_prompt": "A single vintage silver microphone on a small round wooden table between two empty armchairs, warm lamp light, soft illustrated style",
  "made": "2026-12-16T10:56:10Z",
  "first": "2026-12-16T10:56:10Z",
- "updated": "2026-12-20T02:56:01Z"
+ "updated": "2026-12-20T02:56:01Z",
+ "examples": [
+  "Caption: \"Me showing my dad my new sourdough starter.\" The audio asks \"You like that?\" and the answer is \"Not really.\"",
+  "Caption: \"Telling my date about my spreadsheet of national parks.\"",
+  "A pet version: someone proudly shows their cat a new toy, and the cat's blank stare plays the \"not really\" part.",
+  "A couple version: one person lip-syncs the excited question, the other lip-syncs the flat reply.",
+  "A work version: \"Me presenting my new idea in the team meeting.\""
+ ]
 }

@@ -16,6 +16,19 @@
 
 ---
 
+## 2026-12-22 — Чтобы из ChatGPT чаще кликали: 2 новые живые подборки, блок «Examples», рамка радара выше
+Коммит: (см. ниже).
+- Новые живые подборки (в «Live now» на главной): «New slang words this week» (live 4) и «Viral AI trends right now»
+  (live 5); обновляет ежедневная задача «Живые подборки: сленг и ИИ».
+- Блок «Examples and ideas» (поле "examples") — добавлен в 10 страниц с наибольшим трафиком из ChatGPT: black-and-white
+  photo, Greeter in Gilla, 24/25/26, Doomsday you like that, Third Option Theory, Home Alone AI, theater going insane,
+  pord, La Bamba subway, I want a burger hehe. Правило для новых страниц — в manual/README.md.
+- Рамка «From our trend radar» в статьях — сразу под коротким ответом (было внизу).
+- Цифры ДО: из ChatGPT 100–135 человек/день (21.12: 133); Cloudflare: ChatGPT-User ≈5,6 тыс. обращений за 7 дней
+  (≈800/день) → кликают ≈1 из 6.
+- Проверить 29.12: люди из ChatGPT/день; заходы на две новые подборки; если есть — скриншот Cloudflare AI Crawl Control.
+- Итог: —
+
 ## 2026-12-21 — Мелочь: пробелы в «ушках» шапки (для роботов текст склеивался в «LateEditionEvery Trend…»)
 Коммит: `0b30b5c`. Внешне ничего не меняется. Проверено по чек-листу индексации: robots.txt открыт для Google
 и поисковых ботов ChatGPT, sitemap.xml — 122 текущие страницы с датами, старых разделов в нём нет, noindex нет,
