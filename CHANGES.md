@@ -16,6 +16,13 @@
 
 ---
 
+## 2026-12-23 — Запрос на снятие ложной метки «фишинг» (Gridinsoft / SOCRadar)
+Не изменение сайта, а запись для истории. Gridinsoft показывал trendrundown.com как «Phishing», доверие 1/100,
+по одному источнику — SOCRadar (из 26). 23.12 с Gmail владельца отправлены письма на legal@gridinsoft.com и
+info@socradar.io: что за сайт, нет форм входа/оплаты/сбора данных, ссылка на упоминание в i24NEWS Arabic.
+- Проверить через 1–2 недели: https://gridinsoft.com/online-virus-scanner/url/trendrundown-com
+- Итог: —
+
 ## 2026-12-22 — Чтобы из ChatGPT чаще кликали: 2 новые живые подборки, блок «Examples», рамка радара выше
 Коммит: `2bb3549`.
 - Новые живые подборки (в «Live now» на главной): «New slang words this week» (live 4) и «Viral AI trends right now»
