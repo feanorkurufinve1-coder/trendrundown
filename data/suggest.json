@@ -26910,15 +26910,15 @@
   ]
  },
  "why-is-everyone-larping-chess": {
-  "time": "2026-12-21T11:17:09+00:00",
+  "time": "2026-12-22T11:17:18+00:00",
   "query": "why is everyone larping chess",
   "in_suggest": true,
   "suggest": {
    "\"larping chess\" trend": [],
    "what is \"larping chess\" trend": [],
    "why is everyone larping chess": [
-    "why is everyone larping chess now",
     "why is everyone larping chess",
+    "why is everyone larping chess now",
     "why is everyone playing chess",
     "why is everyone playing chess now"
    ],
@@ -26956,6 +26956,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -27284,7 +27288,7 @@
   ]
  },
  "what-is-the-doomsday-you-like-that-trend": {
-  "time": "2026-12-21T11:17:05+00:00",
+  "time": "2026-12-22T11:17:13+00:00",
   "query": "what is the doomsday you like that trend",
   "in_suggest": false,
   "suggest": {
@@ -27317,16 +27321,19 @@
    [
     "2026-12-21",
     false
+   ],
+   [
+    "2026-12-22",
+    false
    ]
   ]
  },
  "what-is-the-eye-trend-on-tiktok": {
-  "time": "2026-12-21T11:17:06+00:00",
+  "time": "2026-12-22T11:17:15+00:00",
   "query": "what is the eye trend on tiktok",
   "in_suggest": true,
   "suggest": {
    "the eye trend": [
-    "the eye trend",
     "the eye trend on tiktok",
     "the eye trend filter",
     "his eyes trend",
@@ -27335,7 +27342,8 @@
     "the eye wallpaper trend",
     "the eye picture trend",
     "the lazy eye trend",
-    "the ocean eyes trend"
+    "the ocean eyes trend",
+    "what is the eye trend song"
    ],
    "what is the eye trend": [
     "what is the eye trend",
@@ -27391,6 +27399,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -27769,7 +27781,7 @@
   ]
  },
  "what-is-the-ai-saberspark-meme": {
-  "time": "2026-12-21T11:17:03+00:00",
+  "time": "2026-12-22T11:17:12+00:00",
   "query": "what is the ai saberspark meme",
   "in_suggest": true,
   "suggest": {
@@ -27802,11 +27814,15 @@
    [
     "2026-12-21",
     true
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
  "what-is-the-goodbye-2026-welcome-2027-trend": {
-  "time": "2026-12-21T11:17:07+00:00",
+  "time": "2026-12-22T11:17:16+00:00",
   "query": "what is the goodbye 2026 welcome 2027 trend",
   "in_suggest": true,
   "suggest": {
@@ -27843,6 +27859,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -28106,21 +28126,21 @@
   ]
  },
  "what-does-fairs-mean-in-slang": {
-  "time": "2026-12-21T11:17:02+00:00",
+  "time": "2026-12-22T11:17:11+00:00",
   "query": "what does fairs mean in slang",
   "in_suggest": true,
   "suggest": {
    "fairs": [
     "fairs",
-    "fairs chicago",
+    "fairs phoenix",
     "fairs meme",
     "fairs near me",
-    "fairshare",
+    "fairs in arizona",
     "fairs meaning",
-    "fairshare foods",
-    "fairshare weekly ad",
     "fairs meaning slang",
-    "fairs in illinois"
+    "fairs near me this weekend",
+    "fairs in arizona 2026",
+    "fairs guy"
    ],
    "what is fairs": [
     "what is fairs",
@@ -28174,6 +28194,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -28739,7 +28763,7 @@
   ]
  },
  "what-are-the-viral-lucia-glasses-in-gta-6": {
-  "time": "2026-12-21T11:17:01+00:00",
+  "time": "2026-12-22T11:17:09+00:00",
   "query": "what are the viral lucia glasses",
   "in_suggest": true,
   "suggest": {
@@ -28761,6 +28785,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
