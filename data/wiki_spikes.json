@@ -1,168 +1,203 @@
 {
- "made": "2026-12-21T21:48:37+00:00",
- "day": "2026-12-20",
+ "made": "2026-12-22T04:03:21+00:00",
+ "day": "2026-12-21",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Bigg Boss (Hindi TV series) season 20",
-   "views": 622701,
-   "before": 66249,
-   "ratio": 9.4,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
-  },
-  {
-   "article": "Antti Niemi (ice hockey)",
-   "views": 159268,
+   "article": "Frankie Valli",
+   "views": 633832,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"
+   "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
   },
   {
-   "article": "Worlds End (2026)",
-   "views": 133383,
-   "before": 22049,
-   "ratio": 6.0,
-   "url": "https://en.wikipedia.org/wiki/Worlds_End_%282026%29"
-  },
-  {
-   "article": "John Tuggle",
-   "views": 106385,
-   "before": 21846,
-   "ratio": 4.9,
-   "url": "https://en.wikipedia.org/wiki/John_Tuggle"
-  },
-  {
-   "article": "Beau Greaves",
-   "views": 89076,
+   "article": "Lance Henriksen",
+   "views": 323468,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
   },
   {
-   "article": "Mr. Irrelevant (film)",
-   "views": 50359,
-   "before": 14362,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant_%28film%29"
-  },
-  {
-   "article": "Bigg Boss (Telugu TV series) season 10",
-   "views": 49315,
-   "before": 11930,
-   "ratio": 4.1,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Telugu_TV_series%29_season_10"
-  },
-  {
-   "article": "Birch and Swinnerton-Dyer conjecture",
-   "views": 45254,
+   "article": "The Four Seasons (band)",
+   "views": 97393,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_%28band%29"
   },
   {
-   "article": "Josh Allen",
-   "views": 44218,
-   "before": 7611,
-   "ratio": 5.8,
-   "url": "https://en.wikipedia.org/wiki/Josh_Allen"
+   "article": "Bob Gaudio",
+   "views": 84558,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio"
   },
   {
-   "article": "Bigg Boss (Hindi TV series)",
-   "views": 37728,
-   "before": 8806,
+   "article": "Carlos Tevez",
+   "views": 80721,
+   "before": 13600,
+   "ratio": 5.9,
+   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez"
+  },
+  {
+   "article": "Carol Kirkwood",
+   "views": 80269,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood"
+  },
+  {
+   "article": "Winter solstice",
+   "views": 69518,
+   "before": 16214,
    "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29"
+   "url": "https://en.wikipedia.org/wiki/Winter_solstice"
   },
   {
-   "article": "Charli XCX",
-   "views": 32979,
-   "before": 8182,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Charli_XCX"
+   "article": "Olivia Rodrigo",
+   "views": 60689,
+   "before": 20180,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
   },
   {
-   "article": "Sigourney Weaver",
-   "views": 31432,
+   "article": "Tommy DeVito (musician)",
+   "views": 59748,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sigourney_Weaver"
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28musician%29"
   },
   {
-   "article": "In Memory of Theo Faiss",
-   "views": 29463,
+   "article": "Kelly Morrison",
+   "views": 52933,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss"
+   "url": "https://en.wikipedia.org/wiki/Kelly_Morrison"
   },
   {
-   "article": "Caleb Williams",
-   "views": 27435,
+   "article": "Mohamed Khaled Nordin",
+   "views": 49237,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Caleb_Williams"
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Khaled_Nordin"
   },
   {
-   "article": "Devin Haney",
-   "views": 27210,
+   "article": "Alysson (footballer, born 2006)",
+   "views": 47542,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Devin_Haney"
+   "url": "https://en.wikipedia.org/wiki/Alysson_%28footballer%2C_born_2006%29"
   },
   {
-   "article": "Qazi Touqeer",
-   "views": 27013,
+   "article": "Fredonian Rebellion",
+   "views": 46215,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Qazi_Touqeer"
+   "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion"
   },
   {
-   "article": "Vanessa Williams",
-   "views": 25795,
+   "article": "Tito Sotto",
+   "views": 45368,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Vanessa_Williams"
+   "url": "https://en.wikipedia.org/wiki/Tito_Sotto"
   },
   {
-   "article": "Mr. Irrelevant",
-   "views": 24810,
-   "before": 7060,
-   "ratio": 3.5,
-   "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant"
-  },
-  {
-   "article": "North American Man/Boy Love Association",
-   "views": 22567,
+   "article": "Kirk Cousins",
+   "views": 42107,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/North_American_Man/Boy_Love_Association"
+   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
   },
   {
-   "article": "Christos Tzolis",
-   "views": 21840,
+   "article": "Tina Daheley",
+   "views": 40179,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Christos_Tzolis"
+   "url": "https://en.wikipedia.org/wiki/Tina_Daheley"
   },
   {
-   "article": "Great Stalacpipe Organ",
-   "views": 21502,
+   "article": "Nick Massi",
+   "views": 37611,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
+   "url": "https://en.wikipedia.org/wiki/Nick_Massi"
   },
   {
-   "article": "Mario Cristobal",
-   "views": 20257,
+   "article": "Joanne Young",
+   "views": 37004,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mario_Cristobal"
+   "url": "https://en.wikipedia.org/wiki/Joanne_Young"
   },
   {
-   "article": "Mauricio Pochettino",
-   "views": 20042,
+   "article": "Jahmyr Gibbs",
+   "views": 36524,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
+   "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs"
+  },
+  {
+   "article": "Peter Gallagher",
+   "views": 35106,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Peter_Gallagher"
+  },
+  {
+   "article": "Mohamed Mounir",
+   "views": 27690,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Mounir"
+  },
+  {
+   "article": "Archie Self",
+   "views": 25825,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Archie_Self"
+  },
+  {
+   "article": "December, 1963 (Oh, What a Night)",
+   "views": 25269,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/December%2C_1963_%28Oh%2C_What_a_Night%29"
+  },
+  {
+   "article": "Gerry Polci",
+   "views": 23423,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gerry_Polci"
+  },
+  {
+   "article": "Richard Portnow",
+   "views": 21870,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Richard_Portnow"
+  },
+  {
+   "article": "Martín Palermo",
+   "views": 21640,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Palermo"
+  },
+  {
+   "article": "Michael Bolton",
+   "views": 21233,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Michael_Bolton"
+  },
+  {
+   "article": "Tomasz Schafernaker",
+   "views": 20537,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tomasz_Schafernaker"
   }
  ]
 }
