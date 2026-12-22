@@ -14370,7 +14370,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-21T15:02:27+00:00",
+  "time": "2026-12-22T15:03:55+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14417,10 +14417,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-08",
-    true
-   ],
    [
     "2026-12-09",
     true
@@ -14471,6 +14467,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -26544,7 +26544,7 @@
   ]
  },
  "what-happened-to-punch-the-monkey": {
-  "time": "2026-12-21T15:02:21+00:00",
+  "time": "2026-12-22T15:03:49+00:00",
   "query": "what happened to punch the monkey",
   "in_suggest": true,
   "suggest": {
@@ -26552,13 +26552,13 @@
     "punch the monkey",
     "punch the monkey died",
     "punch the monkey funeral",
-    "punch the monkey dead",
     "punch the monkey cause of death",
+    "punch the monkey dead",
     "punch the monkey stuffed animal",
-    "punch the monkey never stood a chance",
-    "punch the monkey update",
     "punch the monkey death",
-    "punch the monkey story"
+    "punch the monkey update",
+    "punch the monkey never stood a chance",
+    "punch the monkey book"
    ],
    "what is punch the monkey": [
     "what is punch the monkey",
@@ -26587,14 +26587,14 @@
    "punch monkey": [
     "punch monkey",
     "punch monkey funeral",
-    "punch monkey cause of death",
     "punch monkey dead",
     "punch monkey died",
-    "punch monkey fall",
-    "punch monkey died cause of death",
-    "punch monkey japan",
     "punch monkey update",
-    "punch monkey stuffed animal"
+    "punch monkey japan",
+    "punch monkey fall",
+    "punch monkey stuffed animal",
+    "punch monkey now",
+    "punch monkey croods"
    ]
   },
   "history": [
@@ -26637,11 +26637,15 @@
    [
     "2026-12-21",
     true
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-13": {
-  "time": "2026-12-21T15:02:20+00:00",
+  "time": "2026-12-22T15:03:47+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -26696,11 +26700,15 @@
    [
     "2026-12-21",
     false
+   ],
+   [
+    "2026-12-22",
+    false
    ]
   ]
  },
  "why-is-everyone-saying-its-2016-again": {
-  "time": "2026-12-21T15:02:30+00:00",
+  "time": "2026-12-22T15:03:58+00:00",
   "query": "why is everyone saying it's 2016 again",
   "in_suggest": true,
   "suggest": {
@@ -26750,11 +26758,15 @@
    [
     "2026-12-21",
     true
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
  "what-is-the-seaport-cheese-wheel-scandal": {
-  "time": "2026-12-21T15:02:24+00:00",
+  "time": "2026-12-22T15:03:52+00:00",
   "query": "viral seaport cheese wheel scandal",
   "in_suggest": false,
   "suggest": {
@@ -26794,11 +26806,15 @@
    [
     "2026-12-21",
     false
+   ],
+   [
+    "2026-12-22",
+    false
    ]
   ]
  },
  "what-is-the-viral-black-and-white-photo-trend": {
-  "time": "2026-12-21T15:02:25+00:00",
+  "time": "2026-12-22T15:03:53+00:00",
   "query": "viral black and white photo",
   "in_suggest": true,
   "suggest": {
@@ -26860,6 +26876,10 @@
    ],
    [
     "2026-12-21",
+    true
+   ],
+   [
+    "2026-12-22",
     true
    ]
   ]
@@ -26965,7 +26985,7 @@
   ]
  },
  "what-is-the-losing-our-baby-faces-together-trend": {
-  "time": "2026-12-21T15:02:23+00:00",
+  "time": "2026-12-22T15:03:51+00:00",
   "query": "what is the losing our baby faces together trend",
   "in_suggest": true,
   "suggest": {
@@ -27018,11 +27038,15 @@
    [
     "2026-12-21",
     true
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
  "why-are-people-saying-there-will-be-no-christmas-in-2026": {
-  "time": "2026-12-21T15:02:29+00:00",
+  "time": "2026-12-22T15:03:57+00:00",
   "query": "why are people saying there will be no christmas in 2026",
   "in_suggest": true,
   "suggest": {
@@ -27065,11 +27089,15 @@
    [
     "2026-12-21",
     true
+   ],
+   [
+    "2026-12-22",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-buckets": {
-  "time": "2026-12-21T15:02:32+00:00",
+  "time": "2026-12-22T15:04:00+00:00",
   "query": "why is everyone talking about buckets",
   "in_suggest": false,
   "suggest": {
@@ -27119,6 +27147,10 @@
    ],
    [
     "2026-12-21",
+    false
+   ],
+   [
+    "2026-12-22",
     false
    ]
   ]
