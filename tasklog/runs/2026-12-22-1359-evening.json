@@ -1,0 +1,22 @@
+{"time": "2026-12-22T13:59:00Z", "task": "evening", "radar_made": "2026-12-22T13:45:52+00:00",
+ "looked_at": [
+  {"subject": "what is the lollipop ghost in gilla", "from": "new_phrases", "decision": "written", "reason": "written", "note": "новый слух-призрак в VR-игре Gilla (продолжение Greeter), YouTube-видео; KYM и СМИ нет — первые", "slug": "what-is-the-lollipop-ghost-in-gilla"},
+  {"subject": "what is the vikings chant / vikings hat / helmet (×15, +8)", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "кепки и шлемы команды NFL — спорт"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное"},
+  {"subject": "college sports bill / epstein transparency act / trump cuba", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, законы"},
+  {"subject": "what is the plot of secret wars", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет комиксов/фильма"},
+  {"subject": "viral wedding entrance / openai poetry wedding", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "свадьба агентов OpenAI уже в «сегодня»; конкретного вирусного свадебного видео не нашлось"},
+  {"subject": "viral color mixing game", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "поиск дал только разные старые игры с цветами"},
+  {"subject": "why are people cancelling claude / upset with anthropic", "from": "stories:high", "decision": "skipped", "reason": "covered", "note": "#DeClaude уже в «сегодня»; спор вокруг компании"},
+  {"subject": "fix mojang / quantum computing / vote no / katie zacharia / nick cannon / mamdani switched up / verse instead of versus / knicks in five / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early; игра, люди, политика, спорт, технологии"},
+  {"subject": "why is everyone talking about zinc", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "здоровье/добавки и уход за кожей, не мем"},
+  {"subject": "viral almond mom video", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "тема диеты и веса"},
+  {"subject": "viral tennis racket video / viral water girl / viral florida hot cop", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "по одной подсказке; поиск дал старые спортивные ролики; hot cop — частное лицо"},
+  {"subject": "what does qjf mean / why are people declaring", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске ничего, кроме аббревиатур и старых статей об уходе из TikTok"},
+  {"subject": "Negro Solstice / Dec. 21 DNA meme (KYM)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "мем про расу"},
+  {"subject": "circle bug dance / drill 'em down animation", "from": "search", "decision": "skipped", "reason": "weak", "note": "Virlo: архив, 1–2 автора за неделю"},
+  {"subject": "tries to act nonchalant", "from": "search", "decision": "skipped", "reason": "late", "note": "SocialBee в декабрьском списке; KYM давно; нового повода и сигнала радара нет"},
+  {"subject": "Michigan tiny weasel video (KYM)", "from": "search", "decision": "skipped", "reason": "unclear", "note": "статья KYM не открылась, сигнала в радаре нет"},
+  {"subject": "selena gomez tmz / payton gendron / monique worrell / elijah wood / taylor swift chiefs", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди из новостей, криминал, спорт"}
+ ],
+ "today": ["lollipop ghost in gilla", "doomsday you like that", "randy marsh dance", "dune sandworm dance", "openai agents wedding", "declaude", "recorder in the corner", "talking john dog", "tiktok january 14 terms", "24/25/26"]}
