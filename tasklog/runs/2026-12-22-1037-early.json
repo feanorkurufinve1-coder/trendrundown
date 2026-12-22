@@ -1,0 +1,26 @@
+{
+ "time": "2026-12-22T10:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-22T10:04:36+00:00",
+ "looked_at": [
+  {"subject": "what is the vikings chant / vikings hat / vikings helmet (×15, +8)", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "надписи на кепке и шлеме команды NFL — спорт"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное"},
+  {"subject": "what is in the college sports bill / epstein transparency act / what does trump want from cuba", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, законы"},
+  {"subject": "what is the plot of secret wars", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет комиксов/фильма, не интернет-тренд"},
+  {"subject": "viral wedding entrance (×2)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "в поиске только старые вирусные свадебные видео, конкретного нового ролика не найдено"},
+  {"subject": "viral color mixing game (×2)", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "поиск дал разные старые игры (dialed.gg, color hunt), что именно ищут — неясно"},
+  {"subject": "why are people cancelling claude / upset with anthropic", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "#DeClaude уже в «сегодня»; спор вокруг компании, отдельную страницу не писал"},
+  {"subject": "why is everyone saying yes sir", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "одна подсказка; в поиске только старые yessir-видео"},
+  {"subject": "viral almond mom video", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "тема диеты и веса"},
+  {"subject": "why is everyone saying vini out / mamdani switched up / cancelling justin timberlake", "from": "new_phrases", "decision": "skipped", "reason": "person_news", "note": "футбол, политика, реальный человек"},
+  {"subject": "mfc meher fast food corner", "from": "early", "decision": "skipped", "reason": "weak", "note": "kym_new, заявка без подсказок Google"},
+  {"subject": "fix mojang / nick cannon / vote no / katie zacharia / knicks in five / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early; игра, люди, политика, спорт"},
+  {"subject": "what does a bird mean in slang (×15)", "from": "question_groups", "decision": "skipped", "reason": "late", "note": "сленг весны 2026 (The Tab 30.04, Dazed), нового повода нет"},
+  {"subject": "pike slang / nosh slang / hewn definition", "from": "question_groups", "decision": "skipped", "reason": "unclear", "note": "обычные слова, нового тренда не видно"},
+  {"subject": "pcos / ota / etf / cctv stand for", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давние сокращения"},
+  {"subject": "jake paul / payton gendron / monique worrell / elijah wood / sasha obama / taylor swift chiefs", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди из новостей, личная жизнь, спорт"},
+  {"subject": "24/25/26 (дополнение)", "from": "search", "decision": "skipped", "reason": "weak", "note": "до Сочельника 2 дня, страница получает поиск, но нового (статей СМИ, итогов) не нашлось — не трогал"}
+ ],
+ "today": ["doomsday you like that", "randy marsh dance", "dune sandworm dance", "openai agents wedding", "declaude", "recorder in the corner", "talking john dog", "tiktok january 14 terms", "don moretti ai mafia boss", "24/25/26"],
+ "note": "новых страниц нет (радар: спорт, политика, сезонное; свежие tiktok-подсказки неясны). В США наступил вторник 22.12: «сегодня» — Avril Lavigne заменён на Doomsday «you like that» (Virlo №1); TikTok — пересчёт по Virlo 22.12, добавлен theater going insane (+11600%), убран «hi people, I have good news»; мемы — только даты"
+}
