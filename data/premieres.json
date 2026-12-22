@@ -1,39 +1,7 @@
 {
- "made": "2026-12-21T18:47:30+00:00",
+ "made": "2026-12-22T07:03:24+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-21",
-   "show": "Untold",
-   "season": 8,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "Sports"
-   ],
-   "network": "Netflix",
-   "premiered": "2021-08-10",
-   "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have. ",
-   "url": "https://www.tvmaze.com/shows/56741/untold",
-   "official": "https://www.netflix.com/untoldcollection"
-  },
-  {
-   "date": "2026-12-21",
-   "show": "Anne Rice's Mayfair Witches",
-   "season": 3,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "network": "AMC+",
-   "premiered": "2023-01-05",
-   "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
-   "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
-   "official": "https://www.amc.com/shows/anne-rice-s-mayfair-witches--1059404"
-  },
   {
    "date": "2026-12-24",
    "show": "Emily in Paris",
@@ -108,6 +76,19 @@
    "summary": "Bad Girls Club: Unfinished Business is a two-episode unscripted special event hosted by Bad Girls Club icon Tanisha Thomas. The special event reunites six unforgettable personalities from Season 7 of the iconic Bad Girls Club franchise, Fandango's most-watched season: Angie Castillo, Judi Jackson, Priscilla Mennella, Shelly Hickman, Stasi Townsend, and Tiara Hodge. Nearly a decade after the origin",
    "url": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
    "official": null
+  },
+  {
+   "date": "2026-12-26",
+   "show": "Family Film And TV Awards",
+   "season": 2026,
+   "new_series": false,
+   "type": "Award Show",
+   "genres": [],
+   "network": "CBS",
+   "premiered": "2024-01-27",
+   "summary": "At Family Film And TV Awards, we honor the timeless stories that remind us of the importance of family, no matter what form it takes. From classic TV series to our current favorites, these programs celebrate the bonds that unite us.",
+   "url": "https://www.tvmaze.com/shows/80373/family-film-and-tv-awards",
+   "official": "https://www.cbs.com/shows/family-film-and-tv-awards/"
   },
   {
    "date": "2026-12-27",
@@ -569,6 +550,125 @@
    "summary": "Baking Championship: Next Gen with hosts and judges, Duff Goldman and Kardea Brown. The pair of culinary experts helm the jam-packed pastry journey that will give a whole new meaning to sibling rivalry when 12 teams of siblings aged 8-14 compete to win $25,000 and become the next generation of Baking Champions. The wholesome and delightful confectionary competition will launch with a supersized tw",
    "url": "https://www.tvmaze.com/shows/88778/baking-championship-next-gen",
    "official": null
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Wildcard Kitchen: High Rollers at Sea",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "Food"
+   ],
+   "network": "Food Network",
+   "premiered": "2027-01-05",
+   "summary": "Wildcard Kitchen: High Rollers at Sea takes host Eric Adjepong's game beyond the kitchen and into international waters, where the rules are different and anything can happen. In this arced tournament, Eric's invited some of the most memorable chefs from his table. The ones wild enough to say yes, bold enough to compete at sea and talented enough to handle whatever chaos comes their way. Who will b",
+   "url": "https://www.tvmaze.com/shows/91881/wildcard-kitchen-high-rollers-at-sea",
+   "official": null
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Ringleader: Vince McMahon and the Dark World of Wrestling",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [
+    "Sports"
+   ],
+   "network": "Investigation Discovery",
+   "premiered": "2027-01-05",
+   "summary": "",
+   "url": "https://www.tvmaze.com/shows/96583/ringleader-vince-mcmahon-and-the-dark-world-of-wrestling",
+   "official": "https://play.investigationdiscovery.com/"
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Surviving a Scandal",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "ABC",
+   "premiered": "2027-01-05",
+   "summary": "",
+   "url": "https://www.tvmaze.com/shows/95441/surviving-a-scandal",
+   "official": null
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Will Trent",
+   "season": 5,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "ABC",
+   "premiered": "2023-01-03",
+   "summary": "In Will Trent Special Agent Will Trent of the Georgia Bureau of Investigations was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster care system. But now, determined to use his unique point of view to make sure no one is abandoned like he was, Trent has the highest clearance rate in the GBI.",
+   "url": "https://www.tvmaze.com/shows/61740/will-trent",
+   "official": "https://abc.com/show/84b1dc1c-f6f9-470f-b750-59fcfe60d9a0"
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Wildcard Kitchen",
+   "season": 4,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Food"
+   ],
+   "network": "Food Network",
+   "premiered": "2024-03-12",
+   "summary": "All bets are off as Food Network's test kitchen opens up its doors late night in the new eight-episode series Wildcard Kitchen, where fan-favorite chefs put their money where their mouth is during a high-stakes culinary card game. In each episode, host Eric Adjepong takes over the test kitchen after hours with an exclusive invitation for three chefs to bring $5,000 to play across three hands of hi",
+   "url": "https://www.tvmaze.com/shows/74564/wildcard-kitchen",
+   "official": "https://www.foodnetwork.com/shows/wildcard-kitchen"
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Court Cam",
+   "season": 10,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [],
+   "network": "A&E",
+   "premiered": "2019-12-05",
+   "summary": "From frightening outbursts to furious judges, Court Cam gives viewers an in-depth examination of some of the most stunning and emotional courtroom moments caught on camera. Hosted by Dan Abrams, each episode will include interviews with judges, witnesses, and victims who give a first-hand account of what really happened during these intense courtroom moments. This comprehensive look at how the act",
+   "url": "https://www.tvmaze.com/shows/44682/court-cam",
+   "official": "https://www.aetv.com/shows/court-cam"
+  },
+  {
+   "date": "2027-01-05",
+   "show": "High Potential",
+   "season": 3,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+   ],
+   "network": "ABC",
+   "premiered": "2024-09-17",
+   "summary": "High Potential follows Morgan, a single mom with an exceptional mind, whose unconventional knack for solving crimes leads to an unusual and unstoppable partnership with a by-the-book seasoned detective.",
+   "url": "https://www.tvmaze.com/shows/68752/high-potential",
+   "official": "https://abc.com/show/a9a37c58-9d88-452f-9ac6-0a95e5a4176e"
+  },
+  {
+   "date": "2027-01-05",
+   "show": "Fugitives: Caught on Tape",
+   "season": 3,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Crime"
+   ],
+   "network": "A&E",
+   "premiered": "2024-10-16",
+   "summary": "\"Fugitives Caught on Tape\" follows law enforcement officers as they pursue fugitives on the run. With unprecedented access to a multitude of cameras including body and dash cams, security and traffic cams, personal doorbell footage, smartphone cams and more, viewers get a look at how agencies track down fleeing suspects.",
+   "url": "https://www.tvmaze.com/shows/79982/fugitives-caught-on-tape",
+   "official": "https://www.aetv.com/shows/fugitives-caught-on-tape"
   }
  ]
 }
