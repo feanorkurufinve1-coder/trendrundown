@@ -1,0 +1,26 @@
+{
+ "time": "2026-12-22T02:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-22T01:45:19+00:00",
+ "looked_at": [
+  {"subject": "what does nick cannon do", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "вопросы о реальном человеке"},
+  {"subject": "what is in the college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "закон, политика"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное, не интернет-тренд"},
+  {"subject": "what is the epstein transparency act", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика"},
+  {"subject": "vikings chant / vikings hat (×10, +10)", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "надпись на кепках команды NFL — спорт"},
+  {"subject": "sleepy joonas", "from": "early", "decision": "skipped", "reason": "unclear", "note": "kym_new, submissions без подсказок; поиск ничего не дал"},
+  {"subject": "nick cannon / fix mojang / quantum computing / vote no / katie zacharia / verse instead of versus / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early, что вчера; человек, политика, технологии"},
+  {"subject": "yolo meaning (×18)", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давний сленг, нового повода в поиске не видно"},
+  {"subject": "kevin durant nike / frankie valli / mark cuban / rashod bateman / payton gendron / lauren boebert", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди из новостей, спорт, политика"},
+  {"subject": "nosh slang / ncis / vip / rpg / dc stand for", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "давние слова и сокращения"},
+  {"subject": "tiktok tako wrapped", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "поиск дал только старые статьи про TikTok Wrapped"},
+  {"subject": "is the amazon christmas ad ai", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "одна подсказка, в поиске только прошлогодние споры McDonald's/Coca-Cola"},
+  {"subject": "viral hot chocolate san leandro", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "местное кафе, товар"},
+  {"subject": "in this town everybody's easy except me and my bros", "from": "search", "decision": "skipped", "reason": "taboo", "note": "Virlo №5, 203 автора — но «easy» с вероятным пошлым смыслом"},
+  {"subject": "he wanna pay full price (SNL)", "from": "search", "decision": "skipped", "reason": "late", "note": "скетч 7.11, CinemaBlend 2.12; Virlo: угасает, 4 автора за неделю"},
+  {"subject": "ahh almost almost / AAA Mario focus m", "from": "search", "decision": "skipped", "reason": "late", "note": "старые мемы (ноябрь 2026 и декабрь 2025)"},
+  {"subject": "don moretti (дополнение)", "from": "search", "decision": "updated", "reason": "updated", "note": "добавлены песня The Book Is on the Table, связь с hallway dance, ранний пост 15.12", "slug": "what-is-the-don-moretti-trend"}
+ ],
+ "today": ["avril lavigne slow-mo", "randy marsh dance", "dune sandworm dance", "openai agents wedding", "declaude", "recorder in the corner", "talking john dog", "tiktok january 14 terms", "don moretti ai mafia boss", "24/25/26"],
+ "note": "новых страниц нет (радар слабый: спорт, политика, люди); дополнена Don Moretti; TikTok обновлён по Virlo 21.12 (добавлен Avril Lavigne, убран human printer); «сегодня» и мемы не трогал — в США всё ещё 21.12, пунктов нового нет"
+}
