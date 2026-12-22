@@ -1,0 +1,18 @@
+{"time": "2026-12-22T22:37:00Z", "task": "early", "radar_made": "2026-12-22T21:56:16+00:00",
+ "looked_at": [
+  {"subject": "tiktok trend causing missed flights", "from": "stories:medium", "decision": "written", "reason": "written", "note": "airport theory — поздно: Dexerto/Newsweek март 2025, Yahoo 8.11.2026, аэропорт Остина (MySA, KXAN); но подсказка новая 22.12, праздничный сезон перелётов", "slug": "what-is-airport-theory"},
+  {"subject": "what is the vikings chant / hat / helmet", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "команда NFL — спорт"},
+  {"subject": "college sports bill / trump cuba / epstein act", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, законы"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное"},
+  {"subject": "why are people cancelling claude / upset with anthropic", "from": "stories:medium", "decision": "skipped", "reason": "covered", "note": "уже пункт #DeClaude в «сегодня»"},
+  {"subject": "phil howard (will howard)", "from": "early", "decision": "skipped", "reason": "junk", "note": "спорт, игрок NFL"},
+  {"subject": "viral groom dance / viral wedding entrance", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске только разные старые свадебные видео, одного вирусного нет"},
+  {"subject": "I got two boyfriends lip-sync (Virlo, новое, 120 авторов)", "from": "search", "decision": "skipped", "reason": "unclear", "note": "в поиске не нашёл, что за звук и формат"},
+  {"subject": "In this town everybody's easy (Virlo №3)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "как и раньше — пошлый намёк"},
+  {"subject": "adult swim / fix mojang / quantum computing / vote no / mamdani / knicks in five / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early: ТВ, игра, политика, спорт, технологии"},
+  {"subject": "trump accounts / xbox outage / norovirus", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "деньги, сбой, здоровье"},
+  {"subject": "shannon brown / payton gendron / ptsd / prn / swat / taylor swift chiefs", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, криминал, аббревиатуры, спорт"}
+ ],
+ "today": ["lollipop ghost in gilla", "last christmas hoax", "airport theory", "doomsday you like that", "randy marsh dance", "dune sandworm dance", "declaude", "talking john dog", "tiktok january 14 terms", "24/25/26"],
+ "note": "1 новая страница (поздняя). «Сегодня»: + airport theory, убраны агенты OpenAI. TikTok: новые цифры Virlo, + airport theory, убран Don Moretti (остался в мемах). Мемы не трогал."
+}
