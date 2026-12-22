@@ -1,0 +1,18 @@
+{"time": "2026-12-22T18:37:00Z", "task": "early", "radar_made": "2026-12-22T17:51:42+00:00",
+ "looked_at": [
+  {"subject": "why is everyone saying this is the last christmas", "from": "new_phrases", "decision": "written", "reason": "written", "note": "вирусная мистификация: фальшивый пост «Билла Гейтса» о «последнем Рождестве»; поздно: Lead Stories 18.12, Snopes 17.12, AAP 22.12 (новая версия с выдуманной цитатой Трампа) — но подсказка новая 22.12, слух ещё растёт; ватиканскую версию не упоминали (религия)", "slug": "why-is-everyone-saying-this-is-the-last-christmas"},
+  {"subject": "what is the vikings chant / hat / helmet (×15, +6)", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "команда NFL — спорт"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное"},
+  {"subject": "college sports bill / epstein transparency act / trump cuba", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, законы"},
+  {"subject": "what is the plot of secret wars", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет комиксов/фильма"},
+  {"subject": "viral color mixing game", "from": "stories:high", "decision": "skipped", "reason": "unclear", "note": "как и раньше — только разные старые игры"},
+  {"subject": "In this town everybody's easy except me and my bros (Virlo №3, новое)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "смысл не нашёл, «easy» в песне, похоже, с пошлым намёком — не берём"},
+  {"subject": "verse instead of versus", "from": "early", "decision": "skipped", "reason": "unclear", "note": "в поиске только грамматика versus/verses, тренда не видно"},
+  {"subject": "fix mojang / quantum computing / vote no / katie zacharia / nick cannon / mamdani switched up / knicks in five / stocking up", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early: игра, люди, политика, спорт, технологии"},
+  {"subject": "trump accounts / age limit", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "деньги, политика"},
+  {"subject": "viral hot chocolate san leandro / viral water girl / viral almond mom", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "местное кафе; одна подсказка; almond mom — диета (запрет)"},
+  {"subject": "xbox down / payton gendron / dell trump account / charley crockett / elijah wood / taylor swift chiefs / joe buck troy aikman", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "сбои, криминал, люди, личная жизнь, спорт"}
+ ],
+ "today": ["lollipop ghost in gilla", "last christmas hoax", "doomsday you like that", "randy marsh dance", "dune sandworm dance", "openai agents wedding", "declaude", "talking john dog", "tiktok january 14 terms", "24/25/26"],
+ "note": "1 новая страница (поздняя). «Сегодня»: добавлен хоакс «last Christmas», убран recorder in the corner (остался в мемах). TikTok и мемы не трогал — Virlo и день в США те же."
+}
