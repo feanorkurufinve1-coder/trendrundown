@@ -1,5 +1,5 @@
 {
- "made": "2026-12-22T07:03:24+00:00",
+ "made": "2026-12-22T19:18:31+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -372,6 +372,19 @@
   },
   {
    "date": "2027-01-01",
+   "show": "Rose Parade",
+   "season": 2027,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "NBC",
+   "premiered": "2017-01-02",
+   "summary": "The Rose Parade, also known as the Tournament of Roses Parade and the Rose Parade presented by Honda, is part of \"America's New Year Celebration\" held in Pasadena, California each year on New Year's Day (or on Monday, January 2 if New Year's Day falls on a Sunday). The parade includes flower-covered floats, marching bands, and equestrian units and is followed by the Rose Bowl college football game",
+   "url": "https://www.tvmaze.com/shows/24160/rose-parade",
+   "official": "https://www.tournamentofroses.com/events/roseparade"
+  },
+  {
+   "date": "2027-01-01",
    "show": "Belle Collective",
    "season": 9,
    "new_series": false,
@@ -382,6 +395,19 @@
    "summary": "Belle Collective centers on the personal and professional lives of five successful, glamourous boss women who are redefining what it means to be a southern belle in Jackson, Mississippi. These dynamic women represent Mississippi's finest Black female entrepreneurs, determined to break ceilings–glass and otherwise–while shredding long-held stereotypes of the South. They must set aside their differe",
    "url": "https://www.tvmaze.com/shows/53017/belle-collective",
    "official": "http://www.oprah.com/app/belle-collective.html"
+  },
+  {
+   "date": "2027-01-01",
+   "show": "Mama June: From Not to Hot",
+   "season": 9,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "WE tv",
+   "premiered": "2017-02-24",
+   "summary": "Mama June: From Not to Hot is all about Mama June's dramatic transformation. \"I'm a mama, a grandmama, and a BIG reality star — and now I'm ready for a BIG change,\" Mama June narrates as we see her strike various poses. But she's not just talking about physical changes, she's revamping her entire life! \"It's time to say goodbye to bad men and junk food,\" Mama June says before adding that fans (and",
+   "url": "https://www.tvmaze.com/shows/24645/mama-june-from-not-to-hot",
+   "official": "https://www.wetv.com/shows/mama-june-from-not-to-hot--1044410"
   },
   {
    "date": "2027-01-01",
