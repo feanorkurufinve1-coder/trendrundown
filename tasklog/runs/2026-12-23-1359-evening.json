@@ -1,0 +1,21 @@
+{"time": "2026-12-23T13:59:00Z", "task": "evening", "radar_made": "2026-12-23T13:52:34+00:00",
+ "looked_at": [
+  {"subject": "what is in the college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, закон"},
+  {"subject": "is the zelda movie ai / is the zelda trailer real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "настоящий трейлер фильма 22.12; спора про ИИ не видно (проверяли утренние запуски)"},
+  {"subject": "what is spice in dune", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет фильма"},
+  {"subject": "what is the quietest 22 suppressor", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "оружие"},
+  {"subject": "what is futures league", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "баскетбольная лига — спорт"},
+  {"subject": "what is the abeto app / abeto christmas tree", "from": "new_phrases", "decision": "written", "reason": "written", "note": "виртуальная ёлка abeto.app (Пуэрто-Рико, Доминикана, Мексика, с 11.12); есть статьи на испанском (Publimetro 17.12, El Nuevo Día 19.12, Xataka 21.12), на английском и в KYM нет — первые по-английски", "slug": "what-is-the-abeto-christmas-tree"},
+  {"subject": "why are people saying merry chrysler", "from": "early", "decision": "written", "reason": "late", "note": "поздно: Vine 2015, KYM давно, Distractify 2023; новая подсказка 23.12 накануне сочельника — ежегодный возврат", "slug": "why-are-people-saying-merry-chrysler"},
+  {"subject": "keys keys keys", "from": "early", "decision": "skipped", "reason": "taboo", "note": "«O Algo Keys» — игра на «KYS» (призыв к самоубийству), связано с Jupiter; не пишем"},
+  {"subject": "what is the zeptoverse", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "термин физики CERN, не интернет-тренд"},
+  {"subject": "tiktok trend kicking doors", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "старый опасный door kick challenge, нового всплеска в СМИ не видно"},
+  {"subject": "Shoulder carry mirror selfie (Virlo, 27 авторов, rising)", "from": "search", "decision": "skipped", "reason": "weak", "note": "формат с 29.09, всего 2–7 авторов в день; поисковых вопросов нет"},
+  {"subject": "tiktok trend yolanda / new trend yes yes i love you / new trend lipstick", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске ничего конкретного"},
+  {"subject": "will howard phil / sydney sweeney ad / mamdani / nick cannon / free gaza / knicks in five / ed sheeran and pink", "from": "early", "decision": "skipped", "reason": "person_news", "note": "спорт, реклама, политика, люди"},
+  {"subject": "curious george died / its me jessica / gotcha / he wanna pay full price / groom", "from": "early", "decision": "skipped", "reason": "unclear", "note": "утренние запуски не нашли нового смысла; повторно не открылось"},
+  {"subject": "ezhuthachan", "from": "early", "decision": "skipped", "reason": "taboo", "note": "поэт религиозных текстов"},
+  {"subject": "goodbye to fortnite infinite", "from": "early", "decision": "skipped", "reason": "covered", "note": "тема в why-are-people-saying-fortnite-is-ending"},
+  {"subject": "обзор середины недели 21–23.12", "from": "search", "decision": "written", "reason": "written", "note": "6 трендов: Abeto, last Christmas, airport theory, Lollipop ghost, Randy Marsh, Avril slow-mo", "slug": "internet-trends-this-week-2026-12-23"}
+ ],
+ "today": ["abeto christmas tree", "merry chrysler", "24/25/26", "last christmas hoax", "airport theory", "lollipop ghost in gilla", "doomsday you like that", "declaude", "randy marsh dance", "lalala pipipi"]}

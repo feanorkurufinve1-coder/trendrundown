@@ -1,0 +1,65 @@
+{
+  "subject": "Abeto virtual Christmas tree",
+  "kind": "term",
+  "trend": true,
+  "sec": "memes",
+  "query": "what is the abeto christmas tree",
+  "title": "What is the Abeto Christmas tree? A virtual tree for secret gifts",
+  "answer": "The Abeto Christmas tree is a free virtual tree from the website abeto.app that went viral on Instagram, TikTok and WhatsApp in December 2026: you decorate a tree, share its link, and friends leave wrapped message \"gifts\" under it that stay locked until Dec. 25. \"Abeto\" is Spanish for \"fir tree.\"",
+  "body": "How it works: you open abeto.app in a browser, tap \"Crear mi árbol\" (\"Create my tree\"), pick colors, lights and ornaments and add your name. No app download or account is needed. The site then gives you a link to share and a set of access codes to get back into your tree. Anyone with the link can drop a wrapped box under it, choose the paper and bow, and write a short note inside. The gifts are only text messages, not real presents, and the owner can open them at midnight on Christmas in their own time zone. People post a screenshot of their tree with a caption like \"Leave me something before the 25th!\" or \"My tree looks empty, help.\"\n\nWhere it came from: Spanish-language outlets credit the site to a software developer in the Dominican Republic. Publimetro México, using Google Trends, found that searches for \"Abeto app\" started climbing around Dec. 11, 2026, and peaked on Dec. 16, with the most interest in Puerto Rico, followed by the Dominican Republic, Mexico, Nicaragua, Cuba, Honduras and Spain. Xataka Móvil and El Nuevo Día covered it on Dec. 19 and Dec. 21. English-speaking users only started asking about it in the last few days, which is why \"what is the Abeto app\" is now a new search question.\n\nWhy it caught on: it's a holiday version of the anonymous-message link games that pop up every year. It costs nothing, takes a minute, and the countdown makes people check back. The site is free with optional donations, and its FAQ says messages and signatures go through automatic AI moderation.\n\nWhat to know: anyone who has your link can leave a message, so share it mainly with people you know. Keep your access codes, because without them you may not be able to get your gifts back. Senders can delete a gift within 24 hours, but only from the same device. Publimetro found no clear privacy notice on how long messages are kept, and it warned that scammers could copy the idea with look-alike links, so check that the address is exactly abeto.app and never type passwords or bank details. Parents may want to look at younger kids' trees together. No data leaks linked to the site have been reported.",
+  "in_the_news": "\"What is the Abeto app\" and \"what is the abeto christmas tree\" appeared as new search questions on Dec. 22 and 23, 2026, as the Spanish-language trend reached English-speaking users ahead of Christmas.",
+  "faq": [
+    {
+      "q": "What is the Abeto app?",
+      "a": "It isn't an app you download. Abeto is a website, abeto.app, where you make a virtual Christmas tree and share a link so friends can leave message \"gifts\" under it until Dec. 25."
+    },
+    {
+      "q": "Is the Abeto Christmas tree safe?",
+      "a": "No leaks or scams tied to the real site have been reported, but anyone with your link can write to you. Share it with people you know, keep your access codes private, check that the address is exactly abeto.app, and don't put personal or bank details in messages."
+    },
+    {
+      "q": "When can you open gifts on Abeto?",
+      "a": "At midnight on Dec. 25 in the time zone of the person who made the tree. Until then the boxes stay wrapped."
+    },
+    {
+      "q": "What does abeto mean?",
+      "a": "\"Abeto\" is the Spanish word for a fir tree, the classic Christmas tree. The trend started in Spanish-speaking countries, which is why the site and its buttons use Spanish."
+    }
+  ],
+  "examples": [
+    "A screenshot of a half-empty tree with the caption \"Leave me something before the 25th!\"",
+    "A friend group swapping links in a WhatsApp chat so everyone has at least one box.",
+    "A \"countdown\" story showing the number of gifts rising each day until Christmas.",
+    "A Christmas morning video opening every box and reading the funniest notes aloud."
+  ],
+  "links": [
+    [
+      "Publimetro México",
+      "Abeto: el árbol de Navidad virtual que se volvió viral (riesgos)",
+      "https://www.publimetro.com.mx/tecnologia/2026/12/17/abeto-arbol-navidad-virtual-mexico-riesgos/"
+    ],
+    [
+      "Xataka Móvil",
+      "El fenómeno viral de esta Navidad es un árbol virtual en el que tus amigos te pueden dejar regalos",
+      "https://www.xatakamovil.com/movil-y-sociedad/fenomeno-viral-esta-navidad-arbol-virtual-que-tus-amigos-te-pueden-dejar-regalos"
+    ],
+    [
+      "El Nuevo Día",
+      "¿Ya tienes tu árbol de Navidad virtual? Así funciona Abeto",
+      "https://www.elnuevodia.com/tecnologia/redes-sociales/notas/ya-tienes-tu-arbol-de-navidad-virtual-asi-funciona-abeto-la-nueva-tendencia-en-redes-sociales/"
+    ]
+  ],
+  "radar": {
+    "first": "2026-12-22",
+    "phrases": [
+      "what is the abeto app",
+      "what is the abeto christmas tree"
+    ],
+    "where": [
+      "google"
+    ]
+  },
+  "image_prompt": "A small glowing decorated fir tree with tiny wrapped gift boxes tied with ribbons around its base, on a dark blue background with soft bokeh lights, soft illustrated style",
+  "made": "2026-12-23T14:10:00Z",
+  "first": "2026-12-23T14:10:00Z"
+}
