@@ -15031,7 +15031,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-22T19:02:34+00:00",
+  "time": "2026-12-23T19:16:55+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -15040,12 +15040,12 @@
     "i got so mad meme ideas",
     "i got so mad meme picture",
     "i got so mad meme skeleton",
-    "i got so mad meme tiktok",
     "i got so mad meme images",
+    "i got so mad meme tiktok",
     "i got so mad meme examples",
-    "i got so mad meme template",
-    "i got so mad meme youtube",
-    "i got so mad meme original"
+    "i got so mad meme gif",
+    "i got so mad meme song",
+    "i got so mad meme template"
    ],
    "what is i got so mad meme": [
     "what is i got so mad meme",
@@ -15073,10 +15073,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-09",
-    true
-   ],
    [
     "2026-12-10",
     true
@@ -15128,11 +15124,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-22T19:02:39+00:00",
+  "time": "2026-12-23T19:16:59+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15171,10 +15171,6 @@
   },
   "history": [
    [
-    "2026-12-09",
-    true
-   ],
-   [
     "2026-12-10",
     true
    ],
@@ -15225,11 +15221,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-22T19:02:40+00:00",
+  "time": "2026-12-23T19:17:00+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15254,10 +15254,6 @@
   },
   "history": [
    [
-    "2026-12-09",
-    true
-   ],
-   [
     "2026-12-10",
     true
    ],
@@ -15307,6 +15303,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -29023,7 +29023,7 @@
   ]
  },
  "what-is-the-what-languages-do-you-speak-trend": {
-  "time": "2026-12-22T19:02:37+00:00",
+  "time": "2026-12-23T19:16:57+00:00",
   "query": "what is the what languages do you speak trend",
   "in_suggest": false,
   "suggest": {
@@ -29051,6 +29051,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -29263,7 +29267,7 @@
   ]
  },
  "what-is-happening-on-tiktok-january-14-2027": {
-  "time": "2026-12-22T19:02:30+00:00",
+  "time": "2026-12-23T19:16:51+00:00",
   "query": "tiktok january 14 2027",
   "in_suggest": true,
   "suggest": {
@@ -29290,19 +29294,23 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-google-obsession-trend": {
-  "time": "2026-12-22T19:02:32+00:00",
+  "time": "2026-12-23T19:16:52+00:00",
   "query": "what is the google obsession trend",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "google obsession animation slider trend": [],
    "what is google obsession animation slider trend": [],
    "what is the google obsession trend": [],
    "google obsession trend": [
-    "google obsession trend",
+    "obsession google trends",
     "what is the most popular thing on google trends"
    ]
   },
@@ -29322,6 +29330,10 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
@@ -29523,7 +29535,7 @@
   ]
  },
  "what-is-the-hi-people-i-have-good-news-dance": {
-  "time": "2026-12-22T19:02:33+00:00",
+  "time": "2026-12-23T19:16:54+00:00",
   "query": "what is the hi people i have good news dance",
   "in_suggest": false,
   "suggest": {
@@ -29544,11 +29556,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-randy-marsh-dance-meme": {
-  "time": "2026-12-22T19:02:35+00:00",
+  "time": "2026-12-23T19:16:56+00:00",
   "query": "what is the randy marsh dance meme",
   "in_suggest": true,
   "suggest": {
@@ -29579,6 +29595,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
