@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-23T22:14:05+00:00",
+ "checked": "2026-12-23T22:17:19+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -365,15 +365,15 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-23T16:17:01+00:00",
+   "at": "2026-12-23T22:17:13+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-23T18:43:34Z",
+   "googleCanonical": "https://trendrundown.com/x/new-memes-this-week",
+   "userCanonical": "https://trendrundown.com/x/new-memes-this-week"
   },
   {
    "url": "/x/new-slang-november-2026",
@@ -437,7 +437,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-23T16:17:07+00:00",
+   "at": "2026-12-23T22:17:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1778,7 +1778,7 @@
  "summary": {
   "Submitted and indexed": 1,
   "URL is unknown to Google": 104,
-  "Crawled - currently not indexed": 29,
-  "Discovered - currently not indexed": 10
+  "Crawled - currently not indexed": 30,
+  "Discovered - currently not indexed": 9
  }
 }
