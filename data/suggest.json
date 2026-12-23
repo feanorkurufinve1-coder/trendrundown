@@ -27815,7 +27815,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-22T03:03:25+00:00",
+  "time": "2026-12-23T03:17:23+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -27860,11 +27860,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-22T03:03:26+00:00",
+  "time": "2026-12-23T03:17:25+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -27896,6 +27900,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -28237,7 +28245,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-22T03:03:28+00:00",
+  "time": "2026-12-23T03:17:26+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": false,
   "suggest": {
@@ -28265,6 +28273,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -28910,7 +28922,7 @@
   ]
  },
  "what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme": {
-  "time": "2026-12-22T03:03:29+00:00",
+  "time": "2026-12-23T03:17:28+00:00",
   "query": "retro visuals to invoke a feeling of nostalgia meme",
   "in_suggest": true,
   "suggest": {
@@ -28954,6 +28966,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
