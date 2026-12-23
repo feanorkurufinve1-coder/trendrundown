@@ -245,7 +245,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-13",
-   "at": "2026-12-23T04:02:15+00:00",
+   "at": "2026-12-23T10:17:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-23T04:02:27+00:00",
+   "at": "2026-12-23T10:17:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -665,8 +665,15 @@
   },
   {
    "url": "/x/what-is-the-17-products-trend-on-tiktok",
-   "at": "2026-12-23T04:02:02+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-23T10:16:57+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
@@ -718,8 +725,15 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-23T04:03:05+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-23T10:17:59+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
@@ -747,12 +761,19 @@
   },
   {
    "url": "/x/what-is-the-dont-ever-tell-her-shes-too-large-meme",
-   "at": "2026-12-23T04:03:18+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-23T10:18:11+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-doomsday-you-like-that-trend",
-   "at": "2026-12-23T04:02:53+00:00",
+   "at": "2026-12-23T10:17:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -764,7 +785,7 @@
   },
   {
    "url": "/x/what-is-the-driver-take-me-to-chanel-trend",
-   "at": "2026-12-23T04:02:08+00:00",
+   "at": "2026-12-23T10:17:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -788,7 +809,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-23T04:02:59+00:00",
+   "at": "2026-12-23T10:17:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -848,7 +869,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-23T04:03:12+00:00",
+   "at": "2026-12-23T10:18:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1268,7 +1289,7 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2026-12-23T04:03:24+00:00",
+   "at": "2026-12-23T10:18:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1340,7 +1361,7 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-23T04:02:34+00:00",
+   "at": "2026-12-23T10:17:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1484,7 +1505,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-23T04:02:40+00:00",
+   "at": "2026-12-23T10:17:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1592,7 +1613,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-23T04:02:47+00:00",
+   "at": "2026-12-23T10:17:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1664,7 +1685,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-23T04:02:21+00:00",
+   "at": "2026-12-23T10:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1720,9 +1741,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 102,
+  "URL is unknown to Google": 105,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 8,
-  "error": 3
+  "Discovered - currently not indexed": 8
  }
 }
