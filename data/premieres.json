@@ -1,5 +1,5 @@
 {
- "made": "2026-12-22T19:18:31+00:00",
+ "made": "2026-12-23T07:32:57+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -476,6 +476,22 @@
   },
   {
    "date": "2027-01-03",
+   "show": "Baywatch",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Action"
+   ],
+   "network": "FOX",
+   "premiered": "2027-01-03",
+   "summary": "Daring ocean rescues, pristine beaches, and iconic red bathing suits are back, along with a whole new generation of Baywatch lifeguards, who navigate complicated, messy personal lives in this action-packed reboot that demonstrates there's the family you're born into and the family you find.",
+   "url": "https://www.tvmaze.com/shows/75144/baywatch",
+   "official": null
+  },
+  {
+   "date": "2027-01-03",
    "show": "Live from E!",
    "season": 2027,
    "new_series": false,
@@ -695,6 +711,159 @@
    "summary": "\"Fugitives Caught on Tape\" follows law enforcement officers as they pursue fugitives on the run. With unprecedented access to a multitude of cameras including body and dash cams, security and traffic cams, personal doorbell footage, smartphone cams and more, viewers get a look at how agencies track down fleeing suspects.",
    "url": "https://www.tvmaze.com/shows/79982/fugitives-caught-on-tape",
    "official": "https://www.aetv.com/shows/fugitives-caught-on-tape"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "The Rookie North",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "ABC",
+   "premiered": "2027-01-06",
+   "summary": "In The Rookie North Alex Holland believed his mid-life wasn't worthy of a crisis. But after a violent home invasion ignites a dormant purpose, Alex battles a lifetime of failed commitments by joining the Pierce County Police Department as its oldest rookie. Policing from the urban coast to the rural forest where backup isn't just 5-minutes away, Alex must prove to his skeptical training officer, h",
+   "url": "https://www.tvmaze.com/shows/85731/the-rookie-north",
+   "official": "https://abc.com/show/5ed46c2b-1dcd-46cb-8e10-e715f6cb72e6"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "I Am Prey",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "Adventure",
+    "Nature",
+    "Travel"
+   ],
+   "network": "Discovery",
+   "premiered": "2027-01-06",
+   "summary": "I Am Prey follows Forrest as he traverses the globe, first observing the predators in natural habitats and studying their attack methodologies. From the Amazon River to the Brazilian bush, Forrest and his global network of experts and specialist builders design custom-engineered apparatuses to elicit predatory responses at the closest possible range, immersing him on the front lines of potential h",
+   "url": "https://www.tvmaze.com/shows/96447/i-am-prey",
+   "official": null
+  },
+  {
+   "date": "2027-01-06",
+   "show": "The Wanted Man",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "network": "Apple TV",
+   "premiered": "2027-01-06",
+   "summary": "The Wanted Man charts the rise and fall of Felix Carmichael, the elusive and powerful head of notorious British crime syndicate ‘The Capital.' Untouchable for twenty years, Carmichael is finally apprehended, but while he's held in the infamous Staplehurst prison, it becomes clear that he's been betrayed by one of his own. As the traitor moves to dismantle the empire he has built, Carmichael must r",
+   "url": "https://www.tvmaze.com/shows/84521/the-wanted-man",
+   "official": null
+  },
+  {
+   "date": "2027-01-06",
+   "show": "The Body at the Mansion",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [
+    "Crime"
+   ],
+   "network": "Netflix",
+   "premiered": "2027-01-06",
+   "summary": "In July 2011, Rebecca Zahau's body was found hanging from the balcony of a mansion in Coronado, California, with her hands and ankles bound and a mysterious message left at the scene. Two days earlier, Max, the six-year-old son of her billionaire boyfriend, Jonah Shacknai, had been seriously injured, and later died, from a fall inside the same house. Authorities ruled Max's fall an accident and Re",
+   "url": "https://www.tvmaze.com/shows/96445/the-body-at-the-mansion",
+   "official": null
+  },
+  {
+   "date": "2027-01-06",
+   "show": "Shifting Gears",
+   "season": 3,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Comedy"
+   ],
+   "network": "ABC",
+   "premiered": "2025-01-08",
+   "summary": "Shifting Gears centers on Matt, a stubborn, widowed owner of a classic car restoration shop. When Matt's estranged daughter and her teenage kids move into his house, the real restoration begins.",
+   "url": "https://www.tvmaze.com/shows/75183/shifting-gears",
+   "official": "https://abc.com/show/0b64a2a5-a111-450a-a3c3-b0f8e69a2124"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "The Masked Singer",
+   "season": 15,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Music"
+   ],
+   "network": "FOX",
+   "premiered": "2019-01-02",
+   "summary": "Based on an international hit, which already is a viral phenomenon with more than half a billion fans worldwide, and the No. 1 top-trending video of 2017 on YouTube, The Masked Singer features celebrities facing off against one another with one major twist: each singer is shrouded from head to toe in an elaborate costume, complete with full face mask to conceal his or her identity. Ken Jeong, Jenn",
+   "url": "https://www.tvmaze.com/shows/38104/the-masked-singer",
+   "official": "https://fox.com/the-masked-singer/"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "Swamp People",
+   "season": 18,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Adventure",
+    "Nature"
+   ],
+   "network": "History",
+   "premiered": "2010-08-22",
+   "summary": "The Swamp People featured in this History series are the proud descendants of French Canadian refugees who settled in the swamp region of Louisiana in the 18th century. Cameras follow members of this fiercely independent group as they struggle to preserve their way of life in the Atchafalaya Basin during the most important time of the year for them: alligator-hunting season.",
+   "url": "https://www.tvmaze.com/shows/934/swamp-people",
+   "official": "http://www.history.com/shows/swamp-people"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "The Rookie",
+   "season": 9,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+   ],
+   "network": "ABC",
+   "premiered": "2018-10-16",
+   "summary": "The Rookie is inspired by a true story. John Nolan is the oldest rookie in the LAPD. At an age where most are at the peak of their career, Nolan cast aside his comfortable, small town life and moved to L.A. to pursue his dream of being a cop. Now, surrounded by rookies twenty years his junior, Nolan must navigate the dangerous, humorous and unpredictable world of a \"young\" cop, determined to make ",
+   "url": "https://www.tvmaze.com/shows/32938/the-rookie",
+   "official": "https://abc.com/show/ada4e644-ce0b-4590-9dac-b04ce0a446e8"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "My Strange Addiction",
+   "season": 8,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [],
+   "network": "TLC",
+   "premiered": "2010-12-29",
+   "summary": "Some people turn to chocolate when stressed, others will indulge with a little retail therapy and maybe schedule a massage, but the individuals featured on My Strange Addiction resort to extreme and unusual things in an effort to emotionally regulate themselves. Some of the strange addictions explored in each episode are everything from an obsession with a blow dryer, to another eating toilet pape",
+   "url": "https://www.tvmaze.com/shows/15397/my-strange-addiction",
+   "official": "https://go.tlc.com/show/my-strange-addiction-tlc-atve-us"
+  },
+  {
+   "date": "2027-01-06",
+   "show": "Pawn Stars: Best Of",
+   "season": 7,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "History",
+   "premiered": "2020-10-05",
+   "summary": "The very best episodes of Pawn Stars.",
+   "url": "https://www.tvmaze.com/shows/51302/pawn-stars-best-of",
+   "official": "https://play.history.com/shows/pawn-stars-best-of"
   }
  ]
 }
