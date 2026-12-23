@@ -29596,5 +29596,115 @@
     true
    ]
   ]
+ },
+ "internet-trends-this-week-2026-12-23": {
+  "time": "2026-12-23T14:12:26+00:00",
+  "query": "what's trending on the internet this week",
+  "in_suggest": false,
+  "suggest": {
+   "internet trends, dec. 21–23, 2026": [],
+   "what is internet trends, dec. 21–23, 2026": [],
+   "what's trending on the internet this week": [
+    "trending on the internet this week",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "whats trending right now"
+   ],
+   "what's trending internet this week": [
+    "what is trending online this week",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "what's trending on tv right now"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-23",
+    false
+   ]
+  ]
+ },
+ "what-is-the-abeto-christmas-tree": {
+  "time": "2026-12-23T14:12:27+00:00",
+  "query": "what is the abeto christmas tree",
+  "in_suggest": true,
+  "suggest": {
+   "abeto virtual christmas tree": [
+    "abeto virtual christmas tree"
+   ],
+   "what is abeto virtual christmas tree": [],
+   "what is the abeto christmas tree": [
+    "what is the abeto christmas tree",
+    "what is the abeto christmas tree app for",
+    "what does it mean to christmas tree a test",
+    "what does the christmas tree symbol mean",
+    "is it sin to have a christmas tree",
+    "what does the christmas tree stand for"
+   ],
+   "abeto christmas tree": [
+    "abeto christmas tree",
+    "abeto christmas tree app",
+    "abeto christmas tree gift",
+    "abeto christmas tree website",
+    "abeto christmas tree online",
+    "abeto christmas tree link",
+    "abeto christmas tree instagram",
+    "abeto christmas tree message",
+    "abeto aspen christmas tree",
+    "abeto fraser christmas tree"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-23",
+    true
+   ]
+  ]
+ },
+ "why-are-people-saying-merry-chrysler": {
+  "time": "2026-12-23T14:12:29+00:00",
+  "query": "why are people saying merry chrysler",
+  "in_suggest": true,
+  "suggest": {
+   "merry chrysler": [
+    "merry chrysler",
+    "merry chrysler meme",
+    "merry chrysler vine",
+    "merry chrysler meaning",
+    "merry chrysler gif",
+    "merry chrysler girl",
+    "merry chrysler video",
+    "merry chrysler sweater",
+    "merry chrysler shirt",
+    "merry chrysler girl now"
+   ],
+   "what is merry chrysler": [
+    "what is merry chrysler from",
+    "what is merry chrysler mean",
+    "merry chrysler slang",
+    "what is happy chrysler",
+    "what movie is merry chrysler from",
+    "what is the merry chrysler thing",
+    "what is the merry chrysler meme",
+    "merry chrysler",
+    "what is the saying merry chrysler from",
+    "what does merry chrysler mean"
+   ],
+   "why are people saying merry chrysler": [
+    "why are people saying merry chrysler",
+    "why do people say happy chrysler",
+    "why do people keep saying merry chrysler"
+   ],
+   "people saying merry chrysler": [
+    "why people say merry chrysler",
+    "why do people keep saying merry chrysler"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-23",
+    true
+   ]
+  ]
  }
 }
