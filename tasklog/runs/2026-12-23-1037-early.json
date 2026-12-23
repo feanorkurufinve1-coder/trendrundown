@@ -1,0 +1,21 @@
+{"time": "2026-12-23T10:37:00Z", "task": "early", "radar_made": "2026-12-23T10:07:14+00:00",
+ "looked_at": [
+  {"subject": "what is in the college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, закон"},
+  {"subject": "is the zelda movie ai / is the zelda trailer real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "настоящий трейлер фильма (премьера), обвинений в ИИ не видно"},
+  {"subject": "what is spice in dune", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет фильма"},
+  {"subject": "what is the quietest 22 suppressor", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "оружие, товар"},
+  {"subject": "its me jessica", "from": "early", "decision": "skipped", "reason": "weak", "note": "старая цитата из фильма The Hot Chick (2002), в TikTok годами; почему ищут сейчас — не видно"},
+  {"subject": "curious george died", "from": "early", "decision": "skipped", "reason": "unclear", "note": "в поиске только старые SEO-статьи «how did Curious George die», нового слуха не нашёл"},
+  {"subject": "goodbye to fortnite infinite", "from": "early", "decision": "skipped", "reason": "covered", "note": "новых новостей о закрытии Infinite нет; тема в why-are-people-saying-fortnite-is-ending"},
+  {"subject": "fireworks right now / mamdani / free gaza / nick cannon / sydney sweeney / groom / vini out / yes sir / will howard phil", "from": "early", "decision": "skipped", "reason": "weak", "note": "местное, политика, люди, спорт, реклама; groom — одного вирусного видео нет"},
+  {"subject": "absolute ezhuthachan", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "индийский тренд комментариев о поэте религиозных текстов; WION и Kerala Kaumudi уже объяснили"},
+  {"subject": "keys keys keys / gotcha / he wanna pay full price", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "нового мема не нашёл; full price — старый ИИ-шаблон"},
+  {"subject": "viral zombie ai video", "from": "new_phrases", "decision": "skipped", "reason": "covered", "note": "есть is-the-zombie-apocalypse-real, ИИ-зомби-шаблон с октября"},
+  {"subject": "who we droppin pistol / belpoint gta 6", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "вопросы игроков о предметах и сюжете игр"},
+  {"subject": "In this town everybody's easy except me and my bros (Virlo, 230 авторов, новое)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "«easy» тут — намёк на распущенность, пошлый смысл"},
+  {"subject": "I got two boyfriends lip-sync (Virlo, 141 автор, новое)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "шутки про полиаморию и личную жизнь"},
+  {"subject": "дополнение: lalala pipipi", "from": "step6", "decision": "updated", "reason": "updated", "note": "Virlo 23.12: 81 автор за неделю (было ~1), первое видео 5.12; новые версии — Roblox, Geometry Dash, бумажная анимация", "slug": "what-is-the-lalala-pipipi-trend"}
+ ],
+ "today": ["24/25/26", "last christmas hoax", "airport theory", "lollipop ghost in gilla", "doomsday you like that", "declaude", "randy marsh dance", "dune sandworm dance", "lalala pipipi", "tiktok january 14 terms"],
+ "note": "Новых страниц нет. Живые страницы переведены на среду 23.12: в «сегодня» убран Talking John Dog, добавлен lalala pipipi; в TikTok обновлены цифры Virlo и ViralRemix; в мемах окно 17–23.12."
+}
