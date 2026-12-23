@@ -1,0 +1,22 @@
+{"time": "2026-12-23T02:37:00Z", "task": "early", "radar_made": "2026-12-23T01:45:30+00:00",
+ "looked_at": [
+  {"subject": "is the zelda movie ai / is the zelda movie real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "22.12 вышел настоящий трейлер фильма — премьера; обвинений в ИИ в поиске не нашёл, есть только старый ИИ-фейк января 2026"},
+  {"subject": "what is the vikings chant / helmet", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "команда NFL — спорт"},
+  {"subject": "college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, закон"},
+  {"subject": "what is winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сезонное"},
+  {"subject": "mamdani switched up / free gaza / phil howard / nick cannon / sydney sweeney ad / knicks in five / ezhuthachan / groom", "from": "early", "decision": "skipped", "reason": "weak", "note": "тот же список early: политика, спорт, люди, реклама; groom — по-прежнему нет одного вирусного видео"},
+  {"subject": "why is everyone exploding in south park", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске только старая серия 1999 года о самовозгорании, нового мема не видно"},
+  {"subject": "why is everyone a nyt bestselling author", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "свежего мема не нашёл — только старые статьи про BookTok"},
+  {"subject": "what is the purple like on facebook", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске нет ничего нового про фиолетовый лайк"},
+  {"subject": "viral water girl", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "вирусного видео с таким названием не нашёл"},
+  {"subject": "trump accounts / xbox outage / ebola / glioblastoma", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "деньги, сбой, здоровье"},
+  {"subject": "Maid I Made / Chu Chu Chu animation (memestand)", "from": "search", "decision": "skipped", "reason": "unclear", "note": "не удалось понять, что за звук и откуда"},
+  {"subject": "Virlo: Doomsday, unicorn toothpaste, eye trend, lalala pipipi", "from": "search", "decision": "skipped", "reason": "covered", "note": "все уже есть у нас и в подборке TikTok; данные Virlo не обновились"},
+  {"subject": "what do 304 mean in slang", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "пошлый смысл"},
+  {"subject": "shannon brown / bam margera / andy cohen / brian burns / maradona / elijah wood / michael and susan dell", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "вопросы о людях"},
+  {"subject": "pacu / xbox servers / week 16 fantasy / cedar park / bahama breeze / trump account", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "аббревиатуры, сбой, спорт, местное, деньги"},
+  {"subject": "дополнение: 24/25/26, please stop asking Santa", "from": "step6", "decision": "skipped", "reason": "weak", "note": "нового существенного нет (только новые одинаковые посты в X)"}
+ ],
+ "today": ["lollipop ghost in gilla", "last christmas hoax", "airport theory", "doomsday you like that", "randy marsh dance", "dune sandworm dance", "declaude", "talking john dog", "tiktok january 14 terms", "24/25/26"],
+ "note": "Новых страниц нет — сильного свежего кандидата не нашёл. Живые страницы не трогал: в США всё ещё вторник 22.12, пункты и данные Virlo не изменились."
+}
