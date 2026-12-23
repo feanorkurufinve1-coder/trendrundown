@@ -25950,7 +25950,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-22T19:32:14+00:00",
+  "time": "2026-12-23T19:33:08+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -26027,11 +26027,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-22T19:32:15+00:00",
+  "time": "2026-12-23T19:33:10+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -26092,11 +26096,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-22T19:32:16+00:00",
+  "time": "2026-12-23T19:33:11+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
@@ -26177,11 +26185,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-22T19:32:24+00:00",
+  "time": "2026-12-23T19:33:19+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -26273,6 +26285,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -27272,11 +27288,13 @@
   ]
  },
  "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
-  "time": "2026-12-22T19:32:20+00:00",
+  "time": "2026-12-23T19:33:15+00:00",
   "query": "what is the tell me baby do you recognize me trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "\"tell me baby do you recognize me\" trend": [],
+   "\"tell me baby do you recognize me\" trend": [
+    "tell me baby do you recognize me trend"
+   ],
    "what is \"tell me baby do you recognize me\" trend": [],
    "what is the tell me baby do you recognize me trend": [],
    "tell me baby you recognize me trend": []
@@ -27313,6 +27331,10 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
@@ -27721,7 +27743,7 @@
   ]
  },
  "what-is-the-theater-going-insane-trend": {
-  "time": "2026-12-22T19:32:22+00:00",
+  "time": "2026-12-23T19:33:16+00:00",
   "query": "what is the theater going insane trend",
   "in_suggest": false,
   "suggest": {
@@ -27757,11 +27779,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-unicorn-toothpaste-trend": {
-  "time": "2026-12-22T19:32:23+00:00",
+  "time": "2026-12-23T19:33:17+00:00",
   "query": "what is the unicorn toothpaste trend",
   "in_suggest": false,
   "suggest": {
@@ -27796,6 +27822,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -28250,7 +28280,7 @@
   ]
  },
  "what-is-the-la-bamba-subway-trend": {
-  "time": "2026-12-22T19:32:17+00:00",
+  "time": "2026-12-23T19:33:12+00:00",
   "query": "what is the la bamba subway trend",
   "in_suggest": false,
   "suggest": {
@@ -28282,11 +28312,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-sent-for-a-hotdog-trend": {
-  "time": "2026-12-22T19:32:19+00:00",
+  "time": "2026-12-23T19:33:13+00:00",
   "query": "what is the sent for a hotdog trend",
   "in_suggest": false,
   "suggest": {
@@ -28318,6 +28352,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
