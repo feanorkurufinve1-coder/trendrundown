@@ -1,0 +1,21 @@
+{"time": "2026-12-23T18:37:00Z", "task": "early", "radar_made": "2026-12-23T17:48:13+00:00",
+ "looked_at": [
+  {"subject": "what is in the college sports bill", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "политика, закон"},
+  {"subject": "is the zelda movie ai / is the zelda trailer real", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "настоящий трейлер фильма, спора про ИИ не видно (проверено прошлыми запусками)"},
+  {"subject": "what is spice in dune", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет фильма"},
+  {"subject": "what is the quietest 22 suppressor / tiktok december 22", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "оружие; «TikTok December 22 incident» — старая история 2022 года о взрослом контенте в слайдшоу (Dexerto, 2024) — пошлое"},
+  {"subject": "what is futures league", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "спорт"},
+  {"subject": "viral trend nyt crossword", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "подсказка кроссворда, не тренд"},
+  {"subject": "what does it mean when someone says you're glowing / tiktok trend glow up", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "обычное выражение; glow-up форматы Virlo угасают (I Wanna Be Like You — 1 автор за неделю)"},
+  {"subject": "mamdani / phil howard / nick cannon / free gaza / sydney sweeney / ed sheeran / knicks", "from": "early", "decision": "skipped", "reason": "person_news", "note": "политика, люди, спорт"},
+  {"subject": "keys keys keys", "from": "early", "decision": "skipped", "reason": "taboo", "note": "см. вечерний запуск: игра на KYS"},
+  {"subject": "its me jessica / curious george died / goodbye to fortnite infinite / groom / ezhuthachan", "from": "early", "decision": "skipped", "reason": "weak", "note": "без изменений с утра: старая цитата, нового слуха нет, Fortnite — covered, ezhuthachan — религия"},
+  {"subject": "ina garten / maradona / keke palmer / shannon brown / bam margera / clint eastwood / monica", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "вопросы о реальных людях"},
+  {"subject": "pce / gpt / asmr / rick / han / yuan / won meaning", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "расшифровки известных сокращений и слов, валюты"},
+  {"subject": "cedar park / centerpoint / blizzard warning / heb", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "местные новости, погода, сбои"},
+  {"subject": "viral michaels journal / why is everyone wearing cowboy hats today / headlights today", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "в поиске ничего конкретного"},
+  {"subject": "Virlo 23.12: piggyback flip, I wanna be like you glow up, zany emote", "from": "search", "decision": "skipped", "reason": "weak", "note": "piggyback flip — трюк с риском травмы и спадом авторов; glow up в архиве; новых форматов кроме двух запретных (easy, two boyfriends) нет"},
+  {"subject": "дополнение: 24/25/26", "from": "step6", "decision": "updated", "reason": "updated", "note": "больше всего читателей (384 из Google за 7 дней); добавлены разбор GSM Global News 18.12, вариант «Сочельник–Рождество–Boxing Day», пик 24.12", "slug": "what-does-24-25-26-mean"}
+ ],
+ "today": ["abeto christmas tree", "merry chrysler", "24/25/26", "last christmas hoax", "airport theory", "lollipop ghost in gilla", "doomsday you like that", "declaude", "randy marsh dance", "lalala pipipi"],
+ "note": "Новых страниц нет. Живые страницы не менялись: в США тот же день (среда 23.12), новых пунктов не найдено."}
