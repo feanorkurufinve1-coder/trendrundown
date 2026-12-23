@@ -24792,7 +24792,7 @@
   ]
  },
  "biggest-internet-trends-of-2026": {
-  "time": "2026-12-22T13:17:42+00:00",
+  "time": "2026-12-23T13:18:11+00:00",
   "query": "biggest internet trends of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24811,15 +24811,10 @@
     "biggest internet trends 2026",
     "biggest internet memes 2026",
     "top internet trends 2026",
-    "top internet memes 2026",
-    "biggest trends of the 2010s"
+    "top internet memes 2026"
    ]
   },
   "history": [
-   [
-    "2026-12-09",
-    true
-   ],
    [
     "2026-12-10",
     true
@@ -24871,11 +24866,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "most-viral-moments-of-2026": {
-  "time": "2026-12-22T13:17:43+00:00",
+  "time": "2026-12-23T13:18:12+00:00",
   "query": "most viral moments of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24912,10 +24911,6 @@
   },
   "history": [
    [
-    "2026-12-09",
-    true
-   ],
-   [
     "2026-12-10",
     true
    ],
@@ -24965,6 +24960,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
