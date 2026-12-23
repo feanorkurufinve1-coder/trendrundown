@@ -27519,7 +27519,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-22T14:33:05+00:00",
+  "time": "2026-12-23T14:47:01+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -27566,15 +27566,22 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-22T14:33:13+00:00",
+  "time": "2026-12-23T14:47:09+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
-   "google headbop trend": [],
+   "google headbop trend": [
+    "google head bop trend",
+    "como funciona google trends"
+   ],
    "what is google headbop trend": [],
    "what is the google headbop trend": []
   },
@@ -27606,11 +27613,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-22T14:33:18+00:00",
+  "time": "2026-12-23T14:47:15+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -27645,6 +27656,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -28023,23 +28038,36 @@
   ]
  },
  "what-does-24-25-26-mean": {
-  "time": "2026-12-22T14:33:09+00:00",
+  "time": "2026-12-23T14:47:05+00:00",
   "query": "what does 24/25/26 mean",
   "in_suggest": true,
   "suggest": {
    "24/25/26": [
     "= 0.0369230769",
     "24/25/26",
-    "24/25/26 date"
+    "24/25/26 date",
+    "24/25/26 christmas",
+    "24/25/26/27",
+    "24/25/26 christmas meaning",
+    "24/25/26 this year",
+    "24/25/26 meaning",
+    "24/25/26 christmas eve",
+    "24/25/26 xmas eve"
    ],
    "what is 24/25/26": [
-    "= 0.0369230769"
+    "= 0.0369230769",
+    "what is 24/25/26",
+    "what is 24/25/26 mean",
+    "what is 24/25/26 calendar"
    ],
    "what does 24/25/26 mean": [
+    "what does 24/25/26 mean",
+    "what does 24/25/26 mean this year",
     "what does 24 25 26 mean",
     "what does luke 24 25 26 mean",
     "what does matthew 25 24 26 mean",
     "what does proverbs 26 24 25 mean",
+    "what is 25 + 26",
     "what does 26 26 26 mean"
    ]
   },
@@ -28067,11 +28095,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-jingle-bell-brazil-dance": {
-  "time": "2026-12-22T14:33:15+00:00",
+  "time": "2026-12-23T14:47:12+00:00",
   "query": "what is the jingle bell brazil dance",
   "in_suggest": true,
   "suggest": {
@@ -28114,11 +28146,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-rainbow-breath-trend": {
-  "time": "2026-12-22T14:33:16+00:00",
+  "time": "2026-12-23T14:47:13+00:00",
   "query": "what is the rainbow breath trend",
   "in_suggest": false,
   "suggest": {
@@ -28149,6 +28185,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
@@ -28390,7 +28430,7 @@
   ]
  },
  "what-does-cochita-consentida-mean": {
-  "time": "2026-12-22T14:33:10+00:00",
+  "time": "2026-12-23T14:47:06+00:00",
   "query": "what does cochita consentida mean",
   "in_suggest": false,
   "suggest": {
@@ -28399,26 +28439,26 @@
     "cochita consentida meaning",
     "conchita consentida lyrics english",
     "cochita consentida lyrics english",
-    "conchita consentida nico salas letra",
     "conchita consentida meaning",
-    "cochita consentida song",
-    "conchita consentida",
-    "cochita consentida nico",
-    "conchita consentida de nico salas"
+    "cochita consentida cancion",
+    "conchita consentida nico salas letra",
+    "istihkam okulu nedir",
+    "pagé ou pajé",
+    "qui est vitruve"
    ],
    "what is \"cochita consentida\"": [],
    "what does cochita consentida mean": [],
    "cochita consentida": [
+    "conchita consentida",
     "cochita consentida",
     "conchita consentida letra",
-    "conchita consentida lyrics english",
-    "conchita consentida nico salas letra",
-    "conchita consentida meaning",
     "cochita consentida meaning",
+    "conchita consentida lyrics english",
+    "conchita consentida meaning",
     "cochita consentida lyrics english",
-    "cochita consentida song",
-    "cochita consentida nico",
-    "conchita consentida de nico salas"
+    "cochita consentida cancion",
+    "conchita consentida nico salas letra",
+    "istihkam okulu nedir"
    ]
   },
   "history": [
@@ -28441,11 +28481,15 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-copy-the-monkey-challenge": {
-  "time": "2026-12-22T14:33:12+00:00",
+  "time": "2026-12-23T14:47:08+00:00",
   "query": "what is the copy the monkey challenge",
   "in_suggest": true,
   "suggest": {
@@ -28483,11 +28527,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "why-are-people-refunding-doomsday-tickets": {
-  "time": "2026-12-22T14:33:21+00:00",
+  "time": "2026-12-23T14:47:18+00:00",
   "query": "why are people refunding doomsday tickets",
   "in_suggest": true,
   "suggest": {
@@ -28519,6 +28567,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -29039,7 +29091,7 @@
   ]
  },
  "what-is-the-i-havent-done-much-this-year-trend": {
-  "time": "2026-12-22T14:33:14+00:00",
+  "time": "2026-12-23T14:47:10+00:00",
   "query": "what is the i haven't done much this year trend",
   "in_suggest": true,
   "suggest": {
@@ -29075,11 +29127,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-viral-bbc-interview": {
-  "time": "2026-12-22T14:33:20+00:00",
+  "time": "2026-12-23T14:47:17+00:00",
   "query": "what is the viral bbc interview",
   "in_suggest": true,
   "suggest": {
@@ -29110,6 +29166,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -29264,7 +29324,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-20": {
-  "time": "2026-12-22T14:33:06+00:00",
+  "time": "2026-12-23T14:47:02+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -29295,18 +29355,21 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "is-the-talking-john-dog-meme-real": {
-  "time": "2026-12-22T14:33:08+00:00",
+  "time": "2026-12-23T14:47:04+00:00",
   "query": "is the talking john dog meme real",
   "in_suggest": true,
   "suggest": {
    "talking john dog meme": [
     "talking john dog meme",
     "talking john dog meme explained",
-    "talking john dog virus meme",
     "is the talking john dog meme real",
     "how do dogs say human meme"
    ],
@@ -29335,11 +29398,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-recorder-in-the-corner-trend": {
-  "time": "2026-12-22T14:33:17+00:00",
+  "time": "2026-12-23T14:47:14+00:00",
   "query": "what is the recorder in the corner trend",
   "in_suggest": false,
   "suggest": {
@@ -29359,6 +29426,10 @@
    ],
    [
     "2026-12-22",
+    false
+   ],
+   [
+    "2026-12-23",
     false
    ]
   ]
