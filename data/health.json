@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-23T07:17:02+00:00",
+ "checked": "2026-12-23T08:02:50+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -382,7 +382,7 @@
   },
   {
    "url": "/x/new-slang-words-this-week",
-   "at": "2026-12-23T01:47:06+00:00",
+   "at": "2026-12-23T08:02:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -430,9 +430,9 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-23T01:47:12+00:00",
+   "at": "2026-12-23T08:02:50+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -865,7 +865,7 @@
   },
   {
    "url": "/x/what-is-the-home-alone-ai-trend",
-   "at": "2026-12-23T01:46:53+00:00",
+   "at": "2026-12-23T08:02:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -949,7 +949,7 @@
   },
   {
    "url": "/x/what-is-the-jimmy-neutron-wassup-dance",
-   "at": "2026-12-23T01:47:00+00:00",
+   "at": "2026-12-23T08:02:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1713,9 +1713,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 100,
+  "URL is unknown to Google": 101,
   "Crawled - currently not indexed": 27,
   "error": 4,
-  "Discovered - currently not indexed": 9
+  "Discovered - currently not indexed": 8
  }
 }
