@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-23T05:32:01+00:00",
+ "checked": "2026-12-23T06:17:17+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -41,13 +41,13 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-23T00:02:13+00:00",
+   "at": "2026-12-23T06:16:58+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-12-22T12:25:34Z",
+   "lastCrawlTime": "2026-12-23T05:17:09Z",
    "googleCanonical": "https://trendrundown.com/",
    "userCanonical": "https://trendrundown.com/"
   },
@@ -125,7 +125,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-23T00:02:06+00:00",
+   "at": "2026-12-23T06:16:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -490,7 +490,7 @@
   },
   {
    "url": "/x/what-does-24-25-26-mean",
-   "at": "2026-12-23T00:02:26+00:00",
+   "at": "2026-12-23T06:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -961,7 +961,7 @@
   },
   {
    "url": "/x/what-is-the-jingle-bell-brazil-dance",
-   "at": "2026-12-23T00:02:32+00:00",
+   "at": "2026-12-23T06:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1345,7 +1345,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-23T00:02:19+00:00",
+   "at": "2026-12-23T06:17:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
