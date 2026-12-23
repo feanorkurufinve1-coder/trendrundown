@@ -26987,7 +26987,7 @@
   ]
  },
  "why-is-everyone-larping-chess": {
-  "time": "2026-12-22T11:17:18+00:00",
+  "time": "2026-12-23T11:17:26+00:00",
   "query": "why is everyone larping chess",
   "in_suggest": true,
   "suggest": {
@@ -27037,6 +27037,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -27388,7 +27392,7 @@
   ]
  },
  "what-is-the-doomsday-you-like-that-trend": {
-  "time": "2026-12-22T11:17:13+00:00",
+  "time": "2026-12-23T11:17:21+00:00",
   "query": "what is the doomsday you like that trend",
   "in_suggest": false,
   "suggest": {
@@ -27425,15 +27429,20 @@
    [
     "2026-12-22",
     false
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
  "what-is-the-eye-trend-on-tiktok": {
-  "time": "2026-12-22T11:17:15+00:00",
+  "time": "2026-12-23T11:17:23+00:00",
   "query": "what is the eye trend on tiktok",
   "in_suggest": true,
   "suggest": {
    "the eye trend": [
+    "the eye trend",
     "the eye trend on tiktok",
     "the eye trend filter",
     "his eyes trend",
@@ -27442,8 +27451,7 @@
     "the eye wallpaper trend",
     "the eye picture trend",
     "the lazy eye trend",
-    "the ocean eyes trend",
-    "what is the eye trend song"
+    "the ocean eyes trend"
    ],
    "what is the eye trend": [
     "what is the eye trend",
@@ -27503,6 +27511,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -27917,7 +27929,7 @@
   ]
  },
  "what-is-the-ai-saberspark-meme": {
-  "time": "2026-12-22T11:17:12+00:00",
+  "time": "2026-12-23T11:17:20+00:00",
   "query": "what is the ai saberspark meme",
   "in_suggest": true,
   "suggest": {
@@ -27954,11 +27966,15 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    true
    ]
   ]
  },
  "what-is-the-goodbye-2026-welcome-2027-trend": {
-  "time": "2026-12-22T11:17:16+00:00",
+  "time": "2026-12-23T11:17:24+00:00",
   "query": "what is the goodbye 2026 welcome 2027 trend",
   "in_suggest": true,
   "suggest": {
@@ -27999,6 +28015,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -28290,20 +28310,20 @@
   ]
  },
  "what-does-fairs-mean-in-slang": {
-  "time": "2026-12-22T11:17:11+00:00",
+  "time": "2026-12-23T11:17:19+00:00",
   "query": "what does fairs mean in slang",
   "in_suggest": true,
   "suggest": {
    "fairs": [
     "fairs",
-    "fairs phoenix",
+    "fairs raleigh nc",
     "fairs meme",
     "fairs near me",
-    "fairs in arizona",
+    "fairs in nc",
     "fairs meaning",
+    "fairs in nc 2026",
     "fairs meaning slang",
     "fairs near me this weekend",
-    "fairs in arizona 2026",
     "fairs guy"
    ],
    "what is fairs": [
@@ -28314,9 +28334,9 @@
     "what is fairshake",
     "what is fairs in spanish",
     "what is fairsquare",
-    "what is fairs meme mean",
     "what is fair skin",
-    "what is fairs 👌"
+    "what is fairs 👌",
+    "what is fairstone"
    ],
    "what does fairs mean in slang": [
     "what does fairs mean in slang",
@@ -28333,12 +28353,12 @@
    "fairs slang": [
     "fairs slang",
     "fairs slang meaning",
+    "fairs slang meaning tiktok",
     "fairs slang origin",
     "fairs slang def",
     "fairs slang term",
     "fairs slang meme",
     "fairs slang tiktok",
-    "fairs slang meaning tiktok",
     "fairs slang uk",
     "fairs slang urban dictionary"
    ]
@@ -28362,6 +28382,10 @@
    ],
    [
     "2026-12-22",
+    true
+   ],
+   [
+    "2026-12-23",
     true
    ]
   ]
@@ -28983,16 +29007,14 @@
   ]
  },
  "what-are-the-viral-lucia-glasses-in-gta-6": {
-  "time": "2026-12-22T11:17:09+00:00",
+  "time": "2026-12-23T11:17:18+00:00",
   "query": "what are the viral lucia glasses",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "viral lucia glasses in gta 6": [],
    "what is viral lucia glasses in gta 6": [],
    "what are the viral lucia glasses": [],
-   "viral lucia glasses": [
-    "viral lucia glasses"
-   ]
+   "viral lucia glasses": []
   },
   "history": [
    [
@@ -29010,6 +29032,10 @@
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
