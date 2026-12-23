@@ -353,8 +353,15 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-23T04:01:49+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-23T10:02:02+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/new-slang-november-2026",
@@ -418,7 +425,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-23T04:01:56+00:00",
+   "at": "2026-12-23T10:02:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1715,7 +1722,7 @@
   "Submitted and indexed": 1,
   "URL is unknown to Google": 102,
   "Crawled - currently not indexed": 27,
-  "error": 4,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 8,
+  "error": 3
  }
 }
