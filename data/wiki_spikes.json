@@ -1,203 +1,224 @@
 {
- "made": "2026-12-22T22:34:08+00:00",
- "day": "2026-12-21",
+ "made": "2026-12-23T04:49:14+00:00",
+ "day": "2026-12-22",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Frankie Valli",
-   "views": 633832,
+   "article": "Tommy DeVito (American football)",
+   "views": 241253,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
+   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
   },
   {
-   "article": "Lance Henriksen",
-   "views": 323468,
+   "article": "The Legend of Zelda (film)",
+   "views": 183252,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
-  },
-  {
-   "article": "The Four Seasons (band)",
-   "views": 97393,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_%28band%29"
-  },
-  {
-   "article": "Bob Gaudio",
-   "views": 84558,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio"
-  },
-  {
-   "article": "Carlos Tevez",
-   "views": 80721,
-   "before": 13600,
-   "ratio": 5.9,
-   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez"
-  },
-  {
-   "article": "Carol Kirkwood",
-   "views": 80269,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood"
-  },
-  {
-   "article": "Winter solstice",
-   "views": 69518,
-   "before": 16214,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Winter_solstice"
-  },
-  {
-   "article": "Olivia Rodrigo",
-   "views": 60689,
-   "before": 20180,
-   "ratio": 3.0,
-   "url": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
-  },
-  {
-   "article": "Tommy DeVito (musician)",
-   "views": 59748,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28musician%29"
-  },
-  {
-   "article": "Kelly Morrison",
-   "views": 52933,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kelly_Morrison"
-  },
-  {
-   "article": "Mohamed Khaled Nordin",
-   "views": 49237,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mohamed_Khaled_Nordin"
-  },
-  {
-   "article": "Alysson (footballer, born 2006)",
-   "views": 47542,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alysson_%28footballer%2C_born_2006%29"
-  },
-  {
-   "article": "Fredonian Rebellion",
-   "views": 46215,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion"
-  },
-  {
-   "article": "Tito Sotto",
-   "views": 45368,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tito_Sotto"
-  },
-  {
-   "article": "Kirk Cousins",
-   "views": 42107,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
-  },
-  {
-   "article": "Tina Daheley",
-   "views": 40179,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tina_Daheley"
-  },
-  {
-   "article": "Nick Massi",
-   "views": 37611,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nick_Massi"
-  },
-  {
-   "article": "Joanne Young",
-   "views": 37004,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Joanne_Young"
-  },
-  {
-   "article": "Jahmyr Gibbs",
-   "views": 36524,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs"
-  },
-  {
-   "article": "Peter Gallagher",
-   "views": 35106,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Peter_Gallagher"
-  },
-  {
-   "article": "Mohamed Mounir",
-   "views": 27690,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mohamed_Mounir"
-  },
-  {
-   "article": "Archie Self",
-   "views": 25825,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Archie_Self"
-  },
-  {
-   "article": "December, 1963 (Oh, What a Night)",
-   "views": 25269,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/December%2C_1963_%28Oh%2C_What_a_Night%29"
-  },
-  {
-   "article": "Gerry Polci",
-   "views": 23423,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gerry_Polci"
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29"
   },
   {
    "article": "Richard Portnow",
-   "views": 21870,
-   "before": null,
-   "ratio": null,
+   "views": 158334,
+   "before": 21870,
+   "ratio": 7.2,
    "url": "https://en.wikipedia.org/wiki/Richard_Portnow"
   },
   {
-   "article": "Martín Palermo",
-   "views": 21640,
+   "article": "Rav Wilding",
+   "views": 121790,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Palermo"
+   "url": "https://en.wikipedia.org/wiki/Rav_Wilding"
   },
   {
-   "article": "Michael Bolton",
-   "views": 21233,
+   "article": "PMSF",
+   "views": 98887,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michael_Bolton"
+   "url": "https://en.wikipedia.org/wiki/PMSF"
   },
   {
-   "article": "Tomasz Schafernaker",
-   "views": 20537,
+   "article": "Bo Bragason",
+   "views": 94089,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tomasz_Schafernaker"
+   "url": "https://en.wikipedia.org/wiki/Bo_Bragason"
+  },
+  {
+   "article": "Sam Neill",
+   "views": 84979,
+   "before": 8523,
+   "ratio": 10.0,
+   "url": "https://en.wikipedia.org/wiki/Sam_Neill"
+  },
+  {
+   "article": "Benjamin Evan Ainsworth",
+   "views": 82425,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth"
+  },
+  {
+   "article": "Lauren Boebert",
+   "views": 81547,
+   "before": 16878,
+   "ratio": 4.8,
+   "url": "https://en.wikipedia.org/wiki/Lauren_Boebert"
+  },
+  {
+   "article": "Uli Latukefu",
+   "views": 75873,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Uli_Latukefu"
+  },
+  {
+   "article": "Amanda Bynes",
+   "views": 75144,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Amanda_Bynes"
+  },
+  {
+   "article": "Sean P. Stellato",
+   "views": 51189,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sean_P._Stellato"
+  },
+  {
+   "article": "Simon Helberg",
+   "views": 43973,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Simon_Helberg"
+  },
+  {
+   "article": "Dichen Lachman",
+   "views": 41446,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dichen_Lachman"
+  },
+  {
+   "article": "John Bentinck, 5th Duke of Portland",
+   "views": 41232,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/John_Bentinck%2C_5th_Duke_of_Portland"
+  },
+  {
+   "article": "Wes Ball",
+   "views": 39476,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Wes_Ball"
+  },
+  {
+   "article": "Diego Maradona",
+   "views": 38343,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Diego_Maradona"
+  },
+  {
+   "article": "Henry Coates",
+   "views": 36065,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Henry_Coates"
+  },
+  {
+   "article": "Universe of The Legend of Zelda",
+   "views": 30263,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Universe_of_The_Legend_of_Zelda"
+  },
+  {
+   "article": "The Legend of Zelda",
+   "views": 29947,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda"
+  },
+  {
+   "article": "Raymond van Barneveld",
+   "views": 27461,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Raymond_van_Barneveld"
+  },
+  {
+   "article": "Richard Reid",
+   "views": 27118,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Richard_Reid"
+  },
+  {
+   "article": "TamilRockers",
+   "views": 26671,
+   "before": 7677,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/TamilRockers"
+  },
+  {
+   "article": "1984 New York City Subway shooting",
+   "views": 26527,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/1984_New_York_City_Subway_shooting"
+  },
+  {
+   "article": "Patrick Mahomes",
+   "views": 26149,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes"
+  },
+  {
+   "article": "Raye",
+   "views": 23291,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Raye"
+  },
+  {
+   "article": "Meghan Trainor",
+   "views": 23012,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Meghan_Trainor"
+  },
+  {
+   "article": "Sam Neill filmography",
+   "views": 22274,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sam_Neill_filmography"
+  },
+  {
+   "article": "Chantelle Houghton",
+   "views": 21770,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Chantelle_Houghton"
+  },
+  {
+   "article": "American Red Cross National Headquarters",
+   "views": 21597,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/American_Red_Cross_National_Headquarters"
+  },
+  {
+   "article": "Mike Vrabel",
+   "views": 21276,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mike_Vrabel"
   }
  ]
 }
