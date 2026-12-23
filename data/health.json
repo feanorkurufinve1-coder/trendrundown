@@ -101,19 +101,19 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-23T06:01:56+00:00",
+   "at": "2026-12-23T12:16:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
    "lastCrawlTime": "2026-11-03T09:16:57Z",
-   "googleCanonical": null,
-   "userCanonical": null
+   "googleCanonical": "https://trendrundown.com/x/mutual-option",
+   "userCanonical": "https://trendrundown.com/x/mutual-option"
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-23T06:02:02+00:00",
+   "at": "2026-12-23T12:16:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1085,7 +1085,7 @@
   },
   {
    "url": "/x/what-is-the-panem-today-panem-tomorrow-trend",
-   "at": "2026-12-23T06:02:09+00:00",
+   "at": "2026-12-23T12:17:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1169,7 +1169,7 @@
   },
   {
    "url": "/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme",
-   "at": "2026-12-23T06:02:21+00:00",
+   "at": "2026-12-23T12:17:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1721,7 +1721,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-lobster-salad",
-   "at": "2026-12-23T06:02:15+00:00",
+   "at": "2026-12-23T12:17:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
