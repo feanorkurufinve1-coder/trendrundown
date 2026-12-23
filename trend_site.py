@@ -2591,9 +2591,11 @@ def ga_fetch(store):
             pass
     tok = gsc_token(json.loads(raw), "https://www.googleapis.com/auth/analytics.readonly")
     url = f"https://analyticsdata.googleapis.com/v1beta/properties/{GA_PROPERTY}:runReport"
-    def run(dims, mets, days=30, limit=1000, order=None):
+    def run(dims, mets, days=30, limit=1000, order=None, event=None):
         body = {"dateRanges": [{"startDate": f"{days}daysAgo", "endDate": "today"}],
                 "dimensions": [{"name": d} for d in dims], "metrics": [{"name": m} for m in mets], "limit": limit}
+        if event:      # только сеансы/люди, у которых было это событие
+            body["dimensionFilter"] = {"filter": {"fieldName": "eventName", "stringFilter": {"value": event}}}
         if order:
             body["orderBys"] = [{"metric": {"metricName": order}, "desc": True}]
         req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
@@ -2634,6 +2636,13 @@ def ga_fetch(store):
             ga["country_day_30d"] = run(["date", "country", "sessionDefaultChannelGroup"], m, 30, 5000)
         except Exception as e:
             log(f"GA страницы входа: {e}")
+        try:
+            # 24.12: «живые люди» по отметке human (прокрутка/касание/мышь) — по дням и каналам:
+            # [дата, канал, людей с отметкой, событий human]
+            ga["human_day_channel"] = run(["date", "sessionDefaultChannelGroup"], ["totalUsers", "eventCount"], 30, 2000,
+                                          event="human")
+        except Exception as e:
+            log(f"GA отметка human: {e}")
         try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
@@ -4308,7 +4317,14 @@ def ga_snippet():
         return ""
     return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={E(GA_ID)}"></script>'
             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
-            f"gtag('js',new Date());gtag('config','{E(GA_ID)}');</script>")
+            f"gtag('js',new Date());gtag('config','{E(GA_ID)}');</script>"
+            # 24.12: отметка «живой человек» — один раз за страницу, при первой прокрутке, касании, клике, клавише
+            # или движении мыши. Сканеры и боты страницу почти не трогают. Обычное событие (не ключевое) —
+            # на «вовлечённые сеансы» не влияет. Считается в ga_fetch → human_day_channel.
+            "<script>(function(){var d=0,ev=['scroll','touchstart','pointerdown','keydown','wheel','mousemove'];"
+            "function h(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,h,true)});"
+            "window.gtag&&gtag('event','human')}"
+            "ev.forEach(function(e){addEventListener(e,h,{capture:true,passive:true})})})();</script>")
 
 
 def ad(kind):
