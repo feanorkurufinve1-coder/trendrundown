@@ -1,6 +1,6 @@
 {
- "made": "2026-12-23T10:45:55+00:00",
- "pages": 395,
+ "made": "2026-12-23T10:50:57+00:00",
+ "pages": 397,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 193,
+    "pages": 195,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 108,
+    "pages": 110,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 263,
+    "pages": 265,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 395,
+    "pages": 397,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -1148,7 +1148,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 48,
-   "age_days": 55.8,
+   "age_days": 55.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2003,7 +2003,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 74,
-   "age_days": 50.4,
+   "age_days": 50.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2018,7 +2018,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 50.4,
+   "age_days": 50.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2573,7 +2573,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 76,
-   "age_days": 48.4,
+   "age_days": 48.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2873,7 +2873,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 78,
-   "age_days": 47.9,
+   "age_days": 48.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3083,7 +3083,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 47.1,
+   "age_days": 47.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3578,7 +3578,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 45.9,
+   "age_days": 46.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3593,7 +3593,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 45.9,
+   "age_days": 46.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4088,7 +4088,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 63,
-   "age_days": 43.4,
+   "age_days": 43.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5192,6 +5192,21 @@
    "top_queries": []
   },
   {
+   "slug": "what-is-the-human-printer-trend",
+   "title": "What is the human printer trend? An AI trick that prints you life-size",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 70,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "what-is-the-i-got-so-mad-meme",
    "title": "What is the 'I got so mad' meme? TikTok's fake-rage trend",
    "kind": "term",
@@ -5304,6 +5319,21 @@
    "q_word": "what",
    "title_len": 57,
    "age_days": 5.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-lalala-pipipi-trend",
+   "title": "What is the lalala pipipi trend? A song meme with three mood swings",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 67,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
