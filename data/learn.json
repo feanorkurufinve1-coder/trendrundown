@@ -1,6 +1,6 @@
 {
- "made": "2026-12-23T10:50:57+00:00",
- "pages": 397,
+ "made": "2026-12-23T10:52:54+00:00",
+ "pages": 396,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 195,
+    "pages": 194,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 110,
+    "pages": 109,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 265,
+    "pages": 264,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 397,
+    "pages": 396,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -338,7 +338,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 41,
-   "age_days": 60.4,
+   "age_days": 60.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2288,7 +2288,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 66,
-   "age_days": 49.3,
+   "age_days": 49.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5327,21 +5327,6 @@
    "top_queries": []
   },
   {
-   "slug": "what-is-the-lalala-pipipi-trend",
-   "title": "What is the lalala pipipi trend? A song meme with three mood swings",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 67,
-   "age_days": 3.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "what-is-the-leaving-my-old-self-in-2026-trend",
    "title": "What is the \"Leaving my old self in 2026\" trend? The burning bridge",
    "kind": "term",
@@ -5363,7 +5348,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 7.8,
+   "age_days": 7.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5963,7 +5948,7 @@
    "source": "manual",
    "q_word": "why",
    "title_len": 68,
-   "age_days": 7.8,
+   "age_days": 7.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5978,7 +5963,7 @@
    "source": "manual",
    "q_word": "why",
    "title_len": 72,
-   "age_days": 7.8,
+   "age_days": 7.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
