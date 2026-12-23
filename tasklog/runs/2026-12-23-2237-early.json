@@ -1,0 +1,17 @@
+{"time": "2026-12-23T22:37:00Z", "task": "early", "radar_made": "2026-12-23T21:45:39+00:00",
+ "looked_at": [
+  {"subject": "lion slang", "from": "early", "decision": "skipped", "reason": "unclear", "note": "kym_new, заявка KYM не открылась; в поиске только старое семейство мемов «The Lion…» (2024–2025), часть его пошлая (KYM sensitive) — нового смысла не видно, рискованно"},
+  {"subject": "giga slang", "from": "early", "decision": "skipped", "reason": "unclear", "note": "kym_new, заявка не открылась; в поиске только давнее «giga» (gigachad), нового тренда не видно"},
+  {"subject": "what is spice in dune / what is futures league / college sports bill / vikings chant / winter solstice", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "сюжет фильма, спорт, политика, сезонное"},
+  {"subject": "what does it mean when someone says you're glowing / tiktok trend glow up", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "как в прошлом запуске: обычное выражение, glow-up форматы Virlo угасают (−53%)"},
+  {"subject": "what is the quietest 22 suppressor / tiktok december 22", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "оружие; старая пошлая история"},
+  {"subject": "why are people cancelling claude", "from": "stories:medium", "decision": "skipped", "reason": "covered", "note": "уже пункт #DeClaude в «сегодня»"},
+  {"subject": "mamdani / phil howard / nick cannon / free gaza / sydney sweeney / ed sheeran / justin timberlake", "from": "early", "decision": "skipped", "reason": "person_news", "note": "политика и люди"},
+  {"subject": "keys keys keys / its me jessica / curious george died / goodbye to fortnite infinite / groom / ezhuthachan", "from": "early", "decision": "skipped", "reason": "weak", "note": "без изменений с прошлых запусков (keys — taboo, ezhuthachan — религия)"},
+  {"subject": "Santa Mouse", "from": "search", "decision": "skipped", "reason": "taboo", "note": "мем о чтении книги первой леди (BuzzFeed/Yahoo 22.12) — насмешка над политической фигурой, политика; в радаре сигнала нет"},
+  {"subject": "bouncy apple / photogenic filter / infinite shampoo prank (yotrends)", "from": "search", "decision": "skipped", "reason": "weak", "note": "по 10–15 роликов, ничего понятного в поиске"},
+  {"subject": "Virlo 23.12", "from": "search", "decision": "skipped", "reason": "weak", "note": "новых форматов нет, кроме двух запретных (easy, two boyfriends)"},
+  {"subject": "дополнение: randy marsh dance", "from": "step6", "decision": "skipped", "reason": "weak", "note": "нового (статей, масштаба) не нашёл — не менял"}
+ ],
+ "today": ["abeto christmas tree", "merry chrysler", "24/25/26", "last christmas hoax", "airport theory", "lollipop ghost in gilla", "doomsday you like that", "declaude", "randy marsh dance", "lalala pipipi"],
+ "note": "Новых страниц нет. Живые страницы не менялись: в США всё ещё среда 23.12 (17:40 ET), новых пунктов не найдено."}
