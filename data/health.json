@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-23T16:47:51+00:00",
+ "checked": "2026-12-23T17:19:02+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -629,9 +629,9 @@
   },
   {
    "url": "/x/what-is-airport-theory",
-   "at": "2026-12-23T11:17:16+00:00",
+   "at": "2026-12-23T17:19:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -953,7 +953,7 @@
   },
   {
    "url": "/x/what-is-the-i-havent-done-much-this-year-trend",
-   "at": "2026-12-23T11:02:08+00:00",
+   "at": "2026-12-23T17:18:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1265,7 +1265,7 @@
   },
   {
    "url": "/x/what-is-the-theater-going-insane-trend",
-   "at": "2026-12-23T11:17:04+00:00",
+   "at": "2026-12-23T17:18:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1277,7 +1277,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-23T11:17:10+00:00",
+   "at": "2026-12-23T17:18:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1289,7 +1289,7 @@
   },
   {
    "url": "/x/what-is-the-viral-bbc-interview",
-   "at": "2026-12-23T11:16:58+00:00",
+   "at": "2026-12-23T17:18:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1777,8 +1777,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 107,
+  "URL is unknown to Google": 108,
   "Crawled - currently not indexed": 27,
-  "Discovered - currently not indexed": 9
+  "Discovered - currently not indexed": 8
  }
 }
