@@ -29786,9 +29786,9 @@
   ]
  },
  "what-is-airport-theory": {
-  "time": "2026-12-22T22:49:19+00:00",
+  "time": "2026-12-23T23:02:47+00:00",
   "query": "tiktok trend causing missed flights",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "airport theory": [
     "airport theory",
@@ -29814,15 +29814,16 @@
     "what is the viral airport theory",
     "what does airport theory mean"
    ],
-   "tiktok trend causing missed flights": [
-    "tiktok trend causing missed flights",
-    "worst tiktok trends"
-   ]
+   "tiktok trend causing missed flights": []
   },
   "history": [
    [
     "2026-12-22",
     true
+   ],
+   [
+    "2026-12-23",
+    false
    ]
   ]
  },
