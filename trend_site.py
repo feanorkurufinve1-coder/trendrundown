@@ -4212,6 +4212,9 @@ p.dc::first-letter{float:left;font:400 64px/.82 "League Gothic","Oswald",Impact,
 .box{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:3px;padding:12px 16px;margin:8px 4px 14px}
 .answer{font:italic 20px/1.6 "Literata",Georgia,serif}
 .answer p{text-align:center!important;margin:0}
+/* 24.12: на телефоне — заголовок статьи меньше и рамка-ответ компактнее, чтобы первая картинка была видна раньше */
+@media (max-width:600px){article h1,h1:not(.front){font-size:31px;line-height:.98;margin:6px 0 4px}
+  .box.answer{padding:8px 12px;margin:6px 2px 10px}.answer{font-size:17px;line-height:1.45}}
 .now{font:15px/1.55 "Literata",Georgia,serif;margin:-4px 4px 16px;padding:0 0 10px;border-bottom:1px solid var(--soft)}
 .now b{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin-right:4px}
 .now a{white-space:normal;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
