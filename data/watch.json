@@ -1,9 +1,9 @@
 {
- "made": "2026-12-23T23:32:31+00:00",
+ "made": "2026-12-23T23:47:40+00:00",
  "days": [
-  "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "pages": [
   {
@@ -14,46 +14,6 @@
    "by_day": {
     "2026-12-21": 0,
     "2026-12-22": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/t/alexandra-eala",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 7.0,
-   "by_day": {
-    "2026-12-20": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/keaton-wagler",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 3.0,
-   "by_day": {
-    "2026-12-20": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/rot-weiss-essen",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 4.0,
-   "by_day": {
-    "2026-12-20": 0
-   },
-   "manual": false
-  },
-  {
-   "page": "/x/wnba-finals-game-6",
-   "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 5.0,
-   "by_day": {
-    "2026-12-20": 0
    },
    "manual": false
   },
