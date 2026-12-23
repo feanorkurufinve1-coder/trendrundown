@@ -1,6 +1,6 @@
 {
- "made": "2026-12-23T14:12:24+00:00",
- "pages": 396,
+ "made": "2026-12-23T14:16:51+00:00",
+ "pages": 404,
  "summary": {
   "kind": {
    "event": {
@@ -25,7 +25,7 @@
     "clicks_per_page": 0.0
    },
    "other": {
-    "pages": 45,
+    "pages": 49,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 194,
+    "pages": 198,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 109,
+    "pages": 117,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -106,21 +106,21 @@
     "clicks_per_page": 0.0
    },
    "is": {
-    "pages": 4,
+    "pages": 5,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "none": {
-    "pages": 24,
+    "pages": 25,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 264,
+    "pages": 270,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 396,
+    "pages": 404,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -1388,7 +1388,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 27,
-   "age_days": 54.7,
+   "age_days": 54.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1493,7 +1493,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 32,
-   "age_days": 53.8,
+   "age_days": 53.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1973,7 +1973,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 65,
-   "age_days": 50.8,
+   "age_days": 50.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2588,7 +2588,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 67,
-   "age_days": 48.5,
+   "age_days": 48.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3968,7 +3968,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 64,
-   "age_days": 44.5,
+   "age_days": 44.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4472,6 +4472,21 @@
    "top_queries": []
   },
   {
+   "slug": "biggest-internet-trends-of-2026",
+   "title": "What were the biggest internet trends of 2026? The 10 that mattered",
+   "kind": "other",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 67,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "embassy-of-finland-canberra-meme",
    "title": "What is the Embassy of Finland in Canberra meme? A one-day closure gone viral",
    "kind": "term",
@@ -4607,6 +4622,21 @@
    "top_queries": []
   },
   {
+   "slug": "internet-trends-this-week-2026-12-20",
+   "title": "What's trending on the internet this week? 8 trends (Dec 14–20, 2026)",
+   "kind": "other",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 69,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "is-leonida-a-real-place",
    "title": "Is Leonida a real place? No, it's GTA 6's fictional Florida",
    "kind": "term",
@@ -4637,13 +4667,28 @@
    "top_queries": []
   },
   {
+   "slug": "is-the-talking-john-dog-meme-real",
+   "title": "Is the Talking John Dog meme real? A real app, a made-up virus scare",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "is",
+   "title_len": 68,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "is-the-zombie-apocalypse-real",
    "title": "Is the zombie apocalypse real? No, it's a TikTok story trend",
    "kind": "term",
    "source": "manual",
    "q_word": "is",
    "title_len": 60,
-   "age_days": 14.1,
+   "age_days": 14.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4667,6 +4712,21 @@
    "top_queries": []
   },
   {
+   "slug": "most-viral-moments-of-2026",
+   "title": "What were the most viral moments of 2026? 17 that broke the internet",
+   "kind": "other",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 68,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "new-slang-november-2026",
    "title": "New slang November 2026: 13 words and phrases and what they mean",
    "kind": "term",
@@ -4674,6 +4734,36 @@
    "q_word": "none",
    "title_len": 64,
    "age_days": 10.1,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "new-slang-words-of-2026",
+   "title": "What are the new slang words of 2026? 17 words and what they mean",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 65,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "tiktok-trends-of-2026",
+   "title": "What were the biggest TikTok trends of 2026? Month by month",
+   "kind": "other",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 59,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4839,6 +4929,21 @@
    "q_word": "what",
    "title_len": 62,
    "age_days": 38.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-does-my-kid-mean-slang-guide",
+   "title": "Teen slang 2026: what does my kid mean? A parent's guide in plain English",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "none",
+   "title_len": 73,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5168,7 +5273,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 13.1,
+   "age_days": 13.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5454,6 +5559,21 @@
    "q_word": "what",
    "title_len": 67,
    "age_days": 37.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-recorder-in-the-corner-trend",
+   "title": "What is the \"recorder in the corner\" trend? A joke about being left out",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 71,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
