@@ -49,5 +49,12 @@
  ],
  "image_prompt": "A single plain red envelope sealed with green wax on a wooden desk beside a small pine branch, soft illustrated style",
  "made": "2026-12-18T02:52:42Z",
- "first": "2026-12-18T02:52:42Z"
+ "first": "2026-12-18T02:52:42Z",
+ "examples": [
+  "\"Please stop asking Santa for a dad who can fix the Wi-Fi. The elves are already in the driveway.\"",
+  "\"Please stop asking Santa for a patient math teacher. I found a tiny ladder under my window.\"",
+  "\"Please stop asking Santa for a good barista. They left a very small ransom note.\"",
+  "For after the holidays: \"The elves gave up. I'm available again.\""
+ ],
+ "updated": "2026-12-24T13:03:30Z"
 }
