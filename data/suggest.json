@@ -29808,7 +29808,7 @@
   ]
  },
  "what-is-the-lollipop-ghost-in-gilla": {
-  "time": "2026-12-23T14:16:52+00:00",
+  "time": "2026-12-24T14:40:23+00:00",
   "query": "what is the lollipop ghost in gilla",
   "in_suggest": true,
   "suggest": {
@@ -29856,6 +29856,10 @@
    ],
    [
     "2026-12-23",
+    true
+   ],
+   [
+    "2026-12-24",
     true
    ]
   ]
@@ -29924,7 +29928,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-23": {
-  "time": "2026-12-23T14:12:26+00:00",
+  "time": "2026-12-24T14:40:20+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -29947,11 +29951,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-is-the-abeto-christmas-tree": {
-  "time": "2026-12-23T14:12:27+00:00",
+  "time": "2026-12-24T14:40:22+00:00",
   "query": "what is the abeto christmas tree",
   "in_suggest": true,
   "suggest": {
@@ -29961,7 +29969,7 @@
    "what is abeto virtual christmas tree": [],
    "what is the abeto christmas tree": [
     "what is the abeto christmas tree",
-    "what is the abeto christmas tree app for",
+    "what is the abeto christmas tree app",
     "what does it mean to christmas tree a test",
     "what does the christmas tree symbol mean",
     "is it sin to have a christmas tree",
@@ -29970,25 +29978,29 @@
    "abeto christmas tree": [
     "abeto christmas tree",
     "abeto christmas tree app",
-    "abeto christmas tree gift",
-    "abeto christmas tree website",
-    "abeto christmas tree online",
     "abeto christmas tree link",
     "abeto christmas tree instagram",
-    "abeto christmas tree message",
-    "abeto aspen christmas tree",
-    "abeto fraser christmas tree"
+    "abeto christmas tree gift",
+    "abeto christmas tree website",
+    "abeto christmas tree code",
+    "abeto christmas tree login",
+    "abeto christmas tree reddit",
+    "abeto christmas tree ai"
    ]
   },
   "history": [
    [
     "2026-12-23",
     true
+   ],
+   [
+    "2026-12-24",
+    true
    ]
   ]
  },
  "why-are-people-saying-merry-chrysler": {
-  "time": "2026-12-23T14:12:29+00:00",
+  "time": "2026-12-24T14:40:25+00:00",
   "query": "why are people saying merry chrysler",
   "in_suggest": true,
   "suggest": {
@@ -29996,13 +30008,13 @@
     "merry chrysler",
     "merry chrysler meme",
     "merry chrysler vine",
-    "merry chrysler meaning",
     "merry chrysler gif",
-    "merry chrysler girl",
+    "merry chrysler meaning",
     "merry chrysler video",
+    "merry chrysler girl",
+    "merry chrysler happy honda days",
     "merry chrysler sweater",
-    "merry chrysler shirt",
-    "merry chrysler girl now"
+    "merry chrysler shirt"
    ],
    "what is merry chrysler": [
     "what is merry chrysler from",
@@ -30029,6 +30041,10 @@
   "history": [
    [
     "2026-12-23",
+    true
+   ],
+   [
+    "2026-12-24",
     true
    ]
   ]
