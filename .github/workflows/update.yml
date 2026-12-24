@@ -54,7 +54,7 @@ jobs:
           if [ -d site/img ]; then git add site/img; fi
           if ! git diff --cached --quiet; then
             git commit -m "data update"
-            git pull --rebase --autostash || true
+            git pull --rebase --autostash origin main || true
             git push || true
           fi
 

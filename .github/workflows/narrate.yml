@@ -64,6 +64,6 @@ jobs:
           git add data/audio.json site/audio 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "audio update"
-            for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 7; done
+            for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin main && git push -q && exit 0; sleep 7; done
             exit 1
           fi
