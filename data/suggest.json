@@ -28814,7 +28814,7 @@
   ]
  },
  "most-viral-challenges-of-2026": {
-  "time": "2026-12-23T18:46:42+00:00",
+  "time": "2026-12-24T18:47:20+00:00",
   "query": "most viral challenges of 2026",
   "in_suggest": false,
   "suggest": {
@@ -28846,11 +28846,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "new-years-eve-tiktok-trends": {
-  "time": "2026-12-23T18:46:43+00:00",
+  "time": "2026-12-24T18:47:21+00:00",
   "query": "new years eve tiktok trends",
   "in_suggest": false,
   "suggest": {
@@ -28886,11 +28890,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-are-the-new-years-resolution-trends-for-2027": {
-  "time": "2026-12-23T18:46:45+00:00",
+  "time": "2026-12-24T18:47:22+00:00",
   "query": "new years resolution trends 2027",
   "in_suggest": false,
   "suggest": {
@@ -28922,11 +28930,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-are-the-spotify-wrapped-2026-memes": {
-  "time": "2026-12-23T18:46:45+00:00",
+  "time": "2026-12-24T18:47:23+00:00",
   "query": "spotify wrapped 2026 memes",
   "in_suggest": true,
   "suggest": {
@@ -28967,11 +28979,15 @@
    [
     "2026-12-23",
     true
+   ],
+   [
+    "2026-12-24",
+    true
    ]
   ]
  },
  "what-did-americans-google-most-in-2026": {
-  "time": "2026-12-23T18:46:47+00:00",
+  "time": "2026-12-24T18:47:24+00:00",
   "query": "what did americans google most in 2026",
   "in_suggest": false,
   "suggest": {
@@ -29026,20 +29042,24 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-is-the-12-grapes-under-the-table-trend": {
-  "time": "2026-12-23T18:46:49+00:00",
+  "time": "2026-12-24T18:47:26+00:00",
   "query": "what is the 12 grapes under the table trend",
   "in_suggest": true,
   "suggest": {
    "12 grapes under the table": [
     "12 grapes under the table",
+    "12 grapes under the table new years",
     "12 grapes under the table meaning",
     "12 grapes under the table rules",
     "12 grapes under the table love",
-    "12 grapes under the table new years",
     "12 grapes under the table theory",
     "12 grapes under the table green or red",
     "12 grapes under the table meaning love",
@@ -29096,11 +29116,15 @@
    [
     "2026-12-23",
     true
+   ],
+   [
+    "2026-12-24",
+    true
    ]
   ]
  },
  "what-is-the-2027-vision-board-trend": {
-  "time": "2026-12-23T18:46:50+00:00",
+  "time": "2026-12-24T18:47:27+00:00",
   "query": "what is the 2027 vision board trend",
   "in_suggest": false,
   "suggest": {
@@ -29132,11 +29156,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-will-be-trending-in-2027": {
-  "time": "2026-12-23T18:46:51+00:00",
+  "time": "2026-12-24T18:47:28+00:00",
   "query": "what will be trending in 2027",
   "in_suggest": true,
   "suggest": {
@@ -29200,6 +29228,10 @@
    ],
    [
     "2026-12-23",
+    true
+   ],
+   [
+    "2026-12-24",
     true
    ]
   ]
@@ -29965,7 +29997,7 @@
   ]
  },
  "why-is-everyone-saying-this-is-the-last-christmas": {
-  "time": "2026-12-23T18:46:53+00:00",
+  "time": "2026-12-24T18:47:29+00:00",
   "query": "why is everyone saying this is the last christmas",
   "in_suggest": false,
   "suggest": {
@@ -29981,6 +30013,10 @@
    ],
    [
     "2026-12-23",
+    false
+   ],
+   [
+    "2026-12-24",
     false
    ]
   ]

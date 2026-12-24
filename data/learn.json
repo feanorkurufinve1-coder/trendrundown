@@ -1,10 +1,10 @@
 {
- "made": "2026-12-24T18:44:38+00:00",
- "pages": 398,
+ "made": "2026-12-24T18:47:19+00:00",
+ "pages": 399,
  "summary": {
   "kind": {
    "event": {
-    "pages": 39,
+    "pages": 40,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 111,
+    "pages": 112,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -148,7 +148,7 @@
     "clicks_per_page": 0.0
    },
    "why": {
-    "pages": 28,
+    "pages": 29,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 398,
+    "pages": 399,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -398,7 +398,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 40,
-   "age_days": 61.1,
+   "age_days": 61.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1058,7 +1058,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 25,
-   "age_days": 57.5,
+   "age_days": 57.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2723,7 +2723,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 49.5,
+   "age_days": 49.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2738,7 +2738,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 66,
-   "age_days": 49.5,
+   "age_days": 49.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6054,6 +6054,21 @@
    "q_word": "why",
    "title_len": 68,
    "age_days": 18.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "why-is-everyone-boycotting-ferrero-rocher",
+   "title": "Why is everyone boycotting Ferrero Rocher? The cat house story",
+   "kind": "event",
+   "source": "manual",
+   "q_word": "why",
+   "title_len": 62,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
