@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-24T12:17:25+00:00",
+ "checked": "2026-12-24T13:07:27+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -41,7 +41,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-24T07:02:52+00:00",
+   "at": "2026-12-24T13:07:02+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-24T07:02:14+00:00",
+   "at": "2026-12-24T13:06:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -113,7 +113,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-24T07:02:20+00:00",
+   "at": "2026-12-24T13:06:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -125,7 +125,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-24T07:02:45+00:00",
+   "at": "2026-12-24T13:06:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -282,6 +282,18 @@
   {
    "url": "/x/internet-trends-this-week-2026-12-23",
    "at": "2026-12-24T08:47:44+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/is-february-2027-a-perfect-month",
+   "at": "2026-12-24T13:05:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -533,7 +545,7 @@
   },
   {
    "url": "/x/what-does-24-25-26-mean",
-   "at": "2026-12-24T07:03:04+00:00",
+   "at": "2026-12-24T13:07:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -722,6 +734,18 @@
    "lastCrawlTime": "2026-12-04T15:29:45Z",
    "googleCanonical": "https://trendrundown.com/x/what-is-the-2011-jupiter-incident",
    "userCanonical": "https://trendrundown.com/x/what-is-the-2011-jupiter-incident"
+  },
+  {
+   "url": "/x/what-is-the-2027-bird-meme",
+   "at": "2026-12-24T13:05:45+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-2027-vision-board-trend",
@@ -1037,9 +1061,9 @@
   },
   {
    "url": "/x/what-is-the-jingle-bell-brazil-dance",
-   "at": "2026-12-24T07:03:11+00:00",
+   "at": "2026-12-24T13:07:20+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1133,7 +1157,7 @@
   },
   {
    "url": "/x/what-is-the-panem-today-panem-tomorrow-trend",
-   "at": "2026-12-24T07:02:26+00:00",
+   "at": "2026-12-24T13:06:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1169,7 +1193,7 @@
   },
   {
    "url": "/x/what-is-the-rainbow-breath-trend",
-   "at": "2026-12-24T07:03:17+00:00",
+   "at": "2026-12-24T13:07:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1217,7 +1241,7 @@
   },
   {
    "url": "/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme",
-   "at": "2026-12-24T07:02:39+00:00",
+   "at": "2026-12-24T13:06:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1372,6 +1396,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-song-should-you-play-at-midnight-on-new-years-eve",
+   "at": "2026-12-24T13:05:51+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
    "at": "2026-12-24T08:02:03+00:00",
    "verdict": "NEUTRAL",
@@ -1420,8 +1456,20 @@
    "userCanonical": null
   },
   {
+   "url": "/x/when-is-quitters-day-2027",
+   "at": "2026-12-24T13:05:58+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-24T07:02:58+00:00",
+   "at": "2026-12-24T13:07:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1446,6 +1494,18 @@
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
    "at": "2026-12-24T12:17:25+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/why-are-people-saying-2027-is-the-new-2017",
+   "at": "2026-12-24T13:06:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1708,6 +1768,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/why-is-2027-the-year-of-the-goat",
+   "at": "2026-12-24T13:06:11+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/why-is-everyone-boycotting-ferrero-rocher",
    "at": "2026-12-24T10:19:02+00:00",
    "verdict": "NEUTRAL",
@@ -1722,6 +1794,18 @@
   {
    "url": "/x/why-is-everyone-commenting-washington",
    "at": "2026-12-24T10:18:24+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/why-is-everyone-joking-about-the-super-bowl-on-valentines-day",
+   "at": "2026-12-24T13:06:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1781,7 +1865,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-lobster-salad",
-   "at": "2026-12-24T07:02:33+00:00",
+   "at": "2026-12-24T13:06:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1801,8 +1885,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 106,
+  "URL is unknown to Google": 112,
   "Crawled - currently not indexed": 31,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 9
  }
 }
