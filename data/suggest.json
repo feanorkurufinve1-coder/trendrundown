@@ -25950,7 +25950,7 @@
   ]
  },
  "new-memes-this-week": {
-  "time": "2026-12-23T19:33:08+00:00",
+  "time": "2026-12-24T19:46:59+00:00",
   "query": "what are the new memes this week",
   "in_suggest": true,
   "suggest": {
@@ -25977,10 +25977,6 @@
   },
   "history": [
    [
-    "2026-12-10",
-    true
-   ],
-   [
     "2026-12-11",
     true
    ],
@@ -26031,11 +26027,15 @@
    [
     "2026-12-23",
     true
+   ],
+   [
+    "2026-12-24",
+    true
    ]
   ]
  },
  "viral-ai-trends-of-2026": {
-  "time": "2026-12-23T19:33:10+00:00",
+  "time": "2026-12-24T19:47:00+00:00",
   "query": "what were the viral ai trends of 2026",
   "in_suggest": false,
   "suggest": {
@@ -26046,10 +26046,6 @@
   },
   "history": [
    [
-    "2026-12-10",
-    false
-   ],
-   [
     "2026-12-11",
     false
    ],
@@ -26100,19 +26096,23 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-is-maxxing": {
-  "time": "2026-12-23T19:33:11+00:00",
+  "time": "2026-12-24T19:47:01+00:00",
   "query": "what is maxxing",
   "in_suggest": true,
   "suggest": {
    "maxxing": [
     "maxxing",
     "maxxing meaning",
-    "maxxing word of the year",
     "maxxing trend",
+    "maxxing word of the year",
     "maxxing or maxing",
     "maxxing definition",
     "maxxing meaning slang",
@@ -26135,10 +26135,6 @@
   },
   "history": [
    [
-    "2026-12-10",
-    true
-   ],
-   [
     "2026-12-11",
     true
    ],
@@ -26189,11 +26185,15 @@
    [
     "2026-12-23",
     true
+   ],
+   [
+    "2026-12-24",
+    true
    ]
   ]
  },
  "whats-trending-on-tiktok-right-now": {
-  "time": "2026-12-23T19:33:19+00:00",
+  "time": "2026-12-24T19:47:08+00:00",
   "query": "what's trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -26236,10 +26236,6 @@
   },
   "history": [
    [
-    "2026-12-10",
-    true
-   ],
-   [
     "2026-12-11",
     true
    ],
@@ -26289,6 +26285,10 @@
    ],
    [
     "2026-12-23",
+    true
+   ],
+   [
+    "2026-12-24",
     true
    ]
   ]
@@ -27344,7 +27344,7 @@
   ]
  },
  "what-is-the-tell-me-baby-do-you-recognize-me-trend": {
-  "time": "2026-12-23T19:33:15+00:00",
+  "time": "2026-12-24T19:47:05+00:00",
   "query": "what is the tell me baby do you recognize me trend",
   "in_suggest": true,
   "suggest": {
@@ -27390,6 +27390,10 @@
    ],
    [
     "2026-12-23",
+    true
+   ],
+   [
+    "2026-12-24",
     true
    ]
   ]
@@ -27827,7 +27831,7 @@
   ]
  },
  "what-is-the-theater-going-insane-trend": {
-  "time": "2026-12-23T19:33:16+00:00",
+  "time": "2026-12-24T19:47:06+00:00",
   "query": "what is the theater going insane trend",
   "in_suggest": false,
   "suggest": {
@@ -27867,11 +27871,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-is-the-unicorn-toothpaste-trend": {
-  "time": "2026-12-23T19:33:17+00:00",
+  "time": "2026-12-24T19:47:07+00:00",
   "query": "what is the unicorn toothpaste trend",
   "in_suggest": false,
   "suggest": {
@@ -27910,6 +27918,10 @@
    ],
    [
     "2026-12-23",
+    false
+   ],
+   [
+    "2026-12-24",
     false
    ]
   ]
@@ -28400,7 +28412,7 @@
   ]
  },
  "what-is-the-la-bamba-subway-trend": {
-  "time": "2026-12-23T19:33:12+00:00",
+  "time": "2026-12-24T19:47:02+00:00",
   "query": "what is the la bamba subway trend",
   "in_suggest": false,
   "suggest": {
@@ -28436,11 +28448,15 @@
    [
     "2026-12-23",
     false
+   ],
+   [
+    "2026-12-24",
+    false
    ]
   ]
  },
  "what-is-the-sent-for-a-hotdog-trend": {
-  "time": "2026-12-23T19:33:13+00:00",
+  "time": "2026-12-24T19:47:03+00:00",
   "query": "what is the sent for a hotdog trend",
   "in_suggest": false,
   "suggest": {
@@ -28476,6 +28492,10 @@
    ],
    [
     "2026-12-23",
+    false
+   ],
+   [
+    "2026-12-24",
     false
    ]
   ]
