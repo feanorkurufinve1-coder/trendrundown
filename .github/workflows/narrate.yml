@@ -10,10 +10,10 @@ on:
     inputs:
       seconds:
         description: "сколько секунд озвучивать"
-        default: "900"
+        default: "2700"
       max:
         description: "сколько страниц максимум"
-        default: "20"
+        default: "60"
 
 permissions:
   contents: write
@@ -53,8 +53,8 @@ jobs:
       - name: Narrate
         if: steps.q.outputs.n != '0'
         env:
-          NARRATE_SECONDS: ${{ github.event.inputs.seconds || '900' }}
-          NARRATE_MAX: ${{ github.event.inputs.max || '20' }}
+          NARRATE_SECONDS: ${{ github.event.inputs.seconds || '2700' }}
+          NARRATE_MAX: ${{ github.event.inputs.max || '60' }}
         run: python tools/narrate.py
       - name: Save
         if: steps.q.outputs.n != '0'

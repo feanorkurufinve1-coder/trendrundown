@@ -60,4 +60,4 @@ if todo:
         index[q["key"]] = {"file": rel, "hash": q["hash"], "made": now(), "voice": voice, "sec": round(len(audio) / 24000)}
         print("озвучено", q["key"], voice, index[q["key"]]["sec"], "с", flush=True)
 json.dump(index, open(INDEX, "w"), ensure_ascii=False, indent=0)
-print("в очереди было", len(queue), "сделано", len(todo))
+print("в очереди было", len(queue), "взято в работу", len(todo))
