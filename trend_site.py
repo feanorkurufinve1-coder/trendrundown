@@ -4744,7 +4744,8 @@ def mini_cards(items):
 # Роботы, которые берут тексты для ОБУЧЕНИЯ ИИ-моделей, — запрещаем.
 # Роботы ИИ-поиска (ChatGPT search, Perplexity, Claude search, DuckDuckGo Assist…) читают страницу, чтобы дать на неё ссылку, — разрешены.
 # Google и Bing (обычный поиск) не трогаем.
-AI_BOTS = ["GPTBot", "ClaudeBot", "anthropic-ai", "Google-Extended", "Applebot-Extended", "CCBot", "Bytespider",
+# 24.12 (решение владельца): Google-Extended убран из запрета — он закрывал не только обучение, но и ссылки на сайт в ответах Gemini
+AI_BOTS = ["GPTBot", "ClaudeBot", "anthropic-ai", "Applebot-Extended", "CCBot", "Bytespider",
            "meta-externalagent", "FacebookBot", "Amazonbot", "cohere-ai", "cohere-training-data-crawler",
            "Diffbot", "ImagesiftBot", "Omgilibot", "Timpibot", "AI2Bot"]
 EXPLAINERS = {}   # заполняется при сборке сайта: объяснения, видимые на сайте
