@@ -29996,5 +29996,81 @@
     true
    ]
   ]
+ },
+ "trending-instagram-reels-right-now": {
+  "time": "2026-12-24T09:19:27+00:00",
+  "query": "what's trending on instagram reels right now",
+  "in_suggest": true,
+  "suggest": {
+   "trending on instagram reels": [
+    "trending on instagram reels",
+    "trending on instagram reels today",
+    "trending on instagram reels today india",
+    "trending on instagram reels this week",
+    "trends on instagram reels right now",
+    "popular on instagram reels",
+    "trending songs on instagram reels today",
+    "trending songs on instagram reels today india",
+    "trending songs on instagram reels",
+    "trending videos on instagram reels today"
+   ],
+   "what is trending on instagram reels": [
+    "what is trending on instagram reels right now",
+    "what is trending on instagram reels",
+    "what is trending on instagram reels today",
+    "what song is trending on instagram reels",
+    "what is trending audio on instagram reels today",
+    "what music is trending on instagram reels today",
+    "what font is trending on instagram reels",
+    "what song is trending on instagram reels today",
+    "what music is trending on instagram reels",
+    "which song is trending on instagram reels in india"
+   ],
+   "what's trending on instagram reels right now": [
+    "what's trending on instagram reels right now",
+    "what songs are trending on instagram reels right now",
+    "what music is trending on instagram reels right now",
+    "what songs are popular on instagram reels right now",
+    "trending audio on instagram reels right now",
+    "trending sounds on instagram reels right now",
+    "trending hashtags on instagram reels right now",
+    "trending songs on ig reels right now",
+    "what's trending on instagram reels",
+    "latest trending reels on instagram"
+   ],
+   "what's trending instagram reels right now": [
+    "what's trending on instagram reels right now",
+    "what songs are trending on instagram reels right now",
+    "what music is trending on instagram reels right now",
+    "popular instagram reels right now",
+    "what's trending on instagram reels",
+    "most trending reels on instagram",
+    "latest trending reels on instagram",
+    "trending reels on instagram today"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-24",
+    true
+   ]
+  ]
+ },
+ "viral-challenges-right-now": {
+  "time": "2026-12-24T09:19:28+00:00",
+  "query": "what challenges are going viral right now",
+  "in_suggest": false,
+  "suggest": {
+   "viral challenges right now": [],
+   "what is viral challenges right now": [],
+   "what challenges are going viral right now": [],
+   "challenges going viral right now": []
+  },
+  "history": [
+   [
+    "2026-12-24",
+    false
+   ]
+  ]
  }
 }
