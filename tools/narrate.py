@@ -1,14 +1,18 @@
-"""Озвучка страниц голосом Michael (Kokoro, бесплатная открытая модель).
+"""Озвучка страниц женскими голосами (Kokoro, бесплатная открытая модель). У страницы всегда один и тот же голос из пяти.
 Берёт очередь data/narrate_queue.json (её пишет trend_site.py), делает mp3 в site/audio/, записывает data/audio.json.
 Новости старше 14 дней — озвучку удаляем (место в хранилище)."""
-import json, os, re, subprocess, sys, time
+import hashlib, json, os, re, subprocess, sys, time
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(HERE, "data", "narrate_queue.json")
 INDEX = os.path.join(HERE, "data", "audio.json")
 OUT = os.path.join(HERE, "site")
-VOICE, SPEED = "am_michael", 0.95
+VOICES, SPEED = ["af_heart", "af_bella", "af_sarah", "af_aoede", "af_kore"], 0.95
+
+def voice_for(key):
+    return VOICES[int(hashlib.sha1(key.encode()).hexdigest(), 16) % len(VOICES)]
+
 MAX_ITEMS = int(os.environ.get("NARRATE_MAX", "8"))
 BUDGET = int(os.environ.get("NARRATE_SECONDS", "600"))
 
@@ -41,18 +45,18 @@ if todo:
     for q in todo:
         if time.time() - start > BUDGET:
             break
-        text = re.sub(r"\s+", " ", q["text"]).strip()
+        text, voice = q["text"].strip(), voice_for(q["key"])
         try:
-            audio = np.concatenate([a for _, _, a in pipe(text, voice=VOICE, speed=SPEED)])
+            audio = np.concatenate([a for _, _, a in pipe(text, voice=voice, speed=SPEED)])
         except Exception as e:
             print("не озвучено", q["key"], e); continue
         rel = f"audio/{q['key']}.mp3"
         dst = os.path.join(OUT, rel); os.makedirs(os.path.dirname(dst), exist_ok=True)
         wav = dst[:-4] + ".wav"
         sf.write(wav, audio, 24000)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-b:a", "40k", dst], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", "-b:a", "40k", dst], check=True)
         os.remove(wav)
-        index[q["key"]] = {"file": rel, "hash": q["hash"], "made": now(), "sec": round(len(audio) / 24000)}
-        print("озвучено", q["key"], index[q["key"]]["sec"], "с")
+        index[q["key"]] = {"file": rel, "hash": q["hash"], "made": now(), "voice": voice, "sec": round(len(audio) / 24000)}
+        print("озвучено", q["key"], voice, index[q["key"]]["sec"], "с", flush=True)
 json.dump(index, open(INDEX, "w"), ensure_ascii=False, indent=0)
 print("в очереди было", len(queue), "сделано", len(todo))

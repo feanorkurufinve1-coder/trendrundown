@@ -49,7 +49,7 @@ CATS = {                   # разделы сайта: тема попадае�
 }
 ONLY_WITH_SUMMARY = True  # публиковать только темы со сводкой ИИ (защита от санкций Google за «массовый контент»)
 AUTO_EXPLAIN = False       # 11.11: автоматические пояснения выключены (287 страниц → 8 кликов за 28 дней, тянули сайт вниз)
-AUDIO_ON = False           # 11.11: озвучка выключена (3 прослушивания за месяц)
+AUDIO_ON = True            # 24.12: озвучка снова включена (решение владельца): пять женских голосов вразброс; была выключена 11.11
 MAX_NEW_PER_DAY = 4        # сколько новых тем в сутки (по времени США) получают сводку и попадают на сайт — самые крупные
 EXPLAIN = True             # объяснения: что люди начнут гуглить после новости (термины, законы, места, малоизвестные люди)
 MAX_EXPLAINERS_PER_DAY = 10   # сколько новых объяснений в сутки
@@ -4590,12 +4590,37 @@ NARRATE = {}      # тексты для озвучки, собираются п�
 
 def narr_hash(text):
     import hashlib
-    return hashlib.sha1(text.encode()).hexdigest()[:12]
+    return hashlib.sha1(("v2|" + text).encode()).hexdigest()[:12]
 
 
-def audio_player(key, text, depth=1):
-    """Готовая озвучка (голос Michael), если есть и текст не менялся; иначе — голос браузера."""
-    text = re.sub(r"\s+", " ", text).strip()
+_TTS_MON = {"Jan": "January", "Feb": "February", "Mar": "March", "Apr": "April", "Aug": "August", "Sept": "September",
+            "Sep": "September", "Oct": "October", "Nov": "November", "Dec": "December"}
+
+
+def tts_text(x):
+    """Текст страницы для чтения вслух: без адресов ссылок, сокращения — словами."""
+    out = []
+    for part in [x["title"], x["answer"], x.get("in_the_news", "")] + x["body"].split("\n\n"):
+        t = re.sub(r"\s+", " ", part or "").strip()
+        t = re.sub(r"\b(Jan|Feb|Mar|Apr|Aug|Sept|Sep|Oct|Nov|Dec)\.?(?=\s\d)", lambda m: _TTS_MON[m.group(1)], t)
+        t = re.sub(r"\b(\d{1,2}):(\d\d):(\d\d)\b", lambda m: f"{m.group(1)}:{m.group(2)} and {int(m.group(3))} seconds"
+                   if int(m.group(3)) else f"{m.group(1)}:{m.group(2)}", t)
+        t = t.replace("24/25/26", "24, 25, 26").replace("Jr.", "Junior")
+        t = re.sub(r"\s*\([^()]*https?://[^()]*\)", "", t)                                      # (наш разбор: ссылка)
+        t = re.sub(r"\s*\b(?:Full |Our )?[Ee]xplainers?: https?://\S+(?:,? and https?://\S+)*", "", t)
+        if "http" in t:      # остальные предложения со ссылкой не читаем
+            t = " ".join(q for q in re.split(r"(?<=[.!?])\s+(?=[A-Z\"“])|(?<=[.!?][\"”])\s+(?=[A-Z\"“])|(?<=/x/)\s", t) if "http" not in q)
+        if t.strip():
+            out.append(t.strip())
+    return "\n".join(out)
+
+
+def audio_player(key, text, depth=1, live=False):
+    """Готовая озвучка (один из пяти женских голосов, tools/narrate.py), если есть и текст не менялся; иначе — голос браузера.
+    Живые списки (live) не озвучиваем: они меняются по несколько раз в день."""
+    text = text.strip()
+    if live:
+        return listen_html()
     if text:
         NARRATE[key] = text
     a = AUDIO.get(key)
@@ -5320,7 +5345,7 @@ def build_explainer(x, topics):
     if im.get("file"):
         ld[0]["image"] = SITE_URL + "/" + im["file"]
         head = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
-    audio_x = audio_player("x/" + x["slug"], ". ".join([x["title"], x["answer"], x.get("in_the_news", ""), x["body"]]))
+    audio_x = audio_player("x/" + x["slug"], tts_text(x), live=bool(x.get("live")) or x["slug"] == "whats-trending-on-the-internet-today")
     lst = split_list([p for p in x["body"].split("\n\n") if p.strip()]) if x.get("manual") else None
     if lst:
         # 06.12 (решение владельца, «если упадут просмотры — вернём»): у страниц-списков сам список сразу под коротким ответом,
@@ -5947,7 +5972,7 @@ def build_site(store):
     # сначала свежие новости (их видно на главной), потом страницы, которые Google уже показывает, потом новые пояснения
     q.sort(key=lambda r: (r["key"].startswith("t/"), ("/" + r["key"]) in GSC_PATHS, r["when"]), reverse=True)
     try:
-        json.dump(q[:60] if AUDIO_ON else [], open(NARRATE_QUEUE, "w"), ensure_ascii=False)
+        json.dump([r_ for r_ in q if r_["key"].startswith("x/") and (ex.get(r_["key"][2:]) or {}).get("manual")][:200] if AUDIO_ON else [], open(NARRATE_QUEUE, "w"), ensure_ascii=False)
     except Exception as e:
         log(f"очередь озвучки: {e}")
     # 26.11: llms.txt — краткая карта сайта для ИИ-помощников (предложенный стандарт; вреда нет, польза не доказана)

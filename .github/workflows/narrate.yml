@@ -1,9 +1,19 @@
-# Озвучка новых страниц голосом Michael (бесплатная модель Kokoro). Раз в час; сайт подхватит файлы при ближайшем обновлении.
+# Озвучка страниц пятью женскими голосами (бесплатная модель Kokoro). Раз в час; если озвучивать нечего — сразу выходит.
+# Сайт подхватит готовые файлы при ближайшем обновлении. Выключить: AUDIO_ON = False в trend_site.py.
 name: Narrate
 
 on:
-  # 11.11: озвучка выключена (3 прослушивания за месяц) — запускается только вручную
+  # 24.12: снова включена (решение владельца); с 11.11 запускалась только вручную
+  schedule:
+    - cron: "37 * * * *"
   workflow_dispatch:
+    inputs:
+      seconds:
+        description: "сколько секунд озвучивать"
+        default: "900"
+      max:
+        description: "сколько страниц максимум"
+        default: "20"
 
 permissions:
   contents: write
@@ -15,29 +25,46 @@ concurrency:
 jobs:
   narrate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
         with:
-          python-version: "3.11"
+          ref: main
+      - id: q
+        name: Anything to narrate
+        run: python3 -c "import json;q=json.load(open('data/narrate_queue.json'));a=json.load(open('data/audio.json'));n=sum((a.get(r['key']) or {}).get('hash')!=r['hash'] for r in q);print('n=%d'%n)" | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v6
+        if: steps.q.outputs.n != '0'
+        with:
+          python-version: "3.12"
           cache: pip
           cache-dependency-path: .github/workflows/narrate.yml
       - uses: actions/cache@v4
+        if: steps.q.outputs.n != '0'
         with:
           path: ~/.cache/huggingface
-          key: hf-kokoro-v1
-      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
-      - run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q kokoro soundfile
-      - run: python tools/narrate.py
+          key: hf-kokoro-v2-female
+      - name: Install
+        if: steps.q.outputs.n != '0'
+        # torch 2.8.0 закреплён: в новых версиях нет torch.jit.script, и генератор падает
+        run: |
+          which ffmpeg && which espeak-ng || (sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg)
+          pip install -q "torch==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.8.0" kokoro soundfile
+      - name: Narrate
+        if: steps.q.outputs.n != '0'
+        env:
+          NARRATE_SECONDS: ${{ github.event.inputs.seconds || '900' }}
+          NARRATE_MAX: ${{ github.event.inputs.max || '20' }}
+        run: python tools/narrate.py
       - name: Save
+        if: steps.q.outputs.n != '0'
         run: |
           git config user.name "trendrundown-bot"
           git config user.email "bot@trendrundown.com"
           git add data/audio.json site/audio 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "audio update"
-            for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+            for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 7; done
+            exit 1
           fi
