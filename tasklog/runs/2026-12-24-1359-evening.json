@@ -1,0 +1,147 @@
+{
+ "time": "2026-12-24T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-24T13:46:44+00:00",
+ "looked_at": [
+  {
+   "subject": "what is clint eastwood known for / why are people happy that clint eastwood died",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "смерть реального человека — не пишем"
+  },
+  {
+   "subject": "college sports bill / vikings hat / winter solstice / timberlake / nick cannon / marvel / futures league / orange dot iphone / busiest airport",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "политика, спорт, сезонное, люди из новостей, бытовое"
+  },
+  {
+   "subject": "what is the quietest 22 suppressor",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "оружие"
+  },
+  {
+   "subject": "why are people cancelling claude",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "пункт #DeClaude уже в «сегодня»"
+  },
+  {
+   "subject": "he wanna pay full price",
+   "from": "new_phrases",
+   "decision": "written",
+   "reason": "written",
+   "note": "поздно: SNL 07.11, объясняли Virlo, The Laugh Radar (01.12), New Engen; новая подсказка 23.12 — ещё спрашивают в предрождественские покупки",
+   "slug": "why-are-people-saying-he-wanna-pay-full-price"
+  },
+  {
+   "subject": "Gojo Hollow Purple filter (Virlo №2, 204 автора, +20300%)",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "новая волна — фильтр с пальцами, ролик 21.12 (MakeViral); KYM есть только про старый мем 2021–2023; в радаре сигнала нет",
+   "slug": "what-is-the-gojo-filter"
+  },
+  {
+   "subject": "its me jessica",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "цитата из фильма The Hot Chick (2002), давний звук TikTok; почему спрашивают сейчас — не видно (KYM Jessica trend — другое, апрель 2026)"
+  },
+  {
+   "subject": "keys keys keys",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "как раньше: игра на «KYS»"
+  },
+  {
+   "subject": "absolute ezhuthachan",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "религия (как раньше)"
+  },
+  {
+   "subject": "curious george died / groom / clapped / goodbye to fortnite infinite",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "без изменений; clapped — старый британский сленг; fortnite — covered"
+  },
+  {
+   "subject": "mamdani switched up / phil howard / jay z / sydney sweeney american eagle / ed sheeran and pink / free gaza / chick fil a",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "политика, спорт, реклама, люди; chick-fil-a — taboo"
+  },
+  {
+   "subject": "why are people saying merry christmas adam / christmas eve eve",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "шутка про Адама и Еву — религия; eve eve — давняя"
+  },
+  {
+   "subject": "why is twilight trending again",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "фильмы в топе Netflix, нового мема не видно"
+  },
+  {
+   "subject": "viral zombie ai video",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "зомби-истории есть в обзоре 09.12 и итогах ИИ-трендов"
+  },
+  {
+   "subject": "headlights on today / cowboy hats today / viral obituary / michaels journal",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "по одной подсказке, в поиске ничего нового"
+  },
+  {
+   "subject": "Define Aura (Virlo, 61 автор, +110%)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "мало авторов; можно позже"
+  },
+  {
+   "subject": "In this town everybody's easy / I got two boyfriends (Virlo)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пошлый смысл"
+  },
+  {
+   "subject": "candidates: either, exclusive, genocide, nvidia, vegan…",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "обычные слова из Mastodon вверху списка — мусор радара"
+  }
+ ],
+ "today": [
+  "gojo filter",
+  "24/25/26",
+  "norad santa tracker",
+  "abeto christmas tree",
+  "he wanna pay full price",
+  "merry chrysler",
+  "last christmas hoax",
+  "doomsday you like that",
+  "declaude",
+  "lalala pipipi"
+ ]
+}
