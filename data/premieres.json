@@ -1,5 +1,5 @@
 {
- "made": "2026-12-23T19:34:01+00:00",
+ "made": "2026-12-24T07:47:35+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -549,6 +549,40 @@
   },
   {
    "date": "2027-01-04",
+   "show": "The Young and the Restless",
+   "season": 2027,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "network": "CBS",
+   "premiered": "1973-03-26",
+   "summary": "The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama",
+   "url": "https://www.tvmaze.com/shows/4344/the-young-and-the-restless",
+   "official": "http://www.cbs.com/shows/the_young_and_the_restless/"
+  },
+  {
+   "date": "2027-01-04",
+   "show": "The Bold and the Beautiful",
+   "season": 2027,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "network": "CBS",
+   "premiered": "1987-03-23",
+   "summary": "They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful...",
+   "url": "https://www.tvmaze.com/shows/806/the-bold-and-the-beautiful",
+   "official": "https://www.cbs.com/shows/the_bold_and_the_beautiful/"
+  },
+  {
+   "date": "2027-01-04",
    "show": "General Hospital",
    "season": 2027,
    "new_series": false,
@@ -562,6 +596,22 @@
    "summary": "General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always",
    "url": "https://www.tvmaze.com/shows/4189/general-hospital",
    "official": "http://abc.go.com/shows/general-hospital"
+  },
+  {
+   "date": "2027-01-04",
+   "show": "Beyond the Gates",
+   "season": 2027,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "network": "CBS",
+   "premiered": "2025-02-24",
+   "summary": "Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition ",
+   "url": "https://www.tvmaze.com/shows/75194/beyond-the-gates",
+   "official": "https://www.cbs.com/shows/beyond-the-gates/"
   },
   {
    "date": "2027-01-04",
@@ -849,6 +899,124 @@
    "summary": "The very best episodes of Pawn Stars.",
    "url": "https://www.tvmaze.com/shows/51302/pawn-stars-best-of",
    "official": "https://play.history.com/shows/pawn-stars-best-of"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "The Gotti Files",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "A&E",
+   "premiered": "2027-01-07",
+   "summary": "Anchored by exclusive interviews with John Gotti Jr. and his son John Gotti III, \"The Gotti Files\" pulls back the curtain on one of the most powerful and polarizing families in American history. Using rare home movies, hundreds of hours of prison and wiretap audio and video, court documents, and unprecedented access, the series traces the rise, fall, and enduring legacy of John Gotti Sr. and the G",
+   "url": "https://www.tvmaze.com/shows/96675/the-gotti-files",
+   "official": "https://www.aetv.com/shows/the-gotti-files"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "Strange Fortunes with Kevin Bacon",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "History",
+   "premiered": "2027-01-07",
+   "summary": "Strange Fortunes with Kevin Bacon explores the most outrageous true stories of fortunes made, lost, and blown in astonishing ways. From a man who tried to bury his friend but instead dug up more than 80 pounds of gold, to a legendary rock 'n' roll Hall of Famer who spent five figures on a midnight snack craving, to a famous hotelier who infuriated her family by leaving her multimillion-dollar fort",
+   "url": "https://www.tvmaze.com/shows/96453/strange-fortunes-with-kevin-bacon",
+   "official": null
+  },
+  {
+   "date": "2027-01-07",
+   "show": "Poser",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama"
+   ],
+   "network": "Netflix",
+   "premiered": "2027-01-07",
+   "summary": "Exploring toxic female friendship through the lens of a sexy, emotional thriller, Poser centers around two estranged, former best friends. When one of them is given a chance to live the life she's long coveted, and maybe get answers as to why they fell out years ago, she finds herself in a psychological game of revenge, betrayal, and heartbreak — ultimately altering their lives, and those around t",
+   "url": "https://www.tvmaze.com/shows/89705/poser",
+   "official": null
+  },
+  {
+   "date": "2027-01-07",
+   "show": "The Real Housewives of Beverly Hills",
+   "season": 16,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Bravo",
+   "premiered": "2010-10-14",
+   "summary": "The Real Housewives of Beverly Hills offers a glimpse inside the world of luxurious wealth and pampered privilege, where being seen and who you know is everything. These women are in the center of it all and they have the mansions, the cars, and the diamonds to prove it. From heiresses to entrepreneurs to a family of child actresses - they deliver the star power and the drama.",
+   "url": "https://www.tvmaze.com/shows/745/the-real-housewives-of-beverly-hills",
+   "official": "http://www.bravotv.com/the-real-housewives-of-beverly-hills"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "Extracted",
+   "season": 3,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Nature"
+   ],
+   "network": "FOX",
+   "premiered": "2025-02-10",
+   "summary": "Extracted features 12 untrained competitors attempting to survive extremely grueling conditions, perilous terrain, and the threat of fearsome predators in the unforgiving Canadian wilderness. Meanwhile, some miles away, their family members are locked down at a secluded headquarters watching them navigate their dangerous surroundings alone via a 24/7 live feed. The fate of each untrained contestan",
+   "url": "https://www.tvmaze.com/shows/76977/extracted",
+   "official": "https://www.fox.com/extracted/"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "Mysteries Unearthed with Danny Trejo",
+   "season": 3,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "History"
+   ],
+   "network": "History",
+   "premiered": "2024-12-06",
+   "summary": "Mysteries Unearthed with Danny Trejo examines the fascinating stories surrounding buried artifacts and lost civilizations, shedding light, and offering new insight and information, on various mysteries of the past and present. Anchored by Trejo's affinity for history and his natural curiosity into exploring the unknown and coupled with captivating archival material, expert interviews, and compelli",
+   "url": "https://www.tvmaze.com/shows/80486/mysteries-unearthed-with-danny-trejo",
+   "official": "https://www.history.com/shows/mysteries-unearthed-with-danny-trejo"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "The Pitt",
+   "season": 3,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Medical"
+   ],
+   "network": "HBO Max",
+   "premiered": "2025-01-09",
+   "summary": "The Pitt is a realistic examination of the challenges facing healthcare workers in today's America as seen through the lens of the frontline heroes working in a modern-day hospital in Pittsburgh, Pennsylvania. Each episode follows an hour of Dr. Robby's 15-hour shift as the chief attendant in Pittsburgh Trauma Medical Hospital's emergency room.",
+   "url": "https://www.tvmaze.com/shows/75632/the-pitt",
+   "official": "https://www.hbomax.com/shows/pitt-2024/e6e7bad9-d48d-4434-b334-7c651ffc4bdf"
+  },
+  {
+   "date": "2027-01-07",
+   "show": "Canada Shore",
+   "season": 2,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "Paramount+",
+   "premiered": "2026-01-22",
+   "summary": "In this Paramount+ Canadian Original, a crew of party-loving housemates settle into a Kelowna lake house for an unforgettable, unfiltered summer filled with drama, hookups, and laugh-out-loud chaos.",
+   "url": "https://www.tvmaze.com/shows/83948/canada-shore",
+   "official": "https://www.paramountplus.com/ca/shows/canada-shore/"
   }
  ]
 }
