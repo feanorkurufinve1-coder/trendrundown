@@ -1,6 +1,6 @@
 {
- "made": "2026-12-24T10:47:02+00:00",
- "pages": 405,
+ "made": "2026-12-24T10:50:41+00:00",
+ "pages": 404,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 199,
+    "pages": 198,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 118,
+    "pages": 117,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 271,
+    "pages": 270,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 405,
+    "pages": 404,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -1148,7 +1148,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 48,
-   "age_days": 56.8,
+   "age_days": 56.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2003,7 +2003,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 74,
-   "age_days": 51.4,
+   "age_days": 51.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2018,7 +2018,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 51.4,
+   "age_days": 51.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3083,7 +3083,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 48.1,
+   "age_days": 48.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3578,7 +3578,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 46.9,
+   "age_days": 47.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3593,7 +3593,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 46.9,
+   "age_days": 47.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4088,7 +4088,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 63,
-   "age_days": 44.4,
+   "age_days": 44.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5394,21 +5394,6 @@
    "q_word": "what",
    "title_len": 66,
    "age_days": 5.5,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-is-the-jingle-bell-brazil-dance",
-   "title": "What is the Jingle Bell Brazil dance? TikTok's Santa-hat trend",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 62,
-   "age_days": 6.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
