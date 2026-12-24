@@ -1,0 +1,13 @@
+{"time": "2026-12-24T18:37:00Z", "task": "early", "radar_made": "2026-12-24T17:46:20+00:00",
+ "looked_at": [
+  {"subject": "what is clint eastwood known for / why are people happy that clint eastwood died", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "смерть реального человека — не пишем (как в прошлых запусках)"},
+  {"subject": "college sports bill / nick cannon / vikings hat / winter solstice / timberlake / marvel / futures league / farm bill / house of lords", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "политика, спорт, сезонное, люди из новостей"},
+  {"subject": "mamdani / phil howard / free gaza / jay z / sydney sweeney / ed sheeran / chick fil a / curious george / clapped / groom / keys keys keys / its me jessica / ezhuthachan / fortnite infinite", "from": "early", "decision": "skipped", "reason": "weak", "note": "те же ранние тренды, что в 10:37 и 13:59, без новых подсказок; kym_new пуст; политика/люди/религия — как раньше"},
+  {"subject": "what is the purple like button on facebook", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "одна подсказка; в поиске только старые новости о кнопке Like, нового мема не видно"},
+  {"subject": "why is house music trending ×7", "from": "question_groups", "decision": "skipped", "reason": "weak", "note": "общий рост электронной музыки в TikTok за год, не отдельный мем"},
+  {"subject": "john wayne height / verrazano bridge / joe russo / cooper rush / sophia wilson / panda express", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, спорт, бытовое"},
+  {"subject": "Christmas Hug trend (ViralRemix +49%)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "шаблон называется «Christmas Hug From Heaven» — религиозная рамка"},
+  {"subject": "Sia Snowman dance (ViralRemix +71%)", "from": "search", "decision": "skipped", "reason": "late", "note": "ежегодный возврат песни 2022 г., уже много объясняющих сайтов, в радаре сигнала нет"},
+  {"subject": "Gojo filter в «TikTok сейчас»", "from": "search", "decision": "skipped", "reason": "covered", "note": "наша страница от 24.12; добавлен пунктом №2 в живую подборку TikTok вместо угасшего «tell me baby»"}
+ ],
+ "today": ["gojo filter", "24/25/26", "norad santa tracker", "abeto christmas tree", "he wanna pay full price", "merry chrysler", "last christmas hoax", "doomsday you like that", "declaude", "lalala pipipi"]}
