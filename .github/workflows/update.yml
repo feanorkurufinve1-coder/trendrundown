@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # 24.12: запуск озвучки (narrate.yml) после сборки
 
 concurrency:
   group: update-site
@@ -77,6 +78,17 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: fe4abc11ca3641573b7c1f8010dc0290
         run: npx --yes wrangler@4 deploy
+
+      # 24.12: своё расписание у озвучки на GitHub не срабатывало, поэтому её запускает сборка, когда есть что озвучивать
+      - name: Start narration if needed
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(python3 -c "import json;q=json.load(open('data/narrate_queue.json'));a=json.load(open('data/audio.json'));print(sum((a.get(r['key']) or {}).get('hash')!=r['hash'] for r in q))")
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w narrate.yml -L 5 --json status -q '[.[]|select(.status!="completed")]|length')
+          echo "to narrate: $n, already running: $busy"
+          if [ "$n" != "0" ] && [ "$busy" = "0" ]; then gh workflow run narrate.yml -R "$GITHUB_REPOSITORY" --ref main; fi
 
       - name: Timer key to Cloudflare (once)
         env:

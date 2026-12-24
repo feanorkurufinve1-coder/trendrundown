@@ -36,6 +36,15 @@ for key in [k for k, v in index.items() if k.startswith("t/") and age_days(v.get
         pass
     index.pop(key)
 
+# сначала страницы, которые больше читают (просмотры за 7 дней), остальные — новые вперёд
+try:
+    views = {}
+    for r in json.load(open(os.path.join(HERE, "data", "topics.json")))["ga"]["pages_7d"]:
+        views[r[0].strip("/")] = views.get(r[0].strip("/"), 0) + r[2]
+    queue.sort(key=lambda q: -views.get(q["key"], 0))
+    print("первые в очереди:", [q["key"] for q in queue[:5]])
+except Exception as e:
+    print("просмотры не прочитаны:", e)
 todo = [q for q in queue if (index.get(q["key"]) or {}).get("hash") != q["hash"]][:MAX_ITEMS]
 if todo:
     import imageio_ffmpeg, numpy as np, soundfile as sf
