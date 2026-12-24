@@ -15,8 +15,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
-      - run: pip install -q kokoro soundfile "piper-tts>=1.2"
+      - run: which ffmpeg && which espeak-ng || (sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg)
+      - run: |
+          pip install -q "torch==2.8.0" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.8.0" kokoro soundfile
       - run: python tools/voice_sample.py "${{ github.event.inputs.slug }}"
       - name: Save samples to branch voice-samples
         run: |
