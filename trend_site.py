@@ -2595,7 +2595,8 @@ def ga_fetch(store):
         body = {"dateRanges": [{"startDate": f"{days}daysAgo", "endDate": "today"}],
                 "dimensions": [{"name": d} for d in dims], "metrics": [{"name": m} for m in mets], "limit": limit}
         if event:      # только сеансы/люди, у которых было это событие
-            body["dimensionFilter"] = {"filter": {"fieldName": "eventName", "stringFilter": {"value": event}}}
+            body["dimensionFilter"] = {"filter": {"fieldName": "eventName", "stringFilter": {"value": event.rstrip("*"),
+                                       "matchType": "BEGINS_WITH" if event.endswith("*") else "EXACT"}}}
         if order:
             body["orderBys"] = [{"metric": {"metricName": order}, "desc": True}]
         req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
@@ -2643,6 +2644,16 @@ def ga_fetch(store):
                                           event="human")
         except Exception as e:
             log(f"GA отметка human: {e}")
+        try:
+            # 24.12: кто слушает озвучку: людей (не нажатий) по дням, страницам, устройствам, источникам и странам
+            ga["audio_day"] = run(["date", "eventName"], ["totalUsers"], 30, 1000, event="audio_*")
+            ga["audio_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 3000, event="audio_*")
+            ga["audio_device"] = run(["deviceCategory", "eventName"], ["totalUsers"], 30, 100, event="audio_*")
+            ga["audio_channel"] = run(["sessionDefaultChannelGroup", "eventName"], ["totalUsers"], 30, 200, event="audio_*")
+            ga["audio_country"] = run(["country", "eventName"], ["totalUsers"], 30, 500, event="audio_*")
+            ga["audio_total"] = run(["eventName"], ["totalUsers"], 30, 20, event="audio_*")
+        except Exception as e:
+            log(f"GA озвучка: {e}")
         try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
@@ -4625,12 +4636,22 @@ def audio_player(key, text, depth=1, live=False):
         NARRATE[key] = text
     a = AUDIO.get(key)
     if a and a.get("hash") == narr_hash(text) and os.path.exists(os.path.join(OUT, a["file"])):
-        return (f'<div class="ls"><audio controls preload="none" src="{"../" * depth}{E(a["file"])}" style="width:100%;max-width:520px"'
-                # счётчик: включили озвучку / дослушали до конца (видно в Google Analytics)
-                f' onplay="if(!this._p&&window.gtag){{this._p=1;gtag(\'event\',\'audio_play\')}}"'
-                f' onended="window.gtag&&gtag(\'event\',\'audio_complete\')">'
-                f'</audio><p class="meta" style="margin:2px 0 0">Listen to this article</p></div>')
+        return (f'<div class="ls"><audio id="ls-a" controls preload="none" src="{"../" * depth}{E(a["file"])}" style="width:100%;max-width:520px">'
+                f'</audio><p class="meta" style="margin:2px 0 0">Listen to this article</p></div>' + AUDIO_COUNT_JS)
     return listen_html()
+
+
+# 24.12: счётчик слушателей (решение владельца: «узнать, кому она нужна»). Каждое событие — один раз за открытие страницы:
+# audio_seen — плеер был на экране; audio_play — нажали; audio_30s — слушали 30 секунд (перемотка не считается);
+# audio_half — дошли до середины; audio_complete — дослушали. Отчёт: tools/stats/audio_report.py
+AUDIO_COUNT_JS = """<script>(function(){var a=document.getElementById('ls-a'),d={},t=0,p=null;if(!a)return;
+function e(n){if(!d[n]&&window.gtag){d[n]=1;gtag('event',n);}}
+if(window.IntersectionObserver){var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){e('audio_seen');o.disconnect();}},{threshold:.5});o.observe(a);}
+a.addEventListener('play',function(){p=a.currentTime;e('audio_play');});
+a.addEventListener('seeking',function(){p=null;});
+a.addEventListener('timeupdate',function(){var c=a.currentTime;if(p!==null&&c>p&&c-p<2)t+=c-p;p=c;
+if(t>=30)e('audio_30s');if(a.duration&&t>=a.duration/2)e('audio_half');});
+a.addEventListener('ended',function(){if(a.duration&&t>=a.duration*.7)e('audio_complete');});})();</script>"""
 
 
 def listen_html():
@@ -4671,7 +4692,7 @@ u.onboundary=function(e){if(e.name&&e.name!='word')return;var i0=e.charIndex,L=e
 u.onend=next;u.onerror=function(e){lastErr=(e&&e.error)||'error';if(u.voice&&!window._lsNoV&&!(e&&/interrupted|canceled/.test(e.error))){window._lsNoV=true;k--;next();}else next();};S.speak(u);}
 function stop(){if(on&&!okN&&msg){msg.hidden=false;msg.textContent=' Your browser could not read this aloud ('+(lastErr||'no sound')+', voices: '+S.getVoices().length+'). Try Chrome or check your device text-to-speech settings.';}
 on=false;paused=false;S.cancel();k=0;clear();b.innerHTML='&#9654; Listen to this article';s.hidden=true;}
-b.onclick=function(){if(!on){okN=0;lastErr='';if(msg)msg.hidden=true;if(S.speaking||S.pending)S.cancel();if(S.paused)S.resume();on=true;items=collect();k=0;s.hidden=false;b.innerHTML='&#10074;&#10074; Pause';next();}
+b.onclick=function(){if(!on){if(!window._lsP&&window.gtag){window._lsP=1;gtag('event','audio_phone_voice');}okN=0;lastErr='';if(msg)msg.hidden=true;if(S.speaking||S.pending)S.cancel();if(S.paused)S.resume();on=true;items=collect();k=0;s.hidden=false;b.innerHTML='&#10074;&#10074; Pause';next();}
 else if(!paused){S.pause();paused=true;b.innerHTML='&#9654; Continue';}else{S.resume();paused=false;b.innerHTML='&#10074;&#10074; Pause';}};
 s.onclick=stop;window.addEventListener('pagehide',stop);S.getVoices();if(S.onvoiceschanged!==undefined)S.onvoiceschanged=function(){S.getVoices();};})();</script>"""
 
