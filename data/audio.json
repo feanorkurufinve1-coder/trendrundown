@@ -1147,9 +1147,10 @@
 },
 "x/is-leonida-a-real-place": {
 "file": "audio/x/is-leonida-a-real-place.mp3",
-"hash": "df3113558114",
-"made": "2026-11-08T14:25:30+00:00",
-"sec": 97
+"hash": "b704ecefd5b3",
+"made": "2026-12-24T18:43:22+00:00",
+"voice": "af_kore",
+"sec": 117
 },
 "x/the-altruists-true-story": {
 "file": "audio/x/the-altruists-true-story.mp3",
@@ -1309,9 +1310,10 @@
 },
 "x/what-does-unc-mean": {
 "file": "audio/x/what-does-unc-mean.mp3",
-"hash": "d5f0b0e7a949",
-"made": "2026-11-10T03:32:34+00:00",
-"sec": 88
+"hash": "4c2d2970442c",
+"made": "2026-12-24T18:42:07+00:00",
+"voice": "af_sarah",
+"sec": 87
 },
 "x/what-is-a-motion-to-table": {
 "file": "audio/x/what-is-a-motion-to-table.mp3",
@@ -2409,5 +2411,89 @@
 "made": "2026-12-24T18:12:34+00:00",
 "voice": "af_aoede",
 "sec": 196
+},
+"x/why-are-people-saying-gta-6-is-bad": {
+"file": "audio/x/why-are-people-saying-gta-6-is-bad.mp3",
+"hash": "c0b45a3055c5",
+"made": "2026-12-24T18:19:31+00:00",
+"voice": "af_sarah",
+"sec": 204
+},
+"x/why-are-people-saying-robert-pattinson-is-gen-z": {
+"file": "audio/x/why-are-people-saying-robert-pattinson-is-gen-z.mp3",
+"hash": "e902f3d11fc9",
+"made": "2026-12-24T18:22:02+00:00",
+"voice": "af_heart",
+"sec": 231
+},
+"x/what-is-the-i-got-so-mad-meme": {
+"file": "audio/x/what-is-the-i-got-so-mad-meme.mp3",
+"hash": "7a3d8e819ed8",
+"made": "2026-12-24T18:23:19+00:00",
+"voice": "af_kore",
+"sec": 118
+},
+"x/why-are-people-saying-julia-stiles-went-to-juilliard": {
+"file": "audio/x/why-are-people-saying-julia-stiles-went-to-juilliard.mp3",
+"hash": "250175822ac4",
+"made": "2026-12-24T18:24:55+00:00",
+"voice": "af_heart",
+"sec": 143
+},
+"x/why-are-people-trying-to-move-the-bean": {
+"file": "audio/x/why-are-people-trying-to-move-the-bean.mp3",
+"hash": "82ea9fbfa8c3",
+"made": "2026-12-24T18:26:38+00:00",
+"voice": "af_aoede",
+"sec": 155
+},
+"x/what-is-the-ram-altman-meme": {
+"file": "audio/x/what-is-the-ram-altman-meme.mp3",
+"hash": "2358090bd3f0",
+"made": "2026-12-24T18:28:17+00:00",
+"voice": "af_bella",
+"sec": 151
+},
+"x/why-are-people-saying-ao3-is-back": {
+"file": "audio/x/why-are-people-saying-ao3-is-back.mp3",
+"hash": "b970ca199df2",
+"made": "2026-12-24T18:30:16+00:00",
+"voice": "af_sarah",
+"sec": 179
+},
+"x/why-are-people-saying-dinosaurs-in-mexico": {
+"file": "audio/x/why-are-people-saying-dinosaurs-in-mexico.mp3",
+"hash": "140949561ca9",
+"made": "2026-12-24T18:32:38+00:00",
+"voice": "af_bella",
+"sec": 211
+},
+"x/embassy-of-finland-canberra-meme": {
+"file": "audio/x/embassy-of-finland-canberra-meme.mp3",
+"hash": "68f230ae9583",
+"made": "2026-12-24T18:34:04+00:00",
+"voice": "af_kore",
+"sec": 137
+},
+"x/internet-trends-this-week-2026-11-15": {
+"file": "audio/x/internet-trends-this-week-2026-11-15.mp3",
+"hash": "708cdae46d42",
+"made": "2026-12-24T18:35:59+00:00",
+"voice": "af_aoede",
+"sec": 181
+},
+"x/what-does-microsoft-364-mean": {
+"file": "audio/x/what-does-microsoft-364-mean.mp3",
+"hash": "e0abeb482055",
+"made": "2026-12-24T18:37:17+00:00",
+"voice": "af_kore",
+"sec": 130
+},
+"x/what-does-my-kid-mean-slang-guide": {
+"file": "audio/x/what-does-my-kid-mean-slang-guide.mp3",
+"hash": "7fee025468a5",
+"made": "2026-12-24T18:41:14+00:00",
+"voice": "af_heart",
+"sec": 364
 }
 }
