@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24T07:47:35+00:00",
+ "made": "2026-12-24T20:02:41+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -41,7 +41,9 @@
    "season": 1,
    "new_series": true,
    "type": "Documentary",
-   "genres": [],
+   "genres": [
+    "History"
+   ],
    "network": "WheelHouse TV",
    "premiered": "2026-12-25",
    "summary": "A 5-part, 5-hour documentary premiere event featuring new, never-before-seen interviews with the cast, creators, and crew who brought the iconic series to life. From the creation of KITT to the untold realities behind the scenes and the legacy that followed, this is the most comprehensive look ever produced at one of television's most enduring legends.",
