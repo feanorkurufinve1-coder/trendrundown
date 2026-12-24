@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-24T04:48:36+00:00",
+ "checked": "2026-12-24T06:02:20+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -89,15 +89,15 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-23T23:47:21+00:00",
+   "at": "2026-12-24T06:02:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "SUCCESSFUL",
    "lastCrawlTime": "2026-11-11T07:11:00Z",
-   "googleCanonical": "https://trendrundown.com/x/telerally",
-   "userCanonical": "https://trendrundown.com/x/telerally"
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/mutual-option",
@@ -521,7 +521,7 @@
   },
   {
    "url": "/x/what-does-cochita-consentida-mean",
-   "at": "2026-12-23T23:47:27+00:00",
+   "at": "2026-12-24T06:02:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -761,7 +761,7 @@
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
-   "at": "2026-12-23T23:47:34+00:00",
+   "at": "2026-12-24T06:02:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1421,7 +1421,7 @@
   },
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
-   "at": "2026-12-23T23:47:40+00:00",
+   "at": "2026-12-24T06:02:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
