@@ -30067,7 +30067,7 @@
   ]
  },
  "what-is-airport-theory": {
-  "time": "2026-12-23T23:02:47+00:00",
+  "time": "2026-12-24T23:02:59+00:00",
   "query": "tiktok trend causing missed flights",
   "in_suggest": false,
   "suggest": {
@@ -30104,6 +30104,10 @@
    ],
    [
     "2026-12-23",
+    false
+   ],
+   [
+    "2026-12-24",
     false
    ]
   ]
