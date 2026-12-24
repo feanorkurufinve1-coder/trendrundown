@@ -16,6 +16,10 @@ TAGLINE = "Why it's trending — the short version"
 GA_ID = "G-F166MQDSTT"                 # код Google Analytics (G-XXXXXXX), когда появится
 # --- Реклама Google AdSense. Пока ADSENSE_CLIENT пустой — рекламы на сайте нет. ---
 ADSENSE_CLIENT = "ca-pub-8060766747904555"        # ваш код издателя из AdSense, вида "ca-pub-1234567890123456"
+# 24.12 (решение владельца): рекламу включаем ТОЛЬКО вместе с окном согласия для Европы (AdSense → Privacy & messaging →
+# European regulations; окно должно закрывать и рекламу, и счётчик Google Analytics). Пока окна нет — False, и блоки не выводятся,
+# даже если вписать номера. Автоматическую рекламу (Auto ads) в кабинете AdSense до этого тоже не включать.
+EU_CONSENT_READY = False
 AD_SLOTS = {               # номера рекламных блоков (data-ad-slot) из AdSense → Реклама → По рекламным блокам
     "in_article": "",      # страница темы: после первого абзаца сводки (тип «В статье»)
     "middle": "",          # страница темы: между «Trend data» и заголовками (тип «Медийная», адаптивный)
@@ -4359,7 +4363,7 @@ def ga_snippet():
 def ad(kind):
     """Рекламный блок. Пустая строка, пока не вписаны ADSENSE_CLIENT и номер блока."""
     slot = AD_SLOTS.get(kind, "")
-    if not ADSENSE_CLIENT or not slot:
+    if not ADSENSE_CLIENT or not slot or not EU_CONSENT_READY:
         return ""
     attrs = {"in_article": 'style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid"',
              "multiplex": 'style="display:block" data-ad-format="autorelaxed"',
