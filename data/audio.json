@@ -287,66 +287,6 @@
 "made": "2026-11-04T15:38:21+00:00",
 "sec": 59
 },
-"t/is-lamar-jackson-out-for-the-season": {
-"file": "audio/t/is-lamar-jackson-out-for-the-season.mp3",
-"hash": "10bb9afaea32",
-"made": "2026-11-04T16:34:55+00:00",
-"sec": 92
-},
-"t/ind-vs-nz-odi": {
-"file": "audio/t/ind-vs-nz-odi.mp3",
-"hash": "46b92f705b29",
-"made": "2026-11-04T16:35:35+00:00",
-"sec": 79
-},
-"t/david-flippo": {
-"file": "audio/t/david-flippo.mp3",
-"hash": "0d13c80afe8c",
-"made": "2026-11-04T16:35:50+00:00",
-"sec": 28
-},
-"t/tornado-warning": {
-"file": "audio/t/tornado-warning.mp3",
-"hash": "bcc756cd2281",
-"made": "2026-11-04T16:36:20+00:00",
-"sec": 56
-},
-"t/mogging": {
-"file": "audio/t/mogging.mp3",
-"hash": "dfe44f6a07a9",
-"made": "2026-11-04T16:37:12+00:00",
-"sec": 104
-},
-"t/when-do-they-start-counting-votes": {
-"file": "audio/t/when-do-they-start-counting-votes.mp3",
-"hash": "e4d1f964165f",
-"made": "2026-11-04T16:37:55+00:00",
-"sec": 80
-},
-"t/how-to-register-to-vote": {
-"file": "audio/t/how-to-register-to-vote.mp3",
-"hash": "449401bf484e",
-"made": "2026-11-04T16:38:37+00:00",
-"sec": 81
-},
-"t/sassuolo-vs-fiorentina": {
-"file": "audio/t/sassuolo-vs-fiorentina.mp3",
-"hash": "7230ee2c1d2e",
-"made": "2026-11-04T16:39:10+00:00",
-"sec": 63
-},
-"t/hillary-clinton": {
-"file": "audio/t/hillary-clinton.mp3",
-"hash": "d490f78a9ae2",
-"made": "2026-11-04T17:34:17+00:00",
-"sec": 84
-},
-"t/michael-wilson": {
-"file": "audio/t/michael-wilson.mp3",
-"hash": "9f62e2dc2ce0",
-"made": "2026-11-04T17:34:45+00:00",
-"sec": 45
-},
 "x/alexander-volkanovski": {
 "file": "audio/x/alexander-volkanovski.mp3",
 "hash": "58254fe859af",
@@ -376,12 +316,6 @@
 "hash": "98bece3d5957",
 "made": "2026-11-04T17:42:38+00:00",
 "sec": 124
-},
-"t/fenerbah-e-vs-liverpool": {
-"file": "audio/t/fenerbah-e-vs-liverpool.mp3",
-"hash": "5d9a9cdf34c8",
-"made": "2026-11-04T18:32:52+00:00",
-"sec": 79
 },
 "x/marine-corps-marathon": {
 "file": "audio/x/marine-corps-marathon.mp3",
@@ -791,18 +725,6 @@
 "made": "2026-11-05T03:38:50+00:00",
 "sec": 116
 },
-"t/joshua-wong": {
-"file": "audio/t/joshua-wong.mp3",
-"hash": "e0ddb319f9a0",
-"made": "2026-11-05T05:44:34+00:00",
-"sec": 129
-},
-"t/jimmy-kimmel-live": {
-"file": "audio/t/jimmy-kimmel-live.mp3",
-"hash": "c83db8c8790a",
-"made": "2026-11-05T05:45:25+00:00",
-"sec": 76
-},
 "x/umbrella-movement": {
 "file": "audio/x/umbrella-movement.mp3",
 "hash": "b90c2a190aee",
@@ -815,23 +737,11 @@
 "made": "2026-11-05T05:49:09+00:00",
 "sec": 153
 },
-"t/michigan-proposal-results": {
-"file": "audio/t/michigan-proposal-results.mp3",
-"hash": "b00e7bda0b19",
-"made": "2026-11-05T09:40:03+00:00",
-"sec": 55
-},
 "x/alaska-ranked-choice-voting": {
 "file": "audio/x/alaska-ranked-choice-voting.mp3",
 "hash": "67ca462cd6bf",
 "made": "2026-11-05T18:31:11+00:00",
 "sec": 132
-},
-"t/voice-of-logan": {
-"file": "audio/t/voice-of-logan.mp3",
-"hash": "fa31828937a5",
-"made": "2026-11-05T13:56:58+00:00",
-"sec": 69
 },
 "x/voice-of-logan": {
 "file": "audio/x/voice-of-logan.mp3",
@@ -844,12 +754,6 @@
 "hash": "e645f1aac92d",
 "made": "2026-11-05T16:47:59+00:00",
 "sec": 91
-},
-"t/tuten": {
-"file": "audio/t/tuten.mp3",
-"hash": "0fc2a3190ac8",
-"made": "2026-11-05T18:24:45+00:00",
-"sec": 70
 },
 "x/dane-cook-brother": {
 "file": "audio/x/dane-cook-brother.mp3",
@@ -923,18 +827,6 @@
 "made": "2026-11-05T19:41:14+00:00",
 "sec": 121
 },
-"t/maya-hawke": {
-"file": "audio/t/maya-hawke.mp3",
-"hash": "fdc9552cea36",
-"made": "2026-11-06T05:41:49+00:00",
-"sec": 56
-},
-"t/al-horford": {
-"file": "audio/t/al-horford.mp3",
-"hash": "f789ca47e640",
-"made": "2026-11-06T05:42:09+00:00",
-"sec": 44
-},
 "x/jefferson-county-critical-incident-response-team": {
 "file": "audio/x/jefferson-county-critical-incident-response-team.mp3",
 "hash": "d3b23e6291b5",
@@ -964,12 +856,6 @@
 "hash": "62ab8fa56c75",
 "made": "2026-11-06T09:41:36+00:00",
 "sec": 116
-},
-"t/oil-prices": {
-"file": "audio/t/oil-prices.mp3",
-"hash": "470dbd334d0a",
-"made": "2026-11-06T12:34:25+00:00",
-"sec": 83
 },
 "x/oil-prices": {
 "file": "audio/x/oil-prices.mp3",
@@ -1097,18 +983,6 @@
 "made": "2026-11-07T03:29:43+00:00",
 "sec": 122
 },
-"t/platinum-glove": {
-"file": "audio/t/platinum-glove.mp3",
-"hash": "f15352664a03",
-"made": "2026-11-07T05:29:31+00:00",
-"sec": 80
-},
-"t/jimmy": {
-"file": "audio/t/jimmy.mp3",
-"hash": "1a16007b8167",
-"made": "2026-11-07T05:29:54+00:00",
-"sec": 59
-},
 "x/the-tonight-show-starring-jimmy-fallon": {
 "file": "audio/x/the-tonight-show-starring-jimmy-fallon.mp3",
 "hash": "b3a5db5db024",
@@ -1205,23 +1079,11 @@
 "made": "2026-11-08T01:48:08+00:00",
 "sec": 107
 },
-"t/college-football-rankings": {
-"file": "audio/t/college-football-rankings.mp3",
-"hash": "35df4e932ac1",
-"made": "2026-11-08T05:30:52+00:00",
-"sec": 60
-},
 "x/ap-top-25": {
 "file": "audio/x/ap-top-25.mp3",
 "hash": "4478f20043bb",
 "made": "2026-11-08T05:31:42+00:00",
 "sec": 78
-},
-"t/sienna-miller": {
-"file": "audio/t/sienna-miller.mp3",
-"hash": "e99089b11c8c",
-"made": "2026-11-08T06:31:05+00:00",
-"sec": 70
 },
 "x/madden-movie": {
 "file": "audio/x/madden-movie.mp3",
@@ -1324,12 +1186,6 @@
 "hash": "662cb59263f8",
 "made": "2026-11-08T15:19:44+00:00",
 "sec": 98
-},
-"t/president-joe-biden": {
-"file": "audio/t/president-joe-biden.mp3",
-"hash": "6a1b9f791cfd",
-"made": "2026-11-09T06:45:10+00:00",
-"sec": 72
 },
 "x/domantas-sabonis-trade": {
 "file": "audio/x/domantas-sabonis-trade.mp3",
@@ -1480,12 +1336,6 @@
 "hash": "fc282ee367f7",
 "made": "2026-11-10T04:34:51+00:00",
 "sec": 125
-},
-"t/celtics-vs-76ers": {
-"file": "audio/t/celtics-vs-76ers.mp3",
-"hash": "dc54c46beefb",
-"made": "2026-11-10T06:44:36+00:00",
-"sec": 112
 },
 "x/dwarf-planet": {
 "file": "audio/x/dwarf-planet.mp3",
@@ -1679,16 +1529,45 @@
 "made": "2026-11-11T04:40:32+00:00",
 "sec": 109
 },
-"t/heat-vs-jazz": {
-"file": "audio/t/heat-vs-jazz.mp3",
-"hash": "f393dd9477c6",
-"made": "2026-11-11T05:40:07+00:00",
-"sec": 67
-},
 "x/point-of-raking-leaves": {
 "file": "audio/x/point-of-raking-leaves.mp3",
 "hash": "5b0857e1dcb9",
 "made": "2026-11-11T08:39:12+00:00",
 "sec": 116
+},
+"x/what-is-the-gojo-filter": {
+"file": "audio/x/what-is-the-gojo-filter.mp3",
+"hash": "42b2fe4dceb5",
+"made": "2026-12-24T14:22:07+00:00",
+"voice": "af_sarah",
+"sec": 139
+},
+"x/why-are-people-saying-he-wanna-pay-full-price": {
+"file": "audio/x/why-are-people-saying-he-wanna-pay-full-price.mp3",
+"hash": "6f0329ed5b71",
+"made": "2026-12-24T14:23:05+00:00",
+"voice": "af_kore",
+"sec": 116
+},
+"x/is-february-2027-a-perfect-month": {
+"file": "audio/x/is-february-2027-a-perfect-month.mp3",
+"hash": "f81fda6da3db",
+"made": "2026-12-24T14:24:06+00:00",
+"voice": "af_heart",
+"sec": 122
+},
+"x/what-is-the-2027-bird-meme": {
+"file": "audio/x/what-is-the-2027-bird-meme.mp3",
+"hash": "ce0f6bb75eed",
+"made": "2026-12-24T14:25:12+00:00",
+"voice": "af_kore",
+"sec": 129
+},
+"x/what-song-should-you-play-at-midnight-on-new-years-eve": {
+"file": "audio/x/what-song-should-you-play-at-midnight-on-new-years-eve.mp3",
+"hash": "0373d3086647",
+"made": "2026-12-24T14:26:31+00:00",
+"voice": "af_aoede",
+"sec": 174
 }
 }
