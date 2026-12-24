@@ -2655,6 +2655,14 @@ def ga_fetch(store):
         except Exception as e:
             log(f"GA озвучка: {e}")
         try:
+            # 24.12: кнопка «Поделиться»: сколько людей нажали (share_click) и отправили (share_done) — по дням и страницам;
+            # сколько пришло по этим ссылкам — источник share_button (по дням)
+            ga["share_day"] = run(["date", "eventName"], ["totalUsers"], 30, 200, event="share_*")
+            ga["share_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 1000, event="share_*")
+            ga["share_visits"] = [r for r in run(["date", "sessionSource"], ["totalUsers"], 30, 5000) if r[1] == "share_button"]
+        except Exception as e:
+            log(f"GA поделиться: {e}")
+        try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
         except Exception:
@@ -4316,6 +4324,10 @@ a.xl{text-decoration:underline;text-decoration-style:dotted;text-underline-offse
 .ct th,.ct td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--soft);vertical-align:top}
 .ct th{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;border-top:2px solid var(--line);border-bottom:1px solid var(--line)}
 .ct td:last-child{font-style:italic;font-size:13.5px}
+.shr{text-align:center;margin:26px 0 22px;column-span:all}
+.shr button{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 30px;font:700 15px "Old Standard TT",serif;text-transform:uppercase;
+  letter-spacing:.14em;color:var(--bg);background:var(--fg);border:1px solid var(--fg);border-radius:0;cursor:pointer}
+.shr button:hover{opacity:.86}.shr svg{width:20px;height:20px}
 .ls{text-align:center;margin:4px 0 16px}
 .ls button{font:700 12px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;color:var(--fg);background:transparent;
   border:1px solid var(--line);outline:1px solid var(--line);outline-offset:2px;padding:8px 16px;margin:0 6px;cursor:pointer}
@@ -4654,6 +4666,26 @@ if(t>=30)e('audio_30s');if(a.duration&&t>=a.duration/2)e('audio_half');});
 a.addEventListener('ended',function(){if(a.duration&&t>=a.duration*.7)e('audio_complete');});})();</script>"""
 
 
+def share_html(x):
+    """24.12 (решение владельца): кнопка «Поделиться» в конце статьи. На телефоне — системное окно (WhatsApp, Telegram, сообщения…),
+    на компьютере — копирует ссылку. Метка utm_source=share_button — видно в Analytics, сколько людей пришло по этим ссылкам.
+    События: share_click — нажали, share_done — отправили (или скопировали)."""
+    return ('<div class="shr"><button type="button" id="shr-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H10c-4 0-7 3-7 7"/></svg>'
+            '<span id="shr-t">Share</span></button></div>'
+            "<script>(function(){var b=document.getElementById('shr-b'),t=document.getElementById('shr-t');if(!b)return;"
+            f"var u={json.dumps(SITE_URL + '/x/' + x['slug'] + '?utm_source=share_button&utm_medium=social')},h=document.querySelector('h1');"
+            "function g(n,m){if(window.gtag)gtag('event',n,{method:m});}"
+            "function say(s){t.textContent=s;setTimeout(function(){t.textContent='Share';},2500);}"
+            "function old(){var a=document.createElement('textarea');a.value=u;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';"
+            "document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}a.remove();"
+            "if(ok){say('Link copied');g('share_done','copy');}else window.prompt('Copy this link:',u);}"
+            "function copy(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(function(){say('Link copied');g('share_done','copy');},old);else old();}"
+            "b.onclick=function(){var m=navigator.share&&window.matchMedia&&matchMedia('(pointer:coarse)').matches;g('share_click',m?'menu':'copy');"
+            "if(!m)return copy();navigator.share({title:h?h.textContent.trim():document.title,url:u}).then(function(){g('share_done','menu');},"
+            "function(e){if(!e||e.name!=='AbortError')copy();});};})();</script>")
+
+
 def listen_html():
     if not LISTEN:
         return ""
@@ -4668,7 +4700,7 @@ c=v.filter(function(x){return good.test(x.name)});return c[0]||v[0]||null;}
 function collect(){var a=document.querySelector('article'),out=[];if(!a)return out;
 var els=a.querySelectorAll('h1,.deck2,.answer p,p,h2,h3,li');
 for(var i=0;i<els.length;i++){var e=els[i];
-if(e.closest('.meta,figure,.ls,.rx,.ad,.list,.ct,.byline,.grid,.card,.chips,.xlinks,aside')||e.classList.contains('meta')||e.classList.contains('byline'))continue;
+if(e.closest('.meta,figure,.ls,.shr,.rx,.ad,.list,.ct,.byline,.grid,.card,.chips,.xlinks,aside')||e.classList.contains('meta')||e.classList.contains('byline'))continue;
 if(e.tagName=='H2'&&/sources|trend data|explained|more in|also trending/i.test(e.textContent))break;
 if(e.querySelector('p,li'))continue;
 var tx=e.textContent,re=/[^.!?]+[.!?]*["'”]?\s*/g,m;
@@ -5395,6 +5427,7 @@ def build_explainer(x, topics):
 {trending_now(x) if x.get("manual") and lst else ""}
 {examples_html(x) if not lst else ''}
 {radar_box(x) if x.get("trend") and lst else ''}
+{share_html(x) if x.get("manual") else ''}
 {keep_reading(x, rel) if x.get("manual") and x.get("trend") else (('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else '')}
 {('<h2>What people are asking</h2>' + faq_html) if faq_html else ''}
 {reactions_html("x/" + x["slug"])}
