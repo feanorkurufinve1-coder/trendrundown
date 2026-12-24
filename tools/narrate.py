@@ -38,7 +38,8 @@ for key in [k for k, v in index.items() if k.startswith("t/") and age_days(v.get
 
 todo = [q for q in queue if (index.get(q["key"]) or {}).get("hash") != q["hash"]][:MAX_ITEMS]
 if todo:
-    import numpy as np, soundfile as sf
+    import imageio_ffmpeg, numpy as np, soundfile as sf
+    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
     from kokoro import KPipeline
     pipe = KPipeline(lang_code="a")
     start = time.time()
@@ -54,7 +55,7 @@ if todo:
         dst = os.path.join(OUT, rel); os.makedirs(os.path.dirname(dst), exist_ok=True)
         wav = dst[:-4] + ".wav"
         sf.write(wav, audio, 24000)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", "-b:a", "40k", dst], check=True)
+        subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "24000", "-ac", "1", "-b:a", "40k", dst], check=True)
         os.remove(wav)
         index[q["key"]] = {"file": rel, "hash": q["hash"], "made": now(), "voice": voice, "sec": round(len(audio) / 24000)}
         print("озвучено", q["key"], voice, index[q["key"]]["sec"], "с", flush=True)
