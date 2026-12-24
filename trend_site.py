@@ -4214,7 +4214,10 @@ p.dc::first-letter{float:left;font:400 64px/.82 "League Gothic","Oswald",Impact,
 .answer p{text-align:center!important;margin:0}
 /* 24.12: на телефоне — заголовок статьи меньше и рамка-ответ компактнее, чтобы первая картинка была видна раньше */
 @media (max-width:600px){article h1,h1:not(.front){font-size:31px;line-height:.98;margin:6px 0 4px}
-  .box.answer{padding:8px 12px;margin:6px 2px 10px}.answer{font-size:17px;line-height:1.45}}
+  .box.answer{padding:7px 10px;margin:6px 2px 10px}.answer{font-size:16.5px;line-height:1.4}
+  /* 24.12: панели браузера съедают ~100 px — у страниц-списков первый пункт с картинкой должен начинаться выше 600 px */
+  article>.meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 0 4px;font-size:11.5px}
+  header.top{margin-bottom:8px}.lst .li:first-child h3{margin-top:8px;font-size:22px}}
 .now{font:15px/1.55 "Literata",Georgia,serif;margin:-4px 4px 16px;padding:0 0 10px;border-bottom:1px solid var(--soft)}
 .now b{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin-right:4px}
 .now a{white-space:normal;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
@@ -5340,9 +5343,10 @@ def build_explainer(x, topics):
 <p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
-{trending_now(x) if x.get("manual") else ""}
+{trending_now(x) if x.get("manual") and not lst else ""}
 {radar_box(x) if x.get("trend") and not lst else ''}
 {main_x}
+{trending_now(x) if x.get("manual") and lst else ""}
 {examples_html(x) if not lst else ''}
 {radar_box(x) if x.get("trend") and lst else ''}
 {keep_reading(x, rel) if x.get("manual") and x.get("trend") else (('<h2 class="sec">Also explained</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in rel) + '</div>') if rel else '')}
