@@ -1,0 +1,15 @@
+{"time": "2026-12-24T22:37:00Z", "task": "early", "radar_made": "2026-12-24T21:45:10+00:00",
+ "looked_at": [
+  {"subject": "viral breakfast casserole / viral artichoke casserole", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "праздничные рецепты, не мем; вторая подсказка — про меню Burger King"},
+  {"subject": "what is clint eastwood known for", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "смерть реального человека — не пишем"},
+  {"subject": "nick cannon / vikings hat / solstice / timberlake / norad / futures league / farm bill / house of lords / gta 6 y hotel", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "люди, спорт, сезонное, политика"},
+  {"subject": "mamdani / phil howard / clapped / groom / free gaza / jay z / curious george / fortnite infinite / jessica / sweeney / chick fil a / keys keys keys", "from": "early", "decision": "skipped", "reason": "weak", "note": "те же ранние тренды, что и в прошлых запусках, без новых подсказок; kym_new пуст"},
+  {"subject": "viral tennis racket mom", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "видео «almond mom»: дети пролезают через ракетку — тема веса/тела и детей"},
+  {"subject": "viral wrapping paper bag / tiktok unwrapped / tiktok wrapped stickers", "from": "new_phrases", "decision": "skipped", "reason": "weak", "note": "давние лайфхаки упаковки и итоги года TikTok, нового мема нет"},
+  {"subject": "merry christmas adam / christmas eve eve", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "давняя шутка с библейской отсылкой"},
+  {"subject": "why is everyone hating on avengers doomsday", "from": "candidates", "decision": "skipped", "reason": "person_news", "note": "отзывы о фильме, не мем"},
+  {"subject": "glp / scp stand for, steelers, pete hegseth, msp airport, nba/nfl", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "сокращения, люди, спорт"},
+  {"subject": "How Christmas dances will look this year (Virlo)", "from": "search", "decision": "skipped", "reason": "weak", "note": "Virlo: 0 авторов за неделю, архив с 24.12"},
+  {"subject": "why-is-everyone-saying-this-is-the-last-christmas", "from": "update", "decision": "updated", "reason": "updated", "note": "добавлен абзац: слух дошёл до Европы — Mimikama (18.12, ложь), Maldita.es (17.12, заявка читателей)"}
+ ],
+ "today": ["gojo filter", "24/25/26", "norad santa tracker", "abeto christmas tree", "he wanna pay full price", "merry chrysler", "last christmas hoax", "doomsday you like that", "declaude", "lalala pipipi"]}

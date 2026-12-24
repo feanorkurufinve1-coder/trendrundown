@@ -1,33 +1,75 @@
 {
-  "subject": "The \"last Christmas\" hoax",
-  "kind": "event",
-  "trend": true,
-  "sec": "memes",
-  "query": "why is everyone saying this is the last christmas",
-  "title": "Why is everyone saying this is the last Christmas? A fake Gates post",
-  "answer": "People are saying \"this is the last Christmas\" because of a viral hoax that spread in December 2026: a fake blog post, falsely credited to Bill Gates, told readers to enjoy their \"last Christmas\" before a global catastrophe. Fact-checkers and the Gates Foundation say the post is fabricated, and nothing in it is true.",
-  "body": "The rumor centers on a supposed Gates Notes post titled \"Our last Christmas before everything changes.\" Screenshots claim Bill Gates told readers to enjoy the holiday because it would be the last one \"as you know it,\" and some versions add doomsday numbers about mass deaths and a coming world government. Lead Stories traced the story to a Dec. 14, 2026, video and article from The People's Voice, a site that fact-checkers describe as a source of misinformation, and Snopes found early traces on 4chan. The Gates Foundation told fact-checkers the claim is false, and the headline does not appear anywhere on Gates Notes.\n\nSeveral checks also point to a computer-written fake. Snopes reported that an AI-text detector rated the \"blog post\" as fully AI-generated, and AAP FactCheck said three detectors flagged it while earlier Gates Notes posts read as human-written. AAP also found that the post's design and details don't match the real blog.\n\nWhy it's back this week: the hoax keeps picking up new pieces. On Dec. 22, 2026, AAP FactCheck debunked a follow-up post claiming Donald Trump had given Gates 48 hours to explain the \"warning\" or face arrest; there is no record of Trump saying anything like that. The same day, \"why is everyone saying this is the last christmas\" appeared as a new search question. With the holiday days away, the phrase also gets mixed up with Wham!'s \"Last Christmas,\" one of the most-used songs on TikTok this month, which has nothing to do with the rumor.\n\nFor parents and teachers: posts like this are built to scare people into sharing. If a child is worried that this is \"the last Christmas,\" the short answer is that the warning was invented, and every major fact-checker that looked at it found no truth in it.",
-  "in_the_news": "The search question \"why is everyone saying this is the last christmas\" first appeared on Dec. 22, 2026, the same day AAP FactCheck debunked a new fake Trump quote built on the hoax.",
-  "faq": [
-    {"q": "Did Bill Gates say this is the last Christmas?", "a": "No. The Gates Foundation told Lead Stories and AAP FactCheck that the claim is false, and the post \"Our last Christmas before everything changes\" does not exist on Gates Notes. Snopes rated it fake."},
-    {"q": "Is this really the last Christmas?", "a": "No. The idea comes from a fabricated post, not from any real warning, scientific report or official statement."},
-    {"q": "Did Trump give Bill Gates 48 hours to explain a warning?", "a": "No. AAP FactCheck found no such statement in White House records, on Trump's Truth Social account or in credible news reports."},
-    {"q": "Is the \"last Christmas\" rumor about the Wham! song?", "a": "No. Wham!'s \"Last Christmas\" is a huge TikTok sound this December, but the doom rumor comes from the fake Gates post."}
+ "subject": "The \"last Christmas\" hoax",
+ "kind": "event",
+ "trend": true,
+ "sec": "memes",
+ "query": "why is everyone saying this is the last christmas",
+ "title": "Why is everyone saying this is the last Christmas? A fake Gates post",
+ "answer": "People are saying \"this is the last Christmas\" because of a viral hoax that spread in December 2026: a fake blog post, falsely credited to Bill Gates, told readers to enjoy their \"last Christmas\" before a global catastrophe. Fact-checkers and the Gates Foundation say the post is fabricated, and nothing in it is true.",
+ "body": "The rumor centers on a supposed Gates Notes post titled \"Our last Christmas before everything changes.\" Screenshots claim Bill Gates told readers to enjoy the holiday because it would be the last one \"as you know it,\" and some versions add doomsday numbers about mass deaths and a coming world government. Lead Stories traced the story to a Dec. 14, 2026, video and article from The People's Voice, a site that fact-checkers describe as a source of misinformation, and Snopes found early traces on 4chan. The Gates Foundation told fact-checkers the claim is false, and the headline does not appear anywhere on Gates Notes.\n\nSeveral checks also point to a computer-written fake. Snopes reported that an AI-text detector rated the \"blog post\" as fully AI-generated, and AAP FactCheck said three detectors flagged it while earlier Gates Notes posts read as human-written. AAP also found that the post's design and details don't match the real blog.\n\nWhy it's back this week: the hoax keeps picking up new pieces. On Dec. 22, 2026, AAP FactCheck debunked a follow-up post claiming Donald Trump had given Gates 48 hours to explain the \"warning\" or face arrest; there is no record of Trump saying anything like that. The same day, \"why is everyone saying this is the last christmas\" appeared as a new search question. With the holiday days away, the phrase also gets mixed up with Wham!'s \"Last Christmas,\" one of the most-used songs on TikTok this month, which has nothing to do with the rumor.\n\nThe hoax has also crossed into other languages. Mimikama, an Austrian fact-checking site, rated the \"final Christmas\" claim false on Dec. 18, 2026, after the Gates Foundation's media team rejected it, and noted that The People's Voice never produced a verifiable copy of the supposed post. In Spain, a translated version that blames a coming collapse of power grids and predicts billions of deaths was logged as a reader-submitted claim by the fact-checker Maldita.es on Dec. 17.\n\nFor parents and teachers: posts like this are built to scare people into sharing. If a child is worried that this is \"the last Christmas,\" the short answer is that the warning was invented, and every major fact-checker that looked at it found no truth in it.",
+ "in_the_news": "The search question \"why is everyone saying this is the last christmas\" first appeared on Dec. 22, 2026, the same day AAP FactCheck debunked a new fake Trump quote built on the hoax.",
+ "faq": [
+  {
+   "q": "Did Bill Gates say this is the last Christmas?",
+   "a": "No. The Gates Foundation told Lead Stories and AAP FactCheck that the claim is false, and the post \"Our last Christmas before everything changes\" does not exist on Gates Notes. Snopes rated it fake."
+  },
+  {
+   "q": "Is this really the last Christmas?",
+   "a": "No. The idea comes from a fabricated post, not from any real warning, scientific report or official statement."
+  },
+  {
+   "q": "Did Trump give Bill Gates 48 hours to explain a warning?",
+   "a": "No. AAP FactCheck found no such statement in White House records, on Trump's Truth Social account or in credible news reports."
+  },
+  {
+   "q": "Is the \"last Christmas\" rumor about the Wham! song?",
+   "a": "No. Wham!'s \"Last Christmas\" is a huge TikTok sound this December, but the doom rumor comes from the fake Gates post."
+  }
+ ],
+ "examples": [
+  "A screenshot of the fake \"blog post\" shared with a caption like \"enjoy it, apparently this is the last one.\"",
+  "A worried comment asking \"wait, why does everyone keep saying this is the last Christmas?\"",
+  "A reply linking a fact-check and pointing out that the post never appeared on Gates Notes.",
+  "A joke video that plays Wham!'s \"Last Christmas\" over a screenshot of the hoax, as if the song had been a warning all along."
+ ],
+ "links": [
+  [
+   "Lead Stories (via Yahoo News)",
+   "Fact Check: Bill Gates did NOT write blog post titled 'Our Last Christmas Before Everything Changes'",
+   "https://www.yahoo.com/news/politics/articles/fact-check-bill-gates-did-023127747.html"
   ],
-  "examples": [
-    "A screenshot of the fake \"blog post\" shared with a caption like \"enjoy it, apparently this is the last one.\"",
-    "A worried comment asking \"wait, why does everyone keep saying this is the last Christmas?\"",
-    "A reply linking a fact-check and pointing out that the post never appeared on Gates Notes.",
-    "A joke video that plays Wham!'s \"Last Christmas\" over a screenshot of the hoax, as if the song had been a warning all along."
+  [
+   "Snopes (via Yahoo News)",
+   "Fact Check: Bill Gates didn't share blog post saying enjoy 'last' Christmas 'as you know it'",
+   "https://www.yahoo.com/news/politics/articles/fact-check-bill-gates-didnt-110000035.html"
   ],
-  "links": [
-    ["Lead Stories (via Yahoo News)", "Fact Check: Bill Gates did NOT write blog post titled 'Our Last Christmas Before Everything Changes'", "https://www.yahoo.com/news/politics/articles/fact-check-bill-gates-did-023127747.html"],
-    ["Snopes (via Yahoo News)", "Fact Check: Bill Gates didn't share blog post saying enjoy 'last' Christmas 'as you know it'", "https://www.yahoo.com/news/politics/articles/fact-check-bill-gates-didnt-110000035.html"],
-    ["AAP FactCheck", "Fake Trump quote fuels false claims of Bill Gates' 'last Christmas' letter", "https://www.aap.com.au/factcheck/fake-trump-quote-fuels-false-claims-of-bill-gates-last-christmas-letter/"],
-    ["IBTimes UK", "Bill Gates Foundation debunks fake 'Last Christmas' warning", "https://www.ibtimes.co.uk/bill-gates-last-christmas-warning-fact-check-1839467"]
+  [
+   "AAP FactCheck",
+   "Fake Trump quote fuels false claims of Bill Gates' 'last Christmas' letter",
+   "https://www.aap.com.au/factcheck/fake-trump-quote-fuels-false-claims-of-bill-gates-last-christmas-letter/"
   ],
-  "radar": {"first": "2026-12-22", "phrases": ["why is everyone saying this is the last christmas"], "where": ["google"]},
-  "image_prompt": "A single red glass Christmas ornament resting on fresh snow, with a thin crack running across it, soft illustrated style",
-  "made": "2026-12-22T18:55:00Z",
-  "first": "2026-12-22T18:55:00Z"
+  [
+   "IBTimes UK",
+   "Bill Gates Foundation debunks fake 'Last Christmas' warning",
+   "https://www.ibtimes.co.uk/bill-gates-last-christmas-warning-fact-check-1839467"
+  ],
+  [
+   "Mimikama",
+   "Bill Gates hat keine Warnung vor dem „letzten Weihnachten“ veröffentlicht",
+   "https://www.mimikama.org/bill-gates-letztes-weihnachten/"
+  ]
+ ],
+ "radar": {
+  "first": "2026-12-22",
+  "phrases": [
+   "why is everyone saying this is the last christmas"
+  ],
+  "where": [
+   "google"
+  ]
+ },
+ "image_prompt": "A single red glass Christmas ornament resting on fresh snow, with a thin crack running across it, soft illustrated style",
+ "made": "2026-12-22T18:55:00Z",
+ "first": "2026-12-22T18:55:00Z",
+ "updated": "2026-12-24T22:50:00Z"
 }
