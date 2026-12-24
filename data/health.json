@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-24T15:22:13+00:00",
+ "checked": "2026-12-24T15:51:18+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -149,7 +149,7 @@
   },
   {
    "url": "/x/biggest-memes-of-2026",
-   "at": "2026-12-24T09:47:02+00:00",
+   "at": "2026-12-24T15:50:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -209,7 +209,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-24T09:48:04+00:00",
+   "at": "2026-12-24T15:51:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-24T09:47:14+00:00",
+   "at": "2026-12-24T15:50:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -437,7 +437,7 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-24T09:47:20+00:00",
+   "at": "2026-12-24T15:50:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -617,7 +617,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-24T09:47:58+00:00",
+   "at": "2026-12-24T15:51:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -725,7 +725,7 @@
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
-   "at": "2026-12-24T09:47:52+00:00",
+   "at": "2026-12-24T15:51:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1121,9 +1121,9 @@
   },
   {
    "url": "/x/what-is-the-lollipop-ghost-in-gilla",
-   "at": "2026-12-24T09:47:08+00:00",
+   "at": "2026-12-24T15:50:21+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1133,7 +1133,7 @@
   },
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
-   "at": "2026-12-24T09:47:33+00:00",
+   "at": "2026-12-24T15:50:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1385,7 +1385,7 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-24T09:47:27+00:00",
+   "at": "2026-12-24T15:50:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1445,7 +1445,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-24T09:46:56+00:00",
+   "at": "2026-12-24T15:50:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1733,7 +1733,7 @@
   },
   {
    "url": "/x/why-are-people-saying-there-will-be-no-christmas-in-2026",
-   "at": "2026-12-24T09:47:39+00:00",
+   "at": "2026-12-24T15:50:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1877,7 +1877,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-buckets",
-   "at": "2026-12-24T09:47:45+00:00",
+   "at": "2026-12-24T15:50:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1909,8 +1909,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 116,
+  "URL is unknown to Google": 117,
   "Crawled - currently not indexed": 31,
-  "Discovered - currently not indexed": 7
+  "Discovered - currently not indexed": 6
  }
 }
