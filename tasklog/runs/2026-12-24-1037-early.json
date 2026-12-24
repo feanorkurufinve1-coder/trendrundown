@@ -1,0 +1,19 @@
+{"time": "2026-12-24T10:37:00Z", "task": "early", "radar_made": "2026-12-24T10:06:15+00:00",
+ "looked_at": [
+  {"subject": "what is clint eastwood known for / why are people happy that clint eastwood died", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "вопросы о смерти реального человека — не пишем"},
+  {"subject": "college sports bill / vikings hat / winter solstice / timberlake / nick cannon / marvel / futures league / farm bill / house of lords", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "политика, спорт, сезонное, люди из новостей"},
+  {"subject": "mamdani / phil howard / free gaza / jay z / sydney sweeney / ed sheeran / timberlake", "from": "early", "decision": "skipped", "reason": "person_news", "note": "политика и люди"},
+  {"subject": "chick fil a boycott", "from": "early", "decision": "skipped", "reason": "taboo", "note": "бойкоты Chick-fil-A исторически про религию и политику — запрет владельца"},
+  {"subject": "keys keys keys / its me jessica / curious george died / groom / clapped / ezhuthachan / fortnite infinite", "from": "early", "decision": "skipped", "reason": "weak", "note": "без изменений с прошлых запусков; kym_new пуст"},
+  {"subject": "viral olive breadstick / tennis racket mom / teacher rant / wrapping paper bag / tiktok wrapped stickers / tiktok unwrapped", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "по одной подсказке; в поиске только старые истории (Olive Garden 2022–2023) и инструкции к TikTok Wrapped"},
+  {"subject": "matt damon cat", "from": "question_groups", "decision": "skipped", "reason": "weak", "note": "×11 fresh; старая история о кошке актёра из Коста-Рики, нового мема не видно"},
+  {"subject": "what does the x in xmas mean", "from": "question_groups", "decision": "skipped", "reason": "taboo", "note": "×10; ответ про религию"},
+  {"subject": "cooper rush / joe russo / elsa pataky / werwulf / tfti / won / yen / yuan", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "спорт, люди, фильм, давние сокращения и слова"},
+  {"subject": "Gojo Hollow Purple (Virlo +20300%)", "from": "search", "decision": "skipped", "reason": "late", "note": "мем 2021 года, у KYM уже есть разбор; что нового в декабре — не видно"},
+  {"subject": "Boom Clap confetti pop (MakeTrendAI №1, 110K видео в день, +62%)", "from": "search", "decision": "skipped", "reason": "late", "note": "есть в подборках челленджей и Нового года; поставил в «сегодня» и TikTok"},
+  {"subject": "Under Arrest dance (+563%)", "from": "search", "decision": "skipped", "reason": "weak", "note": "мало данных, тема «арест» рискованна"},
+  {"subject": "NORAD Santa tracker", "from": "search", "decision": "skipped", "reason": "late", "note": "ежегодное событие сочельника; поставил пунктом в «сегодня» (FOX 5)"},
+  {"subject": "дополнение: jingle bell brazil dance", "from": "step6", "decision": "updated", "reason": "updated", "note": "добавлены данные MakeTrendAI за 23.12 (57 тыс. видео в день, пик)", "slug": "what-is-the-jingle-bell-brazil-dance"}
+ ],
+ "today": ["24/25/26", "norad santa tracker", "abeto christmas tree", "merry chrysler", "last christmas hoax", "airport theory", "doomsday you like that", "boom clap confetti pop", "declaude", "lalala pipipi"],
+ "note": "Новых страниц нет. Обновлены «сегодня», TikTok (Boom Clap вместо Avril, свежие цифры Virlo) и мемы (неделя 18–24.12)."}
