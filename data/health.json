@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-25T03:18:26+00:00",
+ "checked": "2026-12-25T03:47:20+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-24T21:32:12+00:00",
+   "at": "2026-12-25T03:47:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,9 +449,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-24T21:32:19+00:00",
+   "at": "2026-12-25T03:47:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -485,7 +485,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-24T21:32:25+00:00",
+   "at": "2026-12-25T03:47:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1921,8 +1921,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 106,
+  "URL is unknown to Google": 105,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 17
+  "Discovered - currently not indexed": 18
  }
 }
