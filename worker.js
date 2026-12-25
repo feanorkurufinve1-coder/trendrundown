@@ -4,6 +4,8 @@
 import { DurableObject } from "cloudflare:workers";
 
 const EMOJI = 10;                                   // сколько смайликов под статьёй
+// голосования, которые закрываются в срок (после него голос не принимается)
+const CLOSES = { "x/what-is-the-meme-of-the-year-2026": Date.parse("2027-01-02T05:00:00Z") };
 const PAGE_RE = /^[tx]\/[a-z0-9-]{1,90}$/;
 
 function json(data, status = 200) {
@@ -52,6 +54,7 @@ export default {
       try { body = await request.json(); } catch { return json({ error: "bad json" }, 400); }
       const p = String(body.p || ""), e = Number(body.e);
       if (!PAGE_RE.test(p) || !Number.isInteger(e) || e < 0 || e >= EMOJI) return json({ error: "bad vote" }, 400);
+      if (CLOSES[p] && Date.now() > CLOSES[p]) return json({ error: "closed" }, 403);
       const ip = request.headers.get("cf-connecting-ip") || "0";
       const ua = request.headers.get("user-agent") || "";
       if (/bot|crawl|spider|slurp|preview/i.test(ua)) return json({ error: "bots do not vote" }, 403);

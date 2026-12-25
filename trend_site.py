@@ -2667,6 +2667,12 @@ def ga_fetch(store):
         except Exception as e:
             log(f"GA поделиться: {e}")
         try:
+            # 25.12: новые кнопки — feat_copy (скопировали подпись), feat_random (случайный тренд), feat_vote (проголосовали)
+            ga["feat_day"] = run(["date", "eventName"], ["totalUsers"], 30, 300, event="feat_*")
+            ga["feat_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 1000, event="feat_*")
+        except Exception as e:
+            log(f"GA кнопки: {e}")
+        try:
             ga["age_30d"] = run(["userAgeBracket", "sessionDefaultChannelGroup"], m, 30, 100)
             ga["gender_30d"] = run(["userGender", "sessionDefaultChannelGroup"], m, 30, 50)
         except Exception:
@@ -4328,7 +4334,22 @@ a.xl{text-decoration:underline;text-decoration-style:dotted;text-underline-offse
 .ct th,.ct td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--soft);vertical-align:top}
 .ct th{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;border-top:2px solid var(--line);border-bottom:1px solid var(--line)}
 .ct td:last-child{font-style:italic;font-size:13.5px}
-.shr{text-align:center;margin:26px 0 22px;column-span:all}
+.shr{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 22px;column-span:all}
+.shr button.alt{color:var(--fg);background:transparent}
+@media(max-width:600px){.shr{gap:10px}.shr button{padding:0 16px;letter-spacing:.08em;font-size:14px}}
+.st{display:inline-block;font:700 11px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.12em;padding:5px 8px 4px;color:#1d1a16;background:#d9d3c4}
+.st-new{background:#a9cbe8}.st-rising{background:#b5d9a0}.st-peak{background:#f3c64b}.st-fading{background:#d2ccbf}
+.li p.li-st{margin:2px 0 8px}
+.st-line{font:400 15px/1.45 "Literata",Georgia,serif;margin:10px 0 12px}
+.cp{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.1em;color:var(--fg);background:transparent;border:1px solid var(--line);
+  min-height:32px;padding:0 10px;margin-left:8px;cursor:pointer;vertical-align:middle;white-space:nowrap}
+.cp:hover{background:var(--chip)}
+.poll{border:1px solid var(--line);padding:16px;margin:16px 0 22px}.poll h2{margin:0 0 12px}
+.poll-o{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:50px;margin:0 0 8px;padding:8px 14px;
+  font:600 17px/1.3 "Literata",Georgia,serif;text-align:left;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:0;cursor:pointer;overflow:hidden}
+.poll-o i{position:absolute;left:0;top:0;bottom:0;width:0;background:#f3c64b;opacity:.45;transition:width .5s}
+.poll-o span,.poll-o b{position:relative}.poll-o.on{outline:2px solid var(--fg);outline-offset:-2px}.poll-o:disabled{cursor:default}
+.poll p{margin:8px 0 0}
 .shr button{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 30px;font:700 15px "Old Standard TT",serif;text-transform:uppercase;
   letter-spacing:.14em;color:var(--bg);background:var(--fg);border:1px solid var(--fg);border-radius:0;cursor:pointer}
 .shr button:hover{opacity:.86}.shr svg{width:20px;height:20px}
@@ -4676,7 +4697,7 @@ def share_html(x):
     События: share_click — нажали, share_done — отправили (или скопировали)."""
     return ('<div class="shr"><button type="button" id="shr-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H10c-4 0-7 3-7 7"/></svg>'
-            '<span id="shr-t">Share</span></button></div>'
+            '<span id="shr-t">Share</span></button>' + ('<button type="button" class="alt" id="rnd-b">Random trend</button>' if SHOW_RANDOM else "") + '</div>'
             "<script>(function(){var b=document.getElementById('shr-b'),t=document.getElementById('shr-t');if(!b)return;"
             f"var u={json.dumps(SITE_URL + '/x/' + x['slug'] + '?utm_source=share_button&utm_medium=social')},h=document.querySelector('h1');"
             "function g(n,m){if(window.gtag)gtag('event',n,{method:m});}"
@@ -4687,7 +4708,14 @@ def share_html(x):
             "function copy(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(function(){say('Link copied');g('share_done','copy');},old);else old();}"
             "b.onclick=function(){var m=navigator.share&&window.matchMedia&&matchMedia('(pointer:coarse)').matches;g('share_click',m?'menu':'copy');"
             "if(!m)return copy();navigator.share({title:h?h.textContent.trim():document.title,url:u}).then(function(){g('share_done','menu');},"
-            "function(e){if(!e||e.name!=='AbortError')copy();});};})();</script>")
+            "function(e){if(!e||e.name!=='AbortError')copy();});};})();</script>"
+            # 25.12 (решение владельца): «Random trend» — случайная страница тренда, недавно показанные не повторяем
+            f"<script>(function(){{var b=document.getElementById('rnd-b'),me={json.dumps(x['slug'])};if(!b)return;"
+            "b.onclick=function(){if(window.gtag)gtag('event','feat_random');fetch('../random.json').then(function(r){return r.json()}).then(function(a){"
+            "var s=[];try{s=JSON.parse(localStorage.getItem('rnd')||'[]')}catch(e){}s.push(me);"
+            "var c=a.filter(function(q){return s.indexOf(q)<0});if(!c.length){s=[me];c=a.filter(function(q){return q!==me})}"
+            "var q=c[Math.floor(Math.random()*c.length)];s.push(q);try{localStorage.setItem('rnd',JSON.stringify(s.slice(-60)))}catch(e){}"
+            "location.href=q;}).catch(function(){location.href='../trends'});};})();</script>")
 
 
 def listen_html():
@@ -5295,7 +5323,39 @@ def split_list(paras):
     return paras[:first], items, paras[last + 1:]
 
 
-def list_item_html(p, own_links):
+# 25.12 (решение владельца): метка тренда. В тексте пункта живого списка — «Status: New|Rising|Peak|Fading.»; сайт рисует цветную метку,
+# а по ссылке Explainer та же метка появляется на странице тренда и в остальных списках. Ставится только по цифрам (правила — manual/README.md).
+SHOW_STAGES = True      # выключатели новинок 25.12: False — убрать с сайта
+SHOW_COPY = True
+SHOW_RANDOM = True
+STAGES = {"new": "it started spreading within about the past week", "rising": "more people are posting it than a week ago",
+          "peak": "it is at or near its biggest", "fading": "fewer people are posting it than a week ago"}
+STAGE_RE = re.compile(r"\s*(?:Trend s|S)tatus:\s*(New|Rising|Peak|Fading)\b\.?")
+TREND_STAGE = {}   # slug страницы → (метка, дата списка); заполняется при сборке
+
+
+def fill_stages(ex):
+    TREND_STAGE.clear()
+    for x in sorted((x for x in ex.values() if x.get("live") or x.get("pinned")),
+                    key=lambda x: 0 if x.get("pinned") else x["live"] if type(x.get("live")) is int else 9, reverse=True):
+        if hours_since(x["made"]) > 72:
+            continue                                  # список давно не обновляли — метка могла устареть
+        for p in x["body"].split("\n\n"):
+            m = STAGE_RE.search(p)
+            u = re.findall(r"https://trendrundown\.com/x/([a-z0-9-]+)", p)
+            if m and u and re.match(r"\s*\d{1,2}[.)]", p):
+                TREND_STAGE[u[0]] = (m.group(1).lower(), x["made"])      # главнее — «сегодня», потом TikTok, мемы и т. д.
+
+
+def stage_line(x):
+    st = TREND_STAGE.get(x["slug"])
+    if not st or not SHOW_STAGES:
+        return ""
+    return (f'<p class="st-line"><span class="st st-{st[0]}">{st[0].capitalize()}</span> Trend status on '
+            f'{E(fmt_et(st[1]).split(",")[0])}: {STAGES[st[0]]}.</p>')
+
+
+def list_item_html(p, own_links, live=False):
     """Пункт списка: название жирным заголовком, текст, «First radar signal» мелко, ссылка на нашу подробную страницу — заметной кнопкой."""
     p = p.strip()
     n = ""
@@ -5312,6 +5372,10 @@ def list_item_html(p, own_links):
     m = re.search(r"\s*First radar signal:\s*([A-Z][a-z]{2,8}\.? \d{1,2}(?:, \d{4})?)\.?", p)
     if m:
         sig = m.group(1)
+        p = (p[:m.start()] + p[m.end():]).strip()
+    m = STAGE_RE.search(p)
+    stage = m.group(1).lower() if m else next((TREND_STAGE[s_][0] for s_ in links if s_ in TREND_STAGE), "") if live else ""
+    if m:
         p = (p[:m.start()] + p[m.end():]).strip()
     title = ""
     m = re.match(rf"((?:{_MONTHS})(?:,? so far)?)[.:]\s+", p) if not n else None
@@ -5335,6 +5399,8 @@ def list_item_html(p, own_links):
         if im:
             parts.append(f'<a class="li-pic" href="{E(y["slug"])}.html">{pic(im, "../", y["subject"], lazy=True)}</a>')
             break
+    if stage and SHOW_STAGES:
+        parts.append(f'<p class="li-st"><span class="st st-{stage}">{stage.capitalize()}</span></p>')
     parts += [f"<p>{own_links(E(q))}</p>" for q in p.split("\n\n") if q.strip()]
     if sig:
         parts.append(f'<p class="li-sig">First radar signal: {E(sig.rstrip("."))}</p>')
@@ -5411,12 +5477,13 @@ def build_explainer(x, topics):
         # картинка и «Listen» — ниже списка. Раньше на телефоне список начинался только на третьем экране.
         pre, items, post = lst
         about = ([x["in_the_news"]] if x["in_the_news"].strip() else []) + pre
-        main_x = ('<div class="lst">' + "".join(list_item_html(p, own_links) for p in items) + "</div>"
+        main_x = ('<div class="lst">' + "".join(list_item_html(p, own_links, bool(x.get("live") or x.get("pinned"))) for p in items) + "</div>"
                   + "".join(f"<p>{own_links(E(p))}</p>" for p in post) + ad("in_article")
                   + (("<h2>About this list</h2>" + "".join(f"<p>{own_links(E(p))}</p>" for p in about)) if about else "")
                   + hero_x + audio_x)
     else:
         main_x = f"""{hero_x}
+{stage_line(x) if x.get("trend") else ""}
 {audio_x}
 {("<h2>" + ("Why people are talking about it" if x.get("trend") else "Why it's in the news") + "</h2><p>" + E(x["in_the_news"]) + "</p>") if x["in_the_news"].strip() else ""}
 {('<ul class="list">' + newslist + '</ul>') if newslist and not AUTO_PAGES_OFF else ''}
@@ -5427,6 +5494,7 @@ def build_explainer(x, topics):
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
 {trending_now(x) if x.get("manual") and not lst else ""}
+{poll_html(x) if x.get("poll") else ""}
 {radar_box(x) if x.get("trend") and not lst else ''}
 {main_x}
 {trending_now(x) if x.get("manual") and lst else ""}
@@ -5490,7 +5558,53 @@ def examples_html(x):
     ex = [e.strip() for e in (x.get("examples") or []) if isinstance(e, str) and e.strip()][:6]
     if not ex:
         return ""
-    return ('<h2>Examples and ideas</h2><ol class="ex">' + "".join(f"<li>{E(e)}</li>" for e in ex) + "</ol>")
+    li, any_ = "", False
+    for e in ex:
+        c = caption_of(e) if SHOW_COPY else ""
+        any_ = any_ or bool(c)
+        li += f"<li>{E(e)}" + (f' <button type="button" class="cp" data-c="{E(c)}">Copy</button>' if c else "") + "</li>"
+    return ('<h2>Examples and ideas</h2><ol class="ex">' + li + "</ol>" + (COPY_JS if any_ else ""))
+
+
+def caption_of(e):
+    """25.12 (решение владельца): из примера достаём готовую подпись (то, что в кавычках) для кнопки «Copy». Нет подписи — нет кнопки."""
+    m = re.search(r'\bcaption(?:ed)?\b[^"“]{0,25}["“]([^"”]{6,})["”]', e, re.I)
+    q = re.findall(r'["“]([^"”]{6,})["”]', e)
+    c = (m.group(1) if m else q[0] if q and e.lstrip()[:1] in '"“' else q[0] if len(q) == 1 and len(q[0].split()) >= 4 else "")
+    return c.strip().rstrip(",")
+
+
+COPY_JS = """<script>(function(){function g(n){if(window.gtag)gtag('event',n);}
+function old(s){var a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';
+document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}a.remove();return ok;}
+document.querySelectorAll('.cp').forEach(function(b){b.onclick=function(){var s=b.getAttribute('data-c');
+function ok(){b.textContent='Copied';g('feat_copy');setTimeout(function(){b.textContent='Copy';},2000);}
+function no(){if(old(s))ok();else window.prompt('Copy this caption:',s);}
+if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(s).then(ok,no);else no();};});})();</script>"""
+
+
+def poll_html(x):
+    """25.12 (решение владельца): голосование. Поле "poll": {"title", "until" (ISO, UTC), "options": [до 10 названий]}. Голоса хранит worker.js
+    (/api/react, один голос с устройства, можно поменять). Итог виден после голоса; порядок вариантов не менять — голос хранится по номеру."""
+    o = x["poll"]
+    btn = "".join(f'<button type="button" class="poll-o" data-e="{i}"><i></i><span>{E(t)}</span><b></b></button>' for i, t in enumerate(o["options"][:10]))
+    return (f'<div class="poll" id="poll" data-p="x/{E(x["slug"])}" data-u="{E(o["until"])}"><h2>{E(o["title"])}</h2>{btn}'
+            f'<p class="meta" id="poll-n">Tap a meme to vote. One vote per device.</p></div>' + POLL_JS)
+
+
+POLL_JS = """<script>(function(){var b=document.getElementById('poll');if(!b)return;var p=b.dataset.p,k='poll:'+p,n=document.getElementById('poll-n'),mine=null,
+o=[].slice.call(b.querySelectorAll('.poll-o')),end=Date.now()>Date.parse(b.dataset.u);try{mine=localStorage.getItem(k)}catch(e){}
+function show(d){var c=(d&&d.counts||[]).slice(0,o.length),t=c.reduce(function(a,v){return a+v},0);
+o.forEach(function(x,i){var q=t?Math.round(100*c[i]/t):0;x.querySelector('i').style.width=q+'%';x.querySelector('b').textContent=q+'%';
+x.classList.toggle('on',String(i)===String(mine));if(end)x.disabled=true;});
+n.textContent=(t===1?'1 vote':t+' votes')+(end?'. Voting is closed.':' so far. You can change your vote.');}
+function api(m,body){return fetch('/api/react'+(m?'':'?p='+encodeURIComponent(p)),m?{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)}:{})
+.then(function(r){if(!r.ok)throw 0;return r.json()})}
+if(mine!==null||end)api().then(show).catch(function(){});
+if(end)n.textContent='Voting is closed.';
+b.addEventListener('click',function(ev){var x=ev.target.closest('.poll-o');if(!x||end||b.dataset.w)return;var was=mine;b.dataset.w=1;mine=x.dataset.e;
+api(1,{p:p,e:+mine}).then(function(d){delete b.dataset.w;try{localStorage.setItem(k,mine)}catch(e){}show(d);if(was===null&&window.gtag)gtag('event','feat_vote');})
+.catch(function(){delete b.dataset.w;mine=was;n.textContent='Your vote did not go through. Please try again.';});});})();</script>"""
 
 
 def radar_box(x):
@@ -5812,7 +5926,7 @@ def build_site(store):
             if not im and x.get("image_prompt"):     # 22.11: свободного фото нет — рисуем по описанию
                 im = ai_image(orig, x, ai_budget)
             x["img"] = im
-    EXPLAINERS.clear(); EXPLAINERS.update(ex)
+    EXPLAINERS.clear(); EXPLAINERS.update(ex); fill_stages(ex)
     global HAS_EXPLAINED, HAS_CAST, HAS_TRENDS, HAS_NEWS
     # 03.12: раздел «Explained» — только если есть пояснения не-новости и не-тренды (после чистки сайта их нет)
     HAS_EXPLAINED = any(x.get("manual") and not x.get("news") and not x.get("trend") for x in ex.values())
@@ -6054,6 +6168,8 @@ def build_site(store):
                       + ("\n## Explainers\n\n" + _ll(_expl) if _expl else ""))
     except Exception as e:
         log(f"llms.txt: {e}")
+    w("random.json", json.dumps(sorted(k for k, v in ex.items() if v.get("manual") and v.get("trend") and not v.get("live")
+                                       and not v.get("pinned") and not v.get("news") and not k.startswith("internet-trends-this-week"))))
     w("robots.txt", ai_block + f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\n"
       + (f"Sitemap: {SITE_URL}/sitemap-news.xml\n" if HAS_NEWS else ""))      # 03.12: новостей нет — новостная карта не нужна
     # темы для сборщика на ноутбуке владельца: свежие тренды за сутки (он раскапывает их «растущие запросы» в Google Trends)
