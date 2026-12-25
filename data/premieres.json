@@ -1,24 +1,7 @@
 {
- "made": "2026-12-24T20:02:41+00:00",
+ "made": "2026-12-25T08:17:32+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-24",
-   "show": "Emily in Paris",
-   "season": 6,
-   "new_series": false,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Romance"
-   ],
-   "network": "Netflix",
-   "premiered": "2020-10-02",
-   "summary": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
-   "url": "https://www.tvmaze.com/shows/41632/emily-in-paris",
-   "official": "https://www.netflix.com/title/81037371"
-  },
   {
    "date": "2026-12-25",
    "show": "Harry Potter",
@@ -1019,6 +1002,60 @@
    "summary": "In this Paramount+ Canadian Original, a crew of party-loving housemates settle into a Kelowna lake house for an unforgettable, unfiltered summer filled with drama, hookups, and laugh-out-loud chaos.",
    "url": "https://www.tvmaze.com/shows/83948/canada-shore",
    "official": "https://www.paramountplus.com/ca/shows/canada-shore/"
+  },
+  {
+   "date": "2027-01-08",
+   "show": "Dad's House",
+   "season": 1,
+   "new_series": true,
+   "type": "Animation",
+   "genres": [
+    "Comedy"
+   ],
+   "network": "Netflix",
+   "premiered": "2027-01-08",
+   "summary": "In small-town suburban Australia, thirteen year old child of divorce, Sean, spends every second weekend with his laidback, but well meaning dad, Ian. Cramming quality dad-time into a single weekend is already a tall order - but Ian has a remarkable gift for making it so much harder than it needs to be. ",
+   "url": "https://www.tvmaze.com/shows/91635/dads-house",
+   "official": null
+  },
+  {
+   "date": "2027-01-08",
+   "show": "Kaleb Off The Farm",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "Prime Video",
+   "premiered": "2027-01-08",
+   "summary": "Clarkson's Farm breakout star Kaleb Cooper is going solo in a brand-new series—swapping Chipping Norton for the Australian outback.Kaleb Off The Farm follows the farming contractor on his first-ever solo trip abroad, and his first time on a plane, as he heads Down Under with dreams of striking it rich in Australian farming. But first he'll need to conquer wheat fields the size of small countries, ",
+   "url": "https://www.tvmaze.com/shows/95427/kaleb-off-the-farm",
+   "official": null
+  },
+  {
+   "date": "2027-01-08",
+   "show": "RuPaul's Drag Race",
+   "season": 19,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "MTV",
+   "premiered": "2009-02-02",
+   "summary": "RuPaul's Drag Race is a Primetime Emmy Award winning American reality competition television series, hosted by five time Emmy Award Winning Host and international Drag superstar RuPaul. The show features drag queen contestants competing in weekly challenges such as photo shoots, comedy performances and stomping the runway in the hopes of avoiding the bottom two - where they will have to lip sync f",
+   "url": "https://www.tvmaze.com/shows/1526/rupauls-drag-race",
+   "official": "https://www.mtv.com/shows/rupauls-drag-race"
+  },
+  {
+   "date": "2027-01-08",
+   "show": "RuPaul's Drag Race: Untucked!",
+   "season": 19,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "MTV",
+   "premiered": "2009-02-02",
+   "summary": "Get all the behind-the-scenes drama, tears and laughter of RuPaul's Drag Race as the queens anxiously await their fates backstage every week after the runway critiques.",
+   "url": "https://www.tvmaze.com/shows/8963/rupauls-drag-race-untucked",
+   "official": "https://www.mtv.com/shows/rupauls-drag-race-untucked"
   }
  ]
 }
