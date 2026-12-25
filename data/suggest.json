@@ -30077,7 +30077,7 @@
   ]
  },
  "what-is-the-lollipop-ghost-in-gilla": {
-  "time": "2026-12-24T14:40:23+00:00",
+  "time": "2026-12-25T14:48:21+00:00",
   "query": "what is the lollipop ghost in gilla",
   "in_suggest": true,
   "suggest": {
@@ -30129,6 +30129,10 @@
    ],
    [
     "2026-12-24",
+    true
+   ],
+   [
+    "2026-12-25",
     true
    ]
   ]
@@ -30205,7 +30209,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-23": {
-  "time": "2026-12-24T14:40:20+00:00",
+  "time": "2026-12-25T14:48:18+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -30232,17 +30236,19 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "what-is-the-abeto-christmas-tree": {
-  "time": "2026-12-24T14:40:22+00:00",
+  "time": "2026-12-25T14:48:20+00:00",
   "query": "what is the abeto christmas tree",
   "in_suggest": true,
   "suggest": {
-   "abeto virtual christmas tree": [
-    "abeto virtual christmas tree"
-   ],
+   "abeto virtual christmas tree": [],
    "what is abeto virtual christmas tree": [],
    "what is the abeto christmas tree": [
     "what is the abeto christmas tree",
@@ -30256,13 +30262,13 @@
     "abeto christmas tree",
     "abeto christmas tree app",
     "abeto christmas tree link",
-    "abeto christmas tree instagram",
-    "abeto christmas tree gift",
     "abeto christmas tree website",
     "abeto christmas tree code",
+    "abeto christmas tree gift",
     "abeto christmas tree login",
-    "abeto christmas tree reddit",
-    "abeto christmas tree ai"
+    "abeto christmas tree message",
+    "abeto christmas tree access code",
+    "abeto christmas tree explained"
    ]
   },
   "history": [
@@ -30273,25 +30279,29 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "why-are-people-saying-merry-chrysler": {
-  "time": "2026-12-24T14:40:25+00:00",
+  "time": "2026-12-25T14:48:22+00:00",
   "query": "why are people saying merry chrysler",
   "in_suggest": true,
   "suggest": {
    "merry chrysler": [
     "merry chrysler",
     "merry chrysler meme",
+    "merry chrysler meaning",
     "merry chrysler vine",
     "merry chrysler gif",
-    "merry chrysler meaning",
     "merry chrysler video",
     "merry chrysler girl",
-    "merry chrysler happy honda days",
-    "merry chrysler sweater",
-    "merry chrysler shirt"
+    "merry chrysler origin",
+    "merry chrysler movie",
+    "merry chrysler meme gif"
    ],
    "what is merry chrysler": [
     "what is merry chrysler from",
@@ -30322,6 +30332,10 @@
    ],
    [
     "2026-12-24",
+    true
+   ],
+   [
+    "2026-12-25",
     true
    ]
   ]
