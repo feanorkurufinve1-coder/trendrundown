@@ -1,5 +1,5 @@
 {
- "made": "2026-12-25T08:17:32+00:00",
+ "made": "2026-12-25T20:19:27+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -237,6 +237,21 @@
    "summary": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.",
    "url": "https://www.tvmaze.com/shows/80841/the-later-daters",
    "official": "https://www.netflix.com/title/81665880"
+  },
+  {
+   "date": "2026-12-31",
+   "show": "Abilene",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama"
+   ],
+   "network": "Great American Pure Flix",
+   "premiered": "2026-12-31",
+   "summary": "Abilene follows Abby Morgan, a young woman looking to start over who finds herself stranded in the quiet, weathered town of Fair Haven, Ohio. What begins as a temporary stop becomes something more when Abby is offered work — and a place to stay — at a family-owned cider mill. As Abby forms unexpected bonds with the Wagner family — each navigating their own lives — she is confronted by realities of",
+   "url": "https://www.tvmaze.com/shows/96757/abilene",
+   "official": "https://www.greatamericanfamily.com/movie/abilene/"
   },
   {
    "date": "2026-12-31",
