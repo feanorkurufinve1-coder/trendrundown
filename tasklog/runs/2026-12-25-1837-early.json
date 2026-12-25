@@ -1,0 +1,82 @@
+{
+ "time": "2026-12-25T18:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {
+   "subject": "viral interabled couple",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пара с инвалидностью — личная жизнь частных лиц"
+  },
+  {
+   "subject": "viral cinnamon roll hack with heavy cream",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кулинарный лайфхак 2023 года, бытовое"
+  },
+  {
+   "subject": "what is the international emergency signal for distress",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "жест Signal for Help 2020 г., нового вирусного случая нет; тема безопасности"
+  },
+  {
+   "subject": "its me jessica / curious george died / keys keys keys / clapped / fortnite infinite и др.",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "радар тот же, что в вечернем запуске (13:41 UTC), новых подсказок нет; kym_new пуст"
+  },
+  {
+   "subject": "question_groups (emma heming willis, star wars, verrazano, winco, jake paul ksi …)",
+   "from": "question_groups",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "люди, бытовое, новости — не интернет-тренды"
+  },
+  {
+   "subject": "Santa Mouse «I will read the book now» sound",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "звук из чтения книги первой леди 08.12 — политика; BuzzFeed и Yahoo уже написали"
+  },
+  {
+   "subject": "Last Christmas X Phat dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: 3 автора за неделю, в архиве"
+  },
+  {
+   "subject": "mom canceling Christmas video",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "вирусное видео частных лиц"
+  },
+  {
+   "subject": "Merry Chrysler (дополнение)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "новых фактов нет, страницу не трогал"
+  }
+ ],
+ "today": [
+  "jingle bells singing cat",
+  "abeto christmas tree",
+  "gojo filter",
+  "2027 bird meme",
+  "wish for 2027",
+  "2027 is the new 2017",
+  "under arrest dance",
+  "merry chrysler",
+  "february 2027 perfect month",
+  "lalala pipipi"
+ ]
+}
