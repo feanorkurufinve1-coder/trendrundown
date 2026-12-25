@@ -1,0 +1,132 @@
+{
+ "time": "2026-12-25T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {
+   "subject": "viral interabled couple",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "пара с инвалидностью — личная жизнь и здоровье частных лиц, не пишем"
+  },
+  {
+   "subject": "viral cinnamon roll hack with heavy cream",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "кулинарный лайфхак 2023 года, ожил к Рождеству; бытовое, не мем"
+  },
+  {
+   "subject": "what is the international emergency signal for distress / viral distress hand signal",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "жест Signal for Help 2020 г., СМИ разбирали с 2021; нового вирусного случая не нашёл; тема безопасности"
+  },
+  {
+   "subject": "nick cannon / solstice / timberlake / marvel / futures league / farm bill / norad / clint eastwood / zverev / festivus / qled",
+   "from": "stories:medium",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "люди из новостей, сезонное, спорт, политика, бытовое"
+  },
+  {
+   "subject": "goodbye to fortnite infinite",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "наша why-are-people-saying-fortnite-is-ending уже объясняет Infinite и волну «goodbye Fortnite»; нового повода 23–25.12 не нашёл"
+  },
+  {
+   "subject": "its me jessica",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "есть только «Jessica trend» (родительский приём, апрель 2026, KYM); связи с фразой «it's me Jessica» не видно"
+  },
+  {
+   "subject": "curious george died",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "в поиске только старая смерть обезьяны George из TikTok (2023) и шутки; нового слуха не видно"
+  },
+  {
+   "subject": "will howard phil / chick fil a / clapped / sydney sweeney / ed sheeran / buon natale / feliz natal / ezhuthachan / keys keys keys",
+   "from": "early",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "те же ранние тренды без новых подсказок; спорт, бренды, люди, праздничные переводы"
+  },
+  {
+   "subject": "what is the fastest man alive trained you for 1000 days",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "одна подсказка YouTube; в поиске только старые «1000 дней One Punch Man», формат не найден"
+  },
+  {
+   "subject": "why is everyone saying colorway",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "unclear",
+   "note": "одна подсказка; мема не нашёл, слово из мира кроссовок"
+  },
+  {
+   "subject": "christmas adam / merry christmas on the 24th",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "шутка с библейской отсылкой (как в прошлых запусках)"
+  },
+  {
+   "subject": "what is my arcana 6 year",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "таро/эзотерика"
+  },
+  {
+   "subject": "viral rockefeller ice rink proposal / viral semi chase / viral truck chase / viral teacher rant",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "taboo",
+   "note": "видео частных лиц, погони полиции — новости"
+  },
+  {
+   "subject": "viral christmas games / tiktok christmas games",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "общие праздничные игры, одного формата нет"
+  },
+  {
+   "subject": "Jingle Bells singing cat AI trend",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "ИИ-шаблон «кот поёт Jingle Bells» (клип TikTok 06.12, 1,79 млн); KYM и СМИ нет, только сайты шаблонов; в радаре сигнала нет",
+   "slug": "what-is-the-jingle-bells-singing-cat-ai-trend"
+  },
+  {
+   "subject": "top of candidates (efficient, either, genocide, nvidia, justice …)",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "обычные слова из Mastodon с пометкой slang — мусор радара"
+  }
+ ],
+ "today": [
+  "jingle bells singing cat",
+  "abeto christmas tree",
+  "gojo filter",
+  "2027 bird meme",
+  "wish for 2027",
+  "2027 is the new 2017",
+  "under arrest dance",
+  "merry chrysler",
+  "february 2027 perfect month",
+  "lalala pipipi"
+ ]
+}
