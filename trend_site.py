@@ -4336,7 +4336,7 @@ a.xl{text-decoration:underline;text-decoration-style:dotted;text-underline-offse
 .ct td:last-child{font-style:italic;font-size:13.5px}
 .shr{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 22px;column-span:all}
 .shr button.alt{color:var(--fg);background:transparent}
-@media(max-width:600px){.shr{gap:10px}.shr button{padding:0 16px;letter-spacing:.08em;font-size:14px}}
+@media(max-width:600px){div.shr{gap:10px}div.shr button{padding:0 16px;letter-spacing:.08em;font-size:14px}}
 .st{display:inline-block;font:700 11px/1 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.12em;padding:5px 8px 4px;color:#1d1a16;background:#d9d3c4}
 .st-new{background:#a9cbe8}.st-rising{background:#b5d9a0}.st-peak{background:#f3c64b}.st-fading{background:#d2ccbf}
 .li p.li-st{margin:2px 0 8px}
