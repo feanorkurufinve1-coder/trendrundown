@@ -1,0 +1,16 @@
+{"time": "2026-12-25T10:37:00Z", "task": "early", "radar_made": "2026-12-25T10:06:13+00:00",
+ "looked_at": [
+  {"subject": "viral interabled couple", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "пара с инвалидностью — личная жизнь, не пишем"},
+  {"subject": "viral cinnamon roll hack with heavy cream", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "рецепт-лайфхак 2023 года, ожил к Рождеству; рецептов полно, ChatGPT его знает"},
+  {"subject": "why is everyone upset with doomsday / steve rogers", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "споры о сюжете фильма Avengers: Doomsday, СМИ уже пишут"},
+  {"subject": "what is my arcana 6 year", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "Virlo: тренд «аркан таро на 2027» (745 видео) — эзотерика рядом с религией, не берём"},
+  {"subject": "what is the purple like button on facebook", "from": "new_phrases", "decision": "skipped", "reason": "junk", "note": "платная функция Facebook Plus (Super Reactions), новость продукта, не мем; деньги"},
+  {"subject": "viral rockefeller ice rink proposal / viral tennis racket mom", "from": "new_phrases", "decision": "skipped", "reason": "taboo", "note": "вирусные видео частных лиц"},
+  {"subject": "will howard phil / chick fil a / clapped / curious george / fortnite infinite / jessica / sweeney / ed sheeran / buon natale", "from": "early", "decision": "skipped", "reason": "weak", "note": "те же ранние тренды без новых подсказок; kym_new пуст"},
+  {"subject": "celine dion ashes / gabriel iglesias gf / jake paul ksi / dink slang", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, личная жизнь, спорт; DINK — давнее сокращение"},
+  {"subject": "What's your wish for 2027? (TikTok)", "from": "search", "decision": "skipped", "reason": "unclear", "note": "Virlo: 195 авторов, новый; кроме строки Virlo описаний нет — поставил в «сегодня» и TikTok, страницу не писал"},
+  {"subject": "Sunshine Moonlight Good Times Boogie slideshow", "from": "search", "decision": "skipped", "reason": "weak", "note": "Virlo +2280%, 119 авторов — в подборку TikTok"},
+  {"subject": "Harry I think it's Christmas Eve / I got two boyfriends / everybody's easy except me and my bros", "from": "search", "decision": "skipped", "reason": "taboo", "note": "первый — только 24.12, уже кончился; два других — про отношения/двусмысленно"},
+  {"subject": "Abeto Christmas tree", "from": "stories:medium", "decision": "updated", "reason": "updated", "note": "212 читателей за неделю; добавил: подарки открылись 25.12, появились сайты-двойники с похожими адресами", "slug": "what-is-the-abeto-christmas-tree"}
+ ],
+ "today": ["abeto christmas tree", "gojo filter", "2027 bird meme", "wish for 2027", "2027 is the new 2017", "under arrest dance", "merry chrysler", "february 2027 perfect month", "lalala pipipi", "declaude"]}
