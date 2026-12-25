@@ -31009,5 +31009,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-goku-saves-ai-trend": {
+  "time": "2026-12-25T22:50:00+00:00",
+  "query": "what is the goku saves trend",
+  "in_suggest": false,
+  "suggest": {
+   "goku saves ai trend": [],
+   "what is goku saves ai trend": [],
+   "what is the goku saves trend": [],
+   "goku saves trend": []
+  },
+  "history": [
+   [
+    "2026-12-25",
+    false
+   ]
+  ]
  }
 }
