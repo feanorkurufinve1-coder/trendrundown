@@ -1,0 +1,12 @@
+{"time": "2026-12-25T02:37:00Z", "task": "early", "radar_made": "2026-12-25T01:45:14+00:00",
+ "looked_at": [
+  {"subject": "what is clint eastwood known for", "from": "stories:high", "decision": "skipped", "reason": "person_news", "note": "смерть реального человека — не пишем"},
+  {"subject": "nick cannon / solstice / timberlake / futures league / farm bill / school choice / zverev / amanda bynes", "from": "stories:medium", "decision": "skipped", "reason": "junk", "note": "люди, сезонное, политика, спорт"},
+  {"subject": "is the zelda movie ai", "from": "stories:medium", "decision": "skipped", "reason": "weak", "note": "вопрос о трейлере фильма; свежего вирусного фейка не нашёл, есть только старые ИИ-трейлеры"},
+  {"subject": "will howard phil / chick fil a / clapped / curious george / fortnite infinite / jessica / sweeney / keys keys keys / timberlake", "from": "early", "decision": "skipped", "reason": "weak", "note": "те же ранние тренды, что в прошлых запусках, без новых подсказок; kym_new пуст"},
+  {"subject": "viral teacher rant / viral obituary", "from": "new_phrases", "decision": "skipped", "reason": "unclear", "note": "много разных старых видео, одного нового тренда нет"},
+  {"subject": "ysl / aspca / utsa / eagles qb / emily in paris / martin short / bing crosby", "from": "question_groups", "decision": "skipped", "reason": "junk", "note": "сокращения, люди, спорт, сериалы"},
+  {"subject": "Under Arrest dance (ILLIT)", "from": "search", "decision": "written", "reason": "written", "note": "MakeTrendAI 23.12: 7,1 тыс. видео в день, +563%; радар не видит; из объяснений — только мелкий On4t (20.12)", "slug": "what-is-the-under-arrest-dance"},
+  {"subject": "Almost Almost / Can I Ride", "from": "search", "decision": "skipped", "reason": "unclear", "note": "растут в MakeTrendAI (+75–78%), но непонятно, что это за звук"}
+ ],
+ "today": ["gojo filter", "24/25/26", "norad santa tracker", "abeto christmas tree", "under arrest dance", "merry chrysler", "last christmas hoax", "doomsday you like that", "declaude", "lalala pipipi"]}
