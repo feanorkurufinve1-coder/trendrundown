@@ -30670,7 +30670,7 @@
   ]
  },
  "what-is-the-gojo-filter": {
-  "time": "2026-12-24T14:09:04+00:00",
+  "time": "2026-12-25T14:11:55+00:00",
   "query": "what is the gojo filter",
   "in_suggest": true,
   "suggest": {
@@ -30693,11 +30693,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "why-are-people-saying-he-wanna-pay-full-price": {
-  "time": "2026-12-24T14:09:05+00:00",
+  "time": "2026-12-25T14:11:57+00:00",
   "query": "why are people saying he wanna pay full price",
   "in_suggest": true,
   "suggest": {
@@ -30705,13 +30709,13 @@
     "he wanna pay full price",
     "he wanna pay full price gif",
     "he wanna pay full price full skit",
-    "he wanna pay full price meaning",
     "he wanna pay full price meme",
+    "he wanna pay full price meaning",
     "he wanna pay full price snl",
+    "he wanna pay full price youtube",
     "he wanna pay full price snl skit",
     "he wanna pay full price lyrics",
-    "he wanna pay full price song",
-    "he wanna pay full price original"
+    "he wanna pay full price song"
    ],
    "what is he wanna pay full price": [
     "what is he wanna pay full price from",
@@ -30736,6 +30740,10 @@
   "history": [
    [
     "2026-12-24",
+    true
+   ],
+   [
+    "2026-12-25",
     true
    ]
   ]
@@ -30764,6 +30772,22 @@
    [
     "2026-12-25",
     true
+   ]
+  ]
+ },
+ "what-is-the-jingle-bells-singing-cat-ai-trend": {
+  "time": "2026-12-25T14:11:56+00:00",
+  "query": "what is the jingle bells singing cat ai trend",
+  "in_suggest": false,
+  "suggest": {
+   "jingle bells singing cat ai trend": [],
+   "what is jingle bells singing cat ai trend": [],
+   "what is the jingle bells singing cat ai trend": []
+  },
+  "history": [
+   [
+    "2026-12-25",
+    false
    ]
   ]
  }
