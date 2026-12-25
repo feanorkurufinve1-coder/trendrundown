@@ -27701,7 +27701,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-24T14:54:10+00:00",
+  "time": "2026-12-25T15:01:52+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -27756,11 +27756,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-24T14:54:17+00:00",
+  "time": "2026-12-25T15:02:00+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
@@ -27807,11 +27811,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-24T14:54:23+00:00",
+  "time": "2026-12-25T15:02:06+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -27854,6 +27862,10 @@
    ],
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
@@ -28296,7 +28308,7 @@
   ]
  },
  "what-does-24-25-26-mean": {
-  "time": "2026-12-24T14:54:13+00:00",
+  "time": "2026-12-25T15:01:56+00:00",
   "query": "what does 24/25/26 mean",
   "in_suggest": true,
   "suggest": {
@@ -28361,11 +28373,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-is-the-jingle-bell-brazil-dance": {
-  "time": "2026-12-24T14:54:20+00:00",
+  "time": "2026-12-25T15:02:02+00:00",
   "query": "what is the jingle bell brazil dance",
   "in_suggest": true,
   "suggest": {
@@ -28416,11 +28432,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-is-the-rainbow-breath-trend": {
-  "time": "2026-12-24T14:54:21+00:00",
+  "time": "2026-12-25T15:02:03+00:00",
   "query": "what is the rainbow breath trend",
   "in_suggest": false,
   "suggest": {
@@ -28459,6 +28479,10 @@
    ],
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
@@ -28740,7 +28764,7 @@
   ]
  },
  "what-does-cochita-consentida-mean": {
-  "time": "2026-12-24T14:54:15+00:00",
+  "time": "2026-12-25T15:01:57+00:00",
   "query": "what does cochita consentida mean",
   "in_suggest": false,
   "suggest": {
@@ -28799,11 +28823,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "what-is-the-copy-the-monkey-challenge": {
-  "time": "2026-12-24T14:54:16+00:00",
+  "time": "2026-12-25T15:01:59+00:00",
   "query": "what is the copy the monkey challenge",
   "in_suggest": true,
   "suggest": {
@@ -28849,21 +28877,21 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "why-are-people-refunding-doomsday-tickets": {
-  "time": "2026-12-24T14:54:26+00:00",
+  "time": "2026-12-25T15:02:09+00:00",
   "query": "why are people refunding doomsday tickets",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "\"doomsday refund\" trend": [],
    "what is \"doomsday refund\" trend": [],
-   "why are people refunding doomsday tickets": [
-    "why are people refunding doomsday tickets",
-    "are nfl tickets refundable",
-    "why are disney tickets non refundable"
-   ],
+   "why are people refunding doomsday tickets": [],
    "people refunding doomsday tickets": []
   },
   "history": [
@@ -28894,6 +28922,10 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
@@ -29509,7 +29541,7 @@
   ]
  },
  "what-is-the-i-havent-done-much-this-year-trend": {
-  "time": "2026-12-24T14:54:19+00:00",
+  "time": "2026-12-25T15:02:01+00:00",
   "query": "what is the i haven't done much this year trend",
   "in_suggest": true,
   "suggest": {
@@ -29553,11 +29585,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-is-the-viral-bbc-interview": {
-  "time": "2026-12-24T14:54:24+00:00",
+  "time": "2026-12-25T15:02:08+00:00",
   "query": "what is the viral bbc interview",
   "in_suggest": true,
   "suggest": {
@@ -29596,6 +29632,10 @@
    ],
    [
     "2026-12-24",
+    true
+   ],
+   [
+    "2026-12-25",
     true
    ]
   ]
@@ -29790,7 +29830,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-20": {
-  "time": "2026-12-24T14:54:11+00:00",
+  "time": "2026-12-25T15:01:53+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -29829,11 +29869,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "is-the-talking-john-dog-meme-real": {
-  "time": "2026-12-24T14:54:12+00:00",
+  "time": "2026-12-25T15:01:55+00:00",
   "query": "is the talking john dog meme real",
   "in_suggest": true,
   "suggest": {
@@ -29876,11 +29920,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-is-the-recorder-in-the-corner-trend": {
-  "time": "2026-12-24T14:54:22+00:00",
+  "time": "2026-12-25T15:02:05+00:00",
   "query": "what is the recorder in the corner trend",
   "in_suggest": false,
   "suggest": {
@@ -29908,6 +29956,10 @@
    ],
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
