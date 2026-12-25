@@ -29984,7 +29984,7 @@
   ]
  },
  "new-slang-words-this-week": {
-  "time": "2026-12-24T07:31:49+00:00",
+  "time": "2026-12-25T07:32:47+00:00",
   "query": "what are the new slang words this week",
   "in_suggest": false,
   "suggest": {
@@ -30004,11 +30004,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "viral-ai-trends-right-now": {
-  "time": "2026-12-24T07:31:50+00:00",
+  "time": "2026-12-25T07:32:49+00:00",
   "query": "what ai trends are going viral right now",
   "in_suggest": false,
   "suggest": {
@@ -30028,6 +30032,10 @@
    ],
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
