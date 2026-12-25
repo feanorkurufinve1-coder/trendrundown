@@ -1,546 +1,280 @@
 {
- "made": "2026-12-24T18:03:50+00:00",
- "day": "2026-12-23",
+ "made": "2026-12-25T03:01:53+00:00",
+ "day": "2026-12-24",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Clint Eastwood",
-   "views": 4144898,
-   "before": 15563,
-   "ratio": 266.3,
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+   "article": "King (2026 film)",
+   "views": 536651,
+   "before": 62161,
+   "ratio": 8.6,
+   "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
   },
   {
-   "article": "Clint Eastwood filmography",
-   "views": 643320,
+   "article": "Cédric Doumbé",
+   "views": 111704,
+   "before": 25593,
+   "ratio": 4.4,
+   "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9"
+  },
+  {
+   "article": "International Space Station",
+   "views": 96676,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+   "url": "https://en.wikipedia.org/wiki/International_Space_Station"
   },
   {
-   "article": "Scott Eastwood",
-   "views": 350912,
+   "article": "Signal for Help",
+   "views": 84891,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+   "url": "https://en.wikipedia.org/wiki/Signal_for_Help"
   },
   {
-   "article": "Sondra Locke",
-   "views": 349810,
+   "article": "Cloudbuster",
+   "views": 69054,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
+   "url": "https://en.wikipedia.org/wiki/Cloudbuster"
   },
   {
-   "article": "Personal life of Clint Eastwood",
-   "views": 286401,
+   "article": "Induced demand",
+   "views": 54803,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
+   "url": "https://en.wikipedia.org/wiki/Induced_demand"
   },
   {
-   "article": "Francesca Eastwood",
-   "views": 228492,
+   "article": "Hail Mary (2026 film)",
+   "views": 48598,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
+   "url": "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29"
   },
   {
-   "article": "Frances Fisher",
-   "views": 225857,
+   "article": "Jake Paul",
+   "views": 47721,
+   "before": 10843,
+   "ratio": 4.4,
+   "url": "https://en.wikipedia.org/wiki/Jake_Paul"
+  },
+  {
+   "article": "North Pole",
+   "views": 41324,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
+   "url": "https://en.wikipedia.org/wiki/North_Pole"
   },
   {
-   "article": "Kyle Eastwood",
-   "views": 203809,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
-  },
-  {
-   "article": "Alison Eastwood",
-   "views": 188980,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alison_Eastwood"
-  },
-  {
-   "article": "Dina Eastwood",
-   "views": 173560,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dina_Eastwood"
-  },
-  {
-   "article": "Carmel-by-the-Sea, California",
-   "views": 152361,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea%2C_California"
-  },
-  {
-   "article": "HTTP",
-   "views": 119830,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/HTTP"
-  },
-  {
-   "article": "The Further Mis-Adventures of Cliff Booth",
-   "views": 117022,
-   "before": 15495,
-   "ratio": 7.6,
-   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
-  },
-  {
-   "article": "Juror No. 2",
-   "views": 114437,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Juror_No._2"
-  },
-  {
-   "article": "Dina Ruiz",
-   "views": 111431,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dina_Ruiz"
-  },
-  {
-   "article": "Unforgiven",
-   "views": 108838,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Unforgiven"
-  },
-  {
-   "article": "Gran Torino",
-   "views": 92948,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gran_Torino"
-  },
-  {
-   "article": "Cry Macho (film)",
-   "views": 88067,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cry_Macho_%28film%29"
-  },
-  {
-   "article": "Million Dollar Baby",
-   "views": 86021,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Million_Dollar_Baby"
-  },
-  {
-   "article": "The Good, the Bad and the Ugly",
-   "views": 81255,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Good%2C_the_Bad_and_the_Ugly"
-  },
-  {
-   "article": "Gordon Anderson (sculptor)",
-   "views": 75699,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Gordon_Anderson_%28sculptor%29"
-  },
-  {
-   "article": "Scott Fisher (basketball)",
-   "views": 69214,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Scott_Fisher_%28basketball%29"
-  },
-  {
-   "article": "Political life of Clint Eastwood",
-   "views": 65187,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Political_life_of_Clint_Eastwood"
-  },
-  {
-   "article": "Jacelyn Reeves",
-   "views": 64030,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jacelyn_Reeves"
-  },
-  {
-   "article": "privacy policy",
-   "views": 61089,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/privacy_policy"
-  },
-  {
-   "article": "Kelly Holmes",
-   "views": 55455,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kelly_Holmes"
-  },
-  {
-   "article": "The Mule (2018 film)",
-   "views": 55082,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Mule_%282018_film%29"
-  },
-  {
-   "article": "Dirty Harry",
-   "views": 53195,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dirty_Harry"
-  },
-  {
-   "article": "Mystic River (film)",
-   "views": 51949,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mystic_River_%28film%29"
-  },
-  {
-   "article": "The Bridges of Madison County (film)",
-   "views": 47858,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_%28film%29"
-  },
-  {
-   "article": "American Sniper",
-   "views": 47792,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/American_Sniper"
-  },
-  {
-   "article": "Libertarian Party (United States)",
-   "views": 46208,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Libertarian_Party_%28United_States%29"
-  },
-  {
-   "article": "Rawhide (TV series)",
-   "views": 46048,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rawhide_%28TV_series%29"
-  },
-  {
-   "article": "Elizabeth Debicki",
-   "views": 44855,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
-  },
-  {
-   "article": "A Fistful of Dollars",
-   "views": 44058,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A_Fistful_of_Dollars"
-  },
-  {
-   "article": "Every Which Way but Loose",
-   "views": 41540,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose"
-  },
-  {
-   "article": "The Outlaw Josey Wales",
-   "views": 38887,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Outlaw_Josey_Wales"
-  },
-  {
-   "article": "Russell Hoult",
-   "views": 38173,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Russell_Hoult"
-  },
-  {
-   "article": "Cam Crabtree",
-   "views": 37816,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cam_Crabtree"
-  },
-  {
-   "article": "Man with No Name",
-   "views": 35437,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Man_with_No_Name"
-  },
-  {
-   "article": "Anything but Ghosts",
-   "views": 34776,
-   "before": 10888,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Anything_but_Ghosts"
-  },
-  {
-   "article": "Spaghetti Western",
-   "views": 32046,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Spaghetti_Western"
-  },
-  {
-   "article": "Bam Margera",
-   "views": 31672,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Bam_Margera"
-  },
-  {
-   "article": "Play Misty for Me",
-   "views": 30307,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Play_Misty_for_Me"
-  },
-  {
-   "article": "Morgan Freeman",
-   "views": 30288,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Morgan_Freeman"
-  },
-  {
-   "article": "Clint Eastwood's speech at the 2012 Republican National Convention",
-   "views": 29790,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood%27s_speech_at_the_2012_Republican_National_Convention"
-  },
-  {
-   "article": "Richard Jewell (film)",
-   "views": 29394,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Richard_Jewell_%28film%29"
-  },
-  {
-   "article": "Festivus",
-   "views": 28982,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Festivus"
-  },
-  {
-   "article": "Richard Thomas Glyn",
-   "views": 28467,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Richard_Thomas_Glyn"
-  },
-  {
-   "article": "RJ Mitte",
-   "views": 28354,
-   "before": 8662,
+   "article": "Dada (2026 film)",
+   "views": 36755,
+   "before": 11176,
    "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/RJ_Mitte"
+   "url": "https://en.wikipedia.org/wiki/Dada_%282026_film%29"
   },
   {
-   "article": "Dirty Harry (film series)",
-   "views": 28226,
+   "article": "Hector (cloud)",
+   "views": 36110,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dirty_Harry_%28film_series%29"
+   "url": "https://en.wikipedia.org/wiki/Hector_%28cloud%29"
   },
   {
-   "article": "Brenda Lee",
-   "views": 28197,
+   "article": "Athimanoharam",
+   "views": 34761,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brenda_Lee"
+   "url": "https://en.wikipedia.org/wiki/Athimanoharam"
   },
   {
-   "article": "Lee Van Cleef",
-   "views": 28085,
+   "article": "Defense Support Program",
+   "views": 33512,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lee_Van_Cleef"
+   "url": "https://en.wikipedia.org/wiki/Defense_Support_Program"
   },
   {
-   "article": "Letters from Iwo Jima",
-   "views": 27698,
+   "article": "Siddharth Anand",
+   "views": 32770,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima"
+   "url": "https://en.wikipedia.org/wiki/Siddharth_Anand"
   },
   {
-   "article": "Chuck Norris",
-   "views": 27259,
+   "article": "Persecution of transgender people in Nazi Germany",
+   "views": 32614,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Chuck_Norris"
+   "url": "https://en.wikipedia.org/wiki/Persecution_of_transgender_people_in_Nazi_Germany"
   },
   {
-   "article": "Dollars Trilogy",
-   "views": 27151,
+   "article": "Rome, Italy",
+   "views": 32592,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dollars_Trilogy"
+   "url": "https://en.wikipedia.org/wiki/Rome%2C_Italy"
   },
   {
-   "article": "Japan and the Russo-Ukrainian war",
-   "views": 27067,
+   "article": "Paris, France",
+   "views": 31835,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Japan_and_the_Russo-Ukrainian_war"
+   "url": "https://en.wikipedia.org/wiki/Paris%2C_France"
   },
   {
-   "article": "Verity (film)",
-   "views": 26942,
+   "article": "Madrid, Spain",
+   "views": 31413,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Verity_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Madrid%2C_Spain"
   },
   {
-   "article": "Dithmarschen",
-   "views": 26882,
+   "article": "Emily in Paris",
+   "views": 28639,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dithmarschen"
+   "url": "https://en.wikipedia.org/wiki/Emily_in_Paris"
   },
   {
-   "article": "Christmas and holiday season",
-   "views": 26758,
+   "article": "Martine McCutcheon",
+   "views": 28621,
+   "before": 8429,
+   "ratio": 3.4,
+   "url": "https://en.wikipedia.org/wiki/Martine_McCutcheon"
+  },
+  {
+   "article": "Kyiv",
+   "views": 27798,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Christmas_and_holiday_season"
+   "url": "https://en.wikipedia.org/wiki/Kyiv"
   },
   {
-   "article": "Harrison Ford",
-   "views": 26158,
-   "before": 8121,
-   "ratio": 3.2,
-   "url": "https://en.wikipedia.org/wiki/Harrison_Ford"
-  },
-  {
-   "article": "Sergio Leone",
-   "views": 26088,
+   "article": "London, England",
+   "views": 27732,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sergio_Leone"
+   "url": "https://en.wikipedia.org/wiki/London%2C_England"
   },
   {
-   "article": "Hilary Swank",
-   "views": 25511,
+   "article": "Nativity (Christus)",
+   "views": 27697,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hilary_Swank"
+   "url": "https://en.wikipedia.org/wiki/Nativity_%28Christus%29"
   },
   {
-   "article": "Sheng Thao",
-   "views": 24830,
+   "article": "Kurilsk",
+   "views": 25782,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sheng_Thao"
+   "url": "https://en.wikipedia.org/wiki/Kurilsk"
   },
   {
-   "article": "Invictus (film)",
-   "views": 24770,
+   "article": "Christmas Eve",
+   "views": 25138,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Invictus_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Christmas_Eve"
   },
   {
-   "article": "Scott Caan",
-   "views": 24685,
+   "article": "Abhay Verma",
+   "views": 24961,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Scott_Caan"
+   "url": "https://en.wikipedia.org/wiki/Abhay_Verma"
   },
   {
-   "article": "Sully (film)",
-   "views": 24660,
+   "article": "Volgograd, Russia",
+   "views": 24801,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sully_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Volgograd%2C_Russia"
   },
   {
-   "article": "The Dead Pool",
-   "views": 24343,
+   "article": "Adana",
+   "views": 24101,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Dead_Pool"
+   "url": "https://en.wikipedia.org/wiki/Adana"
   },
   {
-   "article": "Richard Taylor (footballer, born 2000)",
-   "views": 22867,
+   "article": "McMurdo Station",
+   "views": 23814,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Richard_Taylor_%28footballer%2C_born_2000%29"
+   "url": "https://en.wikipedia.org/wiki/McMurdo_Station"
   },
   {
-   "article": "Sudden Impact",
-   "views": 22461,
+   "article": "Magadan, Russia",
+   "views": 23579,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sudden_Impact"
+   "url": "https://en.wikipedia.org/wiki/Magadan%2C_Russia"
   },
   {
-   "article": "Heartbreak Ridge",
-   "views": 22169,
+   "article": "Wake Island",
+   "views": 22742,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Heartbreak_Ridge"
+   "url": "https://en.wikipedia.org/wiki/Wake_Island"
   },
   {
-   "article": "Dave Chisnall",
-   "views": 21658,
+   "article": "Berlin, Germany",
+   "views": 22737,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+   "url": "https://en.wikipedia.org/wiki/Berlin%2C_Germany"
   },
   {
-   "article": "High Plains Drifter",
-   "views": 21377,
+   "article": "Athens, Greece",
+   "views": 22234,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/High_Plains_Drifter"
+   "url": "https://en.wikipedia.org/wiki/Athens%2C_Greece"
   },
   {
-   "article": "Space Cowboys",
-   "views": 21303,
+   "article": "Dubai, United Arab Emirates",
+   "views": 21992,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Space_Cowboys"
+   "url": "https://en.wikipedia.org/wiki/Dubai%2C_United_Arab_Emirates"
   },
   {
-   "article": "James Van Der Beek",
-   "views": 20778,
+   "article": "Aryan Khan",
+   "views": 21552,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Van_Der_Beek"
+   "url": "https://en.wikipedia.org/wiki/Aryan_Khan"
   },
   {
-   "article": "In the Line of Fire",
-   "views": 20746,
+   "article": "Auckland, New Zealand",
+   "views": 21341,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/In_the_Line_of_Fire"
+   "url": "https://en.wikipedia.org/wiki/Auckland%2C_New_Zealand"
   },
   {
-   "article": "For a Few Dollars More",
-   "views": 20042,
+   "article": "NORAD Tracks Santa",
+   "views": 20661,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/For_a_Few_Dollars_More"
+   "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+  },
+  {
+   "article": "Port-aux-Français",
+   "views": 20331,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Port-aux-Fran%C3%A7ais"
+  },
+  {
+   "article": "Tokyo, Japan",
+   "views": 20274,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tokyo%2C_Japan"
   }
  ]
 }
