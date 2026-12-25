@@ -1,0 +1,17 @@
+{
+ "time": "2026-12-25T22:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {"subject": "viral interabled couple", "from": "stories:high", "decision": "skipped", "reason": "taboo", "note": "личная жизнь частных лиц (пара с инвалидностью)"},
+  {"subject": "viral cinnamon roll hack with heavy cream", "from": "stories:high", "decision": "skipped", "reason": "junk", "note": "кулинарный лайфхак 2023 г., бытовое"},
+  {"subject": "what is the international emergency signal for distress", "from": "stories:high", "decision": "skipped", "reason": "late", "note": "жест Signal for Help 2020 г., нового вирусного случая нет"},
+  {"subject": "early / new_phrases (fastest man alive 1000 days, arcana 6 year, christmas adam, doomsday и др.)", "from": "early", "decision": "skipped", "reason": "weak", "note": "радар тот же (13:41 UTC), все уже разобраны в прошлых запусках; kym_new пуст"},
+  {"subject": "question_groups", "from": "question_groups", "decision": "skipped", "reason": "person_news", "note": "люди, бытовое, новости — без изменений"},
+  {"subject": "Goku saves (ИИ-ролики: Гоку SSJ4 спасает героев других аниме)", "from": "search", "decision": "written", "reason": "written", "note": "TrendHaus 23.12, тренд в X; LevelUp (исп.) 23.12, блог Atlas Cloud 25.12; KYM и крупных англ. СМИ нет", "slug": "what-is-the-goku-saves-ai-trend"},
+  {"subject": "Nene Malo Simpsons edits", "from": "search", "decision": "skipped", "reason": "unclear", "note": "TrendHaus 24.12, в поиске описаний не нашёл"},
+  {"subject": "In my hood everybody got a baby but not me / everybody's easy except me and my bros", "from": "search", "decision": "skipped", "reason": "taboo", "note": "про отношения/двусмысленно"},
+  {"subject": "Harry I think it's Christmas Eve", "from": "search", "decision": "skipped", "reason": "weak", "note": "звук одного дня (24.12), уже прошёл"}
+ ],
+ "today": ["jingle bells singing cat", "abeto christmas tree", "gojo filter", "goku saves", "2027 bird meme", "wish for 2027", "2027 is the new 2017", "under arrest dance", "merry chrysler", "lalala pipipi"]
+}
