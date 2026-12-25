@@ -4,20 +4,20 @@
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-25T11:31:52.554Z",
-   "lastDownloaded": "2026-12-25T11:32:26.216Z",
+   "lastSubmitted": "2026-12-25T18:01:49.446Z",
+   "lastDownloaded": "2026-12-25T18:01:49.897Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "150",
+     "submitted": "152",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "148",
+     "submitted": "150",
      "indexed": "0"
     }
    ]
@@ -581,7 +581,7 @@
   },
   {
    "url": "/x/what-does-huss-mean",
-   "at": "2026-12-25T12:18:35+00:00",
+   "at": "2026-12-25T18:32:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -605,7 +605,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-25T12:17:51+00:00",
+   "at": "2026-12-25T18:32:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-25T12:17:57+00:00",
+   "at": "2026-12-25T18:32:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -653,7 +653,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-25T12:17:44+00:00",
+   "at": "2026-12-25T18:32:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -869,7 +869,7 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-25T12:18:03+00:00",
+   "at": "2026-12-25T18:32:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1241,7 +1241,7 @@
   },
   {
    "url": "/x/what-is-the-ram-altman-meme",
-   "at": "2026-12-25T12:18:10+00:00",
+   "at": "2026-12-25T18:32:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1565,7 +1565,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ao3-is-back",
-   "at": "2026-12-25T12:18:22+00:00",
+   "at": "2026-12-25T18:32:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1577,7 +1577,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-25T12:17:38+00:00",
+   "at": "2026-12-25T18:32:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1589,7 +1589,7 @@
   },
   {
    "url": "/x/why-are-people-saying-dinosaurs-in-mexico",
-   "at": "2026-12-25T12:18:29+00:00",
+   "at": "2026-12-25T18:32:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1781,7 +1781,7 @@
   },
   {
    "url": "/x/why-are-people-saying-you-cant-steal-cars-in-gta-6",
-   "at": "2026-12-25T12:18:16+00:00",
+   "at": "2026-12-25T18:32:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1936,7 +1936,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-25T12:17:31+00:00",
+ "sm_at": "2026-12-25T18:31:56+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
