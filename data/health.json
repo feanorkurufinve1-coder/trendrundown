@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-25T08:35:49+00:00",
+ "checked": "2026-12-25T09:02:46+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -173,7 +173,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-11-15",
-   "at": "2026-12-25T02:50:23+00:00",
+   "at": "2026-12-25T09:02:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -257,7 +257,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-16",
-   "at": "2026-12-25T02:47:54+00:00",
+   "at": "2026-12-25T09:02:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -593,15 +593,8 @@
   },
   {
    "url": "/x/what-does-merch-mean-in-slang",
-   "at": "2026-12-25T02:47:35+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-25T09:02:00+00:00",
+   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
@@ -910,7 +903,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-gta-5-trend",
-   "at": "2026-12-25T02:47:42+00:00",
+   "at": "2026-12-25T09:02:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -922,7 +915,7 @@
   },
   {
    "url": "/x/what-is-the-google-headbop-trend",
-   "at": "2026-12-25T02:50:11+00:00",
+   "at": "2026-12-25T09:02:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1282,7 +1275,7 @@
   },
   {
    "url": "/x/what-is-the-steering-wheel-transition-trend",
-   "at": "2026-12-25T02:50:17+00:00",
+   "at": "2026-12-25T09:02:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1330,9 +1323,9 @@
   },
   {
    "url": "/x/what-is-the-under-arrest-dance",
-   "at": "2026-12-25T02:50:04+00:00",
+   "at": "2026-12-25T09:02:27+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1618,7 +1611,7 @@
   },
   {
    "url": "/x/why-are-people-saying-hulk-is-on-dooms-side",
-   "at": "2026-12-25T02:47:48+00:00",
+   "at": "2026-12-25T09:02:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1914,9 +1907,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 96,
+  "URL is unknown to Google": 94,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 26,
-  "error": 1
+  "Discovered - currently not indexed": 27,
+  "error": 2
  }
 }
