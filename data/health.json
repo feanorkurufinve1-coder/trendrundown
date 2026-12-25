@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-25T15:17:51+00:00",
+ "checked": "2026-12-25T15:50:42+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-25T09:47:21+00:00",
+   "at": "2026-12-25T15:50:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-25T09:47:27+00:00",
+   "at": "2026-12-25T15:50:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
