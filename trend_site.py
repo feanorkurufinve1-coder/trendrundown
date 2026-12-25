@@ -2686,6 +2686,42 @@ def ga_fetch(store):
         log(f"Analytics: нет доступа ({store['ga']['error'][:120]})")
 
 
+def pulse_fetch(store):
+    """25.12 (решение владельца): цифры для виджета на его телефоне — живые люди сегодня, источники, 14 дней, рекорд, сколько на сайте
+    сейчас. Каждый проход, 2 лёгких запроса. Живые = как в панели: Direct/Unassigned — только читавшие, остальные каналы — все люди."""
+    raw = os.environ.get("GSC_KEY", "").strip()
+    if not raw or not GA_PROPERTY:
+        return
+    try:
+        tok = gsc_token(json.loads(raw), "https://www.googleapis.com/auth/analytics.readonly")
+
+        def ask(kind, body):
+            req = urllib.request.Request(f"https://analyticsdata.googleapis.com/v1beta/properties/{GA_PROPERTY}:{kind}", data=json.dumps(body).encode(),
+                                         method="POST", headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=40, context=CTX) as r:
+                return json.loads(r.read().decode()).get("rows", [])
+        rows = ask("runReport", {"dateRanges": [{"startDate": "13daysAgo", "endDate": "today"}], "limit": 500,
+                                 "dimensions": [{"name": "date"}, {"name": "sessionDefaultChannelGroup"}],
+                                 "metrics": [{"name": "engagedSessions"}, {"name": "totalUsers"}]})
+        ch = {"AI Assistant": "ai", "Organic Social": "social", "Organic Search": "search", "Direct": "direct", "Unassigned": "direct"}
+        days = {}
+        for x in rows:
+            d, c = (v["value"] for v in x["dimensionValues"])
+            read, users = (int(float(v["value"])) for v in x["metricValues"])
+            k = ch.get(c, "links")
+            t = days.setdefault(d, {"live": 0, "read": 0, "ai": 0, "search": 0, "direct": 0, "social": 0, "links": 0})
+            n = read if k == "direct" else users
+            t[k] += n; t["live"] += n; t["read"] += read
+        now_ = ask("runRealtimeReport", {"metrics": [{"name": "activeUsers"}]})
+        today = to_et(datetime.now(timezone.utc))[0].strftime("%Y%m%d")
+        best = max([(t["live"], d) for d, t in days.items()] + [tuple(store.get("pulse", {}).get("record") or (0, ""))])
+        store["pulse"] = {"at": now_iso(), "day": today, "today": days.get(today) or {"live": 0, "read": 0, "ai": 0, "search": 0, "direct": 0, "social": 0, "links": 0},
+                          "now": int(now_[0]["metricValues"][0]["value"]) if now_ else 0, "record": list(best),
+                          "days": [[d, days[d]["live"]] for d in sorted(days)]}
+    except Exception as e:
+        log(f"цифры для виджета: {type(e).__name__} {str(e)[:120]}")
+
+
 def sitemap_submit(store):
     """Новые страницы → сообщаем Google, что карта сайта обновилась (официальный способ Search Console API).
     Отправляем на следующем проходе, когда новая карта уже выложена на сайт; не чаще раза в 30 минут."""
@@ -6168,6 +6204,8 @@ def build_site(store):
                       + ("\n## Explainers\n\n" + _ll(_expl) if _expl else ""))
     except Exception as e:
         log(f"llms.txt: {e}")
+    if store.get("pulse"):
+        w("pulse.json", json.dumps(store["pulse"]))          # цифры для виджета владельца
     w("random.json", json.dumps(sorted(k for k, v in ex.items() if v.get("manual") and v.get("trend") and not v.get("live")
                                        and not v.get("pinned") and not v.get("news") and not k.startswith("internet-trends-this-week"))))
     w("robots.txt", ai_block + f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\n"
@@ -7097,6 +7135,7 @@ def run_once():
         ga_fetch(store)
     except Exception as e:
         log(f"Analytics: ошибка {e}")
+    pulse_fetch(store)
     try:
         gn = google_titles(store)
         if gn:
