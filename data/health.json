@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-25T01:47:06+00:00",
+ "checked": "2026-12-25T02:34:05+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -137,7 +137,7 @@
   },
   {
    "url": "/x/biggest-internet-trends-of-2026",
-   "at": "2026-12-24T20:19:04+00:00",
+   "at": "2026-12-25T02:33:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -161,7 +161,7 @@
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
-   "at": "2026-12-24T20:19:16+00:00",
+   "at": "2026-12-25T02:33:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -233,7 +233,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-09",
-   "at": "2026-12-24T20:19:29+00:00",
+   "at": "2026-12-25T02:34:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -365,7 +365,7 @@
   },
   {
    "url": "/x/most-viral-moments-of-2026",
-   "at": "2026-12-24T20:19:10+00:00",
+   "at": "2026-12-25T02:33:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -893,9 +893,9 @@
   },
   {
    "url": "/x/what-is-the-gojo-filter",
-   "at": "2026-12-24T20:18:02+00:00",
+   "at": "2026-12-25T02:32:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -989,7 +989,7 @@
   },
   {
    "url": "/x/what-is-the-human-printer-trend",
-   "at": "2026-12-24T20:18:52+00:00",
+   "at": "2026-12-25T02:33:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1025,7 +1025,7 @@
   },
   {
    "url": "/x/what-is-the-i-want-a-burger-hehe-meme",
-   "at": "2026-12-24T20:19:23+00:00",
+   "at": "2026-12-25T02:33:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1097,15 +1097,15 @@
   },
   {
    "url": "/x/what-is-the-lalala-pipipi-trend",
-   "at": "2026-12-24T20:18:58+00:00",
+   "at": "2026-12-25T02:33:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
    "lastCrawlTime": "2026-12-24T16:16:26Z",
-   "googleCanonical": null,
-   "userCanonical": null
+   "googleCanonical": "https://trendrundown.com/x/what-is-the-lalala-pipipi-trend",
+   "userCanonical": "https://trendrundown.com/x/what-is-the-lalala-pipipi-trend"
   },
   {
    "url": "/x/what-is-the-leaving-my-old-self-in-2026-trend",
@@ -1193,7 +1193,7 @@
   },
   {
    "url": "/x/what-is-the-please-stop-asking-santa-trend",
-   "at": "2026-12-24T20:18:39+00:00",
+   "at": "2026-12-25T02:33:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1313,7 +1313,7 @@
   },
   {
    "url": "/x/what-is-the-tell-me-baby-do-you-recognize-me-trend",
-   "at": "2026-12-24T20:18:33+00:00",
+   "at": "2026-12-25T02:33:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1421,7 +1421,7 @@
   },
   {
    "url": "/x/what-was-general-grant-doing-on-the-thermostat",
-   "at": "2026-12-24T20:18:27+00:00",
+   "at": "2026-12-25T02:33:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1601,9 +1601,9 @@
   },
   {
    "url": "/x/why-are-people-saying-he-wanna-pay-full-price",
-   "at": "2026-12-24T20:18:08+00:00",
+   "at": "2026-12-25T02:32:43+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1673,7 +1673,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-24T20:18:15+00:00",
+   "at": "2026-12-25T02:32:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1709,7 +1709,7 @@
   },
   {
    "url": "/x/why-are-people-saying-robert-pattinson-is-gen-z",
-   "at": "2026-12-24T20:18:45+00:00",
+   "at": "2026-12-25T02:33:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1865,7 +1865,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-this-is-the-last-christmas",
-   "at": "2026-12-24T20:18:21+00:00",
+   "at": "2026-12-25T02:32:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1909,8 +1909,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 105,
+  "URL is unknown to Google": 107,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 17
+  "Discovered - currently not indexed": 15
  }
 }
