@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-25T16:03:52+00:00",
+ "checked": "2026-12-25T16:26:47+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1469,7 +1469,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-25T10:17:06+00:00",
+   "at": "2026-12-25T16:26:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
