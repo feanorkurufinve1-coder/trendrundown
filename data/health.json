@@ -41,7 +41,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-25T01:33:31+00:00",
+   "at": "2026-12-25T07:48:10+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-25T01:32:53+00:00",
+   "at": "2026-12-25T07:47:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -113,7 +113,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-25T01:32:59+00:00",
+   "at": "2026-12-25T07:47:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -125,7 +125,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-25T01:33:25+00:00",
+   "at": "2026-12-25T07:48:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -545,7 +545,7 @@
   },
   {
    "url": "/x/what-does-24-25-26-mean",
-   "at": "2026-12-25T01:33:44+00:00",
+   "at": "2026-12-25T07:48:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1066,9 +1066,9 @@
   },
   {
    "url": "/x/what-is-the-jingle-bell-brazil-dance",
-   "at": "2026-12-25T01:33:50+00:00",
+   "at": "2026-12-25T07:48:30+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1162,7 +1162,7 @@
   },
   {
    "url": "/x/what-is-the-panem-today-panem-tomorrow-trend",
-   "at": "2026-12-25T01:33:06+00:00",
+   "at": "2026-12-25T07:47:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1198,7 +1198,7 @@
   },
   {
    "url": "/x/what-is-the-rainbow-breath-trend",
-   "at": "2026-12-25T01:33:57+00:00",
+   "at": "2026-12-25T07:48:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1246,7 +1246,7 @@
   },
   {
    "url": "/x/what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme",
-   "at": "2026-12-25T01:33:19+00:00",
+   "at": "2026-12-25T07:47:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1474,7 +1474,7 @@
   },
   {
    "url": "/x/when-is-quitters-day-2027",
-   "at": "2026-12-25T01:32:28+00:00",
+   "at": "2026-12-25T07:47:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1486,7 +1486,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-25T01:33:38+00:00",
+   "at": "2026-12-25T07:48:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1522,9 +1522,9 @@
   },
   {
    "url": "/x/why-are-people-saying-2027-is-the-new-2017",
-   "at": "2026-12-25T01:32:34+00:00",
+   "at": "2026-12-25T07:47:14+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1798,7 +1798,7 @@
   },
   {
    "url": "/x/why-is-2027-the-year-of-the-goat",
-   "at": "2026-12-25T01:32:40+00:00",
+   "at": "2026-12-25T07:47:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1834,9 +1834,9 @@
   },
   {
    "url": "/x/why-is-everyone-joking-about-the-super-bowl-on-valentines-day",
-   "at": "2026-12-25T01:32:47+00:00",
+   "at": "2026-12-25T07:47:27+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1894,7 +1894,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-lobster-salad",
-   "at": "2026-12-25T01:33:12+00:00",
+   "at": "2026-12-25T07:47:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1914,9 +1914,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 102,
+  "URL is unknown to Google": 99,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 20,
+  "Discovered - currently not indexed": 23,
   "error": 1
  }
 }
