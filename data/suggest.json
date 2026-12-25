@@ -30411,7 +30411,7 @@
   ]
  },
  "is-february-2027-a-perfect-month": {
-  "time": "2026-12-24T13:07:28+00:00",
+  "time": "2026-12-25T13:17:02+00:00",
   "query": "is february 2027 a perfect month",
   "in_suggest": true,
   "suggest": {
@@ -30439,11 +30439,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-is-the-2027-bird-meme": {
-  "time": "2026-12-24T13:07:30+00:00",
+  "time": "2026-12-25T13:17:03+00:00",
   "query": "what is the 2027 bird meme",
   "in_suggest": true,
   "suggest": {
@@ -30475,11 +30479,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "what-song-should-you-play-at-midnight-on-new-years-eve": {
-  "time": "2026-12-24T13:07:31+00:00",
+  "time": "2026-12-25T13:17:04+00:00",
   "query": "what song should you play at midnight on new year's eve",
   "in_suggest": false,
   "suggest": {
@@ -30497,11 +30505,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "when-is-quitters-day-2027": {
-  "time": "2026-12-24T13:07:32+00:00",
+  "time": "2026-12-25T13:17:05+00:00",
   "query": "when is quitter's day 2027",
   "in_suggest": true,
   "suggest": {
@@ -30516,11 +30528,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "why-are-people-saying-2027-is-the-new-2017": {
-  "time": "2026-12-24T13:07:34+00:00",
+  "time": "2026-12-25T13:17:06+00:00",
   "query": "why are people saying 2027 is the new 2017",
   "in_suggest": false,
   "suggest": {
@@ -30541,11 +30557,15 @@
    [
     "2026-12-24",
     false
+   ],
+   [
+    "2026-12-25",
+    false
    ]
   ]
  },
  "why-is-2027-the-year-of-the-goat": {
-  "time": "2026-12-24T13:07:35+00:00",
+  "time": "2026-12-25T13:17:08+00:00",
   "query": "why is 2027 the year of the goat",
   "in_suggest": true,
   "suggest": {
@@ -30599,11 +30619,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "why-is-everyone-joking-about-the-super-bowl-on-valentines-day": {
-  "time": "2026-12-24T13:07:36+00:00",
+  "time": "2026-12-25T13:17:09+00:00",
   "query": "why is everyone joking about the super bowl on valentine's day",
   "in_suggest": false,
   "suggest": {
@@ -30637,6 +30661,10 @@
   "history": [
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
