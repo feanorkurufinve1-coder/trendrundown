@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-25T11:18:04+00:00",
+   "at": "2026-12-25T17:20:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -377,7 +377,7 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-25T11:19:07+00:00",
+   "at": "2026-12-25T17:22:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,7 +425,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-25T11:18:10+00:00",
+   "at": "2026-12-25T17:21:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -497,7 +497,7 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-25T11:18:16+00:00",
+   "at": "2026-12-25T17:21:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -509,7 +509,7 @@
   },
   {
    "url": "/x/what-are-the-spotify-wrapped-2026-memes",
-   "at": "2026-12-25T11:18:23+00:00",
+   "at": "2026-12-25T17:21:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -533,7 +533,7 @@
   },
   {
    "url": "/x/what-did-americans-google-most-in-2026",
-   "at": "2026-12-25T11:18:29+00:00",
+   "at": "2026-12-25T17:21:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -629,7 +629,7 @@
   },
   {
    "url": "/x/what-does-pord-mean",
-   "at": "2026-12-25T11:17:26+00:00",
+   "at": "2026-12-25T17:20:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -677,7 +677,7 @@
   },
   {
    "url": "/x/what-is-happening-on-tiktok-january-14-2027",
-   "at": "2026-12-25T11:17:51+00:00",
+   "at": "2026-12-25T17:20:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/what-is-the-12-grapes-under-the-table-trend",
-   "at": "2026-12-25T11:18:35+00:00",
+   "at": "2026-12-25T17:21:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -749,7 +749,7 @@
   },
   {
    "url": "/x/what-is-the-2027-vision-board-trend",
-   "at": "2026-12-25T11:18:42+00:00",
+   "at": "2026-12-25T17:21:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -773,7 +773,7 @@
   },
   {
    "url": "/x/what-is-the-ai-saberspark-meme",
-   "at": "2026-12-25T11:17:38+00:00",
+   "at": "2026-12-25T17:20:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -785,9 +785,9 @@
   },
   {
    "url": "/x/what-is-the-avril-lavigne-slow-motion-trend",
-   "at": "2026-12-25T11:18:54+00:00",
+   "at": "2026-12-25T17:21:47+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -905,9 +905,9 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2026-12-25T11:17:45+00:00",
+   "at": "2026-12-25T17:20:36+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -941,9 +941,9 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2026-12-25T11:17:57+00:00",
+   "at": "2026-12-25T17:20:49+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1146,6 +1146,18 @@
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
    "at": "2026-12-25T16:47:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-meme-of-the-year-2026",
+   "at": "2026-12-25T17:20:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1421,7 +1433,7 @@
   },
   {
    "url": "/x/what-is-third-option-theory",
-   "at": "2026-12-25T11:19:01+00:00",
+   "at": "2026-12-25T17:21:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1457,7 +1469,7 @@
   },
   {
    "url": "/x/what-will-be-trending-in-2027",
-   "at": "2026-12-25T11:18:48+00:00",
+   "at": "2026-12-25T17:21:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1745,7 +1757,7 @@
   },
   {
    "url": "/x/why-are-people-saying-the-internet-is-going-to-go-down",
-   "at": "2026-12-25T11:17:32+00:00",
+   "at": "2026-12-25T17:20:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1933,8 +1945,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 102,
+  "URL is unknown to Google": 104,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 22
+  "Discovered - currently not indexed": 21
  }
 }
