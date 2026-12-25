@@ -5594,33 +5594,33 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-24T09:17:15+00:00",
+  "time": "2026-12-25T09:33:35+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
+    "uncle buck",
     "unc football",
     "uncommon goods",
-    "uncle buck",
     "uncanny valley",
-    "uncle giuseppe's",
+    "uncle buck cast",
     "uncrustables",
-    "unclaimed money",
     "unc",
+    "uncle giuseppe",
     "uncut gems",
-    "unclaimed property"
+    "unclaimed money"
    ],
    "what is unc": [
     "what is uncured ham",
-    "what is uncanny valley",
     "what is uncured bacon",
+    "what is uncanny valley",
     "what is unc",
     "what is unconditional love",
     "what is uncured pepperoni",
+    "what is uncured salami",
     "what is uncured meat",
     "what is unconscious bias",
-    "what is unclaimed property",
-    "what is uncle tom's cabin about"
+    "what is unclaimed property"
    ],
    "what does unc mean": [
     "what does unc mean",
@@ -5636,10 +5636,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-11",
-    true
-   ],
    [
     "2026-12-12",
     true
@@ -5690,6 +5686,10 @@
    ],
    [
     "2026-12-24",
+    true
+   ],
+   [
+    "2026-12-25",
     true
    ]
   ]
@@ -30291,7 +30291,7 @@
   ]
  },
  "trending-instagram-reels-right-now": {
-  "time": "2026-12-24T09:19:27+00:00",
+  "time": "2026-12-25T09:33:32+00:00",
   "query": "what's trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -30346,11 +30346,15 @@
    [
     "2026-12-24",
     true
+   ],
+   [
+    "2026-12-25",
+    true
    ]
   ]
  },
  "viral-challenges-right-now": {
-  "time": "2026-12-24T09:19:28+00:00",
+  "time": "2026-12-25T09:33:34+00:00",
   "query": "what challenges are going viral right now",
   "in_suggest": false,
   "suggest": {
@@ -30362,6 +30366,10 @@
   "history": [
    [
     "2026-12-24",
+    false
+   ],
+   [
+    "2026-12-25",
     false
    ]
   ]
