@@ -1,0 +1,30 @@
+# Большой разбор посетителей (26.12): подробные цифры Google Analytics. Запускается только вручную.
+# Только чтение: сайт не меняет, в репозиторий ничего не пишет. Результат лежит в файлах запуска 1 день.
+name: Audience report
+on:
+  workflow_dispatch:
+    inputs:
+      end:
+        description: "последний полный день ГГГГ-ММ-ДД (пусто = вчера по Нью-Йорку)"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install pillow certifi cryptography
+      - env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
+          END: ${{ github.event.inputs.end }}
+        run: python tools/stats/audience.py audience.json "$END"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audience
+          path: audience.json
+          retention-days: 1
