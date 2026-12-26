@@ -5272,12 +5272,18 @@ def build_index(store):
                     + "</a>")
         li = 0 if fresh[0].get("pinned") else next((i for i, x in enumerate(fresh[:4]) if (x.get("img") or {}).get("file")), 0)   # главной — свежую страницу с фото
         fresh = [fresh[li]] + fresh[:li] + fresh[li + 1:]
+        # 26.12: подборок стало 10 — плитками показываем 8 самых нужных (LIVE_TILES), остальные строкой ссылок под ними
+        tiles = [x for s_ in LIVE_TILES for x in lives if x["slug"] == s_]
+        tiles += [x for x in lives if x not in tiles][:max(0, 8 - len(tiles))]
+        more_l = [x for x in lives if x not in tiles]
         live_html = ('<h2 class="sec">Live now <small>updated every day</small></h2><div class="live-row">'
                      + "".join(f'<a class="live-tile" href="x/{E(x["slug"])}.html">'
                                + (pic((x.get("img") or {})["file"], "", x["subject"], lazy=False, sizes="(max-width: 700px) 100vw, 360px")
                                   if (x.get("img") or {}).get("file") else "")
                                + f'<span class="num">● Live · updated {E(fmt_et(x.get("updated") or x["made"]))}</span>'
-                               f'<b>{E(x["subject"])}</b><span class="lt-sub">{E(split_title(x["title"])[1])}</span></a>' for x in lives) + '</div>') if lives else ""
+                               f'<b>{E(x["subject"])}</b><span class="lt-sub">{E(split_title(x["title"])[1])}</span></a>' for x in tiles) + '</div>'
+                     + ('<p class="now"><b>More live lists</b> ' + " · ".join(f'<a href="x/{E(x["slug"])}.html">{E(x["subject"])}</a>' for x in more_l)
+                        + '</p>' if more_l else '')) if lives else ""
         shown = {x["slug"] for x in fresh[:7]}
         sec_html = ""
         if not any(x.get("news") for x in fresh):
@@ -5594,6 +5600,8 @@ RADAR_LAYERS = {"google": "Google search suggestions", "youtube": "YouTube searc
 
 
 SHOW_QUICK = True
+LIVE_TILES = ["whats-trending-on-tiktok-right-now", "trending-instagram-reels-right-now", "trending-tiktok-songs-right-now",
+              "trending-tiktok-dances-right-now", "new-memes-this-week", "new-years-eve-tiktok-trends"]   # порядок плиток на главной
 
 
 def quick_html(x):
