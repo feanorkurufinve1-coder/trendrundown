@@ -1,0 +1,4523 @@
+{
+ "made": "2026-12-26T21:15:08+00:00",
+ "version": "c1.6",
+ "where": "cloud",
+ "run": {
+  "started": "2026-12-26T21:13:17+00:00",
+  "minutes": 1.9,
+  "runs": 12,
+  "born": "2026-12-26T18:14:41+00:00",
+  "phrases_known": 45208,
+  "starts_known": 3897,
+  "starts_learned": 0,
+  "starts_total": 4022,
+  "google_questions": 422,
+  "google_stop": "",
+  "pages_today": 12,
+  "note": "Радар ещё запоминает, что уже было в Google: новые запросы (stories, new_phrases) заработают в полную силу через сутки после запуска; сайты-трекеры (strong) работают сразу."
+ },
+ "health": {
+  "t:meme.com": {
+   "ok": true,
+   "n": 61,
+   "note": "новых названий 4"
+  },
+  "t:trendtemplate": {
+   "ok": true,
+   "n": 19,
+   "note": "новых названий 0"
+  },
+  "knowyourmeme": {
+   "ok": true,
+   "n": 38,
+   "note": ""
+  },
+  "t:kym": {
+   "ok": true,
+   "n": 29,
+   "note": "новых названий 0"
+  },
+  "t:on4t": {
+   "ok": true,
+   "n": 13,
+   "note": "новых названий 1"
+  },
+  "news_feeds": {
+   "ok": true,
+   "n": 290,
+   "note": "новых заголовков 0"
+  },
+  "google_suggest": {
+   "ok": true,
+   "n": 392,
+   "note": "начал 392 из 392, фраз в памяти 45208 (+178), новых 0"
+  },
+  "our_pages": {
+   "ok": true,
+   "n": 135,
+   "note": "сегодня новых 12"
+  },
+  "definitions": {
+   "ok": true,
+   "n": 3,
+   "note": ""
+  },
+  "stories": {
+   "ok": true,
+   "n": 0,
+   "note": "новых подсказок нет"
+  },
+  "google_names": {
+   "ok": true,
+   "n": 15,
+   "note": "проверил названий: 15"
+  }
+ },
+ "alarm": {
+  "now": false,
+  "why_not": "",
+  "last_24h": [
+   {
+    "t": "2026-12-26T19:13:58+00:00",
+    "id": "20261226T1913",
+    "s": [
+     "SpongeBob Big Guy Pants Okay"
+    ]
+   }
+  ]
+ },
+ "strong": [],
+ "covered_rising": [
+  {
+   "subject": "jupiter incident 2011",
+   "key": "2011 incident jupiter",
+   "points": 10.0,
+   "first_seen": "2026-12-26T19:12:14+00:00",
+   "hours": 2.0,
+   "why": [
+    "новое на: Know Your Meme (new)",
+    "в Google уже спрашивают: 9 вариантов"
+   ],
+   "sites": [
+    {
+     "site": "Know Your Meme",
+     "name": "jupiter incident 2011",
+     "url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "jupiter incident 2011 meme",
+    "jupiter incident 2011 song",
+    "jupiter incident 2011 song lyrics",
+    "jupiter incident 2011 audio",
+    "what is the jupiter incident 2011 meme",
+    "what is the jupiter incident 2011 explained",
+    "what is the jupiter 2011 incident song",
+    "what is the jupiter 2011 incident on tiktok"
+   ],
+   "written_by": [],
+   "headlines": [],
+   "covered": "what-is-the-2011-jupiter-incident",
+   "in_lists": [
+    "biggest-memes-of-2026",
+    "internet-trends-this-week-2026-11-29"
+   ]
+  },
+  {
+   "subject": "new cartoon crush unlocked",
+   "key": "cartoon crush unlock",
+   "points": 6.0,
+   "first_seen": "2026-12-26T19:12:14+00:00",
+   "hours": 2.0,
+   "why": [
+    "новое на: Know Your Meme (new)"
+   ],
+   "sites": [
+    {
+     "site": "Know Your Meme",
+     "name": "new cartoon crush unlocked",
+     "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "new cartoon crush unlocked meme",
+    "new cartoon crush unlocked copypasta",
+    "new cartoon crush unlocked gif",
+    "new cartoon crush unlocked guy",
+    "new cartoon character crush unlocked",
+    "new cartoon crush"
+   ],
+   "written_by": [],
+   "headlines": [],
+   "covered": "what-is-the-ai-saberspark-meme"
+  }
+ ],
+ "gaps": [
+  {
+   "name": "Home Alone Whoopty Dance",
+   "points": 14.2,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "TrendTemplate",
+     "name": "Home Alone Whoopty Dance",
+     "url": "https://www.tiktok.com/@viral.capcut.temp1/video/7721099570528226593",
+     "stage": "peaking",
+     "note": "22 accounts and 13468 views in 24 h (TrendTemplate, CC BY 4.0)"
+    },
+    {
+     "site": "Remake the Trend",
+     "name": "Whoopty Dance Trend",
+     "url": "https://remakethetrend.com/trends/whoopty-dance-ai-trend/",
+     "stage": ""
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "Whoopty Dance",
+     "url": "https://viralaivideo.io/trends/whoopty-dance",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "home alone 3 whoopee cushion",
+    "whoopty dance tutorial",
+    "whoopty dance challenge",
+    "whoopty dance tiktok",
+    "whoopty dance gif",
+    "whoopty doo dance"
+   ],
+   "in_lists": [
+    "internet-trends-this-week-2026-12-02",
+    "internet-trends-this-week-2026-12-09",
+    "internet-trends-this-week-2026-12-13"
+   ]
+  },
+  {
+   "name": "IShowSpeed",
+   "points": 8.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "On4t",
+     "name": "IShowSpeed",
+     "url": "https://on4t.com/blog/what-is-the-ishowspeed-dance-trend-on-tiktok-how-to-do-the-china-street-duo",
+     "stage": "explained"
+    },
+    {
+     "site": "On4t",
+     "name": "IShowSpeed Dance",
+     "url": "https://on4t.com/blog/what-is-the-ishowspeed-dance-trend-on-tiktok-how-to-do-the-china-street-duo",
+     "stage": "explained"
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "IShowSpeed Chinese Dance Trend",
+     "url": "https://viralaivideo.io/trends/ishowspeed-chinese-dance",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "ishowspeed meme",
+    "ishowspeed face meme",
+    "what is the ishowspeed meme",
+    "what is the ishowspeed face meme",
+    "ishowspeed age",
+    "ishowspeed net worth"
+   ]
+  },
+  {
+   "name": "This Generation Rules the Nation Dance",
+   "points": 7.2,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "MakeTrend AI",
+     "name": "This Generation Rules the Nation Dance",
+     "url": "https://maketrendai.com/tiktok-trends",
+     "stage": "rising",
+     "note": "10.9K new videos a day, +57% vs last 7 days (MakeTrend AI)"
+    }
+   ],
+   "google": [
+    "this generation rules the nation dance trend",
+    "this generation rules the nation dance lyrics",
+    "this generation rules the nation dance song",
+    "this generation rules the nation tiktok dance",
+    "this generation rules the nation lyrics",
+    "this generation rules the nation with version meaning"
+   ],
+   "in_lists": [
+    "trending-tiktok-dances-right-now"
+   ]
+  },
+  {
+   "name": "La Noche Perfecta Lip Sync",
+   "points": 7.2,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "MakeTrend AI",
+     "name": "La Noche Perfecta Lip Sync",
+     "url": "https://maketrendai.com/tiktok-trends",
+     "stage": "rising",
+     "note": "2.1K new videos a day, +89% vs last 7 days (MakeTrend AI)"
+    }
+   ],
+   "google": [
+    "la noche perfecta lyrics in english",
+    "la noche perfecta fuerza regida lyrics english",
+    "la noche perfecta lyrics fuerza regida neton vega",
+    "la noche perfecta original",
+    "la noche perfecta lyrics english fuerza regida neton vega",
+    "la noche perfecta meaning"
+   ]
+  },
+  {
+   "name": "I got two boyfriends lip-sync",
+   "points": 7.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "I got two boyfriends lip-sync",
+     "url": "https://virlo.ai/trends/i-got-two-boyfriends-lip-sync",
+     "stage": "fresh"
+    }
+   ],
+   "google": [
+    "i got two boyfriends they know about each other they call each other bro song",
+    "i got two boyfriends they know about each other song",
+    "i got two boyfriends they know about each other lyrics",
+    "i got two boyfriends tiktok",
+    "i got two boyfriends they know about each other song tiktok",
+    "i have two boyfriends meme"
+   ]
+  },
+  {
+   "name": "Olivia La Flaca 2",
+   "points": 7.1,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "TrendTemplate",
+     "name": "Olivia La Flaca 2",
+     "url": "https://www.tiktok.com/@kareen6701/video/7722851235908373773",
+     "stage": "peaking",
+     "note": "7 accounts and 211811 views in 24 h (TrendTemplate, CC BY 4.0)"
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "Olivia La Flaca 2",
+     "url": "https://viralaivideo.io/trends/olivia-la-flaca-2",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "olivia la flaca 2 lyrics english",
+    "olivia la flaca 2 letra lyrics",
+    "olivia la flaca 2 original",
+    "olivia la flaca 2 letra",
+    "olivia la flaca 2 release date",
+    "olivia la flaca 2 cuando sale"
+   ]
+  },
+  {
+   "name": "Who's That? soft launch",
+   "points": 7.1,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "Who's That? soft launch",
+     "url": "https://virlo.ai/trends/whos-that-soft-launch",
+     "stage": "rising"
+    },
+    {
+     "site": "New Engen",
+     "name": "My Moon My Man Soft Launch",
+     "url": "https://newengen.com/insights/tiktok-trends/",
+     "stage": "weekly list"
+    }
+   ],
+   "google": [
+    "what is the meaning soft launch",
+    "what is soft launch meaning in relationship",
+    "what is soft launch on instagram",
+    "pre launch vs soft launch",
+    "soft launch vs full launch",
+    "soft launch who"
+   ]
+  },
+  {
+   "name": "Don't Put Too Much Weight on It Trend",
+   "points": 6.4,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Don't Put Too Much Weight on It Trend",
+     "url": "https://remakethetrend.com/trends/dont-put-too-much-weight-on-it-ai-trend/",
+     "stage": "new"
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "Don't Put Too Much Weight on It",
+     "url": "https://viralaivideo.io/trends/dont-put-too-much-weight-on-it",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "don't put too much weight on it meme",
+    "don t put too much weight on it meaning",
+    "don't put too much weight on it",
+    "don't put too much weight on the roof",
+    "don't put too much weight on it scottish",
+    "don t put too much weight on it wherethefookamaigonnaeputmyweight"
+   ]
+  },
+  {
+   "name": "Spin Me Round Dance",
+   "points": 6.2,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "MakeTrend AI",
+     "name": "Spin Me Round Dance",
+     "url": "https://maketrendai.com/tiktok-trends",
+     "stage": "rising",
+     "note": "1K new videos a day, +134% vs last 7 days (MakeTrend AI)"
+    }
+   ],
+   "google": [
+    "spin me round dance trend",
+    "you spin me round dance",
+    "spin me right round dance",
+    "you spin me round dance routine",
+    "spin me round this dance floor",
+    "spin me round just dance"
+   ]
+  },
+  {
+   "name": "I was just a normal girl SZA",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "I was just a normal girl SZA",
+     "url": "https://virlo.ai/trends/i-was-just-a-normal-girl-sza",
+     "stage": "rising"
+    }
+   ],
+   "google": [
+    "i was just a normal girl lyrics",
+    "i was just a normal girl sza lyrics",
+    "i was just a normal girl tiktok trend",
+    "i was just a normal girl trend",
+    "i was just a normal girl song",
+    "i was just a normal girl tiktok"
+   ]
+  },
+  {
+   "name": "Soba Que Soba Trend",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Soba Que Soba Trend",
+     "url": "https://remakethetrend.com/trends/soba-que-soba-ai-trend/",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "soba que soba lyrics",
+    "soba que soba lyrics in english",
+    "soba que soba meaning",
+    "soba que soba song",
+    "soba que soba lyrics in english translation",
+    "soba que soba song meaning"
+   ]
+  },
+  {
+   "name": "Todo Lo Fue Trend",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Todo Lo Fue Trend",
+     "url": "https://remakethetrend.com/trends/todo-lo-fue-ai-trend/",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "todo lo fue english lyrics",
+    "todo lo fue meaning",
+    "todo lo fue meaning in english",
+    "todo lo fue lenin ramirez meaning",
+    "todo lo fue lenin ramirez lyrics",
+    "todo lo fue song meaning"
+   ]
+  },
+  {
+   "name": "Hoy Todo Cambió Trend",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Hoy Todo Cambió Trend",
+     "url": "https://remakethetrend.com/trends/hoy-todo-cambio-ai-trend/",
+     "stage": ""
+    }
+   ],
+   "google": [
+    "hoy todo cambio lyrics",
+    "hoy todo cambio lyrics english",
+    "hoy todo cambio meaning",
+    "hoy todo cambio lyrics english translation",
+    "what is the song hoy todo cambio about",
+    "what does the song hoy todo cambio mean"
+   ]
+  },
+  {
+   "name": "Banquet Dance Trend",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Banquet Dance Trend",
+     "url": "https://remakethetrend.com/trends/banquet-dance-ai-trend/",
+     "stage": ""
+    }
+   ],
+   "google": [
+    "banquet dance floor",
+    "banquet dance trend",
+    "banquet dance ai",
+    "banquet dance ai generator",
+    "dance banquet ideas",
+    "dance banquet awards"
+   ]
+  },
+  {
+   "name": "Jenny Dance Trend",
+   "points": 6.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Jenny Dance Trend",
+     "url": "https://remakethetrend.com/trends/jenny-dance-ai-trend/",
+     "stage": ""
+    }
+   ],
+   "google": [
+    "jenny dance with her ghost",
+    "jenny dance studio",
+    "jenny dance song",
+    "jennie dance video",
+    "jenny's dance center",
+    "jenny's dance academy"
+   ],
+   "in_lists": [
+    "trending-tiktok-dances-right-now"
+   ]
+  },
+  {
+   "name": "Mr. and Mrs. Claus Trend",
+   "points": 6.0,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "TrendTemplate",
+     "name": "Mr And Mrs Claus AI Photo",
+     "url": "https://www.tiktok.com/@landegallinari/video/7721174123912695053",
+     "stage": "peaking",
+     "note": "18 accounts and 8166 views in 24 h (TrendTemplate, CC BY 4.0)"
+    },
+    {
+     "site": "Remake the Trend",
+     "name": "Mr. and Mrs. Claus Trend",
+     "url": "https://remakethetrend.com/trends/mr-and-mrs-claus-ai-trend/",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "mr and mrs claus costumes",
+    "mr and mrs claus hallmark movie",
+    "mr and mrs claus outfits",
+    "mr and mrs claus movie",
+    "mr and mrs claus figurines",
+    "mr and mrs claus pajamas"
+   ]
+  },
+  {
+   "name": "Sunshine Moonlight Good Times Boogie slideshow",
+   "points": 5.8,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "Sunshine Moonlight Good Times Boogie slideshow",
+     "url": "https://virlo.ai/trends/sunshine-moonlight-good-times-boogie-slideshow",
+     "stage": "fresh"
+    }
+   ],
+   "google": [
+    "sunshine moonlight good times boogie dance",
+    "sunshine moonlight good times boogie song",
+    "sunshine moonlight good times lyrics",
+    "sunshine moonlight good times boogie lyrics",
+    "sunshine moonlight good times boogie michael jackson",
+    "sunshine moonlight good times boogie shirt"
+   ],
+   "in_lists": [
+    "whats-trending-on-tiktok-right-now"
+   ]
+  },
+  {
+   "name": "Zip Up My Fly Dance",
+   "points": 5.5,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "MakeTrend AI",
+     "name": "Zip Up My Fly Dance",
+     "url": "https://maketrendai.com/tiktok-trends",
+     "stage": "rising",
+     "note": "1.2K new videos a day, +32% vs last 7 days (MakeTrend AI)"
+    }
+   ],
+   "google": [
+    "zip up your fly meaning",
+    "what is the song zip up my fly about",
+    "what is the song zip up my fly by malcolm todd about",
+    "what does zip up my fly by malcolm todd meaning",
+    "what does the song zip up my fly mean",
+    "what does zip fly mean"
+   ]
+  },
+  {
+   "name": "Gorilla",
+   "points": 5.2,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "On4t",
+     "name": "Gorilla",
+     "url": "https://on4t.com/blog/what-is-the-gorilla-dance-ai-trend-on-tiktok-how-to-make-it-from-one-photo",
+     "stage": "explained"
+    },
+    {
+     "site": "On4t",
+     "name": "Gorilla Dance",
+     "url": "https://on4t.com/blog/what-is-the-gorilla-dance-ai-trend-on-tiktok-how-to-make-it-from-one-photo",
+     "stage": "explained"
+    }
+   ],
+   "google": [
+    "what is the gorillaz song clint eastwood about",
+    "what is the gorillaz song tranz about",
+    "what is the gorillaz most popular song",
+    "what is the gorillaz song dare about",
+    "what is the gorillaz most famous song",
+    "gorillaz"
+   ]
+  },
+  {
+   "name": "Filoso de Kane Rodriguez",
+   "points": 5.1,
+   "first": "2026-12-26T18:14",
+   "sites": [
+    {
+     "site": "TrendTemplate",
+     "name": "Filoso de Kane Rodriguez",
+     "url": "https://www.tiktok.com/@user2990397784368/video/7721011326528556302",
+     "stage": "rising",
+     "note": "21 accounts and 343923 views in 24 h (TrendTemplate, CC BY 4.0)"
+    }
+   ],
+   "google": [
+    "filoso kane rodriguez lyrics",
+    "filoso kane rodriguez lyrics english",
+    "filoso kane rodriguez meaning",
+    "filoso de kane rodriguez y luis r conriquez",
+    "filoso kane rodriguez in english",
+    "filoso kane rodriguez luis r conriquez"
+   ]
+  },
+  {
+   "name": "Gocek Mini Soccer Trend",
+   "points": 5.0,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "On4t",
+     "name": "Gocek Bola Mini Soccer",
+     "url": "https://on4t.com/blog/what-is-the-gocek-bola-mini-soccer-trend-on-tiktok-how-to-make-the-dribble-video",
+     "stage": "explained"
+    },
+    {
+     "site": "Remake the Trend",
+     "name": "Gocek Mini Soccer Trend",
+     "url": "https://remakethetrend.com/trends/gocek-mini-soccer-ai-trend/",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "mini soccer goal set misco",
+    "mini soccer goal for toddlers",
+    "mini soccer goalie",
+    "what is the mini soccer game called",
+    "mini soccer go"
+   ]
+  },
+  {
+   "name": "Sini Dekat Aku Trend",
+   "points": 5.0,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Sini Dekat Aku Trend",
+     "url": "https://remakethetrend.com/trends/sini-dekat-aku-ai-trend/",
+     "stage": "new"
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "Sini Dekat Aku",
+     "url": "https://viralaivideo.io/trends/sini-dekat-aku",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "lagu sini dekat aku",
+    "lirik lagu sini dekat aku",
+    "sini sama aku aja",
+    "dekat dekat sini",
+    "aku dari sini",
+    "aku di sini"
+   ]
+  },
+  {
+   "name": "Double Exposure Portrait Trend",
+   "points": 4.8,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Double Exposure Portrait Trend",
+     "url": "https://remakethetrend.com/trends/double-exposure-portrait-ai-trend/",
+     "stage": ""
+    }
+   ],
+   "google": [
+    "double exposure portrait meme",
+    "double exposure portrait photoshop tutorial",
+    "double exposure portrait tutorial",
+    "double exposure explained",
+    "double exposure portraits 80s",
+    "double exposure portrait photography"
+   ]
+  },
+  {
+   "name": "Cat With Roses",
+   "points": 4.7,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "On4t",
+     "name": "Cat With Roses",
+     "url": "https://on4t.com/blog/what-is-the-cat-with-roses-ai-trend-on-tiktok-how-to-make-the-christmas-kitten-video",
+     "stage": "explained"
+    },
+    {
+     "site": "ViralAIVideo",
+     "name": "Cat With Roses",
+     "url": "https://viralaivideo.io/trends/cat-with-roses",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "cat with roses meme",
+    "cat with roses gif",
+    "jelly cat with roses",
+    "cat roses schedule",
+    "cat roses toxic",
+    "cat roses ferry"
+   ]
+  },
+  {
+   "name": "Harry I think it's Christmas Eve",
+   "points": 4.4,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "Harry I think it's Christmas Eve",
+     "url": "https://virlo.ai/trends/harry-i-think-its-christmas-eve",
+     "stage": "fresh"
+    }
+   ],
+   "google": [
+    "harry i think it's christmas eve song",
+    "harry i think it's christmas eve lyrics",
+    "harry i think it's christmas eve movie",
+    "harry i think it's christmas eve scene",
+    "harry i think it's christmas eve gif",
+    "harry potter i think it's christmas eve"
+   ]
+  },
+  {
+   "name": "Define Aura",
+   "points": 4.1,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Virlo",
+     "name": "Define Aura",
+     "url": "https://virlo.ai/trends/define-aura",
+     "stage": "rising"
+    }
+   ],
+   "google": [
+    "define aura meaning",
+    "define aura meme",
+    "what is define aura meaning",
+    "define aura farming",
+    "define aura slang",
+    "define aura farming slang"
+   ]
+  },
+  {
+   "name": "Last Christmas Funk Trend",
+   "points": 4.1,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Last Christmas Funk Trend",
+     "url": "https://remakethetrend.com/trends/last-christmas-funk-ai-trend/",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "last christmas funk lyrics",
+    "last christmas funk tiktok",
+    "last christmas funk song",
+    "last christmas phonk 1 hour",
+    "last christmas funk slowed",
+    "last christmas funk mp3"
+   ],
+   "in_lists": [
+    "internet-trends-this-week-2026-12-23",
+    "trending-tiktok-songs-right-now"
+   ]
+  },
+  {
+   "name": "Aprovecha Que Estoy Soltero Trend",
+   "points": 4.1,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "Remake the Trend",
+     "name": "Aprovecha Que Estoy Soltero Trend",
+     "url": "https://remakethetrend.com/trends/aprovecha-que-estoy-soltero-ai-trend/",
+     "stage": ""
+    }
+   ],
+   "google": [
+    "aprovecha que estoy soltero meaning",
+    "aprovecha que estoy soltero bad bunny.lyrics",
+    "aprovecha que estoy soltero bad bunny song",
+    "aprovecha que estoy soltero bad bunny",
+    "aprovecha que estoy soltero single",
+    "aprovecha que estoy soltero letra"
+   ]
+  },
+  {
+   "name": "DOD",
+   "points": 3.8,
+   "first": "2026-12-26T18:15",
+   "sites": [
+    {
+     "site": "On4t",
+     "name": "DOD",
+     "url": "https://on4t.com/blog/what-is-the-dod-dance-trend-on-tiktok-how-to-do-the-duo-relay-routine",
+     "stage": "explained"
+    },
+    {
+     "site": "On4t",
+     "name": "DOD Dance",
+     "url": "https://on4t.com/blog/what-is-the-dod-dance-trend-on-tiktok-how-to-do-the-duo-relay-routine",
+     "stage": "explained"
+    }
+   ],
+   "google": [
+    "dod dance tiktok",
+    "dod dance tutorial",
+    "dod dance trend",
+    "dod dance academy",
+    "dod dan"
+   ],
+   "in_lists": [
+    "trending-tiktok-dances-right-now"
+   ]
+  },
+  {
+   "name": "2027 I Am Ready",
+   "points": 3.8,
+   "first": "2026-12-26T20:19",
+   "sites": [
+    {
+     "site": "ViralAIVideo",
+     "name": "2027 I Am Ready",
+     "url": "https://viralaivideo.io/trends/2027-i-am-ready",
+     "stage": "new"
+    }
+   ],
+   "google": [
+    "2027 i am ready template",
+    "2027 i am ready capcut template",
+    "2027 i am ready capcut",
+    "2027 i am ready vn template",
+    "2027 i am ready video",
+    "2027 i am ready vn code"
+   ]
+  }
+ ],
+ "early": [],
+ "hot": [],
+ "stories": [],
+ "question_groups": [
+  {
+   "subject": "old mile high stadium",
+   "key": "mile stadium",
+   "type": "question",
+   "n": 23,
+   "new_variants": 3,
+   "breakout": 15,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "is mile high stadium a dome",
+    "how old is mile high stadium",
+    "how high is mile high stadium",
+    "when was mile high stadium built",
+    "how many seats in mile high stadium",
+    "how many people fit in mile high stadium",
+    "what is the elevation of mile high stadium",
+    "how many people does mile high stadium hold"
+   ]
+  },
+  {
+   "subject": "why is amanda seyfried",
+   "key": "amanda seyfri",
+   "type": "question",
+   "n": 20,
+   "new_variants": 14,
+   "breakout": 6,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "why is amanda seyfried",
+    "how tall is amanda seyfried",
+    "why is amanda seyfried famous",
+    "why is amanda seyfried popular",
+    "who is amanda seyfried married to",
+    "why is amanda seyfried so popular",
+    "how did amanda seyfried get famous",
+    "why is amanda seyfried influential"
+   ]
+  },
+  {
+   "subject": "manti te'o draft",
+   "key": "manti teo",
+   "type": "question",
+   "n": 19,
+   "new_variants": 1,
+   "breakout": 17,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "who is manti te'o",
+    "who catfished manti te'o",
+    "what happened to manti te'o",
+    "did manti te'o play in the nfl",
+    "did manti te'o win the heisman",
+    "manti te'o draft",
+    "manti te'o height",
+    "manti te'o scandal"
+   ]
+  },
+  {
+   "subject": "what does rsvp stand for",
+   "key": "rsvp",
+   "type": "definition",
+   "n": 13,
+   "new_variants": 12,
+   "breakout": 1,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what does rsvp stand for",
+    "what does rsvp stand for party",
+    "what does rsvp stand for slang",
+    "what does rsvp stand for again",
+    "what does rsvp stand for concert",
+    "what does rsvp stand for and mean",
+    "what does rsvp stand for in french",
+    "what does rsvp stand for in english"
+   ]
+  },
+  {
+   "subject": "chad ochocinco show",
+   "key": "chad ochocinco",
+   "type": "question",
+   "n": 13,
+   "new_variants": 2,
+   "breakout": 11,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "how tall is chad ochocinco",
+    "did chad ochocinco change his name",
+    "is chad ochocinco in the hall of fame",
+    "how many kids does chad ochocinco have",
+    "why did chad ochocinco change his name",
+    "chad ochocinco show",
+    "chad ochocinco kids",
+    "chad ochocinco teams"
+   ]
+  },
+  {
+   "subject": "chip kelly",
+   "key": "chip kelly",
+   "type": "question",
+   "n": 12,
+   "new_variants": 4,
+   "breakout": 4,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "why is chip kelly",
+    "why chip kelly failed",
+    "what is chip kelly doing today",
+    "what is chip kelly doing these days",
+    "is chip kelly coaching the bowl game",
+    "chip kelly",
+    "chip meaning",
+    "chip kelly now"
+   ]
+  },
+  {
+   "subject": "sophie cunningham booty",
+   "key": "cunningham sophi",
+   "type": "question",
+   "n": 12,
+   "new_variants": 8,
+   "breakout": 4,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "is sophie cunningham single",
+    "is sophie cunningham retired",
+    "is sophie cunningham playing",
+    "why is sophie cunningham popular",
+    "why is sophie cunningham so popular reddit",
+    "why is sophie cunningham so popular right now",
+    "why is sophie cunningham so popular with wnba fans",
+    "why is sophie cunningham so popular all of a sudden"
+   ]
+  },
+  {
+   "subject": "masked singer fish",
+   "key": "fish mask singer",
+   "type": "question",
+   "n": 12,
+   "new_variants": 2,
+   "breakout": 9,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "how does masked singer work",
+    "how does the masked singer work",
+    "who is the fish on masked singer",
+    "who is betta fish on the masked singer",
+    "new masked singer",
+    "masked singer fish",
+    "masked singer tonight",
+    "beta fish masked singer"
+   ]
+  },
+  {
+   "subject": "damar hamlin salary",
+   "key": "damar hamlin",
+   "type": "question",
+   "n": 12,
+   "new_variants": 0,
+   "breakout": 10,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "is damar hamlin good",
+    "what number is damar hamlin",
+    "is damar hamlin playing today",
+    "is damar hamlin still playing",
+    "what happened to damar hamlin on the field",
+    "damar hamlin salary",
+    "damar hamlin tattoo",
+    "damar hamlin incident"
+   ]
+  },
+  {
+   "subject": "dawson knox wife",
+   "key": "dawson knox",
+   "type": "question",
+   "n": 11,
+   "new_variants": 0,
+   "breakout": 10,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "is dawson knox playing",
+    "did dawson knox play today",
+    "what number is dawson knox",
+    "is dawson knox playing today",
+    "is dawson knox playing this week",
+    "dawson knox wife",
+    "dawson knox today",
+    "dawson knox number"
+   ]
+  },
+  {
+   "subject": "melanie collins age",
+   "key": "collin melani",
+   "type": "question",
+   "n": 10,
+   "new_variants": 0,
+   "breakout": 10,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "melanie collins age",
+    "melanie collins cbs",
+    "melanie collins hot",
+    "melanie collins feet",
+    "melanie collins bikini",
+    "melanie collins height",
+    "melanie collins spouse",
+    "melanie collins married"
+   ]
+  },
+  {
+   "subject": "what is the 5280 on the broncos helmet",
+   "key": "5280 bronco helmet",
+   "type": "question",
+   "n": 9,
+   "new_variants": 5,
+   "breakout": 2,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what is 5280 on bo nix helmet mean",
+    "what does 5280 mean on bo nix helmet",
+    "what does 5280 mean on denver helmets",
+    "what is the 5280 on the broncos helmet",
+    "what does 5280 mean on broncos helmets",
+    "what is 5280 on the denver broncos helmet",
+    "what does 5280 on the broncos helmet stand for",
+    "what does 5280 on the denver broncos helmet stand for"
+   ]
+  },
+  {
+   "subject": "hamlin buffalo bills",
+   "key": "bill buffalo hamlin",
+   "type": "question",
+   "n": 9,
+   "new_variants": 0,
+   "breakout": 4,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what is a buffalo bill",
+    "is hamlin still playing for the buffalo bills",
+    "is damar hamlin still playing for the buffalo bills",
+    "bills hamlin",
+    "hamlin buffalo",
+    "hamlin bills injury",
+    "hamlin buffalo bills",
+    "hamlin buffalo bills player"
+   ]
+  },
+  {
+   "subject": "kay adams age",
+   "key": "adam kay",
+   "type": "question",
+   "n": 8,
+   "new_variants": 0,
+   "breakout": 8,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "is kay adams married",
+    "kay adams age",
+    "kay adams face",
+    "kay adams feet",
+    "kay adams bikini",
+    "kay adams height",
+    "kay adams married",
+    "kay adams net worth"
+   ]
+  },
+  {
+   "subject": "bomb cyclone",
+   "key": "bomb cyclon",
+   "type": "question",
+   "n": 8,
+   "new_variants": 2,
+   "breakout": 5,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "bomb cyclone",
+    "bomb cyclone ct",
+    "dc bomb cyclone",
+    "maine bomb cyclone",
+    "bomb cyclone today",
+    "bomb cyclone meaning",
+    "nor easter bomb cyclone",
+    "bomb cyclone seattle 2024"
+   ]
+  },
+  {
+   "subject": "what is ghs stand for bears",
+   "key": "bear ghs",
+   "type": "definition",
+   "n": 7,
+   "new_variants": 5,
+   "breakout": 1,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what is ghs stand for bears",
+    "what does ghs mean for bears",
+    "what does ghs stand for bears",
+    "what is ghs stand for on bears jersey",
+    "what does ghs stand for chicago bears",
+    "what does ghs stand for on the bears uniform",
+    "what is the ghs stand for on the bears uniform"
+   ]
+  },
+  {
+   "subject": "what is cosseted",
+   "key": "cosset",
+   "type": "definition",
+   "n": 6,
+   "new_variants": 5,
+   "breakout": 1,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what is cosseted",
+    "cosseted definition",
+    "define cosseted definition",
+    "cosseted simple definition",
+    "definition of cosseted meaning",
+    "cosseted dictionary definition"
+   ]
+  },
+  {
+   "subject": "what does spam stand for",
+   "key": "spam",
+   "type": "definition",
+   "n": 6,
+   "new_variants": 5,
+   "breakout": 1,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what does spam stand for",
+    "what does spam stand for meat",
+    "what does spam stand for in email",
+    "what does spam stand for food slang",
+    "what does spam stand for in spam calls",
+    "what does spam stand for in computer terms"
+   ]
+  },
+  {
+   "subject": "hbo harry potter series",
+   "key": "harry hbo potter seri",
+   "type": "question",
+   "n": 6,
+   "new_variants": 0,
+   "breakout": 2,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what does hbo stand for",
+    "what is a prefect in harry potter",
+    "what is the new harry potter series about",
+    "hbo harry potter series",
+    "harry potter houses explained",
+    "review hbo harry potter series"
+   ]
+  },
+  {
+   "subject": "joe mixon college",
+   "key": "joe mixon",
+   "type": "question",
+   "n": 6,
+   "new_variants": 0,
+   "breakout": 5,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "will joe mixon be the rb1 for the seahawks",
+    "joe mixon college",
+    "joe mixon net worth",
+    "joe mixon high school",
+    "joe mixon legal issues",
+    "joe mixon career earnings"
+   ]
+  },
+  {
+   "subject": "jonnu smith age",
+   "key": "jonnu smith",
+   "type": "question",
+   "n": 6,
+   "new_variants": 0,
+   "breakout": 6,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "how old is jonnu smith",
+    "jonnu smith age",
+    "jonnu smith teams",
+    "jonnu smith college",
+    "jonnu smith contract",
+    "jonnu smith patriots"
+   ]
+  },
+  {
+   "subject": "ian and noah eagle",
+   "key": "eagl ian noah",
+   "type": "question",
+   "n": 6,
+   "new_variants": 4,
+   "breakout": 2,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "how old is noah eagle",
+    "how tall is noah eagle",
+    "are noah and ian eagle related",
+    "noah eagle dad",
+    "ian and noah eagle",
+    "ian eagle and noah eagle"
+   ]
+  },
+  {
+   "subject": "danny green rings",
+   "key": "danny green",
+   "type": "question",
+   "n": 6,
+   "new_variants": 0,
+   "breakout": 6,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "danny green rings",
+    "danny green teams",
+    "danny green college",
+    "danny green warriors",
+    "danny green championships",
+    "danny green free throw percentage"
+   ]
+  },
+  {
+   "subject": "wag meaning slang",
+   "key": "wag",
+   "type": "definition",
+   "n": 5,
+   "new_variants": 3,
+   "breakout": 2,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what does wag stand for",
+    "what does wag stand for in sports",
+    "what does wag stand for in hockey",
+    "what does wag stand for in football",
+    "wag meaning slang"
+   ]
+  },
+  {
+   "subject": "what does llc stand for",
+   "key": "llc",
+   "type": "definition",
+   "n": 5,
+   "new_variants": 4,
+   "breakout": 1,
+   "first_seen": "2026-12-26",
+   "fresh": true,
+   "examples": [
+    "what does llc stand for",
+    "what does llc stand for in spanish",
+    "what does llc stand for in property",
+    "what does llc stand for in education",
+    "what does llc stand for in a business name"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "term": "Chud Fatigue",
+   "kind": "meme",
+   "score": 8.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "сленг новый: первое определение 2026-12-01",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "ud": {
+    "n": 3,
+    "newest": "2026-12-14",
+    "oldest": "2026-12-01",
+    "up": 0,
+    "gist": "being exhausted of anti-woke chud grifters"
+   },
+   "kym": "https://knowyourmeme.com/memes/chud-fatigue"
+  },
+  {
+   "term": "Pleccative Numbers",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/pleccative-numbers"
+  },
+  {
+   "term": "One Day Little Viking",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/one-day-little-viking"
+  },
+  {
+   "term": "Jason Duval Method of Conversation",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/jason-duval-method-of-conversation"
+  },
+  {
+   "term": "O Algo Keys",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/o-algo-keys"
+  },
+  {
+   "term": "Lucia Will Appreciate This",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/lucia-will-appreciate-this"
+  },
+  {
+   "term": "Navibug \"My Friend Confessed\" Controversy",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/navibug-my-friend-confessed-controversy"
+  },
+  {
+   "term": "Merr Chismas, Everyone",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/merr-chrismas"
+  },
+  {
+   "term": "Evil Gotham Chess",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/evil-gotham-chess"
+  },
+  {
+   "term": "Folk Valley Cat",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/folk-valley-cat"
+  },
+  {
+   "term": "The Darkest Timeline",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/the-darkest-timeline"
+  },
+  {
+   "term": "Lion (Slang)",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/lion-slang"
+  },
+  {
+   "term": "Giga (Slang)",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/giga-slang"
+  },
+  {
+   "term": "MFC (Meher Fast Food Corner)",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/mfc-meher-fast-food-corner"
+  },
+  {
+   "term": "Zendaya Sandworm Dance",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/zendaya-sandworm-dance"
+  },
+  {
+   "term": "Randy Marsh Dance",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/randy-marsh-dance"
+  },
+  {
+   "term": "Diddy TV Opening Song",
+   "kind": "meme",
+   "score": 5.0,
+   "layers": [
+    "kym"
+   ],
+   "why": [
+    "этажей: 1 (kym)",
+    "есть в Know Your Meme"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [],
+   "kym": "https://knowyourmeme.com/memes/diddy-tv-opening-song"
+  },
+  {
+   "term": "null",
+   "kind": "slang",
+   "score": 4.4,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in text, on instagram"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does null mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does null mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does null mean on instagram",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "ootd",
+   "kind": "slang",
+   "score": 4.4,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in text, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does ootd mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ootd mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ootd stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "tiktok ootd trend",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "oxford study",
+   "kind": "meaning",
+   "score": 4.4,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: meme, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "tiktok oxford study meaning",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what is the oxford study meme",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "Polyester Kindness",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Lunger",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Chum",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Ebiny Scrim",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Tabomancy",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Fleece Geese",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Lisan al Gaib",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Hackpocalypse",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "LaxBro",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "Immortocrat",
+   "kind": "slang",
+   "score": 4.0,
+   "layers": [
+    "urban"
+   ],
+   "why": [
+    "этажей: 1 (urban)"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": []
+  },
+  {
+   "term": "uwu",
+   "kind": "slang",
+   "score": 3.8,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: from a girl, from a guy, in slang, in text"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "tiktok uwu dance",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does uwu mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does uwu mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does uwu mean from a girl",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does uwu mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does uwu mean from a guy",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "wlw",
+   "kind": "slang",
+   "score": 3.8,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, on tiktok, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does wlw mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wlw mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wlw mean on tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wlw mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wlw stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "tiktok wlw meaning",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "lfg",
+   "kind": "slang",
+   "score": 3.8,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in gaming, in slang, in text, in texting"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does lfg mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lfg mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lfg stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lfg stand for in texting",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lfg mean in gaming",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lfg mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "nfs",
+   "kind": "slang",
+   "score": 3.8,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, on snapchat, on tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does nfs mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nfs mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nfs mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nfs mean on tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nfs mean on snapchat",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "cnc",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, on tiktok, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does cnc stand for in slang",
+     "first": "2026-12-23",
+     "new": false
+    },
+    {
+     "q": "what does cnc stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does cnc mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does cnc stand for in machining",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does cnc mean on tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "tiktok cnc meaning",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "zzz",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in a text, in gaming, slang"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does zzz mean slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does it mean when someone says zzz",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does zzz mean on steam",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does zzz mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does zzz mean in gaming",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does zzz mean in a text",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "nnn",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in texting, meme, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "why is everyone saying nnn",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "why is everyone talking about nnn",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nnn mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nnn stand for in real estate",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nnn mean in texting",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does nnn mean in real estate",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "rls",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, on tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does rls mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does rls mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does rls mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does rls mean on tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does rls stand for in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does rls mean in text from a girl",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "lcr",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "tiktok lcr meaning",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lcr mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lcr mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lcr mean in tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does lcr mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "ugc",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in roblox, on tiktok, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "tiktok ugc meaning",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ugc stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ugc mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ugc mean in roblox",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ugc mean on tiktok",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does ugc stand for in marketing",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "fyp",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in text, meme, tiktok"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "tiktok fyp meaning",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "viral fyp meme",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does fyp mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does fyp mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does fyp stand for",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "wyf",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, on snapchat"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does wyf mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wyf mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wyf mean on snapchat",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wyf mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "jfc",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, in texting"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does jfc mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jfc mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jfc stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jfc stand for in texting",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jfc mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "wfh",
+   "kind": "slang",
+   "score": 3.1,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text, in texting"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does wfh mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wfh mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wfh stand for",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wfh mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does wfh stand for in texting",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  },
+  {
+   "term": "jsp",
+   "kind": "slang",
+   "score": 2.4,
+   "layers": [
+    "google"
+   ],
+   "why": [
+    "этажей: 1 (google)",
+    "ищут как сленг: in slang, in text"
+   ],
+   "first_seen": "2026-12-26",
+   "days_seen": 1,
+   "suggest": [
+    {
+     "q": "what does jsp mean in text",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jsp mean",
+     "first": "2026-12-26",
+     "new": false
+    },
+    {
+     "q": "what does jsp mean in slang",
+     "first": "2026-12-26",
+     "new": false
+    }
+   ]
+  }
+ ],
+ "kym_new": [],
+ "new_phrases": [],
+ "songs": {
+  "tiktok": [
+   {
+    "song": "German Flow",
+    "artist": "biz",
+    "place": 1,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Saxophones getting louder - Sped Up",
+    "artist": "AntonioVivald",
+    "place": 2,
+    "first": "2026-12-26",
+    "trend": "Closing the door prank"
+   },
+   {
+    "song": "The End Of The World - From “Avengers: Doomsday”",
+    "artist": "SIENNA SPIRO",
+    "place": 3,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Chopin Nocturne No. 2 Piano Mono",
+    "artist": "moshimo sound design",
+    "place": 4,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Rockin' Around The Christmas Tree",
+    "artist": "Brenda Lee",
+    "place": 6,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "We Wish You a Merry Christmas (cover)",
+    "artist": "neozilla",
+    "place": 7,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Christmas (Baby Please Come Home)",
+    "artist": "Darlene Love",
+    "place": 8,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Wonderful Christmastime - Edited Version / Remastered 2011",
+    "artist": "Paul McCartney",
+    "place": 9,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Merry Christmas",
+    "artist": "Vladimir Takinov",
+    "place": 10,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Twin Nem",
+    "artist": "King Von",
+    "place": 11,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "We Wish You A Merry Christmas (TikTok Version 1)",
+    "artist": "Elsa Japasal",
+    "place": 12,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "place": 13,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Elf - Main Theme",
+    "artist": "Geek Music",
+    "place": 14,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Music All Over Her Body",
+    "artist": "Finn Askew",
+    "place": 15,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Christmas",
+    "artist": "neozilla",
+    "place": 16,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "hollow.fever_ - slowed",
+    "artist": "DudePlaya",
+    "place": 17,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "My Starlight Angel",
+    "artist": "Martina Beckley",
+    "place": 18,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Breaking News",
+    "artist": "Voxie",
+    "place": 19,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Happy Xmas (War Is Over) - Ultimate Mix",
+    "artist": "John Lennon & Yoko Ono",
+    "place": 20,
+    "first": "2026-12-26"
+   }
+  ],
+  "reels": [
+   {
+    "song": "Christmas Cheer",
+    "artist": "Mandy Madison",
+    "place": 1,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Last Christmas",
+    "artist": "Wham!",
+    "place": 2,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "place": 3,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "The End Of The World (From “Avengers: Doomsday”)",
+    "artist": "SIENNA SPIRO",
+    "place": 4,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Back In Black",
+    "artist": "AC/DC",
+    "place": 5,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Me And The Devil Instrumental",
+    "artist": "Ergashov",
+    "place": 6,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Margaret (feat. Bleachers)",
+    "artist": "Lana Del Rey",
+    "place": 7,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Snowman",
+    "artist": "Sia",
+    "place": 8,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Avengers: Doomsday Theme",
+    "artist": "Vagda Music",
+    "place": 9,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Не виновен",
+    "artist": "ICEGERGERT, A-THIS 52",
+    "place": 10,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Last Christmas (Instrumental)",
+    "artist": "Wham!",
+    "place": 11,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Aura Farming",
+    "artist": "Mustafa Saboori",
+    "place": 12,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "two faced",
+    "artist": "purc",
+    "place": 13,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Kangana Tera Ni",
+    "artist": "Abeer Arora",
+    "place": 14,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "December Lights",
+    "artist": "Peaceful Reveries",
+    "place": 15,
+    "first": "2026-12-26"
+   }
+  ],
+  "newengen": [
+   {
+    "song": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "place": 1,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "DOD",
+    "artist": "JT",
+    "place": 2,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "Last Christmas",
+    "artist": "Wham!",
+    "place": 3,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "The Feeling",
+    "artist": "Steve Lacy",
+    "place": 4,
+    "first": "2026-12-26"
+   },
+   {
+    "song": "My Moon My Man",
+    "artist": "Finneas",
+    "place": 5,
+    "first": "2026-12-26"
+   }
+  ]
+ },
+ "song_questions": [],
+ "dates": [
+  {
+   "date": "2027-08-02",
+   "asked": 9,
+   "with_year": 5,
+   "new": 0,
+   "phrases": [
+    "what is happening on august 2 2027",
+    "what is happening on august 2nd 2027",
+    "will the world go dark on august 2 2027",
+    "what will happen on august 2 2027",
+    "what will happen on august 2nd 2027",
+    "will the world go dark on august 2",
+    "is the world going dark on august 2",
+    "what is happening on august 2",
+    "what will happen on august 2"
+   ],
+   "covered": "will-the-world-go-dark-on-august-2-2027"
+  },
+  {
+   "date": "2027-01-06",
+   "asked": 3,
+   "with_year": 3,
+   "new": 0,
+   "phrases": [
+    "what is happening on january 6 2027",
+    "what is happening on january 6th 2027",
+    "what will happen on january 6 2027"
+   ]
+  },
+  {
+   "date": "2027-05-26",
+   "asked": 3,
+   "with_year": 3,
+   "new": 0,
+   "phrases": [
+    "what is happening on may 26 2027",
+    "what will happen on may 26th 2027",
+    "what will happen on may 26 2027"
+   ]
+  },
+  {
+   "date": "2027-06-30",
+   "asked": 7,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "what's happening on june 30 2027",
+    "what is happening on june 30",
+    "what will happen on june 30",
+    "what is happening on june 30 in south africa",
+    "what is happening on june 30th in south africa",
+    "what is happening on june 30 in sa",
+    "what is happening on june 30 in the world"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "asked": 4,
+   "with_year": 2,
+   "new": 0,
+   "phrases": [
+    "what is happening on jan 3 2027",
+    "what is happening on january 3 2027",
+    "what is happening on january 3rd",
+    "what's happening on jan 3"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "asked": 8,
+   "with_year": 0,
+   "new": 0,
+   "phrases": [
+    "what is happening on february 26",
+    "what will happen on february 26",
+    "why is everyone talking about february 26th",
+    "why is everyone talking about feb 26",
+    "february 26 tiktok",
+    "february 26 tiktok trend",
+    "what is happening on february 26 tiktok",
+    "what is happening on february 26th"
+   ]
+  },
+  {
+   "date": "2027-04-03",
+   "asked": 4,
+   "with_year": 2,
+   "new": 0,
+   "phrases": [
+    "what is happening on april 3 2027",
+    "what is happening on april 3rd 2027",
+    "what is happening on april 3rd",
+    "what is happening on april 3"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "asked": 5,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "what is happening on january 22 2027",
+    "tiktok january 22",
+    "tiktok january 22nd",
+    "tiktok january 22 update",
+    "tiktok january 22 reddit"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "asked": 5,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "what is happening on february 14 2027",
+    "why is everyone talking about february 14",
+    "why is everyone talking about feb 14",
+    "why is everyone talking about february 14th",
+    "what is happening on february 14"
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "asked": 3,
+   "with_year": 2,
+   "new": 0,
+   "phrases": [
+    "what is happening on march 23 2027",
+    "what will happen on march 23 2027",
+    "what will happen on march 23 2178"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "asked": 2,
+   "with_year": 2,
+   "new": 0,
+   "phrases": [
+    "what is happening on january 1st 2027",
+    "what will happen on january 1 2027"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "asked": 2,
+   "with_year": 2,
+   "new": 0,
+   "phrases": [
+    "what is happening on february 6 2027",
+    "what will happen on february 6 2027"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "asked": 4,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "what is happening on may 15 2027",
+    "what is happening on may 15",
+    "what is happening on may 15th",
+    "what will happen on may 15"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "asked": 3,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "tiktok january 14 2027",
+    "tiktok jan 14",
+    "tiktok january 14"
+   ],
+   "covered": "what-is-happening-on-tiktok-january-14-2027"
+  },
+  {
+   "date": "2027-02-17",
+   "asked": 3,
+   "with_year": 1,
+   "new": 0,
+   "phrases": [
+    "what is happening on february 17 2027",
+    "what is happening on february 17",
+    "what will happen on february 17"
+   ]
+  }
+ ],
+ "sites_now": {
+  "meme.com": [
+   {
+    "name": "SpongeBob Big Guy Pants Okay",
+    "url": "https://meme.com/memes/spongebob-big-guy-pants-okay",
+    "stage": "just added",
+    "first": "2026-12-26T18:58",
+    "new": true
+   },
+   {
+    "name": "warning laughing at peoples characters is strictly forbidden",
+    "url": "https://meme.com/memes/warning-laughing-at-peoples-characters-is-strictly-forbidden",
+    "stage": "just added",
+    "first": "2026-12-26T18:58",
+    "new": true
+   },
+   {
+    "name": "Rama Duwaji, Zohran Mamdani's Wife",
+    "url": "https://meme.com/memes/rama-duwaji-zohran-mamdanis-wife",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "36-Year-Old Who Looks 17",
+    "url": "https://meme.com/memes/36-year-old-who-looks-17",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "AI-Generated Coca-Cola Christmas Ad",
+    "url": "https://meme.com/memes/ai-generated-coca-cola-christmas-ad",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "I Guess Bro\" Jonah Hill GIF",
+    "url": "https://meme.com/memes/i-guess-bro-jonah-hill-gif",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "girl with headphones",
+    "url": "https://meme.com/memes/girl-with-headphones",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "morning glory milking farm",
+    "url": "https://meme.com/memes/morning-glory-milking-farm",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "bad little red riding hood",
+    "url": "https://meme.com/memes/bad-little-red-riding-hood",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "aaa mario focus m",
+    "url": "https://meme.com/memes/aaa-mario-focus-m",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "pencil slop pencilslop",
+    "url": "https://meme.com/memes/pencil-slop-pencilslop",
+    "stage": "just added",
+    "first": "2026-12-26T19:35",
+    "new": true
+   },
+   {
+    "name": "Kevin Spencer Cerebral Palsy Wheelchair Fan Art",
+    "url": "https://meme.com/memes/kevin-spencer-cerebral-palsy-wheelchair-fan-art",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Distraught Morgan Jones",
+    "url": "https://meme.com/memes/distraught-morgan-jones",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Fat and Wearing Jeans",
+    "url": "https://meme.com/memes/fat-and-wearing-jeans",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Eat Grilled Chicken",
+    "url": "https://meme.com/memes/eat-grilled-chicken",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "khaby lame mechanism",
+    "url": "https://meme.com/memes/khaby-lame-mechanism",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "dont even trip dawg",
+    "url": "https://meme.com/memes/dont-even-trip-dawg",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "clock strikes 12 midnight arrives",
+    "url": "https://meme.com/memes/clock-strikes-12-midnight-arrives",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "ai prison sentencing take these chains off and say it again 6700 years",
+    "url": "https://meme.com/memes/ai-prison-sentencing-take-these-chains-off-and-say-it-again-6700-years",
+    "stage": "just added",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "What Is This Diddy Blud Doing on the Calculator? Is Blud Einstein?",
+    "url": "https://meme.com/memes/what-is-this-diddy-blud-doing-on-the-calculator-is-blud-einstein",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   },
+   {
+    "name": "Chinese Man Offering A Cigarette",
+    "url": "https://meme.com/memes/chinese-man-offering-a-cigarette",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   },
+   {
+    "name": "Cynthia Erivo Lost Hat Found",
+    "url": "https://meme.com/memes/cynthia-erivo-lost-hat-found-shocked-reaction",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   },
+   {
+    "name": "Iwona B. Horyn DHS Chief Security Officer",
+    "url": "https://meme.com/memes/iwona-b-horyn-dhs-chief-security-officer",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   },
+   {
+    "name": "Face Under Broken Mask Redraw Trend",
+    "url": "https://meme.com/memes/face-under-broken-mask-redraw-trend",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   },
+   {
+    "name": "heavyweight susie",
+    "url": "https://meme.com/memes/heavyweight-susie",
+    "stage": "just added",
+    "first": "2026-12-26T20:49",
+    "new": true
+   }
+  ],
+  "TrendTemplate": [
+   {
+    "name": "Fashion Show Filter",
+    "url": "https://www.tiktok.com/@user79617742993527/video/7722865970817076532",
+    "stage": "new",
+    "first": "2026-12-26T18:14",
+    "note": "31 accounts and 45919 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Goodbye 2026 Welcome 2027",
+    "url": "https://www.tiktok.com/@ofipml2/video/7722222632850050326",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "28 accounts and 1504409 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "La Bamba New York Subway",
+    "url": "https://www.tiktok.com/@capcuttemplatefinds/video/7721758079074798870",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "25 accounts and 62766 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Sitting In The Corner Playing My Recorder",
+    "url": "https://www.tiktok.com/@user2312450393252/video/7721062961640459534",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "24 accounts and 72226 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Home Alone Whoopty Dance",
+    "url": "https://www.tiktok.com/@viral.capcut.temp1/video/7721099570528226593",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "22 accounts and 13468 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Filoso de Kane Rodriguez",
+    "url": "https://www.tiktok.com/@user2990397784368/video/7721011326528556302",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "21 accounts and 343923 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Love Meter Letter",
+    "url": "https://www.tiktok.com/@tqjyddmzsh879bekc/video/7721689974201978142",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "21 accounts and 11290 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Mr And Mrs Claus AI Photo",
+    "url": "https://www.tiktok.com/@landegallinari/video/7721174123912695053",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "18 accounts and 8166 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Don Moretti Mafia Boss Dance",
+    "url": "https://www.tiktok.com/@rumahdrama4/video/7720998684040629511",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "16 accounts and 153511 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Lalala Pipipi",
+    "url": "https://www.tiktok.com/@xdwshfzqi0k/video/7722739966106733855",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "15 accounts and 187774 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Gojo Hollow Purple",
+    "url": "https://www.tiktok.com/@koieel85/video/7722575327129554209",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "13 accounts and 110036 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Obsession Google",
+    "url": "https://www.tiktok.com/@tqjyddmzsh879bekc/video/7721689974201978142",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "13 accounts and 48500 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Pimpwalk Entrance",
+    "url": "https://www.tiktok.com/@creatorllab44444444444/video/7721519475761171726",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "12 accounts and 19793 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Dolar Doblado En La Cartera",
+    "url": "https://www.tiktok.com/@sdhvd753/video/7722453726845275422",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "11 accounts and 6484 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Cat Chopping Meat Dance",
+    "url": "https://www.tiktok.com/@meowtakeover/video/7721473669922426130",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "10 accounts and 6978 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Muse Video 2",
+    "url": "https://www.tiktok.com/@christinarichards716/video/7723466190852459806",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "9 accounts and 34262 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Olivia La Flaca 2",
+    "url": "https://www.tiktok.com/@kareen6701/video/7722851235908373773",
+    "stage": "peaking",
+    "first": "2026-12-26T18:14",
+    "note": "7 accounts and 211811 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "I Want A Hamburger Pet",
+    "url": "https://www.tiktok.com/@meowtakeover/video/7721382933633731848",
+    "stage": "cooling",
+    "first": "2026-12-26T18:14",
+    "note": "5 accounts and 218754 views in 24 h (TrendTemplate, CC BY 4.0)"
+   },
+   {
+    "name": "Gocek Bola Mini Soccer",
+    "url": "https://www.tiktok.com/@boguhizq80k/video/7722685391949647112",
+    "stage": "cooling",
+    "first": "2026-12-26T18:14",
+    "note": "4 accounts and 10055 views in 24 h (TrendTemplate, CC BY 4.0)"
+   }
+  ],
+  "MakeTrend AI": [
+   {
+    "name": "This Generation Rules the Nation Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "10.9K new videos a day, +57% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "In This Town Everybody Goes Out Partying",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "4.6K new videos a day, +46% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "La Noche Perfecta Lip Sync",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "2.1K new videos a day, +89% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Jingle Bell Brazil Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "peak",
+    "first": "2026-12-26T18:14",
+    "note": "107.4K new videos a day, +6% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Can I Ride",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "7.8K new videos a day, -27% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Camden Bop Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "5.9K new videos a day, -45% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Waiter Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "2.9K new videos a day, -45% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Under Arrest Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "peak",
+    "first": "2026-12-26T18:14",
+    "note": "1.8K new videos a day, -16% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Zip Up My Fly Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "1.2K new videos a day, +32% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Spin Me Round Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "1K new videos a day, +134% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Deck the Halls Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "907 new videos a day, -87% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Bad Times",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "456 new videos a day, +36% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Snowman Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "415 new videos a day, -89% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Nicole Kidman Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "rising",
+    "first": "2026-12-26T18:14",
+    "note": "290 new videos a day, +30% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Boom Clap Confetti",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Babydoll Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "HUSS HUSS HUSS Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "La Calabaza Dance",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Dime Dime Baby",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Wassup In A Minute",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Dog Drummer",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   },
+   {
+    "name": "Bicep Heart",
+    "url": "https://maketrendai.com/tiktok-trends",
+    "stage": "past peak",
+    "first": "2026-12-26T18:14",
+    "note": "0 new videos a day, -100% vs last 7 days (MakeTrend AI)"
+   }
+  ],
+  "Know Your Meme": [
+   {
+    "name": "ai saberspark raised fist",
+    "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+    "stage": "new",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "new cartoon crush unlocked",
+    "url": "https://knowyourmeme.com/memes/new-cartoon-crush-unlocked",
+    "stage": "new",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "jupiter incident 2011",
+    "url": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+    "stage": "new",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "huss huss huss in this town everybody goes out partying except me",
+    "url": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+    "stage": "new",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "Meme",
+    "url": "https://knowyourmeme.com/memes/ai-saberspark-raised-fist",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Pleccative Numbers",
+    "url": "https://knowyourmeme.com/memes/pleccative-numbers",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Patrick Rabbit / Patryk Rabbit",
+    "url": "https://knowyourmeme.com/memes/patrick-rabbit-patryk-rabbit",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Chud Fatigue",
+    "url": "https://knowyourmeme.com/memes/chud-fatigue",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "One Day Little Viking",
+    "url": "https://knowyourmeme.com/memes/one-day-little-viking",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Jason Duval Method of Conversation",
+    "url": "https://knowyourmeme.com/memes/jason-duval-method-of-conversation",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Nick Eh 30 \"Family-Friendly\" GTA 6 Streams",
+    "url": "https://knowyourmeme.com/memes/nick-eh-30-family-friendly-gta-6-streams",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "O Algo Keys",
+    "url": "https://knowyourmeme.com/memes/o-algo-keys",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Lucia Will Appreciate This",
+    "url": "https://knowyourmeme.com/memes/lucia-will-appreciate-this",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Huss (Slang)",
+    "url": "https://knowyourmeme.com/memes/huss-slang",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Navibug \"My Friend Confessed\" Controversy",
+    "url": "https://knowyourmeme.com/memes/navibug-my-friend-confessed-controversy",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Nintendo characters in non Nintendo platforms",
+    "url": "https://knowyourmeme.com/memes/nintendo-characters-in-non-nintendo-platforms",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "To me, my X-men",
+    "url": "https://knowyourmeme.com/memes/to-me-my-x-men",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Lion (Slang)",
+    "url": "https://knowyourmeme.com/memes/lion-slang",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Giga (Slang)",
+    "url": "https://knowyourmeme.com/memes/giga-slang",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "I Want a Hamburger Please Sir a Hamburger",
+    "url": "https://knowyourmeme.com/memes/i-want-a-hamburger-please-sir-a-hamburger",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "MFC (Meher Fast Food Corner)",
+    "url": "https://knowyourmeme.com/memes/mfc-meher-fast-food-corner",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Zendaya Sandworm Dance",
+    "url": "https://knowyourmeme.com/memes/zendaya-sandworm-dance",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "DOOMCAT",
+    "url": "https://knowyourmeme.com/memes/doomcat",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Randy Marsh Dance",
+    "url": "https://knowyourmeme.com/memes/randy-marsh-dance",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Diddy TV Opening Song",
+    "url": "https://knowyourmeme.com/memes/diddy-tv-opening-song",
+    "stage": "submissions",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "On4t": [
+   {
+    "name": "Gorilla Dance",
+    "url": "https://on4t.com/blog/what-is-the-gorilla-dance-ai-trend-on-tiktok-how-to-make-it-from-one-photo",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "Closer Running Dance",
+    "url": "https://on4t.com/blog/what-is-the-closer-running-dance-trend-on-tiktok-how-to-do-the-garage-duo",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "Von Uh Uh Uh Dance",
+    "url": "https://on4t.com/blog/what-is-the-von-uh-uh-uh-dance-trend-on-tiktok-how-to-do-the-twin-nem-duo",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "DOD Dance",
+    "url": "https://on4t.com/blog/what-is-the-dod-dance-trend-on-tiktok-how-to-do-the-duo-relay-routine",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "Gojo Filter",
+    "url": "https://on4t.com/blog/what-is-the-gojo-filter-trend-on-tiktok-how-to-do-the-hollow-purple-pet-video",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "IShowSpeed Dance",
+    "url": "https://on4t.com/blog/what-is-the-ishowspeed-dance-trend-on-tiktok-how-to-do-the-china-street-duo",
+    "stage": "explained",
+    "first": "2026-12-26T19:12",
+    "new": true
+   },
+   {
+    "name": "2027 Is Coming Buddy",
+    "url": "https://on4t.com/blog/what-is-the-2027-is-coming-buddy-trend-on-tiktok-how-to-make-the-walk-video",
+    "stage": "explained",
+    "first": "2026-12-26T21:13",
+    "new": true
+   },
+   {
+    "name": "Fashion Show Front Row",
+    "url": "https://on4t.com/blog/what-is-the-fashion-show-front-row-trend-on-tiktok-how-to-make-it-from-one-photo",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Gorilla",
+    "url": "https://on4t.com/blog/what-is-the-gorilla-dance-ai-trend-on-tiktok-how-to-make-it-from-one-photo",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Closer Running",
+    "url": "https://on4t.com/blog/what-is-the-closer-running-dance-trend-on-tiktok-how-to-do-the-garage-duo",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Von Uh Uh Uh",
+    "url": "https://on4t.com/blog/what-is-the-von-uh-uh-uh-dance-trend-on-tiktok-how-to-do-the-twin-nem-duo",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "DOD",
+    "url": "https://on4t.com/blog/what-is-the-dod-dance-trend-on-tiktok-how-to-do-the-duo-relay-routine",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "What’s Your Wish for 2027",
+    "url": "https://on4t.com/blog/what-is-the-whats-your-wish-for-2027-trend-on-tiktok-how-to-make-the-beat-drop-video",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Gocek Bola Mini Soccer",
+    "url": "https://on4t.com/blog/what-is-the-gocek-bola-mini-soccer-trend-on-tiktok-how-to-make-the-dribble-video",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Gojo",
+    "url": "https://on4t.com/blog/what-is-the-gojo-filter-trend-on-tiktok-how-to-do-the-hollow-purple-pet-video",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Rockin’ Around the Christmas Tree",
+    "url": "https://on4t.com/blog/what-is-the-rockin-around-the-christmas-tree-trend-on-tiktok-how-to-make-the-tree-video",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Cat With Roses",
+    "url": "https://on4t.com/blog/what-is-the-cat-with-roses-ai-trend-on-tiktok-how-to-make-the-christmas-kitten-video",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "24/25/26",
+    "url": "https://on4t.com/blog/what-does-24-25-26-mean-on-tiktok-the-christmas-eve-date-joke-explained",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "IShowSpeed",
+    "url": "https://on4t.com/blog/what-is-the-ishowspeed-dance-trend-on-tiktok-how-to-do-the-china-street-duo",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Santa Mouse",
+    "url": "https://on4t.com/blog/what-is-the-santa-mouse-trend-on-tiktok-the-i-will-read-the-book-now-sound-explained",
+    "stage": "explained",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "Virlo": [
+   {
+    "name": "Gojo Hollow Purple imaginary mass",
+    "url": "https://virlo.ai/trends/gojo-hollow-purple-imaginary-mass",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "What's your wish for 2027?",
+    "url": "https://virlo.ai/trends/whats-your-wish-for-2027",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Avril Lavigne I'm With You slow motion",
+    "url": "https://virlo.ai/trends/avril-lavigne-im-with-you-slow-motion",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "I got two boyfriends lip-sync",
+    "url": "https://virlo.ai/trends/i-got-two-boyfriends-lip-sync",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "If y'all ain't matching y'all ain't together",
+    "url": "https://virlo.ai/trends/if-yall-aint-matching-yall-aint-together",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Harry I think it's Christmas Eve",
+    "url": "https://virlo.ai/trends/harry-i-think-its-christmas-eve",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Sunshine Moonlight Good Times Boogie slideshow",
+    "url": "https://virlo.ai/trends/sunshine-moonlight-good-times-boogie-slideshow",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "In this town everybody's easy except me and my bros",
+    "url": "https://virlo.ai/trends/in-this-town-everybodys-easy-except-me-and",
+    "stage": "fresh",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Boom Clap confetti pop",
+    "url": "https://virlo.ai/trends/boom-clap-confetti-pop",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Who's That? soft launch",
+    "url": "https://virlo.ai/trends/whos-that-soft-launch",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "I was just a normal girl SZA",
+    "url": "https://virlo.ai/trends/i-was-just-a-normal-girl-sza",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "piggyback flip",
+    "url": "https://virlo.ai/trends/the-piggyback-flip",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Not just anyone's babies",
+    "url": "https://virlo.ai/trends/not-just-anyones-babies",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Upside Down makeup transition",
+    "url": "https://virlo.ai/trends/upside-down-makeup-transition",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "When you're blue I'm red purple all over",
+    "url": "https://virlo.ai/trends/when-youre-blue-im-red-purple-all-over",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "In my hood everybody got a baby but not me",
+    "url": "https://virlo.ai/trends/in-my-hood-everybody-got-a-baby-but",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Define Aura",
+    "url": "https://virlo.ai/trends/define-aura",
+    "stage": "rising",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "2026 Travel Wrapped",
+    "url": "https://virlo.ai/trends/2026-travel-wrapped",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Doomsday movie interview meme",
+    "url": "https://virlo.ai/trends/doomsday-movie-interview-meme",
+    "stage": "fading",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Losing our baby faces together",
+    "url": "https://virlo.ai/trends/losing-our-baby-faces-together",
+    "stage": "fading",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Unicorn toothpaste glow effect",
+    "url": "https://virlo.ai/trends/unicorn-toothpaste-glow-effect",
+    "stage": "fading",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Tell me baby do you recognize me glow up",
+    "url": "https://virlo.ai/trends/tell-me-baby-do-you-recognize-me-glow",
+    "stage": "fading",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Word ladder challenge",
+    "url": "https://virlo.ai/trends/word-ladder-challenge",
+    "stage": "peaking",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "While they're out partying btw",
+    "url": "https://virlo.ai/trends/while-theyre-out-partying-btw",
+    "stage": "peaking",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "Remake the Trend": [
+   {
+    "name": "Fashion Show Front Row Trend",
+    "url": "https://remakethetrend.com/trends/fashion-show-front-row-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Kangaroo Pouch Trend",
+    "url": "https://remakethetrend.com/trends/kangaroo-pouch-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Soba Que Soba Trend",
+    "url": "https://remakethetrend.com/trends/soba-que-soba-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Todo Lo Fue Trend",
+    "url": "https://remakethetrend.com/trends/todo-lo-fue-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Gocek Mini Soccer Trend",
+    "url": "https://remakethetrend.com/trends/gocek-mini-soccer-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Déjame Sobre los Labios Trend",
+    "url": "https://remakethetrend.com/trends/dejame-sobre-los-labios-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Dudas de Mí Trend",
+    "url": "https://remakethetrend.com/trends/dudas-de-mi-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Don't Put Too Much Weight on It Trend",
+    "url": "https://remakethetrend.com/trends/dont-put-too-much-weight-on-it-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Mr. and Mrs. Claus Trend",
+    "url": "https://remakethetrend.com/trends/mr-and-mrs-claus-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Last Christmas Funk Trend",
+    "url": "https://remakethetrend.com/trends/last-christmas-funk-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Christmas Bathtub Santa Trend",
+    "url": "https://remakethetrend.com/trends/christmas-bathtub-santa-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Sini Dekat Aku Trend",
+    "url": "https://remakethetrend.com/trends/sini-dekat-aku-ai-trend/",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Mija Regálame un Besito Trend",
+    "url": "https://remakethetrend.com/trends/mija-regalame-un-besito-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Triple Kick Trend",
+    "url": "https://remakethetrend.com/trends/triple-kick-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Flying Santa Baby Trend",
+    "url": "https://remakethetrend.com/trends/flying-santa-baby-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Aw Yea Dance Trend",
+    "url": "https://remakethetrend.com/trends/aw-yea-dance-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Whoopty Dance Trend",
+    "url": "https://remakethetrend.com/trends/whoopty-dance-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Human Printer Trend",
+    "url": "https://remakethetrend.com/trends/human-printer-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Lalala Pipipi Trend",
+    "url": "https://remakethetrend.com/trends/lalala-pipipi-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Hoy Todo Cambió Trend",
+    "url": "https://remakethetrend.com/trends/hoy-todo-cambio-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Recorder in the Corner Trend",
+    "url": "https://remakethetrend.com/trends/recorder-in-the-corner-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Banquet Dance Trend",
+    "url": "https://remakethetrend.com/trends/banquet-dance-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Jenny Dance Trend",
+    "url": "https://remakethetrend.com/trends/jenny-dance-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Obsession Slider Trend",
+    "url": "https://remakethetrend.com/trends/obsession-slider-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Siyah Saçlar Tel Tel Olmuş Trend",
+    "url": "https://remakethetrend.com/trends/siyah-saclar-tel-tel-olmus-ai-trend/",
+    "stage": "",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "ViralAIVideo": [
+   {
+    "name": "Goodbye 2026, Welcome 2027",
+    "url": "https://viralaivideo.io/trends/goodbye-2026-welcome-2027",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "2027 I Am Ready",
+    "url": "https://viralaivideo.io/trends/2027-i-am-ready",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Olivia La Flaca 2",
+    "url": "https://viralaivideo.io/trends/olivia-la-flaca-2",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Whoopty Dance",
+    "url": "https://viralaivideo.io/trends/whoopty-dance",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Sini Dekat Aku",
+    "url": "https://viralaivideo.io/trends/sini-dekat-aku",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Big 450",
+    "url": "https://viralaivideo.io/trends/big-450",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Don't Put Too Much Weight on It",
+    "url": "https://viralaivideo.io/trends/dont-put-too-much-weight-on-it",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Cat With Roses",
+    "url": "https://viralaivideo.io/trends/cat-with-roses",
+    "stage": "new",
+    "first": "2026-12-26T20:19",
+    "new": true
+   },
+   {
+    "name": "Shake It Off Dance",
+    "url": "https://viralaivideo.io/trends/shake-it-off-dance",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Fully Charged for Christmas",
+    "url": "https://viralaivideo.io/trends/fully-charged-for-christmas",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Wow, You Can Really Dance",
+    "url": "https://viralaivideo.io/trends/wow-you-can-really-dance",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Staring at the Wall Dance",
+    "url": "https://viralaivideo.io/trends/staring-at-the-wall-dance",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Your Dog Has Road Rage",
+    "url": "https://viralaivideo.io/trends/your-dog-has-road-rage",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Pimpwalking Into Barbershop",
+    "url": "https://viralaivideo.io/trends/pimpwalking-into-barbershop",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "I'm a Bad Boy",
+    "url": "https://viralaivideo.io/trends/im-bad-boy",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "JD Habibi Dance Trend",
+    "url": "https://viralaivideo.io/trends/jd-habibi-dance-trend",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "La Bamba Train NYC Trend",
+    "url": "https://viralaivideo.io/trends/la-bamba-train-nyc",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Feliz Navi Dollars",
+    "url": "https://viralaivideo.io/trends/feliz-navi-dollars",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "IShowSpeed Chinese Dance Trend",
+    "url": "https://viralaivideo.io/trends/ishowspeed-chinese-dance",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "To Me, My X-Men Trend",
+    "url": "https://viralaivideo.io/trends/to-me-my-x-men",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Don Moretti Dance Trend",
+    "url": "https://viralaivideo.io/trends/don-moretti-ai-dance",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Lalala Pipipi Trend",
+    "url": "https://viralaivideo.io/trends/lalala-pipipi-trend",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Head Bop Trend",
+    "url": "https://viralaivideo.io/trends/head-bop-trend",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Trending Car Transition",
+    "url": "https://viralaivideo.io/trends/trending-car-transition",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Cat Costume Change",
+    "url": "https://viralaivideo.io/trends/cat-costume-change",
+    "stage": "new",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "New Engen": [
+   {
+    "name": "No Hands Dance",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Losing Our Baby Faces Together",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Doomsday Not Really Reaction",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Jingle Bell Rock Brazil Dance",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Copy the Monkey Challenge",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Huss Huss Huss Locked In",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "I'm With You Slow-Motion Moment",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "He Wanna Pay Full Price",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Kung Fu Fighting Bottle Stack",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "Tries to Act Nonchalant Throwback",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "A Random Day In... Year Recap",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   },
+   {
+    "name": "My Moon My Man Soft Launch",
+    "url": "https://newengen.com/insights/tiktok-trends/",
+    "stage": "weekly list",
+    "first": "2026-12-26T18:15"
+   }
+  ],
+  "virlo_songs": []
+ },
+ "google_trends": [
+  {
+   "q": "david braun",
+   "traffic": "500+",
+   "news": [
+    "Watch out for Northwestern after $80 million bonanza",
+    "Is Northwestern Football On The Verge Of Becoming A Wagon? They Just Got $80 Million Donated For Roster Construction, An"
+   ]
+  },
+  {
+   "q": "tornado warning",
+   "traffic": "2000+",
+   "news": [
+    "Tornado warning issued for Half Moon Bay, El Granada",
+    "Tornado warning issued for San Mateo County Saturday midday – take cover now"
+   ]
+  },
+  {
+   "q": "samaje perine",
+   "traffic": "500+",
+   "news": [
+    "Bengals vs. Colts Inactives: Chase Brown out; Jonathan Allen will play",
+    "Week 16 Injury Report | Bengals at Colts"
+   ]
+  },
+  {
+   "q": "erling haaland",
+   "traffic": "500+",
+   "news": [
+    "Maresca: Haaland will be rested",
+    "Erling Haaland may be rested by Manchester City over Christmas period, says Enzo Maresca"
+   ]
+  },
+  {
+   "q": "haaland",
+   "traffic": "500+",
+   "news": [
+    "Transfer Rumors: Real Madrid Make Haaland Decision; Man Utd, Liverpool Battle for White",
+    "Arsenal star on Barcelona's agenda, with fierce competition from Liverpool and Bayern"
+   ]
+  },
+  {
+   "q": "bengals injury report",
+   "traffic": "10000+",
+   "news": [
+    "Bengals-Colts Inactives: Seven Cincinnati Players Out for Week 16 Against Indianapolis",
+    "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings"
+   ]
+  },
+  {
+   "q": "will riley",
+   "traffic": "200+",
+   "news": [
+    "WAS starts Young, Riley, Dybantsa, Coulibaly, Sarr",
+    "Will Riley News: Gets starting nod Saturday"
+   ]
+  },
+  {
+   "q": "khory spruill",
+   "traffic": "500+",
+   "news": [
+    "Former DeMatha, Delaware running back Khory Spruill killed in Christmas Eve crash in Prince George's County",
+    "1 man dead, 3 others injured after multi-vehicle crash in Prince George's County"
+   ]
+  },
+  {
+   "q": "hornets vs hawks",
+   "traffic": "10000+",
+   "news": [
+    "Charlotte Hornets vs. Atlanta Hawks: Full Game Preview, Score Predictions",
+    "Hornets vs Hawks Prediction, Pick, NBA Odds for Saturday, December 26"
+   ]
+  },
+  {
+   "q": "rhamondre stevenson injury",
+   "traffic": "500+",
+   "news": [
+    "DeVito, Stevenson questionable vs. Jets; Henderson ruled out",
+    "Patriots Get Promising Rhamondre Stevenson Injury Update"
+   ]
+  }
+ ],
+ "bluesky": [
+  "Robert Eggers' Werwulf",
+  "Rubio reportedly resists Cuba strike",
+  "Notre Dame Republicans' Cuba post",
+  "UK \"New York deli\" pastrami toastie",
+  "HBO Harry Potter boycott calls",
+  "Justice Department withholds Epstein files",
+  "Russia strikes Kyiv after truce",
+  "Movies to remake with the Muppets",
+  "Avengers: Doomsday",
+  "Boxing Day activities",
+  "ICE arrests of US citizens",
+  "Boxing Day football matches",
+  "Year-end 2026 roundups",
+  "Vance pushes Republican populism",
+  "Cuba cobalt theory, Trump threats",
+  "Calls to impeach Trump",
+  "Possible bomb cyclone threatens East Coast",
+  "Kwanzaa celebrations begin",
+  "Musk donates to Trump accounts",
+  "Trump's Christmas Truth Social post"
+ ],
+ "headlines": [
+  {
+   "t": "What Does HYUKOH’s “LOVE YA!” Mean? The Korean Indie Love Song Explained",
+   "s": "routenote",
+   "u": "https://routenote.com/radar/what-does-hyukohs-love-ya-mean-the-korean-indie-love-song-explained/"
+  },
+  {
+   "t": "‘Harry Potter and the Philosopher’s Stone’ Episode 1 Ending Explained: A Major Hagrid Change from the Movies",
+   "s": "parade",
+   "u": "https://parade.com/tv/harry-potter-and-the-philosophers-stone-episode-1-ending-explained-a-major-hagrid-change-from-the-movies"
+  },
+  {
+   "t": "What Does One Direction’s “Night Changes” Mean? The Song and Music Video Explained",
+   "s": "routenote",
+   "u": "https://routenote.com/radar/what-does-one-directions-night-changes-mean-the-song-and-music-video-explained/"
+  },
+  {
+   "t": "What Is Hi-NRG Music? 15 Essential 80s Dance Songs for Beginners",
+   "s": "routenote",
+   "u": "https://routenote.com/radar/what-is-hi-nrg-music-15-essential-80s-dance-songs-for-beginners/"
+  },
+  {
+   "t": "What Does Emperor X’s “Erica Western Teleport” Mean? The Viral Song Explained",
+   "s": "routenote",
+   "u": "https://routenote.com/radar/what-does-emperor-xs-erica-western-teleport-mean-the-viral-song-explained/"
+  },
+  {
+   "t": "What Does Teddy Swims’ “Mr. Know It All” Mean? The Self-Sabotage Behind the Song",
+   "s": "routenote",
+   "u": "https://routenote.com/radar/what-does-teddy-swims-mr-know-it-all-mean-the-self-sabotage-behind-the-song/"
+  },
+  {
+   "t": "I Tried the Viral Banana Pepper Dip That Fans Say ‘Looks Like Heaven’—and Game Day Is Forever Changed",
+   "s": "parade",
+   "u": "https://parade.com/food/viral-banana-pepper-dip-recipe-review"
+  },
+  {
+   "t": "What Is Master Number 33? The Master Teacher, Explained",
+   "s": "parade",
+   "u": "https://parade.com/astrology/master-number-33"
+  },
+  {
+   "t": "What Does ‘Aura Debt’ Mean? Gen Z’s Latest Slang Term Is Pretty Brutal",
+   "s": "parade",
+   "u": "https://parade.com/living/what-does-aura-debt-mean"
+  },
+  {
+   "t": "Will TikTok allow AI training on user content? What terms of service say",
+   "s": "snopes",
+   "u": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/"
+  },
+  {
+   "t": "Miami Heat shares update as dancer shakes then collapses mid-performance in now-viral video",
+   "s": "thetab",
+   "u": "https://thetab.com/2026/12/24/miami-heat-shares-update-as-dancer-shakes-then-collapses-mid-performance-in-now-viral-video"
+  },
+  {
+   "t": "A flawless strategy to beat Krillion as TikTok loses its mind over the viral naming game",
+   "s": "thetab",
+   "u": "https://thetab.com/2026/12/24/a-flawless-strategy-to-beat-krillion-as-tiktok-loses-its-mind-over-the-viral-naming-game"
+  },
+  {
+   "t": "The Hair Transplant Reveal Takes a Year: What Viral Turkey Day-3 Videos Leave Out",
+   "s": "distractify",
+   "u": "https://www.distractify.com/p/the-hair-transplant-reveal-takes-a-year-what-viral-turkey-day-3-videos-leave-out"
+  },
+  {
+   "t": "Everything Dune: Part Three, explained",
+   "s": "mashable",
+   "u": "https://mashable.com/entertainment/dune-part-three-explained"
+  },
+  {
+   "t": "Feeling like unc? Heres your guide to internet slang in 2026.",
+   "s": "mashable",
+   "u": "https://mashable.com/life/internet-slang-defined-2026"
+  },
+  {
+   "t": "Christmas event organizers respond to viral backlash as families actually meet “AI Santa”",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/christmas-event-organizers-respond-to-viral-backlash-as-families-actually-meet-ai-santa-3435197/"
+  },
+  {
+   "t": "Woman goes viral after being abandoned on cruise during first date with partner",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/woman-goes-viral-after-being-abandoned-on-cruise-during-first-date-with-partner-3433940/"
+  },
+  {
+   "t": "Coffee shop owner refused to serve TikTok reviewer after two bad reviews",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/coffee-shop-owner-refused-to-serve-tiktok-reviewer-after-two-bad-reviews-3430309/"
+  },
+  {
+   "t": "‘Minecraft Mommy’ goes viral on TikTok for giving good boys gaming tips",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/minecraft-mommy-goes-viral-on-tiktok-for-giving-good-boys-gaming-tips-3430182/"
+  },
+  {
+   "t": "Woman escorted from concert by security after ex-boyfriend drama with friend: ILoveCallie9 drama explained",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/woman-escorted-from-concert-by-security-after-ex-boyfriend-drama-with-friend-ilovecallie9-drama-explained-3428402/"
+  },
+  {
+   "t": "TikTok Shop testing $10 Amazon Prime-style subscription service for shoppers",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/tiktok-shop-testing-10-amazon-prime-style-subscription-service-for-shoppers-3427516/"
+  },
+  {
+   "t": "Delivery driver goes viral throwing coffee at customer after delivering it to her",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/entertainment/delivery-driver-goes-viral-throwing-coffee-at-customer-after-delivering-it-to-her-3424709/"
+  },
+  {
+   "t": "GothamChess blasts TikToker’s viral Meta glasses chess cheating stunt: “Not impressed”",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/youtube/gothamchess-blasts-tiktokers-viral-meta-glasses-chess-cheating-stunt-not-impressed-3421387/"
+  },
+  {
+   "t": "TikTok explorer Ash Dykes confirmed safe after losing contact for 16 hours on Congo expedition",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/tiktok-explorer-ash-dykes-missing-with-no-contact-for-16-hours-during-congo-expedition-3420660/"
+  },
+  {
+   "t": "Viral “hot dog bandit” admits to stealing from ACL vendor after TikTok manhunt",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/viral-hot-dog-bandit-admits-to-stealing-from-acl-vendor-after-tiktok-manhunt-3417961/"
+  },
+  {
+   "t": "Florida “hacker” arrested after allegedly tracking women and posting their private info on TikTok",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/florida-hacker-arrested-for-allegedly-tracking-women-and-posting-their-private-info-on-tiktok-3415697/"
+  },
+  {
+   "t": "TikTok couple Dakota Harper and Felicity Eatmon arrested for arson after abandoned house set ablaze",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/tiktok-couple-dakota-harper-and-felicity-eatmon-arrested-for-arson-after-abandoned-house-set-ablaze-3414045/"
+  },
+  {
+   "t": "Florida man hit by car while getting a haircut in road for TikTok video",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/entertainment/florida-man-hit-by-car-while-getting-a-haircut-in-road-for-tiktok-video-3413834/"
+  },
+  {
+   "t": "TikTok settles Alabama lawsuit for $100M days before trial with new teen restrictions",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/tiktok-settles-alabama-lawsuit-for-100m-days-before-trial-with-new-teen-restrictions-3412676/"
+  },
+  {
+   "t": "Who is Jean Phil? AI character behind multimillion-dollar meme coin sparks fake persona trend",
+   "s": "dexerto",
+   "u": "https://www.dexerto.com/tiktok/who-is-jean-phil-ai-character-behind-multimillion-dollar-meme-coin-sparks-fake-persona-trend-3412528/"
+  },
+  {
+   "t": "It's Been Two Years Since 'Squid Game' Gave Us The 'I've Played These Games Before' Meme",
+   "s": "knowyourmeme",
+   "u": "https://knowyourmeme.com/memes/ive-played-these-games-before"
+  },
+  {
+   "t": "It's Christmas, Which Means It's Time To Put 'Ding Fries Are Done' On Repeat",
+   "s": "knowyourmeme",
+   "u": "https://knowyourmeme.com/memes/ding-fries-are-done"
+  }
+ ],
+ "credits": "TrendTemplate data: CC BY 4.0, https://trendtemplate.com/tiktok-ai-trends"
+}
