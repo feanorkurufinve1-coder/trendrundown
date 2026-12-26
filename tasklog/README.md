@@ -18,7 +18,10 @@
  ]}
 ```
 
-- `from`: `stories:high`, `stories:medium`, `early`, `candidates`, `question_groups`, `new_phrases`, `search` (нашёл сам поиском).
+- `from`: `alarm` (сигнал будильника), `strong`, `gaps`, `songs` (облачный радар — ветка radar, с 26.12), `stories:high`,
+  `stories:medium`, `early`, `candidates`, `question_groups`, `new_phrases`, `search` (нашёл сам поиском).
+- Файлы `…-alarm.json` пишет задание «Будильник»: в них ещё поле `alarm_ids` — какие сигналы (id из alarms.json) уже взяты в работу.
+  По нему следующий запуск понимает, что сигнал обработан, — не удаляй это поле.
 - `decision`: `written` (новая страница), `updated` (дополнил нашу), `skipped`.
 - `reason`: `written`, `updated`, `late` (уже есть объяснения крупных сайтов), `unclear` (не нашёл, что это),
   `taboo` (запретная тема), `person_news` (вопрос о человеке или новости, на который уже ответили СМИ), `covered`

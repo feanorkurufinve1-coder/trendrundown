@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.2"
+VERSION = "c1.3"
 
 
 def arg(name, default=""):
@@ -42,6 +42,7 @@ OUT_DIR = arg("--out", "radar_out")
 REPO_DIR = arg("--repo", os.path.dirname(os.path.dirname(HERE)))
 BASELINE = "--baseline" in sys.argv
 NO_ALARM = "--no-alarm" in sys.argv
+FORCE_ALARM = "--force-alarm" in sys.argv        # проверка будильника вручную: сигнал на лучшую тему, даже если она не сильная
 R.LOG = os.path.join(OUT_DIR, "log.txt")           # журнал радара — в папку результата, а не рядом с программой
 
 PAUSE = (0.10, 0.20)            # пауза между вопросами к Google, секунд
@@ -939,7 +940,7 @@ def gaps_now(st, pages, listed):
     return out
 
 
-def pick_alarm(st, strong, today_n):
+def pick_alarm(st, strong, today_n, gaps=()):
     """Кого будить: сильная новая тема, про которую у нас ещё нет страницы. Не чаще раза в час и 6 раз в сутки."""
     now = R.now_iso()
     day = [a for a in st["alarm_log"] if ago_h(a["t"]) < 24]
@@ -957,6 +958,12 @@ def pick_alarm(st, strong, today_n):
         why = "за сутки уже %d сигналов" % len(day)
     elif day and ago_h(day[-1]["t"]) * 60 < ALARM_GAP_MIN:
         why = "прошлый сигнал был меньше часа назад"
+    if FORCE_ALARM and not pick:
+        why = ""
+        pick = [x for x in strong if not x.get("covered") and x["key"] not in st["alarmed"]][:1] or \
+               [{"subject": x["name"], "key": " ".join(sorted(core(x["name"]))), "points": x["points"], "first_seen": x["first"],
+                 "hours": round(ago_h(x["first"] + ":00+00:00"), 1), "why": ["проверка будильника вручную"], "sites": x["sites"],
+                 "google": x["google"], "written_by": []} for x in gaps[:1]]
     if pick and not why:
         pick = pick[:3]
         for x in pick:
@@ -1113,7 +1120,7 @@ def make_pack(st, health, started, g):
     ask_names(st, g, health, rows + [(x["_k"], x["name"], x["_w"]) for x in gaps[:60] if x["_k"] not in {r[0] for r in rows}])
     gaps = [{k: v for k, v in x.items() if k[0] != "_"} for x in gaps_now(st, pages, listed)[:30]]
     strong = strong_topics(st, stories, pages, listed)
-    alarm, why_not = pick_alarm(st, strong, today_n)
+    alarm, why_not = pick_alarm(st, strong, today_n, gaps)
 
     def slim(c):
         sg = sorted(c["suggest"], key=lambda x: (not x["new"], x["first"]))

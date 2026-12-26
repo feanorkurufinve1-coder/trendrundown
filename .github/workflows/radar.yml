@@ -14,6 +14,10 @@ on:
         description: "Без будильника"
         type: boolean
         default: false
+      force_alarm:
+        description: "Проверить будильник: сигнал на лучшую тему прямо сейчас"
+        type: boolean
+        default: false
 
 permissions:
   contents: write      # ветка radar
@@ -54,7 +58,7 @@ jobs:
       - name: Radar
         run: |
           python3 tools/trend_radar/cloud_radar.py --state radar_state --out radar_out --repo . \
-            ${{ inputs.baseline && '--baseline' || '' }} ${{ inputs.no_alarm && '--no-alarm' || '' }}
+            ${{ inputs.baseline && '--baseline' || '' }} ${{ inputs.no_alarm && '--no-alarm' || '' }} ${{ inputs.force_alarm && '--force-alarm' || '' }}
 
       - name: Save memory
         uses: actions/cache/save@v4
