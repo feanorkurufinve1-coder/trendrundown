@@ -2668,8 +2668,9 @@ def ga_fetch(store):
             log(f"GA поделиться: {e}")
         try:
             # 25.12: новые кнопки — feat_copy (скопировали подпись), feat_random (случайный тренд), feat_vote (проголосовали),
-            # 27.12: feat_live (кнопка к живому списку), feat_back (та же кнопка, но человек пришёл как раз с этого списка)
-            ga["feat_day"] = run(["date", "eventName"], ["totalUsers"], 30, 300, event="feat_*")
+            # 27.12: feat_live (кнопка к живому списку), feat_back (та же кнопка, но человек пришёл как раз с этого списка);
+            # в живых подборках — feat_title (нажали название), feat_pic (картинку), feat_full («Full explainer»), feat_text (ссылку в тексте)
+            ga["feat_day"] = run(["date", "eventName"], ["totalUsers"], 30, 1000, event="feat_*")
             ga["feat_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 3000, event="feat_*")
         except Exception as e:
             log(f"GA кнопки: {e}")
@@ -4303,6 +4304,9 @@ article p:not(.meta) a,article li a,.box a{text-decoration:underline;text-decora
 .li .li-pic img,.li .li-pic img.whole{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover!important;border:1px solid var(--line)}
 @media(max-width:600px){.li .li-pic{float:none;width:100%;max-width:none;margin:4px 0 10px}}
 .li h3{margin:16px 0 6px;font-size:27px}
+.li h3 a{display:block;color:inherit;text-decoration:none;line-height:1.22;padding-bottom:4px}
+.li h3 a u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.li h3 a:hover{opacity:.75}
 .li p{margin:0 0 .55em}
 .li p.li-sig{font:italic 13px/1.4 "Old Standard TT",serif;color:var(--muted);margin:0 0 .35em}
 .li p.li-go{margin:.25em 0 .2em;font:700 16px/1.45 "Literata",Georgia,serif}
@@ -5381,6 +5385,10 @@ def split_list(paras):
 SHOW_STAGES = True      # выключатели новинок 25.12: False — убрать с сайта
 SHOW_COPY = True
 SHOW_RANDOM = True
+SHOW_TITLE_LINKS = True     # 27.12: названия трендов в живых подборках нажимаются; False — убрать
+# 27.12: что нажимают в живых подборках: feat_title — название, feat_pic — картинка, feat_full — строка «Full explainer», feat_text — ссылка в тексте
+LIST_JS = ("<script>document.querySelector('.lst').addEventListener('click',function(e){var a=e.target.closest('a');if(a&&window.gtag)"
+           "gtag('event',a.closest('h3')?'feat_title':a.closest('.li-go')?'feat_full':a.closest('.li-pic')?'feat_pic':'feat_text')})</script>")
 STAGES = {"new": "it started spreading within about the past week", "rising": "more people are posting it than a week ago",
           "peak": "it is at or near its biggest", "fading": "fewer people are posting it than a week ago"}
 STAGE_RE = re.compile(r"\s*(?:Trend s|S)tatus:\s*(New|Rising|Peak|Fading)\b\.?")
@@ -5444,7 +5452,11 @@ def list_item_html(p, own_links, live=False):
                 title, p = cand, p[m.end():].strip()
             break
         title = re.sub(r"\.([\"”’]?)$", r"\1", title)
-    parts = [f'<h3>{(E(n) + ". ") if n else ""}{E(title)}</h3>' if (title or n) else ""]
+    # 27.12 (решение владельца): в живых подборках название тренда — ссылка на нашу подробную страницу (если она есть)
+    page_ = next((s_ for s_ in links if s_ in EXPLAINERS), "") if live and SHOW_TITLE_LINKS else ""
+    num_ = f'{E(n)}. ' if n else ""
+    parts = [(f'<h3><a href="{E(page_)}.html">{num_}<u>{E(title)}</u></a></h3>' if page_ and title else f'<h3>{num_}{E(title)}</h3>')
+             if (title or n) else ""]
     # 20.12 (решение владельца): у пункта — картинка нашей подробной страницы, чтобы список не был «голым текстом»
     for s_ in dict.fromkeys(links):
         y = EXPLAINERS.get(s_)
@@ -5531,6 +5543,7 @@ def build_explainer(x, topics):
         pre, items, post = lst
         about = ([x["in_the_news"]] if x["in_the_news"].strip() else []) + pre
         main_x = ('<div class="lst">' + "".join(list_item_html(p, own_links, bool(x.get("live") or x.get("pinned"))) for p in items) + "</div>"
+                  + (LIST_JS if x.get("live") or x.get("pinned") else "")
                   + (live_button(x) if x.get("trend") else "")
                   + "".join(f"<p>{own_links(E(p))}</p>" for p in post) + ad("in_article")
                   + (("<h2>About this list</h2>" + "".join(f"<p>{own_links(E(p))}</p>" for p in about)) if about else "")
