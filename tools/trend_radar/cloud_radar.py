@@ -31,7 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.4"
+VERSION = "c1.5"
 
 
 def arg(name, default=""):
@@ -427,6 +427,52 @@ def src_meme(st):
     return out
 
 
+DAY_RE = re.compile(r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b")
+
+
+def meme_born(text):
+    """meme.com каждый час дописывает в словарь СТАРЫЕ мемы. Когда мем появился на самом деле, видно из его страницы:
+    самая ранняя дата года, указанного в строке Date (сначала в разделе Origin)."""
+    y = re.search(r"\*\*Date:\*\*\s*[^\n]*?(20\d\d)", text)
+    y = int(y.group(1)) if y else 0
+    o = re.search(r"(?s)## Origin(.*?)(?=\n## |\Z)", text)
+    for part in ((o.group(1) if o else ""), text):
+        days = []
+        for m in DAY_RE.finditer(part):
+            try:
+                d = datetime(int(m.group(3)), MONTHS.index(m.group(1).lower()) + 1, int(m.group(2)))
+            except ValueError:
+                continue
+            if not y or d.year == y:
+                days.append(d.strftime("%Y-%m-%d"))
+        if days:
+            return min(days)
+    return "%d-07-01" % y if y and y < R.now_utc().year else ""
+
+
+def date_memes(st, limit=12):
+    """Для новых названий с meme.com читаем их страницу (/md — версия для программ) и узнаём настоящий возраст мема."""
+    n = 0
+    for r in sorted(st["trk"].get("meme.com", {}).values(), key=lambda r: r["f"], reverse=True):
+        if r.get("b") or r.get("md") or ago_h(r["f"]) > 96 or taboo(r["n"]):
+            continue
+        if n >= limit:
+            break
+        n += 1
+        try:
+            born = meme_born(page(st, r["u"] + "/md", accept="text/markdown,text/plain,*/*"))
+        except Exception:
+            r["md_try"] = r.get("md_try", 0) + 1
+            if r["md_try"] < 3:
+                continue
+            born = ""
+        r["md"] = True
+        if born:
+            r["d"] = born
+        time.sleep(0.5)
+    return n
+
+
 def src_trendtemplate(st):
     err = None
     for back in (0, 1):
@@ -622,6 +668,13 @@ def read_trackers(st, health):
                     rec[z] = x[z]
         health.ok("t:" + name, len(items) or st.pop("_song_n", 0), "новых названий %d%s" % (new, " (первое чтение: запомнил)" if first else ""))
         time.sleep(1)
+    try:
+        n = date_memes(st)
+        if n:
+            fresh = [r["n"] for r in st["trk"].get("meme.com", {}).values() if not r.get("b") and r.get("d") and R.days_ago(r["d"]) <= 10]
+            R.log("  meme.com: возраст проверил у %d, свежих мемов %d%s" % (n, len(fresh), (": " + ", ".join(fresh[:5])) if fresh else ""))
+    except Exception as e:
+        R.log("  meme.com: возраст не проверил (%s)" % str(e)[:80])
     st.pop("_health", None)
 
 
@@ -833,9 +886,12 @@ def strong_topics(st, stories, pages, listed):
                 continue
             if r.get("d") and R.days_ago(r["d"]) > 10:          # сайт сам пишет, что тренд старше 10 дней
                 continue
+            if src == "meme.com" and not r.get("md"):            # возраст мема ещё не узнали
+                continue
             w = core(r["n"])
             if w:
-                items.append({"src": src, "name": r["n"], "w": w, "f": r["f"], "k": r.get("k", 1), "s": r.get("s", ""), "u": r["u"],
+                fresh_meme = src == "meme.com" and r.get("d")        # мем с подтверждённой свежей датой — уже не просто «добавили в словарь»
+                items.append({"src": src, "name": r["n"], "w": w, "f": r["f"], "k": max(r.get("k", 1), 2) if fresh_meme else r.get("k", 1), "s": r.get("s", ""), "u": r["u"],
                               "note": r.get("note", ""), "song": r.get("song", ""), "key": src + "|" + k})
     for name, w, s, marks in google_subjects(st, stories):
         rec = st["phrases"].get(s["subject"]) or []
@@ -935,6 +991,8 @@ def gaps_now(st, pages, listed):
     for src, box in st["trk"].items():
         for k, r in box.items():
             if ago_h(r["l"]) > 9 or taboo(r["n"]) or r.get("s") in ("fading", "cooling", "past peak") or src == "kym" and r.get("b"):
+                continue
+            if src == "meme.com" and (not r.get("md") and r.get("s") != "trending" or r.get("d") and R.days_ago(r["d"]) > 45):
                 continue
             w = core(r["n"])
             it = {"src": src, "r": r, "w": w, "key": src + "|" + k}
