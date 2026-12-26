@@ -1,5 +1,5 @@
 # Большой разбор посетителей (26.12): подробные цифры Google Analytics. Запускается только вручную.
-# Только чтение: сайт не меняет, в репозиторий ничего не пишет. Результат лежит в файлах запуска 1 день.
+# Сайт не меняет. Результат кладёт в отдельную ветку reports (файл audience.json).
 name: Audience report
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
         description: "последний полный день ГГГГ-ММ-ДД (пусто = вчера по Нью-Йорку)"
         default: ""
 permissions:
-  contents: read
+  contents: write
 jobs:
   report:
     runs-on: ubuntu-latest
@@ -23,8 +23,8 @@ jobs:
           GSC_KEY: ${{ secrets.GSC_KEY }}
           END: ${{ github.event.inputs.end }}
         run: python tools/stats/audience.py audience.json "$END"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: audience
-          path: audience.json
-          retention-days: 1
+      # итог — в отдельную ветку reports (как у PageSpeed); основную ветку и сайт не трогаем
+      - run: |
+          mkdir out && mv audience.json out/ && cd out && git init -q && git checkout -q -b reports
+          git config user.name "report-bot" && git config user.email "report-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "audience" && git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" reports
