@@ -1,0 +1,156 @@
+Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261207.648
+Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Build Date: 2026-12-07T12:11:09Z
+Worker ID: {91df32e3-594b-4b4d-b533-9ab043778f2c}
+Region: eastus3
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261214.36.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Complete job name: probe
+##[group]Run actions/checkout@v5
+with:
+  repository: feanorkurufinve1-coder/trendrundown
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: feanorkurufinve1-coder/trendrundown
+##[group]Getting Git version info
+Working directory is '/home/runner/work/trendrundown/trendrundown'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/639a6d91-fb77-4ed4-99cf-2b1a792b5220' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/trendrundown/trendrundown
+Deleting the contents of '/home/runner/work/trendrundown/trendrundown'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/trendrundown/trendrundown
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/trendrundown/trendrundown/.git/
+[command]/usr/bin/git remote add origin https://github.com/feanorkurufinve1-coder/trendrundown
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +649f5c73c6c67a67bc55b57aa6714cf195e295c0:refs/remotes/origin/api-check
+From https://github.com/feanorkurufinve1-coder/trendrundown
+ * [new ref]         649f5c73c6c67a67bc55b57aa6714cf195e295c0 -> origin/api-check
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B api-check refs/remotes/origin/api-check
+Switched to a new branch 'api-check'
+branch 'api-check' set up to track 'origin/api-check'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+649f5c73c6c67a67bc55b57aa6714cf195e295c0
+##[group]Run python3 probe.py
+[36;1mpython3 probe.py[0m
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+MEME 200 8620 <?xml version="1.0" encoding="UTF-8"?> <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"> <url> <loc>https://meme.com/memes/scp-wish-i-knew</loc> <lastmod>2026-12-26T17:44:37.646950Z</lastmod> <image:image> <image:loc>https://cdn-v2.meme.com/memes/scp-wish-i-knew/scp-wish-i-knew-grayscale-face-glowing-eyes.webp</image:loc> </image:image> </url> <url> <loc>https://meme.com/memes/is-shakespeare-really-dead</loc> <lastmod>2026-12-26T17:43:20.861554Z</lastmod> <image:image> <image:loc>https://cdn-v2.meme.com/memes/is-shakespeare-really-dead/is-shakespeare-really-dead-shakespeare-portrait-red-arrow.webp</image:loc> </image:image> </url> <url> <loc>https://meme.com/memes/is-your-smile-stitched</loc> <lastmod>2026-12-26T17:36:56.256457Z</lastmod> <image:image> <image:loc>https://cdn-v2.meme.com/memes/is-your-smile-stitched/is-your-smile-stitched-is-your-smile-stitched-cartoon-panel.webp</image:loc> </image:image> </url> <url> <loc>https://meme.com/memes/dipshit289-dude-you-dont-wanna-know-oh-the-horror</loc> <lastmod>2026-12-26T17:31:18.009891Z</lastmod> <image:image> <image:loc>https://cdn-v2.meme.com/memes/dipshit289-dude-you-dont-wanna-know-oh-the-horror/dipshit289-dude-you-dont-wanna-know-oh-the-horror-dipshit289-meme-original-panel.webp</image:loc> </image:image> </url> <url> <loc>https://me
+N 27
+TT 200 8390 {"license":"CC BY 4.0","source":"https://trendtemplate.com/tiktok-ai-trends/2026-12-26","date":"2026-12-26","checkedAt":"2026-12-26T17:02:58+08:00","title":"Viral TikTok AI Trends This Week (Dec 26, 2026)","description":"The 19 TikTok trends people are remaking with AI this week, ranked by how many accounts posted AI versions in 24 hours. Checked Dec 26, 2026.","lead":"The biggest AI trend on TikTok this week is Fashion Show Filter: 31 different accounts posted an AI version in the 24 hours before we checked (26 December 2026).","changes":["3 new on the list: Fashion Show Filter, Cat Chopping Meat Dance, Olivia La Flaca 2.","Fashion Show Filter moved to #1, straight in as a new entry.","Cooling off: Fullychop Takis, Arrest Filter, Ethan Blackwood.","New templates on our site since the last update: 2027 Is Coming Buddy, Avengers Doomsday Incursion Sky.","6 of the 19 trends here already have a template you can use with your own photo."],"rows":[{"name":"Fashion Show Filter","blurb":"","aiAccounts24h":31,"aiViews24h":45919,"aiShare7d":0.9,"soundPerDay":null,"soundName":"original sound - celia6_.2","firstSeen":"2026-12-26","templateSlug":null,"exampleUrl":"https://www.tiktok.com/@user79617742993527/video/7722865970817076532","exampleViews":254134,"rank":1,"prevRank":null,"stage":"new"},{"name":"Goodbye 2026 Welcome 2027","blurb":"you set 2026 on fire and walk into 2027","aiAccounts24h":28,"aiViews24h":1504409,"aiShare7d":0.9,"soundPerDay":844,"soundName":"original sound - sunshine.school.ba","firstSeen":"2026-11-05","templateSlug":"goodbye-2026-welcome-2027-ai","exampleUrl":"https://www.tiktok.com/@ofipml2/video/7722222632850050326","exampleViews":20735307,"rank":2,"prevRank":11,"stage":"rising"},{"name":"La Bamba New York Subway","blurb":"you lead a joyful NYC subway sing-along on the train","aiAccounts24h":25,"aiViews24h":62766,"aiShare7d":0.9,"soundPerDay":null,"soundName":"original sound - egbertethelburg","firstSeen":"2026-12-10","templateSlug":"la-bamba-new-york-subway-ai","exampleUrl":"https://www.tiktok.com/@capcuttemplatefinds/video/7721758079074798870","exampleViews":1362109,"rank":3,"prevRank":15,"stage":"rising"},{"name":"Sitting In The Corner Playing My
+MD 200 4217 # Brooklyn Sweater Trend In early December 2025, a photograph of a sweater with one leg-hole, one arm-hole, and a giant torso opening on the opposite side set off a draw-your-OC trend across X and Instagram. With '1898 Brooklyn New York' printed across the chest, the impossibly cut garment inspired artists to sketch cartoon figures contorted into the design. By mid-December, versions featuring Pomni from The Amazing Digital Circus and Fiona from Fiona & Cake had each drawn over ten thousand likes on X. ## Origin On December 3rd, 2025, Facebook user Nguyen Huong Dynasty uploaded the photograph inside a Facebook group with the caption 'Then what to wear,' asking how anyone could physically p
+FEED 405 0 robots True https://www.shazam.com/services/charts/csv/top-200/united-states | 
+FEED 405 0 robots True https://www.shazam.com/services/charts/csv/viral/world | 
+FEED 200 16704 robots True https://rss.applemarketingtools.com/api/v2/us/music/most-played/25/songs.json | {"feed":{"title":"Top Songs","id":"https://rss.marketingtools.apple.com/api/v2/us/music/most-played/25/songs.json","author":{"name":"Apple","url":"https://www.apple.com/"},"links":[{"self":"https://rss.marketingtools.apple.com/api/v2/us/music/most-played/25/so
+FEED 200 70606 robots True https://www.dexerto.com/feed/ | ['Free browser game T-DAY is basically reverse D-Day for baby turtles', 'Influencer dies riding without a helmet after telling followers it wasn’t his last da', 'Dentist accepts Pokemon cards as payment for dental treatments', 'GTA 6 patch finally adds vignette setting but it’s hidden from players', 'MrBeast reveals how much money he made from 1 billion views on a single video', '38,000 Doctors want Rockstar to ban violence in GTA 6 hospitals', 'VTuber forced to post flu test to prove she isn’t faking sick for a Christmas date']
+FEED 200 73593 robots True https://www.dexerto.com/tiktok/feed/ | ['Influencer Sbahle Mpisane found stabbed to death aged 33', 'Food reviewer calls out restaurant that made him pay and tip before serving any food', 'Woman left in tears as her fish is refused flight and airport is now looking after it', 'Influencer sentenced to nearly 9 years for posing as girl with cancer in $37K romance', 'Christmas event organizers respond to viral backlash as families actually meet “AI Sa', 'TikToker Abby Casselberry dead at 25 after brain injury', 'Man kicked out of gym for demanding woman get off machine so he can use it']
+FEED 200 69785 robots True https://www.dailydot.com/feed/ | ['Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds ', '‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expe', '‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its', '‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dre', '‘I Feel Blindsided’: Bridesmaid Faces an Extra $1,000 Bachelorette Trip Bill After Ma', 'Her Mother-in-Law Kept Inviting Her for Tea, Then She Suffered Three Miscarriages', '‘Hard Work Isn’t Enough’: Workers Share the Corporate Realities Nobody Warned Them Ab']
+FEED 200 1303231 robots True https://mashable.com/feeds/rss/all | ['', '', '', '', '', '', '']
+FEED 200 721232 robots True https://www.hercampus.com/feed/ | ['Will Mindy Get An ‘Emily in Paris’ Spinoff? Fans Want It To Happen', '9 New Year’s Eve Dresses For 2027 To Wear That Are All Glitz & Glam', 'These ‘Emily In Paris’ Season 6 Fashion Moments Already Live Rent-Free In My Brain', 'Living The Holidays in a New State: What I’ve Learned', 'Where Does Everyone End Up At The End Of ‘Emily In Paris’? Here’s The Breakdown', 'The Art of Doing it for the Plot', 'Your Holiday Hair And Fragrance Recipe, Courtesy Of Tabitha Brown']
+FEED 200 25325 robots True https://www.distractify.com/rss | ['', '', '', '', '', '', '']
+FEED 200 12344 robots True https://www.newsweek.com/rss | ['', '', '', '', '', '', '']
+FEED 200 46761 robots True https://www.indy100.com/feeds/feed.rss | ["'Mar-a-Lago Face' is a problematic talking point - no matter which side of politics y", "'Mar-a-Lago Face' is a problematic trend - no matter which political party you suppor", "'Mar-a-Lago Face' is a problematic trend - no matter which political party you suppor", "'Mar-a-Lago Face' is a problematic trend - no matter which political party you suppor", 'Vampire facial leaves women with HIV', "Sydney Sweeney's five most underrated roles"]
+FEED 404 0 robots True https://www.ladbible.com/feed | 
+FEED 200 95220 robots True https://www.tubefilter.com/feed/ | ['The creator economy is still wrestling with the fallout of YouTube’s redefined “view”', 'Have you heard? LaurenZside’s gender gap, Jesser’s award, and Asmongold’s deep clean.', 'Walmart is putting creators to work for major retail brands', 'The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift v', 'Roblox is facing 200+ lawsuits. The FTC just filed another one.', 'Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why', 'Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup']
+FEED -1 65 robots True https://www.boredpanda.com/feed/ | Compressed file ended before the end-of-stream marker was reached
+FEED 200 101579 robots True https://routenote.com/radar/feed/ | ['Alibaba launches HappyShrimp 2.0 with AI voice cloning that can even replicate region', 'We Belong Here Miami 2027 Lineup: Above & Beyond, Alok, PAWSA and More', 'How to Calculate the Contribution Margin of a Music Release', 'What Is Hi-NRG Music? 15 Essential 80s Dance Songs for Beginners', 'What Does Emperor X’s “Erica Western Teleport” Mean? The Viral Song Explained', 'What Does Teddy Swims’ “Mr. Know It All” Mean? The Self-Sabotage Behind the Song', 'How to Track Royalties Owed to Artists by Your Record Label']
+FEED 404 0 robots True https://on4t.com/feed/ | 
+FEED 404 0 robots True https://www.today.com/feeds/rss | 
+FEED 200 435363 robots True https://parade.com/feed | ['', '', '', '', '', '', '']
+FEED 200 49592 robots True https://www.buzzfeed.com/index.xml | ['“Boy Meets World” Star Danielle Fishel Has Revealed That She Has Breast Cancer', "Just 36 Products You'll Kick Yourself For Not Buying Sooner", 'From Jaywalking To Starting A Shoplifting Ring, People Are Sharing The Illegal Stuff ', 'These Are The 38 Products That’ll *Actually* Make A Difference In Your Daily Routine', 'Anyone Who Lives Solo Will Appreciate These 38 Things That’ll Just Plain Make Life Ea', "This 35-Question General Knowledge Quiz Is Strictly For Adults, So Let's See If You A", "27 Practical Presents From Lowe's To Gift To Yourself For The New Year Because You’re"]
+FEED 200 22562 robots True https://knowyourmeme.com/memes.rss | ['AI Saberspark Raised Fist', 'New Cartoon Crush Unlocked!', 'Pleccative Numbers', 'Patrick Rabbit / Patryk Rabbit', 'Chud Fatigue', 'One Day Little Viking', 'Jason Duval Method of Conversation']
+FEED 200 82388 robots True https://thetab.com/feed | ['The ultimate way to spend your Christmas at Cardiff Uni', 'The things every uni roast dinner needs', 'A deep dive into who from the Harry Potter TV show cast has actually met JK Rowling', '£20,000 reward offered after 24-year-old influencer found buried in north London park', 'The Tab is hiring a Senior Social Producer to join our team', 'If every Durham college were a Christmas film or TV special, here’s what they’d be', 'Miami Heat shares update as dancer shakes then collapses mid-performance in now-viral']
+FEED 200 25220 robots True https://www.snopes.com/feed/ | ['', '', '', '', '', '', '']
+FEED 200 165360 robots True https://leadstories.com/atom.xml | <?xml version="1.0" encoding="UTF-8"?> <feed xmlns="http://www.w3.org/2005/Atom"> <title>Lead Stories</title> <link rel="alternate" type="text/html" href="https://leadstories.com/" /> <link rel="self" type="application/atom+xml" href="https://leads
+FEED 200 170927 robots True https://www.distractify.com/viral-news | <!DOCTYPE html><html lang="en-US"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><link rel="preload" as="image" href="/dfy-logo-2024.png"/><link rel="preload" as="image" imageSrcSet="https://me
+FEED 404 0 robots True https://newengen.com/feed/ | 
+FEED 404 0 robots False https://www.reddit.com/r/OutOfTheLoop/.rss | 
+FEED 200 21700 robots True https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en | <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no,viewport-fit=cover,minimum-scale=1,maximum-scale=1,user-scalable=no"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta 
+FEED 429 0 robots True https://api.wikimedia.org/feed/v1/wikipedia/en/featured/2026/12/25 | 
+Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/4d61ae4b-6e14-4860-ae58-b58f980feda3' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/trendrundown/trendrundown
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Cleaning up orphan processes
