@@ -1,0 +1,15 @@
+scores {'performance': 99, 'accessibility': 100, 'best-practices': 100, 'seo': 100}
+first-contentful-paint 0.3 s
+largest-contentful-paint 0.8 s
+total-blocking-time 0 ms
+cumulative-layout-shift 0.038
+speed-index 0.5 s
+field None
+ISSUE uses-long-cache-ttl | Serve static assets with an efficient cache policy | 2 resources found
+ISSUE unused-javascript | Reduce unused JavaScript | Est savings of 233 KiB
+ISSUE uses-responsive-images | Properly size images | Est savings of 308 KiB
+ISSUE legacy-javascript | Avoid serving legacy JavaScript to modern browsers | Est savings of 10 KiB
+ISSUE cache-insight | Use efficient cache lifetimes | Est savings of 21 KiB
+ISSUE forced-reflow-insight | Forced reflow | 
+ISSUE image-delivery-insight | Improve image delivery | Est savings of 303 KiB
+ISSUE network-dependency-tree-insight | Network dependency tree | 
