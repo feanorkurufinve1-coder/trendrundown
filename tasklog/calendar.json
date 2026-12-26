@@ -1,0 +1,253 @@
+{
+ "about": "Календарь заготовок к датам (решение владельца 26.12.2026). Правила — tasklog/README.md. Ведут: «Тренды и обзоры» (каждый вечер), «Почему пропустили тренды» (понедельник) и любой, кто нашёл новую дату в радаре (radar.json → dates).",
+ "items": [
+  {
+   "date": "2027-01-08",
+   "slug": "when-is-quitters-day-2027",
+   "query": "when is quitters day 2027",
+   "status": "written",
+   "update_on": [
+    "2027-01-07",
+    "2027-01-12"
+   ],
+   "do": "7.01 — answer «Quitter's Day 2027 is Friday, Jan. 8» в настоящем времени, что шутят в TikTok в этом году; 12.01 — вторая дата (Strava)."
+  },
+  {
+   "date": "2027-01-14",
+   "slug": "what-is-happening-on-tiktok-january-14-2027",
+   "query": "what is happening on tiktok january 14 2027",
+   "status": "written",
+   "update_on": [
+    "2027-01-06",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15"
+   ],
+   "do": "Самая важная страница января. Новое от TikTok и СМИ, кого касается, что нажимать. 14.01 — «сегодня вступили в силу», 15.01 — чем закончилось. Не пугать: TikTok не закрывается."
+  },
+  {
+   "date": "2027-01-31",
+   "slug": "",
+   "query": "tiktok trends january 2027",
+   "status": "todo",
+   "write_from": "2027-01-02",
+   "update_on": [
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31"
+   ],
+   "do": "Помесячная страница «What are the TikTok trends for January 2027? …»: что появилось и когда (по датам), танцы, песни, шаблоны, мемы — по нашим живым подборкам и радару; ссылки на наши страницы. Дополнять по воскресеньям. С 1-го числа следующего месяца — такая же за февраль (добавь новый пункт), эту закрыть прошедшим временем.",
+   "why": "«<месяц> tiktok trends <год>» ищут каждый месяц (подсказки Google есть за каждый год)."
+  },
+  {
+   "date": "2027-02-01",
+   "slug": "is-february-2027-a-perfect-month",
+   "query": "is february 2027 a perfect month",
+   "status": "written",
+   "update_on": [
+    "2027-01-31"
+   ],
+   "do": "Обновить: какие картинки и шутки ходят в этом году, поправить время глаголов."
+  },
+  {
+   "date": "2027-02-06",
+   "slug": "why-is-2027-the-year-of-the-goat",
+   "query": "why is 2027 the year of the goat",
+   "status": "written",
+   "update_on": [
+    "2027-02-05"
+   ],
+   "do": "Свежие шутки про GOAT; только шутка про слово, без обрядов и веры."
+  },
+  {
+   "date": "2027-02-13",
+   "slug": "who-is-the-tiktok-time-traveler-stuck-in-2027",
+   "query": "who is the tiktok time traveler stuck in 2027",
+   "status": "todo",
+   "write_from": "2026-12-27",
+   "update_on": [
+    "2027-01-02",
+    "2027-02-06",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "do": "Дата, когда по сюжету «последний выживший» проснулся один в Валенсии (13.02.2027). Перед датой — что пишет аккаунт, какие шутки; 13.02 — «сегодня тот самый день: люди на месте»; 14.02 — чем закончилось. Имя и личность автора не выяснять и не писать.",
+   "why": "time traveler 2027, javier time traveler 2027, unicosobreviviente 2027, stuck in 2027 — много вариантов в Google и YouTube уже в декабре."
+  },
+  {
+   "date": "2027-02-13",
+   "slug": "",
+   "query": "what is galentine's day",
+   "status": "todo",
+   "write_from": "2027-01-24",
+   "update_on": [
+    "2027-02-11"
+   ],
+   "do": "Что это, когда (13 февраля), откуда (сериал 2010 года), что снимают в TikTok в этом году, чем отличается Palentine's. Без пошлости.",
+   "why": "what is galentine's day / meaning / for men / palentine's day — ищут каждый год."
+  },
+  {
+   "date": "2027-02-14",
+   "slug": "why-is-everyone-joking-about-the-super-bowl-on-valentines-day",
+   "query": "why is the super bowl on valentine's day",
+   "status": "written",
+   "update_on": [
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-08",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-02-15"
+   ],
+   "do": "Добавить в faq «Why is the Super Bowl so late in 2027?»; свежие шутки и форматы видео; 15.02 — чем закончился вечер в мемах (без ставок и прогнозов)."
+  },
+  {
+   "date": "2027-02-14",
+   "slug": "what-is-the-super-bowl-logo-theory",
+   "query": "what is the super bowl logo theory",
+   "status": "todo",
+   "write_from": "2026-12-27",
+   "update_on": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-14",
+    "2027-02-15"
+   ],
+   "do": "Шуточная теория: цвета логотипа «предсказывают» команды. После каждого круга плей-офф — какие команды из угаданных ещё в игре; 1.02 — совпало или нет (команды известны после 31.01); 15.02 — итог. Без ставок.",
+   "why": "super bowl 2027 logo color theory (leak), super bowl logo theory this year, super bowl 61 logo theory — уже ищут."
+  },
+  {
+   "date": "2027-02-14",
+   "slug": "",
+   "query": "what are the valentine's day tiktok trends",
+   "status": "todo",
+   "write_from": "2027-01-18",
+   "update_on": [
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-05",
+    "2027-02-08",
+    "2027-02-10",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "do": "Подборка по образцу new-years-eve-tiktok-trends (список, «How to do it», песни, подписи). Только приличное: пары, друзья, питомцы, подарочные корзины, шутки одиночек. 15.02 — закрыть прошедшим временем.",
+   "why": "valentine's day tiktok trends / song / ideas / trends 2027 — ищут каждый год; новогодняя такая страница сработала."
+  },
+  {
+   "date": "2027-04-01",
+   "slug": "",
+   "query": "best april fools pranks tiktok 2027",
+   "status": "todo",
+   "write_from": "2027-03-15",
+   "update_on": [
+    "2027-03-25",
+    "2027-03-31",
+    "2027-04-01"
+   ],
+   "do": "Безобидные розыгрыши из TikTok, которые можно повторить дома. Без порчи вещей, без испуга, без опасного и унизительного.",
+   "why": "best april fools pranks 2026 tiktok, april fools day pranks tiktok."
+  },
+  {
+   "date": "2027-04-30",
+   "slug": "",
+   "query": "what does it's gonna be may mean",
+   "status": "todo",
+   "write_from": "2027-04-12",
+   "update_on": [
+    "2027-04-29"
+   ],
+   "do": "Ежегодный мем 30 апреля: откуда, почему именно в этот день. Строчку песни не цитировать дальше самого названия мема.",
+   "why": "it's gonna be may meme / meme meaning — ежегодно."
+  },
+  {
+   "date": "2027-05-04",
+   "slug": "",
+   "query": "why do people say may the 4th be with you",
+   "status": "todo",
+   "write_from": "2027-04-14",
+   "update_on": [
+    "2027-05-03"
+   ],
+   "do": "Игра слов и ежегодный интернет-праздник; без кадров и персонажей на картинке.",
+   "why": "may the 4th be with you meaning / meme / 2027."
+  },
+  {
+   "date": "2027-06-07",
+   "slug": "",
+   "query": "what is 6-7 day",
+   "status": "todo",
+   "write_from": "2027-05-10",
+   "update_on": [
+    "2027-06-05",
+    "2027-06-07"
+   ],
+   "do": "6/7 — «день 6-7»: шутка про главный мем 2025–2026 годов, что делают в школах. Сослаться на наши страницы про 6-7.",
+   "why": "мем 6-7 жив и в декабре 2026 (2026 to 2027 6-7)."
+  },
+  {
+   "date": "2027-08-02",
+   "slug": "will-the-world-go-dark-on-august-2-2027",
+   "query": "will the world go dark on august 2 2027",
+   "status": "todo",
+   "write_from": "2026-12-27",
+   "update_on": [
+    "2027-03-01",
+    "2027-06-01",
+    "2027-07-01",
+    "2027-07-20",
+    "2027-07-30",
+    "2027-08-01",
+    "2027-08-02"
+   ],
+   "do": "Слух «весь мир погрузится во тьму на 6 минут». Правда: обычное полное затмение, видно в узкой полосе; источники — NASA и астрономы. Ближе к дате — свежие видео-страшилки и ответ на них.",
+   "why": "will the world go dark on august 2 2027, for 6 minutes — спрашивают уже сейчас; в 2025 году слух собрал десятки миллионов просмотров."
+  },
+  {
+   "date": "2027-09-01",
+   "slug": "",
+   "query": "what is a boo basket",
+   "status": "todo",
+   "write_from": "2027-08-25",
+   "update_on": [
+    "2027-09-20",
+    "2027-10-10"
+   ],
+   "do": "Подарочная корзинка к Хэллоуину из TikTok: что кладут, идеи.",
+   "why": "boo basket ideas/for girlfriend/for men — огромный список вариантов."
+  },
+  {
+   "date": "2027-11-10",
+   "slug": "",
+   "query": "what is a burr basket",
+   "status": "todo",
+   "write_from": "2027-11-05",
+   "update_on": [
+    "2027-11-25",
+    "2027-12-05"
+   ],
+   "do": "Зимняя подарочная корзинка из TikTok: что кладут, идеи, чем отличается от boo basket.",
+   "why": "burr basket meaning/ideas — в декабре 2026 искали, а страницы у нас не было."
+  },
+  {
+   "date": "2027-02-26",
+   "slug": "",
+   "query": "what is happening on february 26",
+   "status": "skip",
+   "do": "Старый мем 2025 года про «предать друга» — жестокий смысл, по запретам не берём."
+  },
+  {
+   "date": "2027-12-31",
+   "slug": "",
+   "query": "baba vanga / nostradamus 2027 predictions",
+   "status": "skip",
+   "do": "Мистические предсказания — близко к религии и пугалкам, по запретам не берём."
+  }
+ ]
+}
