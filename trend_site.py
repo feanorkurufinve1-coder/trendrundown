@@ -5441,7 +5441,7 @@ def list_item_html(p, own_links, live=False):
     # 20.12 (решение владельца): у пункта — картинка нашей подробной страницы, чтобы список не был «голым текстом»
     for s_ in dict.fromkeys(links):
         y = EXPLAINERS.get(s_)
-        im = (y or {}).get("img", {}).get("file") if y else None
+        im = ((y or {}).get("img") or {}).get("file")        # 26.12: картинки может ещё не быть (img = None) — сборка не должна падать
         if im:
             parts.append(f'<a class="li-pic" href="{E(y["slug"])}.html">{pic(im, "../", y["subject"], lazy=True)}</a>')
             break
