@@ -30692,7 +30692,7 @@
   ]
  },
  "is-february-2027-a-perfect-month": {
-  "time": "2026-12-25T13:17:02+00:00",
+  "time": "2026-12-26T13:19:03+00:00",
   "query": "is february 2027 a perfect month",
   "in_suggest": true,
   "suggest": {
@@ -30724,11 +30724,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "what-is-the-2027-bird-meme": {
-  "time": "2026-12-25T13:17:03+00:00",
+  "time": "2026-12-26T13:19:04+00:00",
   "query": "what is the 2027 bird meme",
   "in_suggest": true,
   "suggest": {
@@ -30764,11 +30768,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "what-song-should-you-play-at-midnight-on-new-years-eve": {
-  "time": "2026-12-25T13:17:04+00:00",
+  "time": "2026-12-26T13:19:05+00:00",
   "query": "what song should you play at midnight on new year's eve",
   "in_suggest": false,
   "suggest": {
@@ -30790,11 +30798,15 @@
    [
     "2026-12-25",
     false
+   ],
+   [
+    "2026-12-26",
+    false
    ]
   ]
  },
  "when-is-quitters-day-2027": {
-  "time": "2026-12-25T13:17:05+00:00",
+  "time": "2026-12-26T13:19:06+00:00",
   "query": "when is quitter's day 2027",
   "in_suggest": true,
   "suggest": {
@@ -30813,11 +30825,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "why-are-people-saying-2027-is-the-new-2017": {
-  "time": "2026-12-25T13:17:06+00:00",
+  "time": "2026-12-26T13:19:08+00:00",
   "query": "why are people saying 2027 is the new 2017",
   "in_suggest": false,
   "suggest": {
@@ -30828,8 +30844,7 @@
    ],
    "what is \"2027 is the new 2017\"": [
     "is 2027 is the new 2017",
-    "what was new in 2017",
-    "is 2027 the end"
+    "what was new in 2017"
    ],
    "why are people saying 2027 is the new 2017": [],
    "people saying 2027 new 2017": []
@@ -30842,11 +30857,15 @@
    [
     "2026-12-25",
     false
+   ],
+   [
+    "2026-12-26",
+    false
    ]
   ]
  },
  "why-is-2027-the-year-of-the-goat": {
-  "time": "2026-12-25T13:17:08+00:00",
+  "time": "2026-12-26T13:19:09+00:00",
   "query": "why is 2027 the year of the goat",
   "in_suggest": true,
   "suggest": {
@@ -30904,11 +30923,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "why-is-everyone-joking-about-the-super-bowl-on-valentines-day": {
-  "time": "2026-12-25T13:17:09+00:00",
+  "time": "2026-12-26T13:19:11+00:00",
   "query": "why is everyone joking about the super bowl on valentine's day",
   "in_suggest": false,
   "suggest": {
@@ -30946,6 +30969,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
