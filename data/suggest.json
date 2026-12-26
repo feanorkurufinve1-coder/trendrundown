@@ -15031,7 +15031,7 @@
   ]
  },
  "what-is-the-i-got-so-mad-meme": {
-  "time": "2026-12-25T19:31:53+00:00",
+  "time": "2026-12-26T19:33:47+00:00",
   "query": "what is the i got so mad meme",
   "in_suggest": true,
   "suggest": {
@@ -15074,10 +15074,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    true
-   ],
-   [
     "2026-12-13",
     true
    ],
@@ -15128,11 +15124,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "why-are-people-saying-julia-stiles-went-to-juilliard": {
-  "time": "2026-12-25T19:31:57+00:00",
+  "time": "2026-12-26T19:33:52+00:00",
   "query": "why are people saying julia stiles went to juilliard",
   "in_suggest": true,
   "suggest": {
@@ -15171,10 +15171,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    true
-   ],
-   [
     "2026-12-13",
     true
    ],
@@ -15225,11 +15221,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "why-are-people-trying-to-move-the-bean": {
-  "time": "2026-12-25T19:31:58+00:00",
+  "time": "2026-12-26T19:33:53+00:00",
   "query": "why are people trying to move the bean",
   "in_suggest": true,
   "suggest": {
@@ -15254,10 +15254,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    true
-   ],
-   [
     "2026-12-13",
     true
    ],
@@ -15307,6 +15303,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -29601,7 +29601,7 @@
   ]
  },
  "what-is-the-what-languages-do-you-speak-trend": {
-  "time": "2026-12-25T19:31:56+00:00",
+  "time": "2026-12-26T19:33:50+00:00",
   "query": "what is the what languages do you speak trend",
   "in_suggest": false,
   "suggest": {
@@ -29641,6 +29641,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
@@ -29913,7 +29917,7 @@
   ]
  },
  "what-is-happening-on-tiktok-january-14-2027": {
-  "time": "2026-12-25T19:31:49+00:00",
+  "time": "2026-12-26T19:33:43+00:00",
   "query": "tiktok january 14 2027",
   "in_suggest": true,
   "suggest": {
@@ -29952,11 +29956,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "what-is-the-google-obsession-trend": {
-  "time": "2026-12-25T19:31:51+00:00",
+  "time": "2026-12-26T19:33:45+00:00",
   "query": "what is the google obsession trend",
   "in_suggest": false,
   "suggest": {
@@ -29995,6 +30003,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
@@ -30269,7 +30281,7 @@
   ]
  },
  "what-is-the-hi-people-i-have-good-news-dance": {
-  "time": "2026-12-25T19:31:52+00:00",
+  "time": "2026-12-26T19:33:46+00:00",
   "query": "what is the hi people i have good news dance",
   "in_suggest": false,
   "suggest": {
@@ -30302,11 +30314,15 @@
    [
     "2026-12-25",
     false
+   ],
+   [
+    "2026-12-26",
+    false
    ]
   ]
  },
  "what-is-the-randy-marsh-dance-meme": {
-  "time": "2026-12-25T19:31:54+00:00",
+  "time": "2026-12-26T19:33:48+00:00",
   "query": "what is the randy marsh dance meme",
   "in_suggest": true,
   "suggest": {
@@ -30349,6 +30365,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]

@@ -3,36 +3,36 @@
  "checked": "2026-12-26T19:06:56+00:00",
  "sitemaps": [
   {
-   "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-26T10:58:37.948Z",
-   "lastDownloaded": "2026-12-26T10:58:39.400Z",
-   "isPending": false,
-   "warnings": "0",
-   "errors": "0",
-   "contents": [
-    {
-     "type": "web",
-     "submitted": "153",
-     "indexed": "0"
-    },
-    {
-     "type": "image",
-     "submitted": "151",
-     "indexed": "0"
-    }
-   ]
-  },
-  {
    "path": "https://trendrundown.com/sitemap-gone.xml",
-   "lastSubmitted": "2026-12-04T17:46:48.212Z",
+   "lastSubmitted": "2026-12-26T19:31:52.224Z",
    "lastDownloaded": "2026-12-17T15:31:30.769Z",
-   "isPending": false,
+   "isPending": true,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
      "submitted": "234",
+     "indexed": "0"
+    }
+   ]
+  },
+  {
+   "path": "https://trendrundown.com/sitemap.xml",
+   "lastSubmitted": "2026-12-26T19:31:52.011Z",
+   "lastDownloaded": "2026-12-26T18:59:50.896Z",
+   "isPending": true,
+   "warnings": "0",
+   "errors": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "155",
+     "indexed": "0"
+    },
+    {
+     "type": "image",
+     "submitted": "153",
      "indexed": "0"
     }
    ]
@@ -317,7 +317,7 @@
   },
   {
    "url": "/x/is-the-grinch-his-name-species-or-job",
-   "at": "2026-12-26T13:18:42+00:00",
+   "at": "2026-12-26T19:33:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -617,7 +617,7 @@
   },
   {
    "url": "/x/what-does-huss-mean",
-   "at": "2026-12-26T13:18:10+00:00",
+   "at": "2026-12-26T19:32:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-does-microsoft-364-mean",
-   "at": "2026-12-26T13:17:25+00:00",
+   "at": "2026-12-26T19:32:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -689,7 +689,7 @@
   },
   {
    "url": "/x/what-does-unc-mean",
-   "at": "2026-12-26T13:17:31+00:00",
+   "at": "2026-12-26T19:32:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-26T13:17:19+00:00",
+   "at": "2026-12-26T19:32:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -929,7 +929,7 @@
   },
   {
    "url": "/x/what-is-the-everhalls",
-   "at": "2026-12-26T13:17:38+00:00",
+   "at": "2026-12-26T19:32:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1169,7 +1169,7 @@
   },
   {
    "url": "/x/what-is-the-la-bamba-subway-trend",
-   "at": "2026-12-26T13:18:55+00:00",
+   "at": "2026-12-26T19:33:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1241,7 +1241,7 @@
   },
   {
    "url": "/x/what-is-the-my-2026-exit-song-trend",
-   "at": "2026-12-26T13:18:49+00:00",
+   "at": "2026-12-26T19:33:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1253,7 +1253,7 @@
   },
   {
    "url": "/x/what-is-the-my-moon-my-man-trend",
-   "at": "2026-12-26T13:18:36+00:00",
+   "at": "2026-12-26T19:33:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1313,7 +1313,7 @@
   },
   {
    "url": "/x/what-is-the-ram-altman-meme",
-   "at": "2026-12-26T13:17:44+00:00",
+   "at": "2026-12-26T19:32:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1637,7 +1637,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ao3-is-back",
-   "at": "2026-12-26T13:17:57+00:00",
+   "at": "2026-12-26T19:32:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1649,7 +1649,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-26T13:17:12+00:00",
+   "at": "2026-12-26T19:31:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1661,7 +1661,7 @@
   },
   {
    "url": "/x/why-are-people-saying-dinosaurs-in-mexico",
-   "at": "2026-12-26T13:18:04+00:00",
+   "at": "2026-12-26T19:32:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1697,7 +1697,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-woke",
-   "at": "2026-12-26T13:18:17+00:00",
+   "at": "2026-12-26T19:33:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1805,7 +1805,7 @@
   },
   {
    "url": "/x/why-are-people-saying-rip-fiona",
-   "at": "2026-12-26T13:18:30+00:00",
+   "at": "2026-12-26T19:33:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1853,7 +1853,7 @@
   },
   {
    "url": "/x/why-are-people-saying-you-cant-steal-cars-in-gta-6",
-   "at": "2026-12-26T13:17:50+00:00",
+   "at": "2026-12-26T19:32:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1949,7 +1949,7 @@
   },
   {
    "url": "/x/why-is-everyone-larping-chess",
-   "at": "2026-12-26T13:18:23+00:00",
+   "at": "2026-12-26T19:33:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2008,7 +2008,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-26T13:17:06+00:00",
+ "sm_at": "2026-12-26T19:31:52+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
