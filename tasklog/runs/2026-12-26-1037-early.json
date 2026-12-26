@@ -1,0 +1,11 @@
+{"time": "2026-12-26T10:37:00Z", "task": "early", "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {"subject": "radar stories/early/question_groups", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "радар не обновлялся с 13:41 UTC 25.12 (21 ч, ноутбук выключен?); high-сюжеты (interabled couple — taboo, cinnamon roll hack — junk, distress signal — late) разобраны в прошлых запусках; искал сам"},
+  {"subject": "1 girl 4 seasons", "from": "search", "decision": "skipped", "reason": "weak", "note": "Later 25.12 упоминает формат, других следов в поиске нет; формат об одежде, не новый мем"},
+  {"subject": "In this town nobody is locked in except me", "from": "search", "decision": "skipped", "reason": "covered", "note": "Virlo: 49 авторов за неделю; это вариант huss — есть what-does-huss-mean"},
+  {"subject": "In this town everybody's easy except me and my bros / In my hood everybody got a baby", "from": "search", "decision": "skipped", "reason": "taboo", "note": "двусмысленно/про отношения, как и в прошлых запусках"},
+  {"subject": "MFC (Meher Fast Food Corner)", "from": "search", "decision": "skipped", "reason": "unclear", "note": "новая запись KYM, страница не открылась, описаний не нашёл; похоже на частную закусочную"},
+  {"subject": "Tries to act nonchalant throwback (New Engen)", "from": "search", "decision": "skipped", "reason": "weak", "note": "одна строка у New Engen, других источников нет"},
+  {"subject": "Gojo filter (дополнение)", "from": "search", "decision": "updated", "reason": "updated", "note": "Virlo 26.12: №1 недели, 330 авторов, ~148 млн просмотров, пик 22.12 (109 авторов в день), топ-видео 19 млн", "slug": "what-is-the-gojo-filter"}
+ ],
+ "today": ["gojo filter", "goku saves", "wish for 2027", "2027 bird meme", "avril lavigne slow motion", "2027 is the new 2017", "randy marsh dance", "under arrest dance", "jingle bells singing cat", "abeto christmas tree"]}
