@@ -2667,9 +2667,10 @@ def ga_fetch(store):
         except Exception as e:
             log(f"GA поделиться: {e}")
         try:
-            # 25.12: новые кнопки — feat_copy (скопировали подпись), feat_random (случайный тренд), feat_vote (проголосовали)
+            # 25.12: новые кнопки — feat_copy (скопировали подпись), feat_random (случайный тренд), feat_vote (проголосовали),
+            # 27.12: feat_live (кнопка к живому списку), feat_back (та же кнопка, но человек пришёл как раз с этого списка)
             ga["feat_day"] = run(["date", "eventName"], ["totalUsers"], 30, 300, event="feat_*")
-            ga["feat_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 1000, event="feat_*")
+            ga["feat_page"] = run(["pagePath", "eventName"], ["totalUsers"], 30, 3000, event="feat_*")
         except Exception as e:
             log(f"GA кнопки: {e}")
         try:
@@ -4283,6 +4284,12 @@ p.dc::first-letter{float:left;font:400 64px/.82 "League Gothic","Oswald",Impact,
   /* 24.12: панели браузера съедают ~100 px — у страниц-списков первый пункт с картинкой должен начинаться выше 600 px */
   article>.meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 0 4px;font-size:11.5px}
   header.top{margin-bottom:8px}.lst .li:first-child h3{margin-top:8px;font-size:22px}}
+/* 27.12: кнопка к живому списку под коротким ответом */
+article p.golive{margin:0 2px 14px;text-align:center;text-indent:0}
+article p.golive a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:6px 10px;
+  font:700 clamp(12.5px,3.85vw,15px)/1.25 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;color:var(--bg);background:var(--fg);border:1px solid var(--fg)}
+article p.golive a:hover{opacity:.86}.golive i{flex:none;width:9px;height:9px;border-radius:50%;background:#e5533d}
+@media(min-width:601px){article p.golive a{display:inline-flex;padding:6px 28px}}
 .now{font:15px/1.55 "Literata",Georgia,serif;margin:-4px 4px 16px;padding:0 0 10px;border-bottom:1px solid var(--soft)}
 .now b{font:700 11px "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.14em;margin-right:4px}
 .now a{white-space:normal;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
@@ -4772,7 +4779,7 @@ c=v.filter(function(x){return good.test(x.name)});return c[0]||v[0]||null;}
 function collect(){var a=document.querySelector('article'),out=[];if(!a)return out;
 var els=a.querySelectorAll('h1,.deck2,.answer p,p,h2,h3,li');
 for(var i=0;i<els.length;i++){var e=els[i];
-if(e.closest('.meta,figure,.ls,.shr,.rx,.ad,.list,.ct,.byline,.grid,.card,.chips,.xlinks,aside')||e.classList.contains('meta')||e.classList.contains('byline'))continue;
+if(e.closest('.meta,figure,.ls,.shr,.rx,.ad,.list,.ct,.byline,.grid,.card,.chips,.xlinks,.golive,.now,aside')||e.classList.contains('meta')||e.classList.contains('byline'))continue;
 if(e.tagName=='H2'&&/sources|trend data|explained|more in|also trending/i.test(e.textContent))break;
 if(e.querySelector('p,li'))continue;
 var tx=e.textContent,re=/[^.!?]+[.!?]*["'”]?\s*/g,m;
@@ -5524,6 +5531,7 @@ def build_explainer(x, topics):
         pre, items, post = lst
         about = ([x["in_the_news"]] if x["in_the_news"].strip() else []) + pre
         main_x = ('<div class="lst">' + "".join(list_item_html(p, own_links, bool(x.get("live") or x.get("pinned"))) for p in items) + "</div>"
+                  + (live_button(x) if x.get("trend") else "")
                   + "".join(f"<p>{own_links(E(p))}</p>" for p in post) + ad("in_article")
                   + (("<h2>About this list</h2>" + "".join(f"<p>{own_links(E(p))}</p>" for p in about)) if about else "")
                   + hero_x + audio_x)
@@ -5539,6 +5547,7 @@ def build_explainer(x, topics):
 <p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
+{live_button(x) if x.get("manual") and x.get("trend") and not lst else ""}
 {quick_html(x) if not lst else ""}
 {trending_now(x) if x.get("manual") and not lst else ""}
 {poll_html(x) if x.get("poll") else ""}
@@ -5616,6 +5625,75 @@ def quick_html(x):
             v = f'<a href="{E(str(r[2]))}" rel="nofollow noopener" target="_blank">{v}</a>'
         rows.append(f"<div><dt>{E(str(r[0]).strip())}</dt><dd>{v}</dd></div>")
     return '<dl class="qf">' + "".join(rows) + "</dl>" if SHOW_QUICK and len(rows) >= 2 else ""
+
+
+SHOW_LIVE_BTN = True     # 27.12: кнопка к живому списку сразу под коротким ответом; False — убрать со всех страниц
+# куда ведёт кнопка и что на ней написано; {n} — сколько пунктов сейчас в этом списке
+LIVE_BTN = {"whats-trending-on-tiktok-right-now": "{n} TikTok trends today",
+            "trending-instagram-reels-right-now": "{n} Reels trends today",
+            "trending-tiktok-songs-right-now": "{n} TikTok songs today",
+            "trending-instagram-reels-songs-right-now": "{n} Reels songs today",
+            "trending-tiktok-dances-right-now": "{n} TikTok dances today",
+            "viral-challenges-right-now": "{n} viral challenges today",
+            "viral-ai-trends-right-now": "{n} viral AI trends today",
+            "new-memes-this-week": "{n} new memes this week",
+            "new-slang-words-this-week": "{n} slang words this week",
+            "new-years-eve-tiktok-trends": "{n} New Year's Eve trends",
+            "whats-trending-on-the-internet-today": "{n} internet trends today"}   # коротко: на телефоне 360 px — одна строка
+
+
+def live_list_for(x):
+    """К какому живому списку ведёт кнопка: по теме страницы. Поле "live_to" в manual/*.json — указать список вручную.
+    Списка нет или он больше не обновляется — ведём на «Что в тренде сегодня»."""
+    slug = x.get("slug", "")
+    t = (x.get("title", "") + " " + x.get("subject", "")).lower()
+    head = t + " " + (x.get("answer") or "").lower()
+    sec, md = sec_of(x), to_et(datetime.now(timezone.utc))[0].strftime("%m-%d")
+    want = [x.get("live_to") or ""]
+    nye = "new-years-eve-tiktok-trends"
+    if (md >= "12-15" or md <= "01-01") and (re.search(r"new-years|grapes|resolution|vision-board|exit-song", slug)
+                                             or f"/x/{slug}" in (EXPLAINERS.get(nye) or {}).get("body", "")):
+        want.append(nye)                                  # новогоднее — до 1 января, потом по обычным правилам
+    if re.search(r"trends-this-week|internet-trends-of|moments-of|google-most|trending-in-20", slug):
+        want.append("whats-trending-on-the-internet-today")
+    elif "danc" in t:
+        want.append("trending-tiktok-dances-right-now")
+    elif "challenge" in t:
+        want.append("viral-challenges-right-now")
+    elif sec == "ai" or re.search(r"\bai trends?\b", t):
+        want.append("viral-ai-trends-right-now")
+    elif re.search(r"slang|word of the year|maxxing", t) or re.match(r"what-does-[a-z].*mean", slug):
+        want.append("new-slang-words-this-week")
+    elif re.search(r"\bsongs?\b|\bsound\b|\blyrics?\b", t):
+        want.append("trending-tiktok-songs-right-now")
+    elif "meme" in t:
+        want.append("new-memes-this-week")
+    elif "reels" in t:
+        want.append("trending-instagram-reels-right-now")
+    elif sec == "tiktok" or "tiktok" in head:
+        want.append("whats-trending-on-tiktok-right-now")
+    elif sec != "review" and re.search(r"\bmemes?\b|\bjok(?:e|es|ing)\b", head):
+        want.append("new-memes-this-week")
+    for s_ in want + ["whats-trending-on-the-internet-today", "whats-trending-on-tiktok-right-now"]:
+        y = EXPLAINERS.get(s_) if s_ in LIVE_BTN else None
+        if y and s_ != slug and (y.get("live") or y.get("pinned")):
+            return y
+    return None
+
+
+def live_button(x):
+    """27.12 (решение владельца): кнопка «10 TikTok trends today →» сразу под коротким ответом (у обычных страниц-списков — под списком):
+    83 из 100 человек читали одну страницу и уходили. Нажатия — событие feat_live; feat_back — нажали те, кто с этого списка и пришёл."""
+    if not SHOW_LIVE_BTN or x.get("live") or x.get("pinned"):
+        return ""
+    y = live_list_for(x)
+    if not y:
+        return ""
+    lst = split_list([p for p in y["body"].split("\n\n") if p.strip()])
+    text = LIVE_BTN[y["slug"]].replace("{n} ", f"{len(lst[1])} " if lst else "")
+    text = text[:1].upper() + text[1:]
+    return (f'<p class="golive"><a href="{E(y["slug"])}.html" onclick="window.gtag&amp;&amp;gtag(\'event\','
+            f'document.referrer.indexOf(\'/x/{E(y["slug"])}\')>0?\'feat_back\':\'feat_live\')"><i></i>{E(text)} <span>→</span></a></p>')
 
 
 def examples_html(x):
