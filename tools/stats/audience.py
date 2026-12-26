@@ -42,8 +42,8 @@ def flt(field, value, how="EXACT", no=False):
 def ask(name, dims, mets, span=D14, where=(), limit=5000):
     body = {"dateRanges": [{"startDate": span[0], "endDate": span[1]}], "limit": limit,
             "dimensions": [{"name": d} for d in dims], "metrics": [{"name": x} for x in mets]}
-    if where:
-        body["dimensionFilter"] = {"andGroup": {"expressions": list(where)}}
+    # Казахстан не считаем: это владелец и проверки сайта, а не читатели
+    body["dimensionFilter"] = {"andGroup": {"expressions": [flt("country", "Kazakhstan", no=True), *where]}}
     try:
         j = post(f"v1beta/properties/{T.GA_PROPERTY}:runReport", body)
         RES[name] = [[d["value"] for d in x.get("dimensionValues", [])] + [float(v["value"]) for v in x.get("metricValues", [])]
@@ -109,11 +109,20 @@ ask("page_ch", ["pagePath", CH], ["screenPageViews", "totalUsers", "userEngageme
 ask("page_dev", ["pagePath", "deviceCategory", CH], ["screenPageViews", "totalUsers", "userEngagementDuration", "scrolledUsers"], D14, limit=10000)
 # где кликают: внутренние переходы (страница, с которой пришли -> страница), внешние ссылки, все события
 ask("flow", ["pageReferrer", "pagePath", CH], ["screenPageViews", "totalUsers"], D14, [flt("pageReferrer", "trendrundown.com", "CONTAINS")], 20000)
+ask("flow_dev", ["pageReferrer", "pagePath", "deviceCategory", CH], ["screenPageViews", "totalUsers"], D14, [flt("pageReferrer", "trendrundown.com", "CONTAINS")], 20000)
 ask("ext_ref", ["pageReferrer", CH], ["sessions", "engagedSessions", "totalUsers"], D28, [flt("pageReferrer", "trendrundown.com", "CONTAINS", True)], 3000)
 ask("out_click", ["linkUrl", "pagePath", CH], ["eventCount", "totalUsers"], D28, [flt("eventName", "click")], 5000)
 ask("events_ch", ["eventName", CH], ["eventCount", "totalUsers"], D14)
 ask("events_page", ["pagePath", "eventName", CH], ["eventCount", "totalUsers"], D14,
     [flt("eventName", "page_view", no=True), flt("eventName", "session_start", no=True), flt("eventName", "first_visit", no=True)], 20000)
+# откуда именно приходят из соцсетей (метки в адресе) и кто заходит из Кореи
+ask("social_query", ["sessionSource", "landingPagePlusQueryString"], ["sessions", "engagedSessions", "totalUsers"], D14, [flt(CH, "Organic Social")], 3000)
+ask("korea", ["operatingSystem", "browser", CH], M, D14, [flt("country", "South Korea")])
+ask("korea_query", ["landingPagePlusQueryString", CH], M, D14, [flt("country", "South Korea")], 3000)
+ask("ai_dow", ["dayOfWeekName", "deviceCategory"], M, D14, [flt("sessionSource", "chatgpt.com")])
+ask("ai_day_dev", ["date", "deviceCategory"], M, D28, [flt("sessionSource", "chatgpt.com")])
+ask("ai_hour_us", ["hour", "deviceCategory"], M, D14, [flt("sessionSource", "chatgpt.com"), US])
+ask("age_us", ["userAgeBracket", CH], M, D28, [US])
 # живые по отметке human (прокрутка, касание, мышь) — чтобы проверить наш способ счёта
 H = ["totalUsers", "sessions", "eventCount"]
 ask("h_ch", ["date", CH], H, HUMAN, [HUM])
