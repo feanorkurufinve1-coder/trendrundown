@@ -17,7 +17,8 @@
 3. Для каждого нового названия спрашивает подсказки Google: начали ли его искать.
 4. Заголовки изданий (RSS): кто уже объяснил — чтобы видеть, успеваем ли мы первыми.
 5. Песни: названия из подборок и новые запросы про песни и танцы.
-6. Сводит всё в список «сильных» тем и решает, будить ли Claude (будильник).
+6. Даты: что люди ждут или чего боятся «на такое-то число» (слухи про 14 января, 17 ноября, 2 августа) — их ищут заранее.
+7. Сводит всё в список «сильных» тем и решает, будить ли Claude (будильник).
 
 Память радара — state.json.gz (кэш GitHub Actions, раз в сутки копия в ветке radar). Результат — radar.json в ветке radar.
 Запуск: python3 cloud_radar.py [--baseline] [--no-alarm] --state <папка> --out <папка> --repo <папка репозитория>
@@ -30,7 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.3"
+VERSION = "c1.4"
 
 
 def arg(name, default=""):
@@ -47,7 +48,7 @@ R.LOG = os.path.join(OUT_DIR, "log.txt")           # журнал радара �
 
 PAUSE = (0.10, 0.20)            # пауза между вопросами к Google, секунд
 SUGGEST_SECONDS = 1500 if BASELINE else 200
-B_PER_RUN, C_PER_RUN, WATCH_PER_RUN, NAMES_PER_RUN = 92, 130, 50, 22
+B_PER_RUN, C_PER_RUN, D_PER_RUN, WATCH_PER_RUN, NAMES_PER_RUN = 92, 122, 8, 50, 22
 LEARN_HOURS = 20                # первые 20 часов по каждому началу фразы — запоминание, новым ничего не считаем
 MIN_COVERS = 3                  # и начало должно быть спрошено хотя бы 3 раза до появления новой фразы
 STRONG_MIN, ALARM_MIN = 7.0, 12.0
@@ -73,6 +74,23 @@ TIER_B = [("what is ", "trend"), ("why is everyone saying ", "saying"), ("why ar
 TIER_C = [("what is the ", "trend"), ("viral ", "tiktok"), ("tiktok ", "tiktok"), ("why is everyone ", "saying")]
 
 
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+DATE_SEEDS = ["will the world go dark on ", "will the world end on ", "is the world going dark on ", "is the internet shutting down on ",
+              "is tiktok shutting down on ", "is something happening on ", "why is everyone scared of ", "what is supposed to happen in ",
+              "%d theory", "%d conspiracy", "%d tiktok", "%d meme", "what is supposed to happen in %d", "why is everyone talking about %d",
+              "simpsons predictions %d", "time traveler %d", "new year %d tiktok"]
+DATE_FORMS = ["what is happening on %s ", "what will happen on %s ", "what happens on %s ", "why is everyone talking about %s ", "tiktok %s ",
+              "%s tiktok trend", "what is happening on %s 1", "what is happening on %s 2", "what is happening on %s 3"]
+
+
+def plan_dates():
+    """Начала фраз про даты: ближайшие 9 месяцев и общие вопросы про год (в ноябре–декабре — про следующий)."""
+    m, y = R.now_utc().month, R.now_utc().year + (1 if R.now_utc().month >= 11 else 0)
+    months = [MONTHS[(m - 1 + i) % 12] for i in range(9)]
+    return [(x % y if "%d" in x else x, "date", False, x) for x in DATE_SEEDS] + \
+           [(f % mo, "date", False, f) for mo in months for f in DATE_FORMS]
+
+
 def plan_all():
     """Все начала фраз: (фраза, семейство, YouTube?, основа без последних букв)."""
     seeds = [(s, "seed", False, s) for s in SEEDS]
@@ -85,13 +103,14 @@ def plan_all():
 
 
 SEED_PLAN, A_PLAN, B_PLAN, C_PLAN = plan_all()
-ALL_PLAN = SEED_PLAN + A_PLAN + B_PLAN + C_PLAN
+D_PLAN = plan_dates()
+ALL_PLAN = SEED_PLAN + A_PLAN + B_PLAN + C_PLAN + D_PLAN
 BASE_OF = {("yt:" if yt else "") + p: base for p, f, yt, base in ALL_PLAN}
 
 
 # --- подменяем в старом радаре то, что в облаке работает иначе ---
 R.build_prefixes = lambda: [(p, f) for p, f, yt, base in ALL_PLAN if not yt]
-R.FAM_NAME.update({"song": "песни TikTok", "dance": "танцы"})
+R.FAM_NAME.update({"song": "песни TikTok", "dance": "танцы", "date": "вопросы про дату"})
 
 
 def now_min():
@@ -277,13 +296,17 @@ def sweep(st, g, health):
     if BASELINE:
         plan = ALL_PLAN
     else:
-        rb, rc = st["rot"]["b"], st["rot"]["c"]
-        plan = SEED_PLAN + A_PLAN + take(B_PLAN, rb, B_PER_RUN) + take(C_PLAN, rc, C_PER_RUN)
+        rb, rc, rd = st["rot"]["b"], st["rot"]["c"], st["rot"].get("d", 0)
+        if not st.get("dates_read"):                       # первый раз — все вопросы про даты сразу, чтобы не ждать круга
+            plan = SEED_PLAN + A_PLAN + take(B_PLAN, rb, B_PER_RUN) + D_PLAN
+            st["dates_read"] = R.now_iso()
+        else:
+            plan = SEED_PLAN + A_PLAN + take(B_PLAN, rb, B_PER_RUN) + take(C_PLAN, rc, C_PER_RUN) + take(D_PLAN, rd, D_PER_RUN)
         have = {("yt:" if x[2] else "") + x[0] for x in plan}
         extra = [x for x in B_PLAN + C_PLAN if ("yt:" if x[2] else "") + x[0] in st["watch"]
                  and ("yt:" if x[2] else "") + x[0] not in have]
         plan = plan + extra[:WATCH_PER_RUN]
-        st["rot"] = {"b": (rb + B_PER_RUN) % len(B_PLAN), "c": (rc + C_PER_RUN) % len(C_PLAN)}
+        st["rot"] = {"b": (rb + B_PER_RUN) % len(B_PLAN), "c": (rc + C_PER_RUN) % len(C_PLAN), "d": (rd + D_PER_RUN) % len(D_PLAN)}
     n0, born, done = len(st["phrases"]), 0, 0
     for prefix, fam, yt, base in plan:
         res = g.ask(prefix, yt)
@@ -940,6 +963,69 @@ def gaps_now(st, pages, listed):
     return out
 
 
+MON = {m[:3]: i + 1 for i, m in enumerate(MONTHS)}
+DATE_RE = re.compile(r"(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b")
+DATE_RE2 = re.compile(r"(?i)\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b")
+DATE_JUNK = re.compile(r"(?i)weather|forecast|holiday|zodiac|horoscope|astrolog|calendar|tamil|telugu|hindi|panchang|tithi|nakshatra|muhurt|\bmoon\b|"
+                       r"sunset|sunrise|how many|day of the week|\bnfl\b|\bnba\b|\bmlb\b|\bnhl\b|\bufc\b|football|basketball|soccer|\bgames?\b|"
+                       r"schedule|concert|cruise|near me|birthday|\bborn\b|birthstone|numerolog|tarot|minimum wage|medicaid|medicare|\btax|\birs\b|"
+                       r"social security|school|\bbank|\bstock|jordan|pokemon|\blego\b|ticket|flight|hotel|\bwwe\b|\bsnow\b|in history")
+RUMOR = re.compile(r"(?i)tiktok|meme|trend|dark|blackout|world|earth|alien|\bufo|asteroid|theory|conspir|internet|shut|\bban|delet|happening|"
+                   r"will happen|to happen|talking about|scared|rumou?r|\breal\b|predict|simpsons|time travel|viral|why|\bend(?:ing)?\b")
+
+
+def date_topics(st):
+    """Вопросы людей про будущие даты, собранные по дате: где много слухов — там нужна страница заранее."""
+    now = R.now_utc()
+    asked = {}
+    for q, r in st["phrases"].items():
+        if R.days_ago(r[1]) > 3 or DATE_JUNK.search(q) or taboo(q) or not RUMOR.search(q):
+            continue
+        m = DATE_RE.search(q)
+        mo, d = (MON[m.group(1).lower()], int(m.group(2))) if m else (0, 0)
+        if not m:
+            m = DATE_RE2.search(q)
+            mo, d = (MON[m.group(2).lower()], int(m.group(1))) if m else (0, 0)
+        y = re.search(r"\b(20\d\d)\b", q)
+        y = int(y.group(1)) if y else 0
+        if not 1 <= d <= 31 or not mo:
+            continue
+        when = None
+        for yy in ([y] if y else [now.year, now.year + 1]):        # год не назван — ближайшая такая дата впереди
+            try:
+                t = datetime(yy, mo, d, tzinfo=timezone.utc)
+            except ValueError:
+                continue
+            if not y and -90 <= (t - now).days < -1:        # эта дата только что прошла — досматривают старый слух
+                break
+            if -1 <= (t - now).days <= 330:
+                when = t
+                break
+        if when:
+            asked.setdefault(when.strftime("%Y-%m-%d"), []).append((q, r, bool(y)))
+    text = {}
+    d0 = os.path.join(REPO_DIR, "manual")
+    for f in sorted(os.listdir(d0)) if os.path.isdir(d0) else []:
+        try:
+            p = json.load(open(os.path.join(d0, f), encoding="utf-8")) if f.endswith(".json") else {}
+        except Exception:
+            continue
+        if p and not p.get("live") and not p.get("pinned"):
+            text[f[:-5]] = " ".join([f[:-5].replace("-", " "), str(p.get("title", "")), str(p.get("query", ""))]).lower()
+    out = []
+    for day, rows in asked.items():
+        t = datetime.fromisoformat(day)
+        names = [t.strftime("%B %-d").lower(), t.strftime("%b. %-d").lower(), t.strftime("%b %-d").lower()]
+        cov = next((sl for sl, x in text.items() if any(re.search(re.escape(n) + r"(?!\d)", x) for n in names)), "")
+        fresh = [q for q, r, y in rows if is_fresh(r)]
+        this_year = sum(1 for q, r, y in rows if y)
+        rows.sort(key=lambda z: (not is_fresh(z[1]), not z[2], -z[1][5]))
+        out.append({"date": day, "asked": len(rows), "with_year": this_year, "new": len(fresh),
+                    "phrases": [q for q, r, y in rows][:10], **({"covered": cov} if cov else {})})
+    out.sort(key=lambda x: (-(x["with_year"] * 2 + x["new"] * 3 + x["asked"]), x["date"]))
+    return out[:15]
+
+
 def pick_alarm(st, strong, today_n, gaps=()):
     """Кого будить: сильная новая тема, про которую у нас ещё нет страницы. Не чаще раза в час и 6 раз в сутки."""
     now = R.now_iso()
@@ -1174,6 +1260,7 @@ def make_pack(st, health, started, g):
         "kym_new": kn[:20],
         "new_phrases": [{"q": q, "first": iso_min(r[6]), "hits": r[5], "fam": fam(r)} for q, r in newp[:200]],
         "songs": songs, "song_questions": [{"q": q, "first": iso_min(r[6]), "hits": r[5]} for q, r in song_q[:60]],
+        "dates": date_topics(st),
         "sites_now": now_lists,
         "google_trends": extra["trends"][:20], "bluesky": extra["bsky"][:20],
         "headlines": [{"t": n["t"], "s": n["s"], "u": u} for u, n in sorted(st["news"].items(), key=lambda z: z[1]["f"], reverse=True)
