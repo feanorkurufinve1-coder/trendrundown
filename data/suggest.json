@@ -30978,7 +30978,7 @@
   ]
  },
  "what-is-the-gojo-filter": {
-  "time": "2026-12-25T14:11:55+00:00",
+  "time": "2026-12-26T14:13:19+00:00",
   "query": "what is the gojo filter",
   "in_suggest": true,
   "suggest": {
@@ -31005,11 +31005,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "why-are-people-saying-he-wanna-pay-full-price": {
-  "time": "2026-12-25T14:11:57+00:00",
+  "time": "2026-12-26T14:13:22+00:00",
   "query": "why are people saying he wanna pay full price",
   "in_suggest": true,
   "suggest": {
@@ -31017,13 +31021,13 @@
     "he wanna pay full price",
     "he wanna pay full price gif",
     "he wanna pay full price full skit",
-    "he wanna pay full price meme",
     "he wanna pay full price meaning",
     "he wanna pay full price snl",
-    "he wanna pay full price youtube",
+    "he wanna pay full price meme",
     "he wanna pay full price snl skit",
     "he wanna pay full price lyrics",
-    "he wanna pay full price song"
+    "he wanna pay full price song",
+    "he wanna pay full price original"
    ],
    "what is he wanna pay full price": [
     "what is he wanna pay full price from",
@@ -31052,6 +31056,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -31088,7 +31096,7 @@
   ]
  },
  "what-is-the-jingle-bells-singing-cat-ai-trend": {
-  "time": "2026-12-25T14:11:56+00:00",
+  "time": "2026-12-26T14:13:20+00:00",
   "query": "what is the jingle bells singing cat ai trend",
   "in_suggest": false,
   "suggest": {
@@ -31099,6 +31107,10 @@
   "history": [
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
@@ -31158,6 +31170,23 @@
   "history": [
    [
     "2026-12-25",
+    false
+   ]
+  ]
+ },
+ "what-is-the-2026-to-2027-6-7-meme": {
+  "time": "2026-12-26T14:13:18+00:00",
+  "query": "what is the 2026 to 2027 6-7 meme",
+  "in_suggest": false,
+  "suggest": {
+   "2026 to 2027 \"6-7\" new year's meme": [],
+   "what is 2026 to 2027 \"6-7\" new year's meme": [],
+   "what is the 2026 to 2027 6-7 meme": [],
+   "2026 2027 6-7 meme": []
+  },
+  "history": [
+   [
+    "2026-12-26",
     false
    ]
   ]
