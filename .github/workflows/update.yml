@@ -101,7 +101,7 @@ jobs:
           at=$(date -d "${r#* }" +%s 2>/dev/null || echo 0)
           age=$(( ( $(date +%s) - at ) / 60 ))
           echo "last radar run: $r ($age min ago)"
-          if [ "${r%% *}" = "completed" ] && [ "$age" -ge 12 ]; then gh workflow run radar.yml -R "$GITHUB_REPOSITORY" --ref main; fi
+          if [ "${r%% *}" = "completed" ] && [ "$age" -ge 8 ]; then gh workflow run radar.yml -R "$GITHUB_REPOSITORY" --ref main; fi
 
       - name: Timer key to Cloudflare (once)
         env:
