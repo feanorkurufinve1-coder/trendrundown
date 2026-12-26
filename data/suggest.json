@@ -24969,7 +24969,7 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-25T16:26:51+00:00",
+  "time": "2026-12-26T16:28:38+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
@@ -25012,10 +25012,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    true
-   ],
-   [
     "2026-12-13",
     true
    ],
@@ -25066,11 +25062,15 @@
    [
     "2026-12-25",
     true
+   ],
+   [
+    "2026-12-26",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-25T16:26:48+00:00",
+  "time": "2026-12-26T16:28:35+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25091,10 +25091,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    false
-   ],
-   [
     "2026-12-13",
     false
    ],
@@ -25145,11 +25141,15 @@
    [
     "2026-12-25",
     false
+   ],
+   [
+    "2026-12-26",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-25T16:26:50+00:00",
+  "time": "2026-12-26T16:28:37+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -25180,10 +25180,6 @@
   },
   "history": [
    [
-    "2026-12-12",
-    true
-   ],
-   [
     "2026-12-13",
     true
    ],
@@ -25233,6 +25229,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -25412,7 +25412,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-25T16:26:52+00:00",
+  "time": "2026-12-26T16:28:39+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": true,
   "suggest": {
@@ -25425,10 +25425,6 @@
    "what is the home alone ai trend": []
   },
   "history": [
-   [
-    "2026-12-12",
-    false
-   ],
    [
     "2026-12-13",
     false
@@ -25479,6 +25475,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
