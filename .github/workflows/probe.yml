@@ -1,0 +1,13 @@
+name: Radar source check
+on:
+  push:
+    branches: [api-check]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 probe.py
