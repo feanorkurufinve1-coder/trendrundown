@@ -27483,7 +27483,7 @@
   ]
  },
  "what-is-the-dont-ever-tell-her-shes-too-large-meme": {
-  "time": "2026-12-25T23:19:48+00:00",
+  "time": "2026-12-26T23:33:36+00:00",
   "query": "don't ever tell her she's too large meme",
   "in_suggest": true,
   "suggest": {
@@ -27554,6 +27554,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -28745,7 +28749,7 @@
   ]
  },
  "why-is-everyone-boycotting-ferrero-rocher": {
-  "time": "2026-12-25T23:19:50+00:00",
+  "time": "2026-12-26T23:33:39+00:00",
   "query": "why is everyone boycotting ferrero rocher",
   "in_suggest": true,
   "suggest": {
@@ -28797,6 +28801,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -29658,7 +29666,7 @@
   ]
  },
  "what-is-the-jimmy-neutron-wassup-dance": {
-  "time": "2026-12-25T23:19:49+00:00",
+  "time": "2026-12-26T23:33:37+00:00",
   "query": "what is the jimmy neutron wassup dance",
   "in_suggest": true,
   "suggest": {
@@ -29702,6 +29710,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -30020,7 +30032,7 @@
   ]
  },
  "what-is-the-don-moretti-trend": {
-  "time": "2026-12-25T23:19:46+00:00",
+  "time": "2026-12-26T23:33:35+00:00",
   "query": "what is the don moretti trend",
   "in_suggest": false,
   "suggest": {
@@ -30055,6 +30067,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
@@ -30582,7 +30598,7 @@
   ]
  },
  "what-is-airport-theory": {
-  "time": "2026-12-25T23:19:45+00:00",
+  "time": "2026-12-26T23:33:34+00:00",
   "query": "tiktok trend causing missed flights",
   "in_suggest": false,
   "suggest": {
@@ -30627,6 +30643,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]
