@@ -25676,7 +25676,7 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-25T00:01:56+00:00",
+  "time": "2026-12-26T00:02:36+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
@@ -25716,10 +25716,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-11",
-    true
-   ],
    [
     "2026-12-12",
     true
@@ -25770,6 +25766,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -26294,7 +26294,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-25T00:02:01+00:00",
+  "time": "2026-12-26T00:02:41+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -26320,10 +26320,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-11",
-    true
-   ],
    [
     "2026-12-12",
     true
@@ -26374,6 +26370,10 @@
    ],
    [
     "2026-12-25",
+    true
+   ],
+   [
+    "2026-12-26",
     true
    ]
   ]
@@ -28015,7 +28015,7 @@
   ]
  },
  "what-is-the-17-products-trend-on-tiktok": {
-  "time": "2026-12-25T00:01:58+00:00",
+  "time": "2026-12-26T00:02:38+00:00",
   "query": "what is the 17 products trend on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -28060,19 +28060,23 @@
    [
     "2026-12-25",
     false
+   ],
+   [
+    "2026-12-26",
+    false
    ]
   ]
  },
  "what-is-the-driver-take-me-to-chanel-trend": {
-  "time": "2026-12-25T00:01:59+00:00",
+  "time": "2026-12-26T00:02:40+00:00",
   "query": "what is the driver take me to chanel trend",
   "in_suggest": false,
   "suggest": {
    "driver, take me to chanel": [
-    "driver take me to chanel",
     "driver take me to chanel yung miami",
     "driver take me to chanel original",
     "driver take me to chanel meme",
+    "driver take me to chanel",
     "driver take me to chanel meaning",
     "driver take me to chanel gif",
     "driver take me to channel right now",
@@ -28130,6 +28134,10 @@
    ],
    [
     "2026-12-25",
+    false
+   ],
+   [
+    "2026-12-26",
     false
    ]
   ]

@@ -245,7 +245,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-13",
-   "at": "2026-12-25T17:47:46+00:00",
+   "at": "2026-12-26T00:01:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -689,7 +689,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-25T17:47:59+00:00",
+   "at": "2026-12-26T00:02:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -845,7 +845,7 @@
   },
   {
    "url": "/x/what-is-the-doomsday-you-like-that-trend",
-   "at": "2026-12-25T17:48:25+00:00",
+   "at": "2026-12-26T00:02:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -881,7 +881,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-25T17:48:31+00:00",
+   "at": "2026-12-26T00:02:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1505,9 +1505,9 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-25T17:48:05+00:00",
+   "at": "2026-12-26T00:02:10+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1685,7 +1685,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-25T17:48:12+00:00",
+   "at": "2026-12-26T00:02:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1805,7 +1805,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-25T17:48:18+00:00",
+   "at": "2026-12-26T00:02:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1901,7 +1901,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-25T17:47:53+00:00",
+   "at": "2026-12-26T00:01:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1957,8 +1957,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 101,
+  "URL is unknown to Google": 102,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 25
+  "Discovered - currently not indexed": 24
  }
 }
