@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-26T19:53:41+00:00",
+ "checked": "2026-12-26T20:18:05+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap-gone.xml",
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-26T14:02:25+00:00",
+   "at": "2026-12-26T20:17:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -605,7 +605,7 @@
   },
   {
    "url": "/x/what-does-cochita-consentida-mean",
-   "at": "2026-12-26T14:02:31+00:00",
+   "at": "2026-12-26T20:17:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -725,7 +725,7 @@
   },
   {
    "url": "/x/what-is-airport-theory",
-   "at": "2026-12-26T14:02:18+00:00",
+   "at": "2026-12-26T20:17:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -797,9 +797,9 @@
   },
   {
    "url": "/x/what-is-the-2026-to-2027-6-7-meme",
-   "at": "2026-12-26T14:13:16+00:00",
+   "at": "2026-12-26T20:18:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -881,7 +881,7 @@
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
-   "at": "2026-12-26T14:02:38+00:00",
+   "at": "2026-12-26T20:17:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1109,7 +1109,7 @@
   },
   {
    "url": "/x/what-is-the-i-havent-done-much-this-year-trend",
-   "at": "2026-12-26T14:01:52+00:00",
+   "at": "2026-12-26T20:17:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1457,7 +1457,7 @@
   },
   {
    "url": "/x/what-is-the-theater-going-insane-trend",
-   "at": "2026-12-26T14:02:05+00:00",
+   "at": "2026-12-26T20:17:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1481,7 +1481,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-26T14:02:12+00:00",
+   "at": "2026-12-26T20:17:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1493,7 +1493,7 @@
   },
   {
    "url": "/x/what-is-the-viral-bbc-interview",
-   "at": "2026-12-26T14:01:58+00:00",
+   "at": "2026-12-26T20:17:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1661,7 +1661,7 @@
   },
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
-   "at": "2026-12-26T14:02:44+00:00",
+   "at": "2026-12-26T20:17:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2077,8 +2077,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 134,
+  "URL is unknown to Google": 133,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 2
+  "Discovered - currently not indexed": 3
  }
 }
