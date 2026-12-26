@@ -1,0 +1,96 @@
+# 26.12.2026 (решение владельца «радар в облако и дальше будильник»): радар трендов работает на серверах GitHub,
+# ноутбук не нужен. Запускает его сборка сайта (update.yml) каждые 15 минут: своё расписание GitHub ненадёжно.
+# Сайт этот файл не трогает: результат лежит в отдельной ветке radar (radar.json, alarms.json), память — в кэше Actions.
+name: Cloud radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      baseline:
+        description: "Полный обход всех начал фраз (первый запуск, ~20 минут)"
+        type: boolean
+        default: false
+      no_alarm:
+        description: "Без будильника"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write      # ветка radar
+  issues: write        # будильник — метка на заметке «Radar alarm»
+  actions: write       # чистка старых копий памяти
+
+concurrency:
+  group: cloud-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: |
+            tools/trend_radar
+            manual
+            laptop
+
+      - name: Memory of the radar
+        uses: actions/cache/restore@v4
+        with:
+          path: radar_state
+          key: radar-state-${{ github.run_id }}
+          restore-keys: radar-state-
+
+      - name: Previous result
+        run: |
+          mkdir -p radar_state radar_out prev
+          if git fetch -q --depth 1 origin radar; then git archive FETCH_HEAD | tar -x -C prev; fi
+          if [ ! -f radar_state/state.json.gz ] && [ -f prev/state.json.gz ]; then cp prev/state.json.gz radar_state/; echo "memory: daily copy"; fi
+          if [ -f prev/alarms.json ]; then cp prev/alarms.json radar_out/; fi
+
+      - name: Radar
+        run: |
+          python3 tools/trend_radar/cloud_radar.py --state radar_state --out radar_out --repo . \
+            ${{ inputs.baseline && '--baseline' || '' }} ${{ inputs.no_alarm && '--no-alarm' || '' }}
+
+      - name: Save memory
+        uses: actions/cache/save@v4
+        with:
+          path: radar_state
+          key: radar-state-${{ github.run_id }}
+
+      - name: Publish result (branch radar, always one commit)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir pub && cp radar_out/radar.json pub/
+          if [ -f radar_out/alarms.json ]; then cp radar_out/alarms.json pub/; fi
+          tail -n 60 radar_out/log.txt > pub/log.txt
+          last=$(cat prev/backup.txt 2>/dev/null || echo 0)
+          if [ -f prev/state.json.gz ] && [ $(( $(date +%s) - last )) -lt 86400 ]; then
+            cp prev/state.json.gz prev/backup.txt pub/
+          else
+            cp radar_state/state.json.gz pub/; date +%s > pub/backup.txt
+          fi
+          echo "Cloud radar result. Made by .github/workflows/radar.yml every 15 minutes; rules: tools/trend_radar/README.md in main." > pub/README.md
+          cd pub && git init -q -b radar && git add -A
+          git -c user.name=trendrundown-bot -c user.email=bot@trendrundown.com commit -q -m "radar $(date -u +%Y-%m-%dT%H:%M)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:radar
+
+      # будим Claude только после того, как результат уже лежит в ветке
+      - name: Ring the alarm
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/trend_radar/cloud_radar.py --ring --out radar_out
+
+      - name: Remove old memory copies
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh cache list -R "$GITHUB_REPOSITORY" --key radar-state- --sort created_at --order desc --limit 100 --json id -q '.[4:][].id' \
+            | while read -r id; do gh cache delete -R "$GITHUB_REPOSITORY" "$id" || true; done
