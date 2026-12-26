@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.1"
+VERSION = "c1.2"
 
 
 def arg(name, default=""):
@@ -463,7 +463,7 @@ def src_on4t(st):
     out = []
     for m in re.finditer(r'(?s)<h[1-3][^>]*>\s*<a[^>]*href="(https://on4t\.com/blog/[^"]+)"[^>]*>(.*?)</a>', t):
         title = R.strip_tags(m.group(2))
-        n = re.match(r"(?i)^what (?:is|are|does) (?:the )?[\"“]?(.+?)[\"”]?(?: mean\b| (?:ai )?(?:trend|challenge|meme|dance|filter|song)\b.*| on tiktok.*)", title)
+        n = re.match(r"(?i)^what (?:is|are|does) (?:the )?[\"“]?(.+?)[\"”]?(?: mean\b.*| (?:ai )?trend\b.*| on tiktok.*|\?.*)$", title)
         if n:
             out.append({"n": n.group(1), "u": m.group(1), "s": "explained", "k": 1})
     return out
@@ -706,6 +706,16 @@ def our_pages(health):
     return pages, listed, today_n
 
 
+DF = {}          # сколько раз слово встречается в подсказках Google: «york» — частое, «whoopty» — редкое
+
+
+def count_words(st):
+    DF.clear()
+    for q in st["phrases"]:
+        for x in {R.stem(w) for w in q.split()}:
+            DF[x] = DF.get(x, 0) + 1
+
+
 def covered_by(words, pages):
     for slug, sw, aw in pages:
         if not words:
@@ -714,8 +724,9 @@ def covered_by(words, pages):
             if R.fz_in(next(iter(words)), sw) and len(sw) <= 3:
                 return slug
         else:
-            hit = sum(1 for x in words if R.fz_in(x, aw))
-            if hit >= 2 and hit >= 0.75 * len(words):
+            miss = [x for x in words if not R.fz_in(x, aw)]
+            hit = len(words) - len(miss)
+            if hit >= 2 and (hit >= 0.75 * len(words) or (hit >= 0.6 * len(words) and all(DF.get(x, 0) >= 25 for x in miss))):
                 return slug
     return ""
 
@@ -723,8 +734,8 @@ def covered_by(words, pages):
 # =====================================================================================================
 #  начали ли искать новое название в Google
 # =====================================================================================================
-ASK_WORDS = re.compile(r"(?i)\b(trend|tiktok|meme|dance|challenge|filter|meaning|explained|tutorial|song|sound|original|template|capcut|ai|"
-                       r"what|why|who|real)\b")
+ASK_WORDS = re.compile(r"(?i)\b(trend|tiktok|memes?|dance|challenge|filter|meaning|explained|tutorial|song|sound|audio|lyrics|original|"
+                       r"template|capcut|viral|instagram|reels)\b")
 
 
 def query_of(name):
@@ -753,7 +764,7 @@ def ask_names(st, g, health, rows):
                 if s not in found and hit >= min(len(words), 2) and hit >= 0.6 * len(words) and not taboo(s):
                     found.append(s)
         n += 1
-        ask = [s for s in found if ASK_WORDS.search(s.replace(q, " ")) or ASK_WORDS.search(s)]
+        ask = [s for s in found if ASK_WORDS.search(s)]
         old = rec or {"f": R.now_iso(), "h": []}
         old.update({"t": R.now_iso(), "n": len(found), "a": len(ask), "ex": (ask + [s for s in found if s not in ask])[:8]})
         old["h"] = (old["h"] + [[R.now_iso(), len(found), len(ask)]])[-14:]
@@ -828,6 +839,8 @@ def strong_topics(st, stories, pages, listed):
         first = min(z["f"] for z in gr)
         pts, why = 0.0, []
         sites = [s for s in srcs if s != "google"]
+        if sites == ["meme.com"] and "google" not in srcs and len(w) == 1:      # словарная статья («Twitter», «Eminem»), а не тренд
+            continue
         for s in sites:
             pts += {3: 4, 2: 3, 1: 1.5}[srcs[s]["k"]]
         if sites:
@@ -877,7 +890,7 @@ def strong_topics(st, stories, pages, listed):
             pts -= 4
         if by:
             why.append("уже писали: " + ", ".join(by[:6]))
-        cov = covered_by(w, pages)
+        cov = next((c for c in (covered_by(z["w"], pages) for z in gr) if c), "")
         lst = sorted({slug for slug, lw in listed if same(w, lw)})
         key = " ".join(sorted(w))[:80]
         st["strong_first"].setdefault(key, first)
@@ -910,9 +923,9 @@ def gaps_now(st, pages, listed):
     out = []
     for g in groups:
         lead = max(g, key=lambda z: (z["r"].get("k", 1), -len(z["r"]["n"])))
-        if covered_by(lead["w"], pages):
-            continue
         sites = sorted({z["src"] for z in g})
+        if any(covered_by(z["w"], pages) for z in g) or (sites == ["meme.com"] and len(lead["w"]) == 1):
+            continue
         gc = [st["gc"][z["key"]] for z in g if z["key"] in st["gc"]]
         ask = max([c["a"] for c in gc] or [0])
         pts = sum({3: 3, 2: 2, 1: 1}[max(z["r"].get("k", 1) for z in g if z["src"] == s)] for s in sites) + 2 * (len(sites) - 1) + min(ask, 6) * 0.7
@@ -1042,6 +1055,7 @@ def make_pack(st, health, started, g):
              "bsky": st["cache"].get("bsky") or []}
     R.KYM_SECTION.update(st["cache"].get("kym_sec") or {})
     pages, listed, today_n = our_pages(health)
+    count_words(st)
     st["posts"] = {}
     cands = [c for c in R.build_candidates(st, extra) if not c["blocked"]]
     base = st.get("baseline_day", "")
