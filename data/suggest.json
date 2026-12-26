@@ -31679,5 +31679,21 @@
     true
    ]
   ]
+ },
+ "what-is-the-fashion-show-front-row-trend": {
+  "time": "2026-12-26T19:53:43+00:00",
+  "query": "what is the fashion show front row trend",
+  "in_suggest": false,
+  "suggest": {
+   "the fashion show front row trend": [],
+   "what is the fashion show front row trend": [],
+   "fashion show front row trend": []
+  },
+  "history": [
+   [
+    "2026-12-26",
+    false
+   ]
+  ]
  }
 }
