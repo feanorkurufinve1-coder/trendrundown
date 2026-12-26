@@ -1,0 +1,97 @@
+{
+ "time": "2026-12-26T13:59:00Z",
+ "task": "evening",
+ "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {
+   "subject": "radar stories high (interabled couple / cinnamon roll hack / distress hand signal)",
+   "from": "stories:high",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "радар не обновлялся сутки (13:41 UTC 25.12); все три уже разобраны 25.12: личное/здоровье (taboo), кулинарный лайфхак (junk), жест Signal for Help 2020 г. (late)"
+  },
+  {
+   "subject": "2026 to 2027 = 6-7 New Year joke",
+   "from": "search",
+   "decision": "written",
+   "reason": "written",
+   "note": "шутка-дата: концы годов 6 и 7 → мем «6-7»; GIF Tenor 17.12, футболки с сентября, страница поиска TikTok; KYM и СМИ нет; в радаре сигнала нет",
+   "slug": "what-is-the-2026-to-2027-6-7-meme"
+  },
+  {
+   "subject": "Dune: Part Three sandworm dance (Zendaya)",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "поздно: HerCampus/Yahoo/CinemaBlend 18–19.12; по сути обсуждение сцены фильма, роста не видно; уже есть пунктом в new-memes-this-week"
+  },
+  {
+   "subject": "No Hands x Throw Sum Mo dance",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: угасает, 3 автора за неделю, архив 26.12"
+  },
+  {
+   "subject": "Boom Clap confetti pop",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: авторов в день 13 (20.12) → 3 (25.12); уже есть в TikTok-, новогодней и challenge-подборках"
+  },
+  {
+   "subject": "Bop with It dance / Piggyback flip / Shoulder carry mirror selfie",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "weak",
+   "note": "Virlo: старые форматы (сентябрь), мало авторов; piggyback flip — риск травм"
+  },
+  {
+   "subject": "Finland shot down object / 'Finland killed Santa' jokes",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "person_news",
+   "note": "военная новость (дрон над Финляндией), шутки вокруг неё — не пишем"
+  },
+  {
+   "subject": "Evil Gotham Chess / Sicnorp / New Cartoon Crush Unlocked / Rudolph system reindeer",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "уже упомянуты в наших страницах (larping chess, third option theory, Saberspark); Рудольф — Рождество прошло"
+  },
+  {
+   "subject": "Lamp Story / You the birthday / eating down slang",
+   "from": "search",
+   "decision": "skipped",
+   "reason": "late",
+   "note": "старые (2023, май 2026); «eating down» — значения не нашёл"
+  },
+  {
+   "subject": "why is everyone upset with doomsday",
+   "from": "new_phrases",
+   "decision": "skipped",
+   "reason": "covered",
+   "note": "есть why-are-people-refunding-doomsday-tickets и другие страницы про Doomsday"
+  },
+  {
+   "subject": "top of candidates",
+   "from": "candidates",
+   "decision": "skipped",
+   "reason": "junk",
+   "note": "обычные слова из Mastodon с пометкой slang — мусор радара (как 24–25.12)"
+  }
+ ],
+ "today": [
+  "2026 to 2027 6-7",
+  "gojo filter",
+  "goku saves",
+  "wish for 2027",
+  "2027 bird meme",
+  "avril lavigne slow motion",
+  "2027 is the new 2017",
+  "randy marsh dance",
+  "under arrest dance",
+  "jingle bells singing cat"
+ ]
+}
