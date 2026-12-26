@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-25T22:02:51+00:00",
+   "at": "2026-12-26T04:17:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -281,9 +281,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-23",
-   "at": "2026-12-25T22:02:14+00:00",
+   "at": "2026-12-26T04:17:18+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -413,7 +413,7 @@
   },
   {
    "url": "/x/new-slang-words-this-week",
-   "at": "2026-12-25T22:02:33+00:00",
+   "at": "2026-12-26T04:17:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -449,9 +449,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-25T22:02:57+00:00",
+   "at": "2026-12-26T04:18:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -473,9 +473,9 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-25T22:02:39+00:00",
+   "at": "2026-12-26T04:17:43+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -521,7 +521,7 @@
   },
   {
    "url": "/x/what-are-the-viral-lucia-glasses-in-gta-6",
-   "at": "2026-12-25T22:01:55+00:00",
+   "at": "2026-12-26T04:16:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -761,9 +761,9 @@
   },
   {
    "url": "/x/what-is-the-abeto-christmas-tree",
-   "at": "2026-12-25T22:02:20+00:00",
+   "at": "2026-12-26T04:17:24+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -989,7 +989,7 @@
   },
   {
    "url": "/x/what-is-the-home-alone-ai-trend",
-   "at": "2026-12-25T22:02:01+00:00",
+   "at": "2026-12-26T04:17:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1073,7 +1073,7 @@
   },
   {
    "url": "/x/what-is-the-jimmy-neutron-wassup-dance",
-   "at": "2026-12-25T22:02:08+00:00",
+   "at": "2026-12-26T04:17:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1673,7 +1673,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-25T22:02:45+00:00",
+   "at": "2026-12-26T04:17:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1697,9 +1697,9 @@
   },
   {
    "url": "/x/why-are-people-saying-merry-chrysler",
-   "at": "2026-12-25T22:02:26+00:00",
+   "at": "2026-12-26T04:17:30+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1957,8 +1957,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 104,
+  "URL is unknown to Google": 105,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 22
+  "Discovered - currently not indexed": 21
  }
 }
