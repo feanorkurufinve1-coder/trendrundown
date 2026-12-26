@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-26T16:34:14+00:00",
+ "checked": "2026-12-26T17:01:59+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -485,7 +485,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-26T10:47:25+00:00",
+   "at": "2026-12-26T17:01:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1505,7 +1505,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-26T10:47:31+00:00",
+   "at": "2026-12-26T17:01:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
