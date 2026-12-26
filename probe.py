@@ -1,16 +1,11 @@
-import json, time, urllib.request, urllib.parse
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-def sug(q, yt=False):
-    u = "https://suggestqueries.google.com/complete/search?client=" + ("firefox&ds=yt" if yt else "chrome") + "&hl=en&gl=us&q=" + urllib.parse.quote(q)
-    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=20) as r:
-        d = json.loads(r.read().decode("utf-8", "replace")); return [s for s in d[1] if not s.startswith("http")]
-Q = """january 2027 theory | what is the january 2027 theory | 2027 theory | what is the 2027 theory | 2027 alien theory | what is the 2027 alien theory | aliens february 2027 | aliens coming in 2027 | are aliens coming in 2027 | 2027 bird theory | 2027 halloween theory | 2027 economist theory | 2027 economist cover | economist 2027 cover meaning | april 13 2027 | what will happen on april 13 2027 | what happens in january 2027 | what is supposed to happen in january 2027 | january 2027 prediction | january 2027 tiktok trend
-trapped in 2027 | the man trapped in 2027 | who is javier 2027 | is javier 2027 real | is javier the time traveler real | is the 2027 time traveler real | what happened to javier the time traveler | what happened to unicosobreviviente | how did unicosobreviviente do it | how does javier 2027 | javier 2027 explained | javier 2027 february 13 | javier time traveler february 13 2027 | time traveler stuck in 2027 | when does javier wake up | 2027 time traveler debunked | time traveler 2027 is real | javier time traveler 2027 is real or fake
-simpsons predictions 2027 blackout | did the simpsons predict zombies in 2027 | simpsons 2027 super bowl prediction | what did the simpsons predict for november 2027 | the simpsons predicted 2027 and it's already happening | simpsons january 2027 | simpsons predict super bowl 2027 | simpsons 2027 real or fake
-super bowl 2027 logo color theory leak | what is the super bowl logo theory 2027 | what teams will be in the super bowl 2027 based on logo | super bowl logo theory accuracy | super bowl 61 logo color theory | what colors are the super bowl 2027 logo | which teams match the super bowl 2027 logo | is the super bowl logo theory real
-spongebob big guy pants okay | big guy pants okay | what is big guy pants okay | big guy pants ok meaning | spongebob big guy pants | big guy pants song | big guy pants trend | why is everyone saying big guy pants
-fashion show front row | fashion show front row trend | fashion show filter | fashion show filter tiktok | how to do the fashion show trend | what is the fashion show trend | jenny dance | jenny dance tiktok | jenny dance trend | what song is the jenny dance | this generation rules the nation dance | home alone whoopty dance | whoopty dance | who's that soft launch | what is your wish for 2027 | whats your wish for 2027 trend | gocek mini soccer | ishowspeed dance | ishowspeed china dance | babydoll tiktok | babydoll song tiktok | can i ride tiktok | camden bop dance | tsundere hmph | tsundere hmph trend | in this town everybody goes out partying | waiter dance | i got two boyfriends | i was just a normal girl trend | harry i think it's christmas eve"""
-for q in [x.strip() for l in Q.splitlines() for x in l.split("|")]:
-    try: print("Q", q, "=>", sug(q)[:10])
-    except Exception as e: print("Q", q, "ERR", e)
-    time.sleep(.15)
+import urllib.request, re
+UA = "Mozilla/5.0 (compatible; trendrundown-radar/1.0; +https://trendrundown.com)"
+def get(u):
+    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=25) as r: return r.read().decode("utf-8","replace")
+for s in ["spongebob-big-guy-pants-okay","february-26th-slime-ya-hb","fashion-show-front-row","goku-saves","rally-me-my-xmen","36-year-old-who-looks-17"]:
+    try:
+        t=get("https://meme.com/memes/%s/md"%s); print("=====",s,len(t)); print("\n".join("M| "+x for x in t.splitlines()[:45])[:2600])
+    except Exception as e: print("=====",s,"ERR",e)
+h=get("https://meme.com/")
+i=h.find("JUST"); print("H|", re.sub(r"\s+"," ",re.sub(r"<svg.*?</svg>","",h[i:i+6000],flags=re.S))[:2500])
+sm=get("https://meme.com/sitemap-recent.xml"); print("S|", re.sub(r"\s+"," ",sm)[:1500])
