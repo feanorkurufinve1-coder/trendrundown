@@ -1,0 +1,12 @@
+{"time": "2026-12-26T22:37:00Z", "task": "early", "radar_made": "2026-12-26T22:36:03+00:00",
+ "looked_at": [
+  {"subject": "strong (пусто)", "from": "strong", "decision": "skipped", "reason": "weak", "note": "в облачном радаре strong, stories, early, kym_new, new_phrases пустые (радар ещё набирает память Google)"},
+  {"subject": "дневной лимит", "from": "strong", "decision": "skipped", "reason": "limit", "note": "за 26.12 UTC уже 12 страниц с first 2026-12-26 (предел 10) — новых не пишем"},
+  {"subject": "SpongeBob Big Guy Pants Okay", "from": "gaps", "decision": "skipped", "reason": "limit", "note": "заявка KYM/meme.com; по Daily Dot это строчка из песни Ice Spice ноября 2025 — старый мем, к тому же это текст песни; в живые подборки не ставлю"},
+  {"subject": "Home Alone Whoopty Dance", "from": "gaps", "decision": "skipped", "reason": "covered", "note": "3 трекера, TrendTemplate 22 аккаунта за 24 ч; тема из начала декабря, есть what-is-the-home-alone-ai-trend и обзоры недели"},
+  {"subject": "This Generation Rules the Nation Dance / Spin Me Round Dance", "from": "gaps", "decision": "skipped", "reason": "limit", "note": "MakeTrend AI: 10.9K видео в день +57% / 1K +134%; один трекер; оставить задаче «Песни и танцы»"},
+  {"subject": "jupiter incident 2011 (covered_rising)", "from": "covered_rising", "decision": "skipped", "reason": "covered", "note": "радар увидел заявку KYM в списке new, 7 вариантов в Google; страница уже с KYM-статьёй и Meme of the Month — нового факта не нашёл"},
+  {"subject": "new cartoon crush unlocked (covered_rising)", "from": "covered_rising", "decision": "skipped", "reason": "covered", "note": "у KYM отдельная заявка; страницу KYM открыть не удалось (нет доступа), без факта не дополнял what-is-the-ai-saberspark-meme"},
+  {"subject": "dates (Aug 2, Jan 6, May 26 2027 …)", "from": "dates", "decision": "skipped", "reason": "limit", "note": "new=0 у всех; Aug 2 уже есть; остальные — без слуха, общие вопросы"}
+ ],
+ "today": ["6-7 new year joke", "gojo filter", "fashion show front row", "goku saves", "wish for 2027", "2027 bird meme", "avril lavigne slow motion", "2027 is the new 2017", "under arrest dance", "to me my x-men"]}
