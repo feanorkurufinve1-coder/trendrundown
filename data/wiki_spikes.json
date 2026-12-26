@@ -1,280 +1,567 @@
 {
- "made": "2026-12-25T21:32:42+00:00",
- "day": "2026-12-24",
+ "made": "2026-12-26T04:02:20+00:00",
+ "day": "2026-12-25",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "King (2026 film)",
-   "views": 536651,
-   "before": 62161,
-   "ratio": 8.6,
-   "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+   "article": "Harry Potter (TV series)",
+   "views": 446017,
+   "before": 50744,
+   "ratio": 8.8,
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
   },
   {
-   "article": "Cédric Doumbé",
-   "views": 111704,
-   "before": 25593,
-   "ratio": 4.4,
-   "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9"
+   "article": "Saturday night special",
+   "views": 345976,
+   "before": 18492,
+   "ratio": 18.7,
+   "url": "https://en.wikipedia.org/wiki/Saturday_night_special"
   },
   {
-   "article": "International Space Station",
-   "views": 96676,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/International_Space_Station"
-  },
-  {
-   "article": "Signal for Help",
-   "views": 84891,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Signal_for_Help"
-  },
-  {
-   "article": "Cloudbuster",
-   "views": 69054,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cloudbuster"
-  },
-  {
-   "article": "Induced demand",
-   "views": 54803,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Induced_demand"
-  },
-  {
-   "article": "Hail Mary (2026 film)",
-   "views": 48598,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29"
+   "article": "George Michael",
+   "views": 160512,
+   "before": 51040,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/George_Michael"
   },
   {
    "article": "Jake Paul",
-   "views": 47721,
-   "before": 10843,
-   "ratio": 4.4,
+   "views": 152434,
+   "before": 47721,
+   "ratio": 3.2,
    "url": "https://en.wikipedia.org/wiki/Jake_Paul"
   },
   {
-   "article": "North Pole",
-   "views": 41324,
+   "article": "That's Not Me (The Beach Boys song)",
+   "views": 124102,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/North_Pole"
+   "url": "https://en.wikipedia.org/wiki/That%27s_Not_Me_%28The_Beach_Boys_song%29"
   },
   {
-   "article": "Dada (2026 film)",
-   "views": 36755,
-   "before": 11176,
-   "ratio": 3.3,
-   "url": "https://en.wikipedia.org/wiki/Dada_%282026_film%29"
-  },
-  {
-   "article": "Hector (cloud)",
-   "views": 36110,
+   "article": "Bel Powley",
+   "views": 109227,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hector_%28cloud%29"
+   "url": "https://en.wikipedia.org/wiki/Bel_Powley"
   },
   {
-   "article": "Athimanoharam",
-   "views": 34761,
+   "article": "A Christmas Story",
+   "views": 108175,
+   "before": 27539,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/A_Christmas_Story"
+  },
+  {
+   "article": "Cape Cod Air Force Station",
+   "views": 90310,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Athimanoharam"
+   "url": "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station"
   },
   {
-   "article": "Defense Support Program",
-   "views": 33512,
+   "article": "John Lithgow",
+   "views": 86261,
+   "before": 12792,
+   "ratio": 6.7,
+   "url": "https://en.wikipedia.org/wiki/John_Lithgow"
+  },
+  {
+   "article": "Aakasamlo Oka Tara",
+   "views": 86197,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Defense_Support_Program"
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
   },
   {
-   "article": "Siddharth Anand",
-   "views": 32770,
+   "article": "Arabella Stanton",
+   "views": 83967,
+   "before": 10715,
+   "ratio": 7.8,
+   "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+  },
+  {
+   "article": "Janet McTeer",
+   "views": 81383,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Siddharth_Anand"
+   "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
   },
   {
-   "article": "Persecution of transgender people in Nazi Germany",
-   "views": 32614,
+   "article": "Kh-101",
+   "views": 79169,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Persecution_of_transgender_people_in_Nazi_Germany"
+   "url": "https://en.wikipedia.org/wiki/Kh-101"
   },
   {
-   "article": "Rome, Italy",
-   "views": 32592,
+   "article": "Lewis Cope",
+   "views": 78008,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rome%2C_Italy"
+   "url": "https://en.wikipedia.org/wiki/Lewis_Cope"
   },
   {
-   "article": "Paris, France",
-   "views": 31835,
+   "article": "Nick Frost",
+   "views": 74662,
+   "before": 7566,
+   "ratio": 9.9,
+   "url": "https://en.wikipedia.org/wiki/Nick_Frost"
+  },
+  {
+   "article": "People's Liberation Army Rocket Force",
+   "views": 72897,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paris%2C_France"
+   "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Rocket_Force"
   },
   {
-   "article": "Madrid, Spain",
-   "views": 31413,
+   "article": "New York City, New York",
+   "views": 68158,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Madrid%2C_Spain"
+   "url": "https://en.wikipedia.org/wiki/New_York_City%2C_New_York"
   },
   {
-   "article": "Emily in Paris",
-   "views": 28639,
+   "article": "Danny Mac",
+   "views": 65359,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Emily_in_Paris"
+   "url": "https://en.wikipedia.org/wiki/Danny_Mac"
   },
   {
-   "article": "Martine McCutcheon",
-   "views": 28621,
-   "before": 8429,
-   "ratio": 3.4,
-   "url": "https://en.wikipedia.org/wiki/Martine_McCutcheon"
-  },
-  {
-   "article": "Kyiv",
-   "views": 27798,
+   "article": "Angela Rippon",
+   "views": 64813,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kyiv"
+   "url": "https://en.wikipedia.org/wiki/Angela_Rippon"
   },
   {
-   "article": "London, England",
-   "views": 27732,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/London%2C_England"
+   "article": "Paapa Essiedu",
+   "views": 63398,
+   "before": 9329,
+   "ratio": 6.8,
+   "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu"
   },
   {
-   "article": "Nativity (Christus)",
-   "views": 27697,
+   "article": "Space Tracking and Surveillance System",
+   "views": 60227,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Nativity_%28Christus%29"
+   "url": "https://en.wikipedia.org/wiki/Space_Tracking_and_Surveillance_System"
   },
   {
-   "article": "Kurilsk",
-   "views": 25782,
+   "article": "State College, Pennsylvania",
+   "views": 59932,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kurilsk"
+   "url": "https://en.wikipedia.org/wiki/State_College%2C_Pennsylvania"
   },
   {
-   "article": "Christmas Eve",
-   "views": 25138,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Christmas_Eve"
+   "article": "Melinda Dillon",
+   "views": 59787,
+   "before": 11537,
+   "ratio": 5.2,
+   "url": "https://en.wikipedia.org/wiki/Melinda_Dillon"
   },
   {
-   "article": "Abhay Verma",
-   "views": 24961,
+   "article": "Ikeq Island",
+   "views": 58790,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Abhay_Verma"
+   "url": "https://en.wikipedia.org/wiki/Ikeq_Island"
   },
   {
-   "article": "Volgograd, Russia",
-   "views": 24801,
+   "article": "Washington, D.C.",
+   "views": 58199,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Volgograd%2C_Russia"
+   "url": "https://en.wikipedia.org/wiki/Washington%2C_D.C."
   },
   {
-   "article": "Adana",
-   "views": 24101,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Adana"
+   "article": "Peter Billingsley",
+   "views": 57923,
+   "before": 15601,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Peter_Billingsley"
   },
   {
-   "article": "McMurdo Station",
-   "views": 23814,
+   "article": "Lox Pratt",
+   "views": 57784,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/McMurdo_Station"
+   "url": "https://en.wikipedia.org/wiki/Lox_Pratt"
   },
   {
-   "article": "Magadan, Russia",
-   "views": 23579,
+   "article": "Irandu Vaanam",
+   "views": 57667,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Magadan%2C_Russia"
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
   },
   {
-   "article": "Wake Island",
-   "views": 22742,
+   "article": "Daniel Rigby",
+   "views": 57315,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Wake_Island"
+   "url": "https://en.wikipedia.org/wiki/Daniel_Rigby"
   },
   {
-   "article": "Berlin, Germany",
-   "views": 22737,
+   "article": "Orlando, Florida",
+   "views": 53454,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Berlin%2C_Germany"
+   "url": "https://en.wikipedia.org/wiki/Orlando%2C_Florida"
   },
   {
-   "article": "Athens, Greece",
-   "views": 22234,
+   "article": "Hamilton, Bermuda",
+   "views": 50670,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Athens%2C_Greece"
+   "url": "https://en.wikipedia.org/wiki/Hamilton%2C_Bermuda"
   },
   {
-   "article": "Dubai, United Arab Emirates",
-   "views": 21992,
+   "article": "Indianapolis, Indiana",
+   "views": 50355,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dubai%2C_United_Arab_Emirates"
+   "url": "https://en.wikipedia.org/wiki/Indianapolis%2C_Indiana"
   },
   {
-   "article": "Aryan Khan",
-   "views": 21552,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Aryan_Khan"
+   "article": "Darren McGavin",
+   "views": 46569,
+   "before": 10013,
+   "ratio": 4.7,
+   "url": "https://en.wikipedia.org/wiki/Darren_McGavin"
   },
   {
-   "article": "Auckland, New Zealand",
-   "views": 21341,
+   "article": "Kimberley Walsh",
+   "views": 45077,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Auckland%2C_New_Zealand"
+   "url": "https://en.wikipedia.org/wiki/Kimberley_Walsh"
   },
   {
-   "article": "NORAD Tracks Santa",
-   "views": 20661,
+   "article": "Raleigh, North Carolina",
+   "views": 44463,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+   "url": "https://en.wikipedia.org/wiki/Raleigh%2C_North_Carolina"
   },
   {
-   "article": "Port-aux-Français",
-   "views": 20331,
+   "article": "Royal Canadian Air Force",
+   "views": 44121,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Port-aux-Fran%C3%A7ais"
+   "url": "https://en.wikipedia.org/wiki/Royal_Canadian_Air_Force"
   },
   {
-   "article": "Tokyo, Japan",
-   "views": 20274,
+   "article": "Halifax Regional Municipality",
+   "views": 43181,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tokyo%2C_Japan"
+   "url": "https://en.wikipedia.org/wiki/Halifax_Regional_Municipality"
+  },
+  {
+   "article": "Philipsburg, Sint Maarten",
+   "views": 42555,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Philipsburg%2C_Sint_Maarten"
+  },
+  {
+   "article": "Easley, South Carolina",
+   "views": 41685,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Easley%2C_South_Carolina"
+  },
+  {
+   "article": "Alert, Nunavut",
+   "views": 40314,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Alert%2C_Nunavut"
+  },
+  {
+   "article": "Marietta, Georgia",
+   "views": 39317,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Marietta%2C_Georgia"
+  },
+  {
+   "article": "Johnny Flynn",
+   "views": 39177,
+   "before": 11349,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Johnny_Flynn"
+  },
+  {
+   "article": "Philadelphia, Pennsylvania",
+   "views": 38888,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Philadelphia%2C_Pennsylvania"
+  },
+  {
+   "article": "Katherine Parkinson",
+   "views": 38230,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Katherine_Parkinson"
+  },
+  {
+   "article": "Castle",
+   "views": 37904,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Castle"
+  },
+  {
+   "article": "Andrew Ridgeley",
+   "views": 37631,
+   "before": 10125,
+   "ratio": 3.7,
+   "url": "https://en.wikipedia.org/wiki/Andrew_Ridgeley"
+  },
+  {
+   "article": "Manaus, Brazil",
+   "views": 36770,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Manaus%2C_Brazil"
+  },
+  {
+   "article": "Salvador, Brazil",
+   "views": 36687,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Salvador%2C_Brazil"
+  },
+  {
+   "article": "Savannah, Georgia",
+   "views": 36661,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Savannah%2C_Georgia"
+  },
+  {
+   "article": "Toronto, Ontario",
+   "views": 36076,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Toronto%2C_Ontario"
+  },
+  {
+   "article": "Harry Potter",
+   "views": 35852,
+   "before": 9132,
+   "ratio": 3.9,
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter"
+  },
+  {
+   "article": "Tasiilaq",
+   "views": 35301,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tasiilaq"
+  },
+  {
+   "article": "Yule cat",
+   "views": 33366,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Yule_cat"
+  },
+  {
+   "article": "Richmond, Virginia",
+   "views": 33346,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Richmond%2C_Virginia"
+  },
+  {
+   "article": "Amon Göth",
+   "views": 33175,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Amon_G%C3%B6th"
+  },
+  {
+   "article": "Palmer Station",
+   "views": 32822,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Palmer_Station"
+  },
+  {
+   "article": "Vrushakarma",
+   "views": 32819,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Vrushakarma"
+  },
+  {
+   "article": "Happy Valley-Goose Bay, Newfoundland and Labrador",
+   "views": 32398,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Happy_Valley-Goose_Bay%2C_Newfoundland_and_Labrador"
+  },
+  {
+   "article": "Fort Lauderdale, Florida",
+   "views": 32274,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Fort_Lauderdale%2C_Florida"
+  },
+  {
+   "article": "Bo Nix",
+   "views": 32138,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bo_Nix"
+  },
+  {
+   "article": "Kalamazoo, Michigan",
+   "views": 31869,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kalamazoo%2C_Michigan"
+  },
+  {
+   "article": "Harry Potter and the Philosopher's Stone (film)",
+   "views": 29799,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_%28film%29"
+  },
+  {
+   "article": "Columbus, Georgia",
+   "views": 29650,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Columbus%2C_Georgia"
+  },
+  {
+   "article": "King Edward Point",
+   "views": 29384,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/King_Edward_Point"
+  },
+  {
+   "article": "Natal, Brazil",
+   "views": 29169,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Natal%2C_Brazil"
+  },
+  {
+   "article": "Manti Teʻo",
+   "views": 29016,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Manti_Te%CA%BBo"
+  },
+  {
+   "article": "Columbus, Ohio",
+   "views": 28820,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Columbus%2C_Ohio"
+  },
+  {
+   "article": "Deer Lake, Newfoundland and Labrador",
+   "views": 28175,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Deer_Lake%2C_Newfoundland_and_Labrador"
+  },
+  {
+   "article": "Ponta Delgada (Azores)",
+   "views": 28166,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ponta_Delgada_%28Azores%29"
+  },
+  {
+   "article": "The Italian Job",
+   "views": 27989,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
+  },
+  {
+   "article": "San Juan, Puerto Rico",
+   "views": 27706,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/San_Juan%2C_Puerto_Rico"
+  },
+  {
+   "article": "Myrtle Beach, South Carolina",
+   "views": 27537,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Myrtle_Beach%2C_South_Carolina"
+  },
+  {
+   "article": "Milton, Delaware",
+   "views": 27533,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Milton%2C_Delaware"
+  },
+  {
+   "article": "Moncton",
+   "views": 27533,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Moncton"
+  },
+  {
+   "article": "Mindelo, Cape Verde",
+   "views": 27350,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mindelo%2C_Cape_Verde"
+  },
+  {
+   "article": "Ipswich, Massachusetts",
+   "views": 27166,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ipswich%2C_Massachusetts"
+  },
+  {
+   "article": "New Orleans, Louisiana",
+   "views": 26792,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/New_Orleans%2C_Louisiana"
+  },
+  {
+   "article": "Midland, Michigan",
+   "views": 26728,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Midland%2C_Michigan"
+  },
+  {
+   "article": "Newport, Rhode Island",
+   "views": 26541,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Newport%2C_Rhode_Island"
+  },
+  {
+   "article": "PepitoTheCat",
+   "views": 26514,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/PepitoTheCat"
   }
  ]
 }
