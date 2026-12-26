@@ -514,9 +514,9 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-26T17:01:52+00:00",
+   "at": "2026-12-26T23:01:59+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2094,9 +2094,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 132,
+  "URL is unknown to Google": 131,
   "Crawled - currently not indexed": 32,
   "error": 1,
-  "Discovered - currently not indexed": 5
+  "Discovered - currently not indexed": 6
  }
 }
