@@ -1,0 +1,146 @@
+Current runner version: '2.338.2'
+##[group]Runner Image Provisioner
+Hosted Compute Agent
+Version: 20261207.648
+Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Build Date: 2026-12-07T12:11:09Z
+Worker ID: {c387d0cd-3bf3-4274-9fd7-ad47e5e77972}
+Region: westus
+Cloud: Azure
+##[endgroup]
+##[group]Operating System
+Ubuntu
+26.04.1
+LTS
+##[endgroup]
+##[group]Runner Image
+Image: ubuntu-26.04
+Version: 20261214.36.1
+Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+##[endgroup]
+##[group]GITHUB_TOKEN Permissions
+Contents: read
+Metadata: read
+##[endgroup]
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Complete job name: probe
+##[group]Run actions/checkout@v5
+with:
+  repository: feanorkurufinve1-coder/trendrundown
+  token: ***
+  ssh-strict: true
+  ssh-user: git
+  persist-credentials: true
+  clean: true
+  sparse-checkout-cone-mode: true
+  fetch-depth: 1
+  fetch-tags: false
+  show-progress: true
+  lfs: false
+  submodules: false
+  set-safe-directory: true
+  allow-unsafe-pr-checkout: false
+##[endgroup]
+Syncing repository: feanorkurufinve1-coder/trendrundown
+##[group]Getting Git version info
+Working directory is '/home/runner/work/trendrundown/trendrundown'
+[command]/usr/bin/git version
+git version 2.56.1
+##[endgroup]
+Temporarily overriding HOME='/home/runner/work/_temp/776c9810-6b93-4b15-a904-6b5653cd4b41' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/trendrundown/trendrundown
+Deleting the contents of '/home/runner/work/trendrundown/trendrundown'
+##[group]Initializing the repository
+[command]/usr/bin/git init /home/runner/work/trendrundown/trendrundown
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/trendrundown/trendrundown/.git/
+[command]/usr/bin/git remote add origin https://github.com/feanorkurufinve1-coder/trendrundown
+##[endgroup]
+##[group]Disabling automatic garbage collection
+[command]/usr/bin/git config --local gc.auto 0
+##[endgroup]
+##[group]Setting up auth
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+[command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+##[endgroup]
+##[group]Fetching the repository
+[command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9368f4834cf6742352b783181a7413aac081cb71:refs/remotes/origin/api-check
+From https://github.com/feanorkurufinve1-coder/trendrundown
+ * [new ref]         9368f4834cf6742352b783181a7413aac081cb71 -> origin/api-check
+##[endgroup]
+##[group]Determining the checkout info
+##[endgroup]
+[command]/usr/bin/git sparse-checkout disable
+[command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+##[group]Checking out the ref
+[command]/usr/bin/git checkout --progress --force -B api-check refs/remotes/origin/api-check
+Switched to a new branch 'api-check'
+branch 'api-check' set up to track 'origin/api-check'.
+##[endgroup]
+[command]/usr/bin/git log -1 --format=%H
+9368f4834cf6742352b783181a7413aac081cb71
+##[group]Run python3 probe.py
+[36;1mpython3 probe.py[0m
+shell: /usr/bin/bash -e {0}
+##[endgroup]
+ROB User-Agent: * | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: GPTBot | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: ChatGPT-User | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: PerplexityBot | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: ClaudeBot | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: anthropic-ai | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: Google-Extended | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Allow: /api/data/ | Disallow: /admin/ | Disallow: /api/ | Disallow: /ingest/ |  | User-Agent: Bytespider | Content-Signal: search=yes, ai-train=yes, ai-input=yes | Allow: / | Al
+VL - **Starter — $49/mo:** 6,000 credits/mo, up to 3 team seats, 7-day free trial with 300 credits (Starter only)
+VL - [Grant program](https://virlo.ai/grant-program): free access for student creators and researchers
+VL - [OpenAPI spec](https://api.virlo.ai/openapi.json): machine-readable schema of every endpoint and returned field
+VL - [API Catalog](https://virlo.ai/.well-known/api-catalog) and [MCP Server Card](https://virlo.ai/.well-known/mcp/server-card.json)
+VL - [TikTok data export](https://virlo.ai/features/data-exports): CSV, Excel, JSON, Markdown, PDF, and Google Sheets
+VL ## Live trends, data studies & free tools
+VL - [All free tools](https://virlo.ai/tools): [TikTok font generator](https://virlo.ai/tools/tiktok-font-generator), [TikTok username checker](https://virlo.ai/tools/tiktok-username-checker), [Engagement calculator](https://virlo.ai/tools/engagement-calculator), [Earnings estimator](https://virlo.ai/tools/earnings-estimator), [Hook generator](https://virlo.ai/tools/hook-generator), [Video idea generator](https://virlo.ai/tools/video-idea-generator), [Hashtag generator](https://virlo.ai/tools/hashtag-generator), [Caption generator](https://virlo.ai/tools/caption-generator), [UGC business plan generator](https://virlo.ai/tools/ugc-business-plan-generator)
+VTAPI []
+P 200 https://virlo.ai/tools/trending-tiktok-sounds []
+   > ✓ Rebuilt every day from TikTok videos Virlo collects ✓ Songs first, with the artist and the trend each one powers ✓ A business-account column for commerce-licensed music See all trending sounds for free TikTok + + What are the trending songs on TikTok right now? In Virlo’s data, “German Flow” by biz was the most-used song on TikTok in the 7 days to December 26, 2026, with 522 new videos.
+   > The End Of The World - From “Avengers: Doomsday” SIENNA SPIRO 268 – Yes, licensed 4.
+   > 2 Piano Mono moshimo sound design 264 – Yes, licensed 5.
+   > All I Want for Christmas Is You Mariah Carey 239 – Yes, licensed 6.
+P 200 https://virlo.ai/data/trending-songs-on-instagram []
+   > Original audio from creators and the songs in Instagram’s licensed library are the safe choices.
+P 200 https://virlo.ai/instagram-trends []
+P 200 https://virlo.ai/data []
+TT days, up to 30 results each. The 24-hour columns count only posts from the last 24 hours. A post counts as an AI version if its caption mentions AI, CapCut, Higgsfield, Seedance or a similar tool, or it has a CapCut "Try this template" button. TikTok's own "Try TikTok template" button doesn't count, because that one is for filming yourself. "Accounts" means different accounts. We leave out trends where most AI posts share one copy-pasted caption, or where one account gets most of the views. That pattern is usually a paid template push, not people joining in. Sound / day is how many new videos used the trend's most reused sound, from two daily snapshots of that sound's video count. These numbers are lower bounds from search samples, not totals. View counts are from when we checked, so the TikTok posts will show more by the time you open them. This update was checked on December 26, 2026. Cite this data Free to reuse with a link to this page (CC BY 4.0). Raw data as JSON: /tiktok-ai-trends/2026-12-26.json TrendTemplate, "TikTok AI trends this week", December 26, 2026, https://trendtemplate.com/tiktok-ai-trends/2026-12-26 Past updates December 25, 2026 December 24, 2026 December 23, 2026 December 22, 2026 December 21, 2026 December 20, 2026 December 19, 2026 December 18, 2026 December 17, 2026 December 16, 2026 December 15, 2026 December 14, 2026 December 13, 2026 December 12, 2026 December 11, 2026 December 10, 2026 December 9, 2026 December 8, 2026 December 7, 2026 December 6, 2026 December 5, 2026 December 4, 2026 December 3, 2026 December 2, 2026 December 1, 2026 November 30, 2026 November 29, 2026 November 28, 2026 November 27, 2026 November 26, 2026 November 25, 2026 November 24, 2026 November 23, 2026 November 22, 2026 November 21, 2026 November 19, 2026 November 16
+MT How this chart works Most TikTok trends travel on one sound. TikTok counts every video that uses a sound, so the count tells how many people are doing the trend. We read those counts once a day. New videos a day is the growth over the last 24 hours; a newly tracked trend appears once we have two readings. vs. last 7 days compares the last day with the trend's average day over the week before. Rising is 15% or more above it, Past peak 25% or more below, Peak in between. A trend needs 3 days of readings first; until then it shows Tracking. Some trends use several versions of a sound (sped up, remixed, re-uploaded); we add those together. Trends without a fixed sound are not on the chart, and neither are ones that aren't about dancing, pets or singing. Earlier charts December 25, 2026 December 24, 2026 December 23, 2026 December 22, 2026 December 21, 2026 December 20, 2026 December 19, 2026 December 18, 2026 December 17, 2026 December 16, 2026 December 15, 2026 December 14, 2026 December 13, 2026 December 12, 2026 Questions What is trending on TikTok today? How do you know how many videos a trend has? Can I make these trends with AI? MakeTrend AI Turn your photos into viral AI meme videos: pick a trend template, add one to three photos and get a short clip with the original moves and the song. Support: support@maketrendai.com Ask AI: ChatGPT Claude Perplexity Grok llms.txt Product All trends Studio How it works FAQ Pricing Find my videos Blog Company About Contact Legal Terms of
+MEMEROB # meme.com — fully open to all crawlers including AI | # Our edge is freshness, not content secrecy. | # | # LLM Discovery: /llms.txt contains an index of all articles in markdown format. | # Each article page includes <link rel="alternate" type="text/markdown"> to its /md route. |  | User-agent: * | Allow: / |  | # AI crawlers — explicitly welcomed for both training and search/citations | User-agent: GPTBot | Allow: / |  | User-agent: OAI-SearchBot | Allow: / |  | User-agent: ChatGPT-User | Allow: / |  | User-agent: Google-Extended | Allow: / |  | User-agent: ClaudeBot | Allow: / |  | User-agent: PerplexityBot | Allow: / |  | User-agent: CCBot | Allow: / |  | User-agent: Googlebot-Image | Allow: / |  | Sitemap: https://meme.com/sitemap.xml | Sitemap: https://meme.com/sitemap-recent.xml | Sitemap: https://meme.com/image-sitemap.xml | Sitemap: https://meme.com/video-sitemap.xml | 
+MEMERAW 17975 Just in"><div><h3>JUST <span>IN</span></h3><div><a href="/memes/scp-wish-i-knew"><span><span></span></span><span><span>SCP: Wish I Knew</span><span>9m ago</span></span></a><a href="/memes/is-shakespeare-really-dead"><span><span></span></span><span><span>Is Shakespeare Really Dead?</span><span>10m ago</span></span></a><a href="/memes/ai-prison-sentencing-take-these-chains-off-and-say-it-again-6700-years"><span><span></span></span><span><span>AI Prison Sentencing</span><span>36m ago</span></span></a><a href="/memes/brooklyn-sweater-trend"><span><span></span></span><span><span>Brooklyn Sweater Trend</span><span>1h ago</span></span></a><a href="/memes/aaa-mario-focus-m"><span><span></span></span><span><span>AAA Mario</span><span>1h ago</span></span></a><a href="/memes/pencil-slop-pencilslop"><span><span></span></span><span><span>Pencil Slop</span><span>1h ago</span></span></a><a href="/memes/druski-ravens-edit"><span><span></span></span><span><span>Druski Ravens Edit</span><span>1h ago</span></span></a><a href="/memes/i-will-read-the-book-now-melania-trump-reading-santa-mouse"><span><span></span></span><span><span>I Will Read The Book Now</span><span>2h ago</span></span></a><a href="/memes/doomcat"><span><span></span></span><span><span>DOOMCAT</span><span>2h ago</span></span></a><a href="/memes/recorder-in-the-corner"><span><span></span></span><span><span>Recorder in the Corner</span><span>3h ago</span></span></a><a href="/memes/mfc-meher-fast-food-corner"><span><span></span></span><span><span>MFC (Meher Fast Food Corner)</span><span>3h ago</span></span></a><a href="/memes/when-i-run-into-people-my-age"><span><span></span></span><span><span>When I Run Into People My Age</span><span>5h ago</span></span></a></div></div></aside><div><div><a href="/memes/i-hate-chess"><span><img alt="" loading="lazy" decoding="async" data-nimg="fill" class="Home_
+Post job cleanup.
+[command]/usr/bin/git version
+git version 2.56.1
+Temporarily overriding HOME='/home/runner/work/_temp/3dd9c8da-4c7f-407f-827e-18bcd86d8416' before making global git config changes
+Adding repository directory to the temporary git global config as a safe directory
+[command]/usr/bin/git config --global --add safe.directory /home/runner/work/trendrundown/trendrundown
+[command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+http.https://github.com/.extraheader
+[command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+[command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+[command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Cleaning up orphan processes
