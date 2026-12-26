@@ -1,1 +1,16 @@
-{"time":"2026-12-26T20:23:54Z","task":"alarm","alarm_ids":["20261226T1913"],"looked_at":[]}
+{
+ "time": "2026-12-26T20:23:54Z",
+ "task": "alarm",
+ "alarm_ids": [
+  "20261226T1913"
+ ],
+ "looked_at": [
+  {
+   "subject": "SpongeBob Big Guy Pants Okay",
+   "from": "alarm",
+   "decision": "skipped",
+   "reason": "limit",
+   "note": "за 26.12 (UTC) уже вышло 10 страниц — дневной предел владельца; тему не проверяли, страницы о ней у нас нет"
+  }
+ ]
+}
