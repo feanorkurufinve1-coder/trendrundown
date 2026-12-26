@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.0"
+VERSION = "c1.1"
 
 
 def arg(name, default=""):
@@ -62,7 +62,7 @@ SEEDS = ["what does ", "what is the ", "why is everyone saying ", "why is everyo
          "meaning of the ", "viral trend ", "new meme ", "what is the new ", "what is the trend ", "new tiktok ", "viral tiktok ",
          "trending song ", "tiktok song ", "tiktok dance ", "tiktok dance trend ", "who started the ", "why is everyone boycotting ",
          "why are people boycotting ", "everyone on tiktok is ", "tiktok filter ", "ai trend ", "capcut template ", "new filter ",
-         "what is everyone ", "why is my fyp ", "what does it mean when kids say ", "meme meaning ", "what is this trend "]
+         "what is everyone ", "why is my fyp ", "what are the trending ", "what are people ", "what song is trending ", "what dance is trending ", "what does it mean when kids say ", "meme meaning ", "what is this trend "]
 TIER_A = [("what is the ", "trend"), ("why is everyone ", "saying"), ("tiktok ", "tiktok"), ("viral ", "tiktok"),
           ("why are people saying ", "saying")]
 TIER_B = [("what is ", "trend"), ("why is everyone saying ", "saying"), ("why are people ", "saying"),
@@ -141,7 +141,8 @@ def story_junk(q, fam=""):
 R.story_junk = story_junk
 BAD = re.compile(r"(?i)(shit|fuck|bitch|porn|\bnude|nsfw|nigg|\brap(?:e|ist)\b|suicid|kill(?:ed|er|ing)?\b|murder|\bdead\b|\bdies\b|"
                  r"\bdied\b|\bdeath|stabb|shooting|epstein|trump|melania|biden|israel|gaza|palestin|ukrain|putin|"
-                 r"\bice raid|abortion|cancer|overdose|kiss cam|boobs?\b|\bbutt\b|booty|twerk|lingerie|onlyfans)")
+                 r"\bice raid|abortion|cancer|overdose|kiss cam|\bvance\b|\bkirk\b|george floyd|\bmaga\b|democrat|republican|\bracis|slave|"
+                 r"boobs?\b|\bbutt\b|booty|twerk|lingerie|onlyfans)")
 
 
 def taboo(name):
@@ -167,6 +168,10 @@ def load_state():
     if not st.get("born"):
         st["born"] = R.now_iso()
         st["baseline_day"] = R.today()
+    for src, box in st["trk"].items():                   # всё, что нашли в первый час чтения сайта, — «уже было»
+        for r in box.values():
+            if not r.get("b") and hours_between(st["trk_first"].get(src) or st["born"], r["f"]) < 0.5:
+                r["b"] = True
     return st
 
 
@@ -425,12 +430,17 @@ def src_maketrend(st):
     for p in parts:
         name, _, rest = p.partition("</h3>")
         rest = R.strip_tags(rest[:4000])
-        m = re.search(r"([\d.,]+[KM]?)\s*/ day\s*(?:([▲▼])\s*([\d,]+)%)?\s*(Rising|Peak|Past peak|Tracking|New)?", rest)
+        m = re.search(r"([\d.,]+[KM]?)\s*/\s*day", rest)
         if not m:
             continue
-        up = (1 if m.group(2) == "▲" else -1) * int((m.group(3) or "0").replace(",", ""))
+        tail = rest[m.end():m.end() + 70]
+        a = re.search(r"([▲▼↑↓+−-])\D{0,4}?([\d,]+)\s*%", tail)
+        stage = re.search(r"(?i)\b(rising|past peak|peak|tracking|new)\b", tail)
+        up = (1 if a.group(1) in "▲↑+" else -1) * int(a.group(2).replace(",", "")) if a else 0
+        if not out:
+            R.log("  maketrend, первая строка: %r" % tail)
         n = num(m.group(1))
-        out.append({"n": R.strip_tags(name), "u": "https://maketrendai.com/tiktok-trends", "s": (m.group(4) or "").lower(),
+        out.append({"n": R.strip_tags(name), "u": "https://maketrendai.com/tiktok-trends", "s": (stage.group(1) if stage else "").lower(),
                     "k": 3 if n >= 2000 and up >= 30 else (2 if n >= 800 else 1), "x": n,
                     "note": "%s new videos a day, %+d%% vs last 7 days (MakeTrend AI)" % (m.group(1), up)})
     return out
@@ -497,8 +507,15 @@ def src_kym(st):
     items = R.kym(st["_health"])
     st["cache"]["kym"] = items
     st["cache"]["kym_sec"] = dict(R.KYM_SECTION)
-    return [{"n": re.sub(r"(?i)\s*\|\s*know your meme\s*$", "", t), "u": u, "s": R.KYM_SECTION.get(u.rstrip("/"), ""), "k": 3}
-            for u, t in items.items() if R.KYM_ENTRY.match(u.rstrip("/")) and R.KYM_SECTION.get(u.rstrip("/")) in R.KYM_FRESH]
+    out = []
+    for u, t in items.items():
+        if not R.KYM_ENTRY.match(u.rstrip("/")) or R.KYM_SECTION.get(u.rstrip("/")) not in R.KYM_FRESH:
+            continue
+        t = re.sub(r"(?i)\s*\|\s*know your meme\s*$", "", t)
+        if R.term_key(t) in ("meme", "memes", "image", "images", "video", "event", "person", "site", "culture", "subculture"):
+            t = u.rstrip("/").rsplit("/", 1)[-1].replace("-", " ")        # в меню сайта подпись ссылки — просто «Meme»
+        out.append({"n": t, "u": u, "s": R.KYM_SECTION.get(u.rstrip("/"), ""), "k": 3})
+    return out
 
 
 def src_virlo_songs(st):
@@ -523,8 +540,8 @@ def src_virlo_songs(st):
 
 def note_songs(st, where, rows):
     now = R.now_iso()
-    first = where not in st["trk_first"]
-    st["trk_first"].setdefault(where, now)
+    first = "songs:" + where not in st["trk_first"]
+    st["trk_first"].setdefault("songs:" + where, now)
     for i, r in enumerate(rows):
         title, artist, trend = r[0], r[1], (r[2] if len(r) > 2 else "")
         if not title or re.match(r"(?i)^(original sound|оригинальный звук|son original|sonido original)", title):
@@ -590,7 +607,7 @@ def read_trackers(st, health):
 FEEDS = [("dexerto", "https://www.dexerto.com/feed/", 0.45), ("dexerto", "https://www.dexerto.com/tiktok/feed/", 0.45),
          ("knowyourmeme", "https://knowyourmeme.com/newsfeed.rss", 0.9), ("dailydot", "https://www.dailydot.com/feed/", 0.9),
          ("mashable", "https://mashable.com/feeds/rss/all", 0.9), ("hercampus", "https://www.hercampus.com/feed/", 0.9),
-         ("distractify", "https://www.distractify.com/rss", 0.9), ("newsweek", "https://www.newsweek.com/rss", 0.9),
+         ("distractify", "https://www.distractify.com/rss", 0.9),
          ("indy100", "https://www.indy100.com/feeds/feed.rss", 0.9), ("thetab", "https://thetab.com/feed", 0.9),
          ("buzzfeed", "https://www.buzzfeed.com/index.xml", 1.9), ("snopes", "https://www.snopes.com/feed/", 1.9),
          ("leadstories", "https://leadstories.com/atom.xml", 1.9), ("parade", "https://parade.com/feed", 1.9),
@@ -874,6 +891,41 @@ def strong_topics(st, stories, pages, listed):
     return out
 
 
+def gaps_now(st, pages, listed):
+    """Что прямо сейчас стоит на сайтах-трекерах, а нашей страницы нет (в том числе то, что появилось до запуска радара).
+    Готовый список «о чём ещё можно написать» для заданий."""
+    groups = []
+    for src, box in st["trk"].items():
+        for k, r in box.items():
+            if ago_h(r["l"]) > 9 or taboo(r["n"]) or r.get("s") in ("fading", "cooling", "past peak") or src == "kym" and r.get("b"):
+                continue
+            w = core(r["n"])
+            it = {"src": src, "r": r, "w": w, "key": src + "|" + k}
+            for g in groups:
+                if any(same(w, z["w"]) for z in g):
+                    g.append(it)
+                    break
+            else:
+                groups.append([it])
+    out = []
+    for g in groups:
+        lead = max(g, key=lambda z: (z["r"].get("k", 1), -len(z["r"]["n"])))
+        if covered_by(lead["w"], pages):
+            continue
+        sites = sorted({z["src"] for z in g})
+        gc = [st["gc"][z["key"]] for z in g if z["key"] in st["gc"]]
+        ask = max([c["a"] for c in gc] or [0])
+        pts = sum({3: 3, 2: 2, 1: 1}[max(z["r"].get("k", 1) for z in g if z["src"] == s)] for s in sites) + 2 * (len(sites) - 1) + min(ask, 6) * 0.7
+        lst = sorted({slug for slug, lw in listed if same(lead["w"], lw)})
+        out.append({"name": lead["r"]["n"], "points": round(pts, 1), "first": min(z["r"]["f"] for z in g)[:16],
+                    "sites": [{"site": SRC_RU.get(z["src"], z["src"]), "name": z["r"]["n"], "url": z["r"]["u"], "stage": z["r"].get("s", ""),
+                               **({"note": z["r"]["note"]} if z["r"].get("note") else {})} for z in g][:6],
+                    "google": [e for c in gc for e in c["ex"]][:6], **({"in_lists": lst} if lst else {}),
+                    "_k": lead["key"], "_w": lead["w"]})
+    out.sort(key=lambda x: -x["points"])
+    return out
+
+
 def pick_alarm(st, strong, today_n):
     """Кого будить: сильная новая тема, про которую у нас ещё нет страницы. Не чаще раза в час и 6 раз в сутки."""
     now = R.now_iso()
@@ -1042,7 +1094,10 @@ def make_pack(st, health, started, g):
                 fresh_names.append((r["f"], r.get("k", 1), src + "|" + k, r["n"], core(r["n"])))
     fresh_names.sort(key=lambda z: z[0], reverse=True)
     fresh_names.sort(key=lambda z: -(z[1] + (2 if ago_h(z[0]) < 6 else 0)))
-    ask_names(st, g, health, [(k, n, w) for f, kk, k, n, w in fresh_names])
+    gaps = gaps_now(st, pages, listed)
+    rows = [(k, n, w) for f, kk, k, n, w in fresh_names]
+    ask_names(st, g, health, rows + [(x["_k"], x["name"], x["_w"]) for x in gaps[:60] if x["_k"] not in {r[0] for r in rows}])
+    gaps = [{k: v for k, v in x.items() if k[0] != "_"} for x in gaps_now(st, pages, listed)[:30]]
     strong = strong_topics(st, stories, pages, listed)
     alarm, why_not = pick_alarm(st, strong, today_n)
 
@@ -1091,6 +1146,7 @@ def make_pack(st, health, started, g):
         "alarm": {"now": bool(alarm), "why_not": why_not, "last_24h": [a for a in st["alarm_log"] if ago_h(a["t"]) < 24]},
         "strong": [x for x in strong if not x.get("covered") and x["points"] >= STRONG_MIN][:25],
         "covered_rising": [x for x in strong if x.get("covered") and x["points"] >= 5][:10],
+        "gaps": gaps,
         "early": ([c["term"] for c in kc] + [c["term"] for c in cands if c.get("early")])[:15],
         "hot": [s["subject"] for s in stories if s["potential"] == "high" and not s.get("covered")][:10],
         "stories": stories, "question_groups": qgroups, "candidates": kc + [slim(c) for c in cands[:45]],
