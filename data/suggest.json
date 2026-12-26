@@ -31695,5 +31695,61 @@
     false
    ]
   ]
+ },
+ "what-is-the-boom-clap-trend": {
+  "time": "2026-12-26T21:11:47+00:00",
+  "query": "what is the boom clap trend",
+  "in_suggest": true,
+  "suggest": {
+   "the boom clap trend": [
+    "the boom clap trend",
+    "who started the boom clap trend",
+    "when did the boom clap trend start",
+    "how to do the boom. clap trend",
+    "how to do the boom clap trend on tiktok"
+   ],
+   "what is the boom clap trend": [
+    "what is the boom clap trend",
+    "what is the song boom clap about",
+    "what is boom snap clap from",
+    "where did boom snap clap come from",
+    "origin of boom goes the dynamite"
+   ],
+   "boom clap trend": [
+    "boom clap trend",
+    "boom clap trend song",
+    "boom clap trend lyrics",
+    "boom clap trend youtube",
+    "boom clap trend ai",
+    "boom clap trend prompt",
+    "boom clap trend lirik",
+    "boom clap trend tiktok",
+    "boom clap trend lyrics tiktok",
+    "boom clap trend brooke monk"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-26",
+    true
+   ]
+  ]
+ },
+ "what-is-the-whats-your-wish-for-2027-trend": {
+  "time": "2026-12-26T21:11:48+00:00",
+  "query": "what's your wish for 2027 trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"what's your wish for 2027\" trend": [],
+   "what is \"what's your wish for 2027\" trend": [],
+   "what's your wish for 2027 trend": [],
+   "what's your wish 2027 trend": []
+  },
+  "history": [
+   [
+    "2026-12-26",
+    false
+   ]
+  ]
  }
 }
