@@ -4340,6 +4340,10 @@ h2.sec.s-memes{border-left:10px solid #f2c94c;padding-left:10px}h2.sec.s-tiktok{
 h2.sec.s-ai{border-left:10px solid #8fc1ee;padding-left:10px}h2.sec.s-review{border-left:10px solid #9fd39a;padding-left:10px}
 h2.sec small{font:italic 13px "Old Standard TT",serif;letter-spacing:0;text-transform:none;margin-left:8px}
 .card.mini h3,.kr .card h3{font-size:24px}
+.qf{margin:0 4px 14px;border-top:1px solid var(--line)}.qf div{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:5px 0;border-bottom:1px solid var(--soft)}
+.qf dt{font:700 11px/1.5 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.12em;padding-top:2px}.qf dd{margin:0;font:16px/1.45 "Literata",Georgia,serif}
+.qf a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+@media(max-width:600px){.qf div{grid-template-columns:98px 1fr;gap:8px}.qf dt{letter-spacing:.09em}}
 .ex{margin:6px 0 14px;padding-left:1.4em}.ex li{margin:0 0 8px;padding-left:4px;line-height:1.5}.ex li::marker{font:400 20px "League Gothic","Oswald",Impact,sans-serif;color:#b3261e}.card.mini .head{-webkit-line-clamp:3}
 .live-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0 8px}
 .live-tile{display:flex;flex-direction:column;gap:6px;border:2px solid var(--line);padding:10px 10px 14px;text-decoration:none;color:inherit;background:var(--chip)}
@@ -5529,6 +5533,7 @@ def build_explainer(x, topics):
 <p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
+{quick_html(x) if not lst else ""}
 {trending_now(x) if x.get("manual") and not lst else ""}
 {poll_html(x) if x.get("poll") else ""}
 {radar_box(x) if x.get("trend") and not lst else ''}
@@ -5586,6 +5591,23 @@ def build_news_index(ex):
 RADAR_LAYERS = {"google": "Google search suggestions", "youtube": "YouTube search suggestions", "reddit": "Reddit",
                 "urban": "Urban Dictionary", "kym": "Know Your Meme", "trends": "Google Trends", "bluesky": "Bluesky", "mastodon": "Mastodon",
                 "wiki": "Wikipedia", "trackers": "TikTok and Reels trend charts"}
+
+
+SHOW_QUICK = True
+
+
+def quick_html(x):
+    """26.12 (решение владельца «песни и танцы»): справка сразу под ответом у трендов с песней, звуком или танцем — чья песня,
+    кто начал, где оригинал, сложно ли повторить. Поле "quick": [["Song", "…"], ["Started by", "…"], ["Original video", "…", "https://…"]]."""
+    rows = []
+    for r in (x.get("quick") or [])[:6]:
+        if not (isinstance(r, (list, tuple)) and len(r) >= 2 and str(r[0]).strip() and str(r[1]).strip()):
+            continue
+        v = E(str(r[1]).strip())
+        if len(r) > 2 and str(r[2]).startswith("https://"):
+            v = f'<a href="{E(str(r[2]))}" rel="nofollow noopener" target="_blank">{v}</a>'
+        rows.append(f"<div><dt>{E(str(r[0]).strip())}</dt><dd>{v}</dd></div>")
+    return '<dl class="qf">' + "".join(rows) + "</dl>" if SHOW_QUICK and len(rows) >= 2 else ""
 
 
 def examples_html(x):
