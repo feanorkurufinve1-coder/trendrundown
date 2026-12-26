@@ -1,0 +1,14 @@
+{
+ "time": "2026-12-26T02:37:00Z",
+ "task": "early",
+ "radar_made": "2026-12-25T13:41:58+00:00",
+ "looked_at": [
+  {"subject": "radar stories/early/question_groups", "from": "stories:high", "decision": "skipped", "reason": "weak", "note": "радар не обновлялся с 13:41 UTC 25.12 (13 ч), всё уже разобрано в прошлых запусках; искал сам"},
+  {"subject": "Sunshine Moonlight Good Times Boogie slideshow (Virlo, 121 автор)", "from": "search", "decision": "skipped", "reason": "weak", "note": "пик 22.12 (33 автора в день), 24.12 — 2, 25.12 — 0; уже есть в TikTok-подборке"},
+  {"subject": "Didi Camel (Skull Camel)", "from": "search", "decision": "skipped", "reason": "taboo", "note": "имя — отсылка к Diddy (Шон Комбс, сексуальные преступления); KYM и др. с ноября"},
+  {"subject": "Ace Attorney «Almost Christmas»", "from": "search", "decision": "skipped", "reason": "late", "note": "ежегодная шутка, есть на KYM давно; Рождество прошло"},
+  {"subject": "Season's Greasons / I hope it's a PS5 / We have X at home", "from": "search", "decision": "skipped", "reason": "late", "note": "старые мемы, MemeStand 25.12"},
+  {"subject": "Randy Marsh dance", "from": "update", "decision": "updated", "reason": "updated", "note": "113 читателей за неделю; добавил масштаб (#randydance 69 млн просмотров к 21.12), живые версии с 19.12, ИИ-шаблоны", "slug": "what-is-the-randy-marsh-dance-meme"}
+ ],
+ "today": ["jingle bells singing cat", "abeto christmas tree", "gojo filter", "goku saves", "2027 bird meme", "wish for 2027", "2027 is the new 2017", "under arrest dance", "merry chrysler", "lalala pipipi"]
+}
