@@ -5493,8 +5493,11 @@ def build_explainer(x, topics):
     for f in x.get("faq", []):
         q = f.get("q", "").strip().rstrip("?")
         if q and f.get("a") and not META_RE.search(f["a"]):
-            faq.append({"q": q[0].upper() + q[1:] + "?", "a": f["a"]})
-    faq = [f for f in faq if not re.search(r"(?i)\b(should (i|you|runners|people)|eat|diet|cramp|injur|bet|odds|invest|"
+            # 27.12: вопрос, который уже кончается на ?" — без второго знака вопроса
+            faq.append({"q": q[0].upper() + q[1:] + ("" if re.search(r'\?["”’\']$', q) else "?"), "a": f["a"]})
+    # 27.12: фильтр «советов» (should I, eat, bet…) был для старых новостей; у ручных страниц трендов он молча прятал хорошие вопросы
+    # («Why do people eat 12 grapes under the table?»), поэтому к ним не применяется
+    faq = faq if x.get("manual") and x.get("trend") else [f for f in faq if not re.search(r"(?i)\b(should (i|you|runners|people)|eat|diet|cramp|injur|bet|odds|invest|"
                                            r"lawyer|sue\b|medic|dose|avoid)", f["q"])]
     faq_html = "".join(f"<h3>{E(f['q'])}</h3><p>{own_links(E(f['a']))}</p>" for f in faq)
     newslist = "".join(f'<li><a href="../t/{E(n["slug"])}.html">{E(n["term"])}</a> — '
