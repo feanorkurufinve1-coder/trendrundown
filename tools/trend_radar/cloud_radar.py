@@ -31,7 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import trend_radar as R  # noqa: E402
 
-VERSION = "c1.5"
+VERSION = "c1.6"
 
 
 def arg(name, default=""):
@@ -756,6 +756,23 @@ LIST_SLUG = re.compile(r"^(internet-trends-this-week|whats-trending|trending-|vi
                        r"what-were|2026-trends|best-|top-|ai-trends|what-is-trending|tiktok-trends-of)")
 
 
+ALIASES = {}     # другие имена тренда со страницы: то, что стоит в кавычках в вопросах и ответе, и запросы из поля radar
+
+
+def alias_sets(p):
+    texts = [q.get("q", "") for q in p.get("faq") or [] if isinstance(q, dict)] + [p.get("title", ""), p.get("answer", ""), p.get("subject", "")]
+    names = []
+    for t in texts:
+        names += re.findall(r'["“]([^"”]{6,90})["”]', t) + re.findall(r"(?:^|(?<=\s))['‘]([^'’]{6,90})['’](?=[\s?.,!]|$)", t)
+    names += (p.get("radar") or {}).get("phrases") or []
+    out = []
+    for x in names:
+        w = core(x)
+        if len(w) >= 2 and w not in out:
+            out.append(w)
+    return out[:20]
+
+
 def our_pages(health):
     """Наши страницы из папки manual/: [(адрес, слова адреса, все слова)] + что уже стоит пунктом в живых подборках."""
     pages, listed, today_n = [], [], 0
@@ -778,6 +795,7 @@ def our_pages(health):
             continue
         sw = core(slug.replace("-", " "))
         aw = sw | core(p.get("title", "")) | core(p.get("query", "")) | core(p.get("subject", ""))
+        ALIASES[slug] = alias_sets(p)
         pages.append((slug, sw, aw))
     (health.ok("our_pages", len(pages), "сегодня новых %d" % today_n) if pages else health.fail("our_pages", "папка manual/ не найдена"))
     return pages, listed, today_n
@@ -805,6 +823,10 @@ def covered_by(words, pages):
             hit = len(words) - len(miss)
             if hit >= 2 and (hit >= 0.75 * len(words) or (hit >= 0.6 * len(words) and all(DF.get(x, 0) >= 25 for x in miss))):
                 return slug
+            for al in ALIASES.get(slug, ()):
+                n = sum(1 for x in words if R.fz_in(x, al))
+                if n >= 2 and n >= 0.75 * len(words) and n >= 0.5 * len(al):
+                    return slug
     return ""
 
 
