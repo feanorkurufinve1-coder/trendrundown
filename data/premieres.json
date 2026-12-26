@@ -1,5 +1,5 @@
 {
- "made": "2026-12-26T08:32:46+00:00",
+ "made": "2026-12-26T20:47:40+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -83,6 +83,21 @@
    "summary": "A bold reimagining of the hit 1990s television series with an all-new format, Rescue 911 plunges viewers into the second-by-second drama of real-life emergencies from the instant a 911 call is answered. Told entirely through firsthand accounts and raw footage from cell phones, surveillance cameras, bodycams, and more, each episode captures the life-or-death moments when every decision matters, eve",
    "url": "https://www.tvmaze.com/shows/95607/rescue-911",
    "official": null
+  },
+  {
+   "date": "2026-12-28",
+   "show": "Contraband: Seized at the Border",
+   "season": 10,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Crime"
+   ],
+   "network": "Discovery",
+   "premiered": "2023-05-23",
+   "summary": "The border between the USA and Mexico is the busiest in the world. This series follows the work of America's Customs and Border Protection agency, whose job is to defend the border and stop terrorists, drugs and illegal weapons from entering the country.",
+   "url": "https://www.tvmaze.com/shows/69072/contraband-seized-at-the-border",
+   "official": "https://go.discovery.com/show/contraband-seized-at-the-border-discovery-atve-us"
   },
   {
    "date": "2026-12-28",
@@ -427,6 +442,21 @@
    "summary": "Daring ocean rescues, pristine beaches, and iconic red bathing suits are back, along with a whole new generation of Baywatch lifeguards, who navigate complicated, messy personal lives in this action-packed reboot that demonstrates there's the family you're born into and the family you find.",
    "url": "https://www.tvmaze.com/shows/75144/baywatch",
    "official": null
+  },
+  {
+   "date": "2027-01-03",
+   "show": "George Poveromo's World of Saltwater Fishing",
+   "season": 7,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Nature"
+   ],
+   "network": "Discovery",
+   "premiered": "2022-01-02",
+   "summary": "George Poveromo targets the most popular saltwater game fish.",
+   "url": "https://www.tvmaze.com/shows/75795/george-poveromos-world-of-saltwater-fishing",
+   "official": "https://www.discoveryplus.com/show/george-poveromos-world-of-saltwater-fishing-us"
   },
   {
    "date": "2027-01-03",
@@ -1011,6 +1041,22 @@
    "summary": "RuPaul's Drag Race is a Primetime Emmy Award winning American reality competition television series, hosted by five time Emmy Award Winning Host and international Drag superstar RuPaul. The show features drag queen contestants competing in weekly challenges such as photo shoots, comedy performances and stomping the runway in the hopes of avoiding the bottom two - where they will have to lip sync f",
    "url": "https://www.tvmaze.com/shows/1526/rupauls-drag-race",
    "official": "https://www.mtv.com/shows/rupauls-drag-race"
+  },
+  {
+   "date": "2027-01-08",
+   "show": "Diners, Drive-Ins and Dives",
+   "season": 2027,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Food",
+    "Travel"
+   ],
+   "network": "Food Network",
+   "premiered": "2007-04-23",
+   "summary": "With roadside diners, vintage drive-ins and out-of-the-way \"dives\" enjoying a resurgence of hipness among foodies, host Guy Fieri travels across America in search of some of the best \"greasy spoon\" eateries. The restaurants that Guy visits are usually well-known among locals and other people in the region. While at each location, Fieri talks to the staff as well as the customers to get their thoug",
+   "url": "https://www.tvmaze.com/shows/2459/diners-drive-ins-and-dives",
+   "official": "http://www.foodnetwork.com/shows/diners-drive-ins-and-dives.html"
   },
   {
    "date": "2027-01-08",
