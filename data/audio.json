@@ -1763,10 +1763,10 @@
 },
 "x/most-viral-challenges-of-2026": {
 "file": "audio/x/most-viral-challenges-of-2026.mp3",
-"hash": "4c17457376df",
-"made": "2026-12-24T15:16:45+00:00",
+"hash": "1cebf23a28d4",
+"made": "2026-12-26T21:16:57+00:00",
 "voice": "af_bella",
-"sec": 146
+"sec": 154
 },
 "x/what-are-the-new-years-resolution-trends-for-2027": {
 "file": "audio/x/what-are-the-new-years-resolution-trends-for-2027.mp3",
@@ -2572,5 +2572,19 @@
 "made": "2026-12-26T19:57:34+00:00",
 "voice": "af_aoede",
 "sec": 132
+},
+"x/what-is-the-boom-clap-trend": {
+"file": "audio/x/what-is-the-boom-clap-trend.mp3",
+"hash": "664f87ba0ef6",
+"made": "2026-12-26T21:15:26+00:00",
+"voice": "af_bella",
+"sec": 205
+},
+"x/what-is-the-whats-your-wish-for-2027-trend": {
+"file": "audio/x/what-is-the-whats-your-wish-for-2027-trend.mp3",
+"hash": "18d7b8438b5c",
+"made": "2026-12-26T21:16:18+00:00",
+"voice": "af_sarah",
+"sec": 153
 }
 }
