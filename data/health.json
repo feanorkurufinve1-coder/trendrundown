@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-26T14:13:16+00:00",
+ "checked": "2026-12-26T14:19:08+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -293,9 +293,9 @@
   },
   {
    "url": "/x/is-february-2027-a-perfect-month",
-   "at": "2026-12-26T08:17:01+00:00",
+   "at": "2026-12-26T14:18:55+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -749,7 +749,7 @@
   },
   {
    "url": "/x/what-is-the-2027-bird-meme",
-   "at": "2026-12-26T08:17:08+00:00",
+   "at": "2026-12-26T14:19:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1469,7 +1469,7 @@
   },
   {
    "url": "/x/what-song-should-you-play-at-midnight-on-new-years-eve",
-   "at": "2026-12-26T08:17:14+00:00",
+   "at": "2026-12-26T14:19:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1969,8 +1969,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 119,
+  "URL is unknown to Google": 120,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 8
+  "Discovered - currently not indexed": 7
  }
 }
