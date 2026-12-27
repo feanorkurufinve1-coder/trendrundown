@@ -25313,17 +25313,17 @@
   ]
  },
  "what-is-the-everhalls": {
-  "time": "2026-12-26T01:32:56+00:00",
+  "time": "2026-12-27T01:48:45+00:00",
   "query": "what is the everhalls",
   "in_suggest": true,
   "suggest": {
    "the everhalls": [
     "the everhalls",
-    "the everhalls glumlot",
     "the everhalls movie",
+    "the everhalls glumlot",
     "the everhalls ai",
-    "the everhalls 1970",
     "the everhalls reddit",
+    "the everhalls 1970",
     "the everhalls the fold",
     "the everhalls movie 1974",
     "the everhalls series",
@@ -25349,10 +25349,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-12",
-    true
-   ],
    [
     "2026-12-13",
     true
@@ -25403,6 +25399,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
