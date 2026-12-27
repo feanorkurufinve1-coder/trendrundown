@@ -30522,7 +30522,7 @@
   ]
  },
  "what-is-the-avril-lavigne-slow-motion-trend": {
-  "time": "2026-12-26T15:31:57+00:00",
+  "time": "2026-12-27T15:48:07+00:00",
   "query": "what is the avril lavigne slow motion trend",
   "in_suggest": false,
   "suggest": {
@@ -30554,6 +30554,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
