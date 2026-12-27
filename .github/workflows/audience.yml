@@ -11,6 +11,9 @@ on:
         description: "Только кто на сайте прямо сейчас (последние 30 минут)"
         type: boolean
         default: false
+      effect:
+        description: "Что дало изменение: час выкладки по Нью-Йорку, ГГГГММДДЧЧ (пусто = не считать)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -26,8 +29,9 @@ jobs:
       - env:
           GSC_KEY: ${{ secrets.GSC_KEY }}
           END: ${{ github.event.inputs.end }}
+          EFFECT: ${{ github.event.inputs.effect }}
         run: |
-          if [ "${{ inputs.now }}" = "true" ]; then python tools/stats/now.py audience.json; else python tools/stats/audience.py audience.json "$END"; fi
+          if [ -n "$EFFECT" ]; then python tools/stats/effect.py audience.json "$EFFECT"; elif [ "${{ inputs.now }}" = "true" ]; then python tools/stats/now.py audience.json; else python tools/stats/audience.py audience.json "$END"; fi
       # итог — в отдельную ветку reports (как у PageSpeed); основную ветку и сайт не трогаем
       - run: |
           mkdir out && mv audience.json out/ && cd out && git init -q && git checkout -q -b reports
