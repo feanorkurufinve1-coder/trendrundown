@@ -32322,5 +32322,64 @@
     false
    ]
   ]
+ },
+ "what-is-the-one-in-a-krillion": {
+  "time": "2026-12-27T22:56:20+00:00",
+  "query": "what is the one in a krillion",
+  "in_suggest": true,
+  "suggest": {
+   "one in a krillion": [
+    "one in a krillion",
+    "one in a krillion game",
+    "one in a krillion answers today",
+    "one in a krillion unlimited",
+    "one in a krillion today",
+    "one in a krillion answers",
+    "one in a krillion io",
+    "one in a krillion football",
+    "one in a krillion movie",
+    "one in a krillion minecraft"
+   ],
+   "what is one in a krillion": [
+    "what is one in a krillion",
+    "what is one in a krillion game",
+    "what is one in a krillion meaning",
+    "what is one in a krillion today",
+    "what is one in a krillion worth",
+    "what is one in a krillion answer",
+    "what is one in a krillion based on",
+    "what is one in a krillion in trillion game"
+   ],
+   "what is the one in a krillion": [
+    "what is the one in a krillion today",
+    "what is the one in a krillion",
+    "what is the one in a krillion game",
+    "what is the one in a krillion noodle dish",
+    "what is the one in a krillion answers today",
+    "what is the one in a krillion game called",
+    "what is the one in a krillion for stranger things characters",
+    "what is the one in a krillion for name a noodle dish",
+    "what is the one in a krillion emoji",
+    "what is the one in a krillion answer"
+   ],
+   "one krillion": [
+    "one krillion",
+    "one krillion game",
+    "one krillion answers",
+    "one krillion io",
+    "one krillion unlimited",
+    "one krillion daily",
+    "one krillion answers today",
+    "one krillion today",
+    "one krillion endless",
+    "one trillion dollars"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-27",
+    true
+   ]
+  ]
  }
 }
