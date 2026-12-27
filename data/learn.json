@@ -1,6 +1,6 @@
 {
- "made": "2026-12-27T14:18:23+00:00",
- "pages": 414,
+ "made": "2026-12-27T14:21:09+00:00",
+ "pages": 409,
  "summary": {
   "kind": {
    "event": {
@@ -25,7 +25,7 @@
     "clicks_per_page": 0.0
    },
    "other": {
-    "pages": 49,
+    "pages": 46,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 206,
+    "pages": 204,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 127,
+    "pages": 122,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -113,14 +113,14 @@
     "clicks_per_page": 0.0
    },
    "none": {
-    "pages": 26,
+    "pages": 25,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 275,
+    "pages": 271,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 414,
+    "pages": 409,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -2948,7 +2948,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 57,
-   "age_days": 51.9,
+   "age_days": 52.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2963,7 +2963,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 77,
-   "age_days": 51.9,
+   "age_days": 52.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2978,7 +2978,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 51.9,
+   "age_days": 52.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4472,21 +4472,6 @@
    "top_queries": []
   },
   {
-   "slug": "biggest-internet-trends-of-2026",
-   "title": "What were the biggest internet trends of 2026? The 10 that mattered",
-   "kind": "other",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 67,
-   "age_days": 7.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "embassy-of-finland-canberra-meme",
    "title": "What is the Embassy of Finland in Canberra meme? A one-day closure gone viral",
    "kind": "term",
@@ -4727,21 +4712,6 @@
    "top_queries": []
   },
   {
-   "slug": "most-viral-moments-of-2026",
-   "title": "What were the most viral moments of 2026? 17 that broke the internet",
-   "kind": "other",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 68,
-   "age_days": 7.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "new-slang-november-2026",
    "title": "New slang November 2026: 13 words and phrases and what they mean",
    "kind": "term",
@@ -4749,36 +4719,6 @@
    "q_word": "none",
    "title_len": 64,
    "age_days": 14.1,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "new-slang-words-of-2026",
-   "title": "What are the new slang words of 2026? 17 words and what they mean",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 65,
-   "age_days": 7.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "tiktok-trends-of-2026",
-   "title": "What were the biggest TikTok trends of 2026? Month by month",
-   "kind": "other",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 59,
-   "age_days": 7.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4944,21 +4884,6 @@
    "q_word": "what",
    "title_len": 62,
    "age_days": 42.0,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-does-my-kid-mean-slang-guide",
-   "title": "Teen slang 2026: what does my kid mean? A parent's guide in plain English",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "none",
-   "title_len": 73,
-   "age_days": 7.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
