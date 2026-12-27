@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-27T10:33:45+00:00",
+ "checked": "2026-12-27T11:07:35+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-27T05:02:11+00:00",
+   "at": "2026-12-27T11:07:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,9 +449,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-27T05:02:18+00:00",
+   "at": "2026-12-27T11:07:35+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -509,9 +509,9 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-27T04:48:45+00:00",
+   "at": "2026-12-27T11:07:16+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -822,6 +822,18 @@
   {
    "url": "/x/what-is-the-2027-i-am-ready-trend",
    "at": "2026-12-27T07:57:04+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-2027-lake-trend",
+   "at": "2026-12-27T11:07:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1817,7 +1829,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-27T05:02:05+00:00",
+   "at": "2026-12-27T11:07:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2113,8 +2125,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 125,
+  "URL is unknown to Google": 128,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 12
  }
 }
