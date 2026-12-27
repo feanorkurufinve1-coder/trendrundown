@@ -4834,6 +4834,27 @@ AI_BOTS = ["GPTBot", "ClaudeBot", "anthropic-ai", "Applebot-Extended", "CCBot", 
 EXPLAINERS = {}   # заполняется при сборке сайта: объяснения, видимые на сайте
 MANUAL_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual")
 
+# 27.12 (решение владельца «сделай»): НОВАЯ страница, которая не прошла проверку по правилам (tools/page_rules.py: запретные слова,
+# заголовок-вопрос, источники, картинка), на сайт не выходит, пока её не исправят. Уже опубликованные страницы не прячем никогда —
+# только записываем замечание. Что задержано и почему — data/guard.json. Выключить: PAGE_GUARD = False.
+PAGE_GUARD = True
+GUARD_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "guard.json")
+
+
+def page_rules():
+    """Модуль проверки; не загрузился — работаем без неё: сборка сайта из-за проверки не падает."""
+    if not PAGE_GUARD:
+        return None
+    try:
+        d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools")
+        if d not in sys.path:
+            sys.path.insert(0, d)
+        import page_rules as m
+        return m
+    except Exception as e:
+        log(f"проверка страниц не загрузилась: {e}")
+        return None
+
 
 def manual_pages(store, mark=True):
     """Пояснения, написанные вручную (папка manual/, по файлу на страницу). Автоматика их не трогает и не перезаписывает.
@@ -4844,9 +4865,12 @@ def manual_pages(store, mark=True):
     if not os.path.isdir(MANUAL_DIR):
         return out
     pinged = store.setdefault("manual_pinged", [])
-    for fn in sorted(os.listdir(MANUAL_DIR)):
-        if not fn.endswith(".json"):
-            continue
+    rules, held, notes = page_rules(), {}, {}
+    files = [fn for fn in sorted(os.listdir(MANUAL_DIR)) if fn.endswith(".json")]
+    if rules and mark and "guard_passed" not in store:      # первый запуск проверки: всё, что уже есть, считаем выпущенным
+        store["guard_passed"] = [fn[:-5] for fn in files]
+    passed = store.get("guard_passed")
+    for fn in files:
         try:
             x = json.load(open(os.path.join(MANUAL_DIR, fn), encoding="utf-8"))
         except Exception as e:
@@ -4864,12 +4888,41 @@ def manual_pages(store, mark=True):
             x["made"] = x["updated"]                 # дата правки — «updated …» на странице и dateModified для Google
         x["seen"] = x["made"]; x["manual"] = True
         x["links"] = [tuple(l) for l in x["links"]]
+        if rules and passed is not None:
+            try:
+                if x["slug"] not in passed:
+                    err = rules.page_errors(x)
+                    if err:
+                        held[x["slug"]] = err
+                        continue
+                    if mark:
+                        passed.append(x["slug"])
+                elif mark:
+                    tw = rules.taboo_words(x)
+                    if tw:
+                        notes[x["slug"]] = ["запрет «%s»: слово «%s» (%s)" % h for h in tw]
+            except Exception as e:
+                log(f"проверка страницы {fn}: {e}")
         ver = x["slug"] + "@" + (x.get("updated") or x["made"])
         if mark and ver not in pinged:
             x["new"] = True; pinged.append(ver)
         out[x["slug"]] = x
     if mark:
         del pinged[:-500]
+        for s_, err in held.items():
+            log(f"СТРАНИЦА ЗАДЕРЖАНА {s_}: " + "; ".join(err))
+        if rules and passed is not None:
+            try:
+                old = {}
+                if os.path.exists(GUARD_FILE):
+                    old = json.load(open(GUARD_FILE, encoding="utf-8"))
+                new = {"held": held, "notes": notes}
+                if {k: old.get(k) for k in new} != new:          # пишем, только если что-то изменилось
+                    json.dump({"about": "Проверка страниц по правилам (tools/page_rules.py). held — новые страницы, которые не вышли, и почему; "
+                                        "notes — запретные слова на уже опубликованных. Исправь файл manual/<slug>.json — страница выйдет сама.",
+                               "updated": now_iso(), **new}, open(GUARD_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            except Exception as e:
+                log(f"data/guard.json: {e}")
     return out
 
 
