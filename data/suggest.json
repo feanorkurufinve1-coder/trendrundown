@@ -25672,21 +25672,21 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-26T00:02:36+00:00",
+  "time": "2026-12-27T00:19:02+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
    "pord": [
     "pord meaning",
     "pord temperature",
+    "persians",
     "pordenone italy",
     "pordenone",
+    "prodigy",
     "pordier at war",
-    "portos",
-    "porda",
-    "pordiosero significado",
-    "porder batrol",
-    "pordiosero in english"
+    "lord miser",
+    "pordiosero in english",
+    "pordiosero significado"
    ],
    "what is pord": [
     "what is pord",
@@ -25698,7 +25698,7 @@
     "what is pord water",
     "what is port and simcorp",
     "what is fortnite",
-    "what is forbearance"
+    "what is forgotten island about"
    ],
    "what does pord mean": [
     "what does pord mean",
@@ -25712,10 +25712,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-12",
-    true
-   ],
    [
     "2026-12-13",
     true
@@ -25766,6 +25762,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -26290,7 +26290,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-26T00:02:41+00:00",
+  "time": "2026-12-27T00:19:07+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -26316,10 +26316,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-12",
-    true
-   ],
    [
     "2026-12-13",
     true
@@ -26370,6 +26366,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -28087,7 +28087,7 @@
   ]
  },
  "what-is-the-17-products-trend-on-tiktok": {
-  "time": "2026-12-26T00:02:38+00:00",
+  "time": "2026-12-27T00:19:04+00:00",
   "query": "what is the 17 products trend on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -28136,19 +28136,23 @@
    [
     "2026-12-26",
     false
+   ],
+   [
+    "2026-12-27",
+    false
    ]
   ]
  },
  "what-is-the-driver-take-me-to-chanel-trend": {
-  "time": "2026-12-26T00:02:40+00:00",
+  "time": "2026-12-27T00:19:05+00:00",
   "query": "what is the driver take me to chanel trend",
   "in_suggest": false,
   "suggest": {
    "driver, take me to chanel": [
+    "driver take me to chanel",
     "driver take me to chanel yung miami",
     "driver take me to chanel original",
     "driver take me to chanel meme",
-    "driver take me to chanel",
     "driver take me to chanel meaning",
     "driver take me to chanel gif",
     "driver take me to channel right now",
@@ -28210,6 +28214,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
