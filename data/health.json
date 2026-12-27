@@ -3,36 +3,36 @@
  "checked": "2026-12-27T01:17:15+00:00",
  "sitemaps": [
   {
-   "path": "https://trendrundown.com/sitemap-gone.xml",
-   "lastSubmitted": "2026-12-26T19:31:52.224Z",
-   "lastDownloaded": "2026-12-17T15:31:30.769Z",
-   "isPending": true,
+   "path": "https://trendrundown.com/sitemap.xml",
+   "lastSubmitted": "2026-12-26T22:01:55.431Z",
+   "lastDownloaded": "2026-12-26T22:01:56.397Z",
+   "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "234",
+     "submitted": "165",
+     "indexed": "0"
+    },
+    {
+     "type": "image",
+     "submitted": "163",
      "indexed": "0"
     }
    ]
   },
   {
-   "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-26T19:31:52.011Z",
-   "lastDownloaded": "2026-12-26T18:59:50.896Z",
-   "isPending": true,
+   "path": "https://trendrundown.com/sitemap-gone.xml",
+   "lastSubmitted": "2026-12-26T19:31:52.224Z",
+   "lastDownloaded": "2026-12-26T19:31:54.730Z",
+   "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "155",
-     "indexed": "0"
-    },
-    {
-     "type": "image",
-     "submitted": "153",
+     "submitted": "233",
      "indexed": "0"
     }
    ]
@@ -706,7 +706,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-26T19:32:05+00:00",
+   "at": "2026-12-27T01:32:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1714,7 +1714,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-26T19:31:59+00:00",
+   "at": "2026-12-27T01:32:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2085,7 +2085,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-26T19:31:52+00:00",
+ "sm_at": "2026-12-27T01:32:09+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
