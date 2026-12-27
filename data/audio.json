@@ -1945,10 +1945,10 @@
 },
 "x/biggest-memes-of-2026": {
 "file": "audio/x/biggest-memes-of-2026.mp3",
-"hash": "4a0f63ef5a9e",
-"made": "2026-12-27T08:19:08+00:00",
+"hash": "75e88f8fec03",
+"made": "2026-12-27T14:31:08+00:00",
 "voice": "af_kore",
-"sec": 418
+"sec": 437
 },
 "x/internet-trends-this-week-2026-12-16": {
 "file": "audio/x/internet-trends-this-week-2026-12-16.mp3",
@@ -2001,10 +2001,10 @@
 },
 "x/new-slang-words-of-2026": {
 "file": "audio/x/new-slang-words-of-2026.mp3",
-"hash": "ba33f109acba",
-"made": "2026-12-27T08:20:45+00:00",
+"hash": "41520d9158d4",
+"made": "2026-12-27T14:32:46+00:00",
 "voice": "af_aoede",
-"sec": 308
+"sec": 329
 },
 "x/what-is-the-17-products-trend-on-tiktok": {
 "file": "audio/x/what-is-the-17-products-trend-on-tiktok.mp3",
@@ -2204,17 +2204,17 @@
 },
 "x/biggest-internet-trends-of-2026": {
 "file": "audio/x/biggest-internet-trends-of-2026.mp3",
-"hash": "8dc69753878d",
-"made": "2026-12-27T08:22:56+00:00",
+"hash": "8f86eff2135f",
+"made": "2026-12-27T14:34:51+00:00",
 "voice": "af_bella",
-"sec": 348
+"sec": 354
 },
 "x/most-viral-moments-of-2026": {
 "file": "audio/x/most-viral-moments-of-2026.mp3",
-"hash": "20c29604121c",
-"made": "2026-12-27T08:25:22+00:00",
+"hash": "f0bc9d3fbc19",
+"made": "2026-12-27T14:37:22+00:00",
 "voice": "af_sarah",
-"sec": 403
+"sec": 427
 },
 "x/why-are-people-saying-you-cant-steal-cars-in-gta-6": {
 "file": "audio/x/why-are-people-saying-you-cant-steal-cars-in-gta-6.mp3",
@@ -2225,10 +2225,10 @@
 },
 "x/tiktok-trends-of-2026": {
 "file": "audio/x/tiktok-trends-of-2026.mp3",
-"hash": "208211451fbf",
-"made": "2026-12-27T08:27:27+00:00",
+"hash": "428b509a0077",
+"made": "2026-12-27T14:39:29+00:00",
 "voice": "af_heart",
-"sec": 351
+"sec": 362
 },
 "x/internet-trends-this-week-2026-12-02": {
 "file": "audio/x/internet-trends-this-week-2026-12-02.mp3",
@@ -2491,10 +2491,10 @@
 },
 "x/what-does-my-kid-mean-slang-guide": {
 "file": "audio/x/what-does-my-kid-mean-slang-guide.mp3",
-"hash": "7fee025468a5",
-"made": "2026-12-24T18:41:14+00:00",
+"hash": "ea9dc6fcb79e",
+"made": "2026-12-27T14:41:52+00:00",
 "voice": "af_heart",
-"sec": 364
+"sec": 404
 },
 "x/what-is-the-under-arrest-dance": {
 "file": "audio/x/what-is-the-under-arrest-dance.mp3",
@@ -2554,10 +2554,10 @@
 },
 "x/who-is-the-tiktok-time-traveler-stuck-in-2027": {
 "file": "audio/x/who-is-the-tiktok-time-traveler-stuck-in-2027.mp3",
-"hash": "7605bbdc1abd",
-"made": "2026-12-26T19:45:46+00:00",
+"hash": "076933fc7361",
+"made": "2026-12-27T14:28:30+00:00",
 "voice": "af_bella",
-"sec": 144
+"sec": 143
 },
 "x/will-the-world-go-dark-on-august-2-2027": {
 "file": "audio/x/will-the-world-go-dark-on-august-2-2027.mp3",
@@ -2628,5 +2628,12 @@
 "made": "2026-12-27T14:22:47+00:00",
 "voice": "af_heart",
 "sec": 165
+},
+"x/internet-trends-this-week-2026-12-27": {
+"file": "audio/x/internet-trends-this-week-2026-12-27.mp3",
+"hash": "71ee72789259",
+"made": "2026-12-27T14:27:40+00:00",
+"voice": "af_aoede",
+"sec": 238
 }
 }
