@@ -1,33 +1,7 @@
 {
- "made": "2026-12-26T20:47:40+00:00",
+ "made": "2026-12-27T09:02:37+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-26",
-   "show": "Bad Girls Club: Unfinished Business",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "Fandango",
-   "premiered": "2026-12-26",
-   "summary": "Bad Girls Club: Unfinished Business is a two-episode unscripted special event hosted by Bad Girls Club icon Tanisha Thomas. The special event reunites six unforgettable personalities from Season 7 of the iconic Bad Girls Club franchise, Fandango's most-watched season: Angie Castillo, Judi Jackson, Priscilla Mennella, Shelly Hickman, Stasi Townsend, and Tiara Hodge. Nearly a decade after the origin",
-   "url": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
-   "official": null
-  },
-  {
-   "date": "2026-12-26",
-   "show": "Family Film And TV Awards",
-   "season": 2026,
-   "new_series": false,
-   "type": "Award Show",
-   "genres": [],
-   "network": "CBS",
-   "premiered": "2024-01-27",
-   "summary": "At Family Film And TV Awards, we honor the timeless stories that remind us of the importance of family, no matter what form it takes. From classic TV series to our current favorites, these programs celebrate the bonds that unite us.",
-   "url": "https://www.tvmaze.com/shows/80373/family-film-and-tv-awards",
-   "official": "https://www.cbs.com/shows/family-film-and-tv-awards/"
-  },
   {
    "date": "2026-12-27",
    "show": "Fixer Upper: Chip Bought a Mansion",
@@ -426,6 +400,19 @@
    "summary": "MeTV is opening up the dungeon door and unleashing... Svengoolie! Svengoolie has been the premiere horror show icon of Chicago, since multiple Emmy award winner Rich Koz became the hand-picked successor to the original Svengoolie back in the late 70s. Since then, generations of viewers have become fans of the monstrous mirth and movies that this video vampire dispenses every week over the airwaves",
    "url": "https://www.tvmaze.com/shows/22734/svengoolie",
    "official": "http://svengoolie.com/?page_id=5"
+  },
+  {
+   "date": "2027-01-02",
+   "show": "SolarBalls",
+   "season": 2027,
+   "new_series": false,
+   "type": "Animation",
+   "genres": [],
+   "network": "YouTube",
+   "premiered": "2022-06-01",
+   "summary": "What if we could see the universe from a different perspective? If we weren't limited by Earth's gravity and could just fly through space and see planets up close? Well... we'll probably freak out when we notice they have a face!",
+   "url": "https://www.tvmaze.com/shows/77713/solarballs",
+   "official": "https://www.youtube.com/@SolarBalls/featured"
   },
   {
    "date": "2027-01-03",
@@ -872,6 +859,22 @@
   },
   {
    "date": "2027-01-06",
+   "show": "Evil Lives Here",
+   "season": 20,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "Investigation Discovery",
+   "premiered": "2016-01-17",
+   "summary": "How well do you know your housemates? Evil Lives Here tells the heart-stopping tales of people who have shared a home, with a killer. In each episode, loved ones reveal how they came to discover their significant other's evil side.",
+   "url": "https://www.tvmaze.com/shows/11523/evil-lives-here",
+   "official": "https://www.investigationdiscovery.com/show/evil-lives-here-investigation-discovery"
+  },
+  {
+   "date": "2027-01-06",
    "show": "Pawn Stars: Best Of",
    "season": 7,
    "new_series": false,
@@ -1070,6 +1073,35 @@
    "summary": "Get all the behind-the-scenes drama, tears and laughter of RuPaul's Drag Race as the queens anxiously await their fates backstage every week after the runway critiques.",
    "url": "https://www.tvmaze.com/shows/8963/rupauls-drag-race-untucked",
    "official": "https://www.mtv.com/shows/rupauls-drag-race-untucked"
+  },
+  {
+   "date": "2027-01-10",
+   "show": "Bosch: Start of Watch",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "MGM+",
+   "premiered": "2027-01-10",
+   "summary": "The series will explore a city on the edge, teeming with racial tension, gang violence, and a fractured LAPD. Amid routine calls and growing unrest, Bosch finds himself drawn into a high-profile heist and a web of criminal corruption that will test his loyalty to the badge and shape his future as the detective who lives by the code, ‘Everybody counts or nobody counts.'",
+   "url": "https://www.tvmaze.com/shows/87649/bosch-start-of-watch",
+   "official": null
+  },
+  {
+   "date": "2027-01-10",
+   "show": "Golden Globe Awards",
+   "season": 2027,
+   "new_series": false,
+   "type": "Award Show",
+   "genres": [],
+   "network": "CBS",
+   "premiered": "1944-01-20",
+   "summary": "The Golden Globe Awards are accolades bestowed for excellence in both American and international film and television. It is an annual award ceremony held since 1944 to honor artists and professionals and their work.",
+   "url": "https://www.tvmaze.com/shows/6736/golden-globe-awards",
+   "official": "https://www.goldenglobes.com/"
   }
  ]
 }
