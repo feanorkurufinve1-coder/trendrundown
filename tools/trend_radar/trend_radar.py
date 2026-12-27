@@ -31,7 +31,7 @@ import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-VERSION = "1.10"
+VERSION = "1.11"
 # 1.10 (07.12.2026): по недельному разбору «почему пропустили» (tasklog/weekly/2026-12-07.md). (1) Мемы, которые ищут без
 # вопроса («jason two apples», «one day little viking», «i hate chess meme»), радар не видел — 4 из 10 выстреливших трендов
 # недели. Новый источник: НОВЫЕ записи Know Your Meme (разделы «новые», «на проверке», «предложенные») — по каждой спрашиваем
@@ -65,12 +65,15 @@ VERSION = "1.10"
 # общим словам); термины из работы/спорта/финансов (overtime, cash app, mlb standings, last name) не ранние; сокращения из 2–4 букв
 # ранние только с другим подтверждением; то, про что на сайте уже есть страница, помечается covered=<адрес>; варианты одной
 # истории склеиваются (same_as); «prayers» и похожее — в запретах.
+# 1.11 (27.12.2026): радар переехал в закрытый репозиторий (решение владельца: как он устроен — коммерческая тайна). Результат
+# отправляем туда и обновления берём оттуда, тем же ключом из файла token. Ключ туда не пускает — работаем по-старому.
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "radar_state.json")
 LOG = os.path.join(HERE, "radar_log.txt")
 TOP_TXT = os.path.join(HERE, "radar_top.txt")
 OUT_JSON = os.path.join(HERE, "radar.json")
 REPO = "feanorkurufinve1-coder/trendrundown"
+HOME_REPO = "feanorkurufinve1-coder/trendrundown-radar"      # закрытая папка радара
 REPO_PATH = "laptop/radar.json"
 
 CYCLE_HOURS = 4            # как часто просыпаться (Reddit, быстрые источники и быстрый обход подсказок — каждый раз)
@@ -1822,16 +1825,28 @@ def write_top(pack):
         pass
 
 
-def upload(pack):
+def token():
+    """Ключ GitHub из файла token (тот же, что у сборщика). Нет файла или в нём не ключ — пустая строка."""
     names = [n for n in os.listdir(HERE) if n.lower().startswith("token")]
     if not names:
-        log("Отправка на сайт: не нашёл файл token в этой папке — скопируй его сюда из папки сборщика трендов.")
-        return False
+        return ""
     tok = re.sub(r"\s+", "", open(os.path.join(HERE, names[0]), encoding="utf-8-sig").read())
-    if not tok.startswith(("github_pat_", "ghp_")):
-        log("Отправка на сайт: в файле %s нет ключа GitHub." % names[0])
+    return tok if tok.startswith(("github_pat_", "ghp_")) else ""
+
+
+def upload(pack):
+    tok = token()
+    if not tok:
+        log("Отправка: не нашёл ключ GitHub в файле token в этой папке — скопируй файл сюда из папки сборщика трендов.")
         return False
-    url = "https://api.github.com/repos/%s/contents/%s" % (REPO, REPO_PATH)
+    if put_file(HOME_REPO, pack, tok, "в закрытую папку"):
+        return True
+    log("Отправка: в закрытую папку не получилось — отправляю по-старому, в папку сайта.")
+    return put_file(REPO, pack, tok, "на сайт")
+
+
+def put_file(repo, pack, tok, where):
+    url = "https://api.github.com/repos/%s/contents/%s" % (repo, REPO_PATH)
     hdr = {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json", "User-Agent": "trendrundown-radar"}
     body = json.dumps(pack, ensure_ascii=False).encode("utf-8")
     for attempt in range(4):
@@ -1852,15 +1867,15 @@ def upload(pack):
                                          headers=dict(hdr, **{"Content-Type": "application/json"}))
             with opener().open(req, timeout=90) as r:
                 r.read()
-            log("Отправлено на сайт (laptop/radar.json, %d КБ)." % (len(body) // 1024))
+            log("Отправлено %s (laptop/radar.json, %d КБ)." % (where, len(body) // 1024))
             return True
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 404):
-                log("Отправка на сайт: ключ не подходит (ошибка %s) — проверь файл token." % e.code)
+                log("Отправка %s: ключ не подходит (ошибка %s)." % (where, e.code))
                 return False
-            time.sleep(15)                   # 409 — сайт в эту секунду сам обновлялся, пробуем ещё
+            time.sleep(15)                   # 409 — папка в эту секунду сама обновлялась, пробуем ещё
         except Exception as e:
-            log("Отправка на сайт: %s" % str(e)[:120])
+            log("Отправка %s: %s" % (where, str(e)[:120]))
             time.sleep(20)
     return False
 
@@ -1870,11 +1885,22 @@ RAW_URL = "https://raw.githubusercontent.com/%s/main/tools/trend_radar/trend_rad
 
 def self_update():
     """Если на сайте лежит более новая версия программы — скачивает её и перезапускается. Ничего настраивать не нужно."""
-    try:
-        code = fetch(RAW_URL + "?t=%d" % int(time.time()), tries=2, accept="text/plain")
-    except Exception as e:
-        log("Проверка обновления: не получилось (%s) — работаю на текущей версии." % str(e)[:80])
-        return
+    code, tok = "", token()
+    if tok:                                  # сначала — закрытая папка (там новые версии), потом старое место
+        try:
+            req = urllib.request.Request("https://api.github.com/repos/%s/contents/tools/trend_radar/trend_radar.py?ref=main" % HOME_REPO,
+                                         headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github.raw+json",
+                                                  "User-Agent": "trendrundown-radar"})
+            with opener().open(req, timeout=60) as r:
+                code = r.read().decode("utf-8")
+        except Exception as e:
+            log("Проверка обновления: закрытая папка не открылась (%s)." % str(e)[:60])
+    if not code:
+        try:
+            code = fetch(RAW_URL + "?t=%d" % int(time.time()), tries=2, accept="text/plain")
+        except Exception as e:
+            log("Проверка обновления: не получилось (%s) — работаю на текущей версии." % str(e)[:80])
+            return
     m = re.search(r'^VERSION = "([\d.]+)"', code, re.M)
     if not m or "def main()" not in code:
         return
