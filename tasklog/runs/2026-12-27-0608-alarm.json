@@ -5,5 +5,24 @@
   "20261227T0607"
  ],
  "started_by": "github",
- "looked_at": []
+ "looked_at": [
+  {
+   "subject": "ai saberspark raised fist",
+   "from": "alarm",
+   "decision": "updated",
+   "reason": "updated",
+   "note": "Тема не новая: наша страница вышла 17.12, у Know Your Meme страница с 16.12; радар увидел её впервые только 26.12. Дополнил: откуда фраза «New cartoon crush unlocked» (YouTube Short от 16.02.2024) и что звук из него вернулся в TikTok в декабре. Поле radar не ставил (дата радара позже нашей страницы), в живые подборки не ставил — не новое.",
+   "slug": "what-is-the-ai-saberspark-meme"
+  }
+ ],
+ "opened": {
+  "yes": [
+   "knowyourmeme.com",
+   "meme.com"
+  ],
+  "no": [
+   "genzdecoded.com",
+   "trending.knowyourmeme.com"
+  ]
+ }
 }
