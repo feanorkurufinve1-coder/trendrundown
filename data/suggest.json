@@ -32180,5 +32180,21 @@
     false
    ]
   ]
+ },
+ "what-is-the-silent-food-challenge": {
+  "time": "2026-12-27T18:51:02+00:00",
+  "query": "what is the silent food challenge",
+  "in_suggest": false,
+  "suggest": {
+   "the silent food challenge": [],
+   "what is the silent food challenge": [],
+   "silent food challenge": []
+  },
+  "history": [
+   [
+    "2026-12-27",
+    false
+   ]
+  ]
  }
 }
