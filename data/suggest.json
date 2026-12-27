@@ -30467,7 +30467,7 @@
   ]
  },
  "new-slang-words-this-week": {
-  "time": "2026-12-26T07:47:53+00:00",
+  "time": "2026-12-27T07:58:55+00:00",
   "query": "what are the new slang words this week",
   "in_suggest": false,
   "suggest": {
@@ -30495,11 +30495,15 @@
    [
     "2026-12-26",
     false
+   ],
+   [
+    "2026-12-27",
+    false
    ]
   ]
  },
  "viral-ai-trends-right-now": {
-  "time": "2026-12-26T07:47:54+00:00",
+  "time": "2026-12-27T07:58:56+00:00",
   "query": "what ai trends are going viral right now",
   "in_suggest": false,
   "suggest": {
@@ -30527,6 +30531,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -31823,6 +31831,23 @@
    [
     "2026-12-27",
     true
+   ]
+  ]
+ },
+ "what-is-the-2027-i-am-ready-trend": {
+  "time": "2026-12-27T07:58:57+00:00",
+  "query": "what is the 2027 i am ready trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"2027 i am ready\" trend": [],
+   "what is \"2027 i am ready\" trend": [],
+   "what is the 2027 i am ready trend": [],
+   "2027 i am ready trend": []
+  },
+  "history": [
+   [
+    "2026-12-27",
+    false
    ]
   ]
  }
