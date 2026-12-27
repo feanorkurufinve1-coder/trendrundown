@@ -31911,5 +31911,35 @@
     false
    ]
   ]
+ },
+ "what-is-the-jenny-dance": {
+  "time": "2026-12-27T13:02:01+00:00",
+  "query": "what is the jenny dance",
+  "in_suggest": true,
+  "suggest": {
+   "jenny dance": [
+    "jenny dance",
+    "jenny dance with her ghost",
+    "jenny dance studio",
+    "jenny dancel",
+    "jenny dancer",
+    "jenny dance song",
+    "jennie dance video"
+   ],
+   "what is jenny dance": [],
+   "what is the jenny dance": [
+    "what is the jennifer hudson dance tunnel",
+    "what is a jenny",
+    "what is a jenny woman",
+    "jennie vs jenny",
+    "what key is jenny jenny in"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-27",
+    true
+   ]
+  ]
  }
 }
