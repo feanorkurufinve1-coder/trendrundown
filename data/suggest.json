@@ -24324,27 +24324,33 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-26T22:33:03+00:00",
+  "time": "2026-12-27T22:48:46+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
    "what's trending on the internet today": [
-    "what's trending on the internet today"
+    "what's trending on the internet today",
+    "what's trending on the internet",
+    "what's trending on tv right now",
+    "what is trending in the market right now"
    ],
    "what is what's trending on the internet today": [
-    "what is trending on the internet today"
+    "what is trending on the internet today",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "whats trending right now"
    ],
    "what's trending internet today": [
     "what's trending online today",
     "what's trending online today in the world",
-    "what's trending on internet today"
+    "what's trending on internet today",
+    "what's trending on the internet",
+    "what is trending in the market right now",
+    "what's trending on tv right now",
+    "most popular thing on the internet right now"
    ]
   },
   "history": [
-   [
-    "2026-12-13",
-    true
-   ],
    [
     "2026-12-14",
     true
@@ -24396,11 +24402,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-26T22:32:59+00:00",
+  "time": "2026-12-27T22:48:43+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24443,10 +24453,6 @@
   },
   "history": [
    [
-    "2026-12-13",
-    true
-   ],
-   [
     "2026-12-14",
     true
    ],
@@ -24497,11 +24503,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-26T22:33:00+00:00",
+  "time": "2026-12-27T22:48:44+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24522,9 +24532,9 @@
     "what is the slang word of 2026"
    ],
    "new slang words 2026": [
-    "new slang words 2026",
     "new slang words 2026 gen alpha",
     "new slang words 2026 urban dictionary",
+    "new slang words 2026",
     "new slang words 2026 tiktok",
     "new slang words 2026 funny",
     "new slang words 2026 reddit",
@@ -24535,10 +24545,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-13",
-    true
-   ],
    [
     "2026-12-14",
     true
@@ -24590,11 +24596,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-26T22:33:01+00:00",
+  "time": "2026-12-27T22:48:45+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24611,7 +24621,9 @@
     "tiktok trends 2026 march"
    ],
    "what is tiktok trends of 2026": [
-    "what is the first tiktok trend of 2026"
+    "what is the first tiktok trend of 2026",
+    "what is the current tiktok trend",
+    "how long do tiktok trends last"
    ],
    "tiktok trends 2026": [
     "tiktok trends 2026",
@@ -24627,10 +24639,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-13",
-    true
-   ],
    [
     "2026-12-14",
     true
@@ -24681,6 +24689,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
