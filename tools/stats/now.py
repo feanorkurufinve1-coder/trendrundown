@@ -42,9 +42,11 @@ ask("countries", ["country"], limit=25)
 ask("devices", ["deviceCategory"])
 # событие human сайт шлёт, когда человек двигает мышь, листает или касается экрана: так отличаем живых от роботов
 ask("events", ["eventName"], metric="eventCount")
-ask("human_pages", ["unifiedScreenName"], [event("human")], metric="eventCount")
 ask("human_countries", ["country"], [event("human")], limit=25, metric="eventCount")
 ask("human_devices", ["deviceCategory"], [event("human")], metric="eventCount")
+# real_people (27.12) — то же, но один раз на человека за 30 минут: это число живых людей, а не страниц
+ask("real_countries", ["country"], [event("real_people")], limit=25, metric="eventCount")
+ask("real_devices", ["deviceCategory"], [event("real_people")], metric="eventCount")
 ask("start_devices", ["deviceCategory"], [event("session_start")], metric="eventCount")
 ask("start_countries", ["country"], [event("session_start")], limit=25, metric="eventCount")
 ask("minutes", ["minutesAgo"], limit=30)

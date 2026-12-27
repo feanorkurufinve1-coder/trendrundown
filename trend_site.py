@@ -2646,6 +2646,11 @@ def ga_fetch(store):
             # [дата, канал, людей с отметкой, событий human]
             ga["human_day_channel"] = run(["date", "sessionDefaultChannelGroup"], ["totalUsers", "eventCount"], 30, 2000,
                                           event="human")
+            # 27.12: real_people — живые люди без повторов (один раз на человека за 30 минут, без простой прокрутки)
+            ga["real_day_channel"] = run(["date", "sessionDefaultChannelGroup"], ["totalUsers", "eventCount"], 30, 2000,
+                                         event="real_people")
+            ga["real_day_country"] = run(["date", "country", "deviceCategory"], ["totalUsers", "eventCount"], 30, 3000,
+                                         event="real_people")
         except Exception as e:
             log(f"GA отметка human: {e}")
         try:
@@ -4417,6 +4422,21 @@ img.whole{object-fit:contain!important;background:var(--chip)}
 """
 
 
+REAL_PEOPLE = True   # 27.12 (решение владельца): строка real_people в Аналитике — сколько живых ЛЮДЕЙ; False — убрать со всех страниц
+# human (ниже) срабатывает на каждой странице, поэтому это число страниц, а не людей. real_people — один раз на человека за 30 минут
+# (время последней отметки лежит в браузере, ключ rp; хранилище закрыто — отметка только на странице входа). Строже, чем human:
+# нужна рука (касание, клик, клавиша, колёсико, не меньше трёх движений мыши). Прокрутка сама по себе не считается, её умеют роботы.
+# Событие обычное, НЕ ключевое: ключевое сделало бы любой визит «вовлечённым» и испортило бы счёт читающих 10+ секунд.
+REAL_PEOPLE_JS = (
+    "<script>(function(){var n=0,q=['touchstart','pointerdown','keydown','wheel','mousemove'];"
+    "function r(e){if(e.isTrusted===false||navigator.webdriver||(e.type=='mousemove'&&++n<3))return;"
+    "q.forEach(function(k){removeEventListener(k,r,true)});"
+    "try{var t=Date.now();if(t-(+localStorage.getItem('rp')||0)<18e5)return;localStorage.setItem('rp',t)}"
+    "catch(x){if(document.referrer.indexOf(location.origin+'/')==0)return}"
+    "window.gtag&&gtag('event','real_people')}"
+    "q.forEach(function(k){addEventListener(k,r,{capture:true,passive:true})})})();</script>")
+
+
 def ga_snippet():
     if not GA_ID:
         return ""
@@ -4429,7 +4449,8 @@ def ga_snippet():
             "<script>(function(){var d=0,ev=['scroll','touchstart','pointerdown','keydown','wheel','mousemove'];"
             "function h(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,h,true)});"
             "window.gtag&&gtag('event','human')}"
-            "ev.forEach(function(e){addEventListener(e,h,{capture:true,passive:true})})})();</script>")
+            "ev.forEach(function(e){addEventListener(e,h,{capture:true,passive:true})})})();</script>"
+            + (REAL_PEOPLE_JS if REAL_PEOPLE else ""))
 
 
 def ad(kind):
