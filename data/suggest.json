@@ -27066,7 +27066,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-26T03:47:58+00:00",
+  "time": "2026-12-27T04:02:09+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -27122,6 +27122,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -27563,21 +27567,21 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-26T03:47:53+00:00",
+  "time": "2026-12-27T04:02:05+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
-    "patrick rabbit meme gif",
-    "patrick rabbit meme song",
     "patrick rabbit meme original",
+    "patrick rabbit meme gif",
     "patrick rabbit meme instagram",
     "patrick rabbit meme meaning",
     "patrick rabbit meme sound",
+    "patrick rabbit meme youtube",
     "patrick rabbit meme original video",
     "patrick rabbit meme translation",
-    "patrick rabbit meme download"
+    "patrick rabbit meme song"
    ],
    "what is patrick rabbit meme": [
     "what is the patrick rabbit meme",
@@ -27636,6 +27640,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -28223,7 +28231,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-26T03:47:50+00:00",
+  "time": "2026-12-27T04:02:02+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -28284,11 +28292,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-26T03:47:52+00:00",
+  "time": "2026-12-27T04:02:04+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -28336,6 +28348,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -28818,7 +28834,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-26T03:47:55+00:00",
+  "time": "2026-12-27T04:02:06+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": false,
   "suggest": {
@@ -28862,6 +28878,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -29727,7 +29747,7 @@
   ]
  },
  "what-is-the-retro-visuals-to-invoke-a-feeling-of-nostalgia-meme": {
-  "time": "2026-12-26T03:47:56+00:00",
+  "time": "2026-12-27T04:02:08+00:00",
   "query": "retro visuals to invoke a feeling of nostalgia meme",
   "in_suggest": true,
   "suggest": {
@@ -29787,6 +29807,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
