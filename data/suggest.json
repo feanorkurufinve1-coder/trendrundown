@@ -25232,7 +25232,7 @@
   ]
  },
  "what-is-the-i-want-a-burger-hehe-meme": {
-  "time": "2026-12-26T21:17:12+00:00",
+  "time": "2026-12-27T21:17:27+00:00",
   "query": "what is the i want a burger hehe meme",
   "in_suggest": true,
   "suggest": {
@@ -25252,10 +25252,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-13",
-    false
-   ],
    [
     "2026-12-14",
     false
@@ -25306,6 +25302,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -32047,7 +32047,7 @@
   ]
  },
  "what-is-the-boom-clap-trend": {
-  "time": "2026-12-26T21:11:47+00:00",
+  "time": "2026-12-27T21:17:26+00:00",
   "query": "what is the boom clap trend",
   "in_suggest": true,
   "suggest": {
@@ -32082,11 +32082,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "what-is-the-whats-your-wish-for-2027-trend": {
-  "time": "2026-12-26T21:11:48+00:00",
+  "time": "2026-12-27T21:17:29+00:00",
   "query": "what's your wish for 2027 trend",
   "in_suggest": false,
   "suggest": {
@@ -32098,6 +32102,10 @@
   "history": [
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
