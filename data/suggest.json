@@ -25480,7 +25480,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-26T16:01:57+00:00",
+  "time": "2026-12-27T16:06:36+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25501,10 +25501,6 @@
   },
   "history": [
    [
-    "2026-12-13",
-    false
-   ],
-   [
     "2026-12-14",
     false
    ],
@@ -25555,37 +25551,41 @@
    [
     "2026-12-26",
     false
+   ],
+   [
+    "2026-12-27",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-26T16:01:59+00:00",
+  "time": "2026-12-27T16:06:39+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
-    "merchant marine academy",
+    "merchant",
     "merchandise",
     "merch",
-    "merchant of venice",
-    "merchant",
-    "merchant plaza",
-    "merchlock",
+    "merchants bank",
+    "merchants walk",
     "merchant seaman",
-    "merchants favor wow forever"
+    "merchant and trade",
+    "merchant marine academy",
+    "merchants walk cinemas"
    ],
    "what is merch": [
     "what is merchandising",
     "what is merchant marine",
     "what is merch",
-    "what is merchant services",
     "what is merchant",
-    "what is merchants favor in wow forever",
+    "what is merchant services",
     "what is merchandising experience",
-    "what is merchant banking",
+    "what is merchants favor in wow forever",
     "what is merchant mariner credentialing",
-    "what is merchant fee"
+    "what is merchant banking",
+    "what is merchandise associate"
    ],
    "what does merch mean in slang": [
     "what does merch mean in slang",
@@ -25602,8 +25602,8 @@
    "merch slang": [
     "merch slang",
     "merch slang meaning",
-    "merch slang origin",
     "merch slang definition",
+    "merch slang origin",
     "merch slang urban dictionary",
     "merch slang meaning tiktok",
     "merch slang nyc",
@@ -25613,10 +25613,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-13",
-    true
-   ],
    [
     "2026-12-14",
     true
@@ -25667,6 +25663,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -25771,7 +25771,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-26T16:02:02+00:00",
+  "time": "2026-12-27T16:06:42+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": false,
   "suggest": {
@@ -25804,10 +25804,6 @@
   },
   "history": [
    [
-    "2026-12-13",
-    false
-   ],
-   [
     "2026-12-14",
     false
    ],
@@ -25858,11 +25854,15 @@
    [
     "2026-12-26",
     false
+   ],
+   [
+    "2026-12-27",
+    false
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-26T16:02:04+00:00",
+  "time": "2026-12-27T16:06:43+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25888,10 +25888,6 @@
   },
   "history": [
    [
-    "2026-12-13",
-    true
-   ],
-   [
     "2026-12-14",
     true
    ],
@@ -25941,6 +25937,10 @@
    ],
    [
     "2026-12-26",
+    true
+   ],
+   [
+    "2026-12-27",
     true
    ]
   ]
@@ -26375,7 +26375,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-26T16:01:58+00:00",
+  "time": "2026-12-27T16:06:37+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26408,10 +26408,6 @@
   },
   "history": [
    [
-    "2026-12-13",
-    true
-   ],
-   [
     "2026-12-14",
     true
    ],
@@ -26462,11 +26458,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-26T16:02:01+00:00",
+  "time": "2026-12-27T16:06:40+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
@@ -26483,8 +26483,8 @@
     "what's my 2026 ending song"
    ],
    "what is \"my 2026 exit song\"": [
-    "what is my 2026 exit song and why",
     "what is my 2026 exit song chat gpt",
+    "what is my 2026 exit song and why",
     "what is my 2026 exit song tiktok",
     "what is my 2026 exit song based on what you know about me",
     "what is my 2026 exit song taylor swift",
@@ -26498,10 +26498,6 @@
    "my 2026 exit song trend": []
   },
   "history": [
-   [
-    "2026-12-13",
-    false
-   ],
    [
     "2026-12-14",
     false
@@ -26552,6 +26548,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
