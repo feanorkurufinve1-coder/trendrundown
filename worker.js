@@ -25,13 +25,20 @@ export default {
   // Ключ GH_TOKEN хранится в секретах Cloudflare (Workers → trendrundown → Settings → Variables and Secrets).
   async scheduled(event, env, ctx) {
     if (!env.GH_TOKEN) return;
-    const r = await fetch("https://api.github.com/repos/feanorkurufinve1-coder/trendrundown/actions/workflows/update.yml/dispatches", {
-      method: "POST",
-      headers: { "authorization": "Bearer " + env.GH_TOKEN, "accept": "application/vnd.github+json",
-                 "user-agent": "trendrundown-timer", "x-github-api-version": "2022-11-28" },
-      body: JSON.stringify({ ref: "main" }),
-    });
-    if (r.status !== 204) console.log("dispatch failed", r.status, await r.text());
+    const start = async (repo, file) => {
+      const r = await fetch(`https://api.github.com/repos/feanorkurufinve1-coder/${repo}/actions/workflows/${file}/dispatches`, {
+        method: "POST",
+        headers: { "authorization": "Bearer " + env.GH_TOKEN, "accept": "application/vnd.github+json",
+                   "user-agent": "trendrundown-timer", "x-github-api-version": "2022-11-28" },
+        body: JSON.stringify({ ref: "main" }),
+      });
+      if (r.status !== 204) console.log("dispatch failed", repo, r.status, await r.text());
+    };
+    await start("trendrundown", "update.yml");
+    // 27.12: и закрытую папку — раз в 30 минут (27–31 декабря — каждые 15)
+    const t = new Date(event.scheduledTime);
+    const often = t.getUTCMonth() === 11 && t.getUTCDate() >= 27;
+    if (often || t.getUTCMinutes() % 30 === 0) await start("trendrundown-radar", "radar.yml");
   },
 
   async fetch(request, env) {
