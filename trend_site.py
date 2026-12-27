@@ -5693,11 +5693,6 @@ def build_news_index(ex):
                 body, "news.html", 0)
 
 
-RADAR_LAYERS = {"google": "Google search suggestions", "youtube": "YouTube search suggestions", "reddit": "Reddit",
-                "urban": "Urban Dictionary", "kym": "Know Your Meme", "trends": "Google Trends", "bluesky": "Bluesky", "mastodon": "Mastodon",
-                "wiki": "Wikipedia", "trackers": "TikTok and Reels trend charts"}
-
-
 SHOW_QUICK = True
 LIVE_TILES = ["whats-trending-on-tiktok-right-now", "trending-instagram-reels-right-now", "trending-tiktok-songs-right-now",
               "trending-tiktok-dances-right-now", "new-memes-this-week", "new-years-eve-tiktok-trends"]   # порядок плиток на главной
@@ -5842,9 +5837,8 @@ api(1,{p:p,e:+mine}).then(function(d){delete b.dataset.w;try{localStorage.setIte
 
 
 def radar_box(x):
-    """16.11: «From our trend radar» — наши собственные данные на странице тренда: когда радар впервые заметил фразу,
-    какие новые подсказки появились в поиске, где ещё её обсуждают. Этого нет ни у одного другого сайта.
-    Поле radar ручной страницы: {"first": "2026-11-16", "phrases": [...], "where": ["google", "reddit"], "reddit": ["OutOfTheLoop"]}."""
+    """«From our trend radar» — когда наш радар впервые заметил тренд. С 27.12 (решение владельца) в рамке только дата: где и как тренд
+    замечен, не показываем. Поле radar ручной страницы: {"first": "2026-11-16"}; остальное, что в нём есть, на сайт не выходит."""
     r = x.get("radar")
     if not isinstance(r, dict):
         return ""
@@ -5853,18 +5847,7 @@ def radar_box(x):
         first = f"{d.strftime('%b')}. {d.day}, {d.year}".replace("May.", "May")
     except Exception:
         return ""
-    phrases = [str(q).strip() for q in (r.get("phrases") or []) if str(q).strip()][:4]
-    where = [RADAR_LAYERS[w_] for w_ in (r.get("where") or []) if w_ in RADAR_LAYERS]
-    subs = [re.sub(r"[^A-Za-z0-9_]", "", str(s_)) for s_ in (r.get("reddit") or [])][:3]
-    parts = [f"<b>From our trend radar.</b> First signal: {E(first)}."]
-    if phrases:
-        parts.append(("A new question" if len(phrases) == 1 else "New questions") + " showed up in search suggestions: "
-                     + ", ".join(f"“{E(q)}”" for q in phrases) + ".")
-    if where:
-        w_txt = ", ".join(where[:-1]) + (" and " if len(where) > 1 else "") + where[-1]
-        parts.append(f"Where we saw it: {E(w_txt)}" + (f" (r/{', r/'.join(E(s_) for s_ in subs if s_)})" if subs and "Reddit" in where else "") + ".")
-    parts.append('<a href="../about.html">How the radar works</a>')
-    return '<div class="box" style="font-size:.92em"><p style="margin:0">' + " ".join(parts) + "</p></div>"
+    return (f'<div class="box" style="font-size:.92em"><p style="margin:0"><b>From our trend radar.</b> First signal: {E(first)}.</p></div>')
 
 
 def page_kind(x):
