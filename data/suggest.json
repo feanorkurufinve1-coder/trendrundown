@@ -31286,7 +31286,7 @@
   ]
  },
  "what-is-the-gojo-filter": {
-  "time": "2026-12-26T14:13:19+00:00",
+  "time": "2026-12-27T14:18:27+00:00",
   "query": "what is the gojo filter",
   "in_suggest": true,
   "suggest": {
@@ -31317,11 +31317,15 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
  "why-are-people-saying-he-wanna-pay-full-price": {
-  "time": "2026-12-26T14:13:22+00:00",
+  "time": "2026-12-27T14:18:30+00:00",
   "query": "why are people saying he wanna pay full price",
   "in_suggest": true,
   "suggest": {
@@ -31369,6 +31373,10 @@
    [
     "2026-12-26",
     true
+   ],
+   [
+    "2026-12-27",
+    true
    ]
   ]
  },
@@ -31408,7 +31416,7 @@
   ]
  },
  "what-is-the-jingle-bells-singing-cat-ai-trend": {
-  "time": "2026-12-26T14:13:20+00:00",
+  "time": "2026-12-27T14:18:28+00:00",
   "query": "what is the jingle bells singing cat ai trend",
   "in_suggest": false,
   "suggest": {
@@ -31423,6 +31431,10 @@
    ],
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -31495,7 +31507,7 @@
   ]
  },
  "what-is-the-2026-to-2027-6-7-meme": {
-  "time": "2026-12-26T14:13:18+00:00",
+  "time": "2026-12-27T14:18:26+00:00",
   "query": "what is the 2026 to 2027 6-7 meme",
   "in_suggest": false,
   "suggest": {
@@ -31507,6 +31519,10 @@
   "history": [
    [
     "2026-12-26",
+    false
+   ],
+   [
+    "2026-12-27",
     false
    ]
   ]
@@ -31961,6 +31977,58 @@
     "what is a jenny woman",
     "jennie vs jenny",
     "what key is jenny jenny in"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-27",
+    true
+   ]
+  ]
+ },
+ "what-is-evil-gotham-chess": {
+  "time": "2026-12-27T14:18:24+00:00",
+  "query": "what is evil gotham chess",
+  "in_suggest": true,
+  "suggest": {
+   "evil gotham chess": [
+    "evil gotham chess",
+    "evil gotham chess bot",
+    "evil gotham chess bot lines",
+    "evil gotham chess vs evil mittens",
+    "evil gotham chess meme",
+    "evil gotham chess origin",
+    "evil gotham chess bot meme",
+    "evil gotham chess png",
+    "evil gotham chess bot all lines",
+    "evil gotham chess image"
+   ],
+   "what is evil gotham chess": [
+    "is the evil gotham chess real",
+    "gotham chess tips",
+    "gotham chess review",
+    "is gotham chess a grandmaster"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-27",
+    true
+   ]
+  ]
+ },
+ "what-is-the-travel-wrapped-trend": {
+  "time": "2026-12-27T14:18:29+00:00",
+  "query": "what is the travel wrapped trend",
+  "in_suggest": true,
+  "suggest": {
+   "the travel wrapped trend": [],
+   "what is the travel wrapped trend": [],
+   "travel wrapped trend": [
+    "travel wrapped trend",
+    "2025 travel wrapped trend",
+    "what is travel style",
+    "how to keep wrap dress from flying open"
    ]
   },
   "history": [
