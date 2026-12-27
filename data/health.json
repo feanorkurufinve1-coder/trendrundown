@@ -1,38 +1,38 @@
 {
  "v": 3,
- "checked": "2026-12-27T13:33:33+00:00",
+ "checked": "2026-12-27T13:47:22+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-27T06:45:14.544Z",
-   "lastDownloaded": "2026-12-27T06:45:17.141Z",
+   "lastSubmitted": "2026-12-27T13:04:41.728Z",
+   "lastDownloaded": "2026-12-27T13:04:43.015Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "166",
+     "submitted": "168",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "164",
+     "submitted": "166",
      "indexed": "0"
     }
    ]
   },
   {
    "path": "https://trendrundown.com/sitemap-gone.xml",
-   "lastSubmitted": "2026-12-26T19:31:52.224Z",
-   "lastDownloaded": "2026-12-26T19:31:54.730Z",
+   "lastSubmitted": "2026-12-27T08:47:12.672Z",
+   "lastDownloaded": "2026-12-27T08:47:15.474Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "233",
+     "submitted": "234",
      "indexed": "0"
     }
    ]
@@ -713,7 +713,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-27T07:47:08+00:00",
+   "at": "2026-12-27T13:47:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1757,7 +1757,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-27T07:47:01+00:00",
+   "at": "2026-12-27T13:47:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2128,7 +2128,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-27T07:46:55+00:00",
+ "sm_at": "2026-12-27T13:47:09+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
