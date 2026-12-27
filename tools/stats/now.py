@@ -18,8 +18,8 @@ RES = {"_made": T.now_iso(), "_errors": {}}
 NOT_KZ = {"notExpression": {"filter": {"fieldName": "country", "stringFilter": {"value": "Kazakhstan"}}}}      # владелец и проверки сайта
 
 
-def ask(name, dims, where=(), limit=60):
-    body = {"dimensions": [{"name": d} for d in dims], "metrics": [{"name": "activeUsers"}], "limit": limit,
+def ask(name, dims, where=(), limit=60, metric="activeUsers"):
+    body = {"dimensions": [{"name": d} for d in dims], "metrics": [{"name": metric}], "limit": limit,
             "dimensionFilter": {"andGroup": {"expressions": [NOT_KZ, *where]}}}
     req = urllib.request.Request("https://analyticsdata.googleapis.com/v1beta/properties/%s:runRealtimeReport" % T.GA_PROPERTY,
                                  data=json.dumps(body).encode(), method="POST",
@@ -40,9 +40,13 @@ ask("all", [])
 ask("pages", ["unifiedScreenName"])
 ask("countries", ["country"], limit=25)
 ask("devices", ["deviceCategory"])
-ask("events", ["eventName"])
-ask("human_pages", ["unifiedScreenName"], [event("human")])
-ask("human_countries", ["country"], [event("human")], limit=25)
+# событие human сайт шлёт, когда человек двигает мышь, листает или касается экрана: так отличаем живых от роботов
+ask("events", ["eventName"], metric="eventCount")
+ask("human_pages", ["unifiedScreenName"], [event("human")], metric="eventCount")
+ask("human_countries", ["country"], [event("human")], limit=25, metric="eventCount")
+ask("human_devices", ["deviceCategory"], [event("human")], metric="eventCount")
+ask("start_devices", ["deviceCategory"], [event("session_start")], metric="eventCount")
+ask("start_countries", ["country"], [event("session_start")], limit=25, metric="eventCount")
 ask("minutes", ["minutesAgo"], limit=30)
 json.dump(RES, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print({k: len(v) for k, v in RES.items() if isinstance(v, list)}, RES["_errors"])
