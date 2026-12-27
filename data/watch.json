@@ -1,9 +1,40 @@
 {
- "made": "2026-12-27T00:19:01+00:00",
+ "made": "2026-12-27T00:33:42+00:00",
  "days": [
-  "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
- "pages": []
+ "pages": [
+  {
+   "page": "/x/champions-league",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 3.0,
+   "by_day": {
+    "2026-12-26": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/hunters-moon",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 2.0,
+   "by_day": {
+    "2026-12-26": 0
+   },
+   "manual": false
+  },
+  {
+   "page": "/x/james-reece",
+   "clicks_3d": 0,
+   "impr_3d": 1,
+   "pos": 3.0,
+   "by_day": {
+    "2026-12-26": 0
+   },
+   "manual": false
+  }
+ ]
 }
