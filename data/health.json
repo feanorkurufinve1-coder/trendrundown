@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-27T01:03:33+00:00",
+ "checked": "2026-12-27T01:17:15+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap-gone.xml",
@@ -454,9 +454,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-songs-right-now",
-   "at": "2026-12-26T19:06:43+00:00",
+   "at": "2026-12-27T01:17:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -466,9 +466,9 @@
   },
   {
    "url": "/x/trending-tiktok-dances-right-now",
-   "at": "2026-12-26T19:06:50+00:00",
+   "at": "2026-12-27T01:17:09+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -478,9 +478,9 @@
   },
   {
    "url": "/x/trending-tiktok-songs-right-now",
-   "at": "2026-12-26T19:06:56+00:00",
+   "at": "2026-12-27T01:17:15+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2094,9 +2094,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 131,
+  "URL is unknown to Google": 128,
   "Crawled - currently not indexed": 32,
   "error": 1,
-  "Discovered - currently not indexed": 6
+  "Discovered - currently not indexed": 9
  }
 }
