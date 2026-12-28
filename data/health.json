@@ -1,23 +1,23 @@
 {
  "v": 3,
- "checked": "2026-12-28T07:32:30+00:00",
+ "checked": "2026-12-28T08:18:42+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-27T22:58:31.386Z",
-   "lastDownloaded": "2026-12-27T22:58:32.538Z",
+   "lastSubmitted": "2026-12-28T03:31:50.138Z",
+   "lastDownloaded": "2026-12-28T03:31:50.829Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "174",
+     "submitted": "177",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "172",
+     "submitted": "175",
      "indexed": "0"
     }
    ]
@@ -485,7 +485,7 @@
   },
   {
    "url": "/x/trending-instagram-reels-songs-right-now",
-   "at": "2026-12-28T02:03:19+00:00",
+   "at": "2026-12-28T08:18:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -497,14 +497,21 @@
   },
   {
    "url": "/x/trending-tiktok-dances-right-now",
-   "at": "2026-12-28T02:03:25+00:00",
-   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "at": "2026-12-28T08:18:23+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "Discovered - currently not indexed",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/trending-tiktok-songs-right-now",
-   "at": "2026-12-28T02:03:32+00:00",
+   "at": "2026-12-28T08:18:29+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -742,7 +749,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-28T02:03:44+00:00",
+   "at": "2026-12-28T08:18:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -790,7 +797,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-28T02:02:15+00:00",
+   "at": "2026-12-28T08:17:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -946,7 +953,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-28T02:02:54+00:00",
+   "at": "2026-12-28T08:17:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -982,7 +989,7 @@
   },
   {
    "url": "/x/what-is-the-dont-ever-tell-her-shes-too-large-meme",
-   "at": "2026-12-28T02:03:06+00:00",
+   "at": "2026-12-28T08:18:04+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1006,7 +1013,7 @@
   },
   {
    "url": "/x/what-is-the-doomsday-you-like-that-trend",
-   "at": "2026-12-28T02:02:41+00:00",
+   "at": "2026-12-28T08:17:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1042,7 +1049,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-28T02:02:47+00:00",
+   "at": "2026-12-28T08:17:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1138,7 +1145,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-28T02:03:00+00:00",
+   "at": "2026-12-28T08:17:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1666,7 +1673,7 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2026-12-28T02:03:13+00:00",
+   "at": "2026-12-28T08:18:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1762,7 +1769,7 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-28T02:02:22+00:00",
+   "at": "2026-12-28T08:17:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1858,7 +1865,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-28T02:03:38+00:00",
+   "at": "2026-12-28T08:18:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1954,7 +1961,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-28T02:02:28+00:00",
+   "at": "2026-12-28T08:17:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2067,7 +2074,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-28T02:02:35+00:00",
+   "at": "2026-12-28T08:17:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2163,7 +2170,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-28T02:02:09+00:00",
+   "at": "2026-12-28T08:17:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2222,7 +2229,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-28T02:02:02+00:00",
+ "sm_at": "2026-12-28T08:17:00+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -2231,9 +2238,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 136,
+  "URL is unknown to Google": 135,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 12,
-  "error": 2
+  "Discovered - currently not indexed": 14,
+  "error": 1
  }
 }
