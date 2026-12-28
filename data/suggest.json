@@ -31990,7 +31990,7 @@
   ]
  },
  "what-is-the-goku-saves-ai-trend": {
-  "time": "2026-12-27T23:03:33+00:00",
+  "time": "2026-12-28T23:17:19+00:00",
   "query": "what is the goku saves trend",
   "in_suggest": false,
   "suggest": {
@@ -32010,6 +32010,10 @@
    ],
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
