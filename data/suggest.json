@@ -32573,5 +32573,47 @@
     true
    ]
   ]
+ },
+ "what-is-the-k-on-trend": {
+  "time": "2026-12-28T10:51:52+00:00",
+  "query": "what is the k-on trend",
+  "in_suggest": true,
+  "suggest": {
+   "the k-on trend": [
+    "a&k trends",
+    "ak trends reviews",
+    "is k on popular",
+    "why is k on so popular"
+   ],
+   "what is the k-on trend": [
+    "what is the k trend",
+    "what is the k beauty trend",
+    "what is the k pop trend",
+    "what is the trending k drama now",
+    "what is the trending k drama",
+    "what is k shaped trend",
+    "is k on popular",
+    "why is k on so popular",
+    "what are those trend"
+   ],
+   "k-on trend": [
+    "k on trend",
+    "k drama on trending",
+    "k trendy",
+    "k trendz",
+    "k trend vina expo",
+    "k trendz surat",
+    "k trending name girl",
+    "k trend shop",
+    "k bind sachet",
+    "k trending name boy"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-28",
+    true
+   ]
+  ]
  }
 }
