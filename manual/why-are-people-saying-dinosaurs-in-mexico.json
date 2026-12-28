@@ -5,7 +5,7 @@
  "query": "why are people saying dinosaurs in mexico",
  "title": "Why are people saying dinosaurs in Mexico? A viral hoax, not a pterosaur",
  "answer": "Blurry clips from Ciudad Juárez, Mexico, of a large winged shape were presented on a Mexican UFO show as a possible surviving pterosaur, a prehistoric flying reptile. Local officials say there is no evidence, specialists later identified the shape as a large heron, and the internet turned the claim into a running joke that Mexico is \"under attack by dinosaurs.\"",
- "body": "When people say there are \"dinosaurs in Mexico,\" they are almost always joking. The phrase riffs on a handful of grainy videos from Ciudad Juárez, the border city across from El Paso, Texas, that show a dark winged silhouette crossing the sky. A typical post pairs a monster-movie clip with a caption like \"Mexico is not okay right now,\" or a friend texts, \"Stay inside, the pterodactyls are back.\"\n\nThe story began with a security-camera clip said to come from the Anapra neighborhood of Ciudad Juárez. Local outlet Norte Digital reported on Nov. 9 that it had aired on \"No Humano,\" a program hosted by Jaime Maussan, Mexico's best-known UFO promoter, who suggested the creature resembled a pterosaur. A second clip, reportedly filmed near the city's airport, followed around Nov. 10. Mexican paper La Razón reported that an AI-enhanced image of the supposed creature was also shown. The original camera files have not been made public, so the dates, locations and any editing cannot be verified.\n\nThere is no scientific support for the claim. Pterosaurs died out about 66 million years ago, and despite the nickname they were flying reptiles, not dinosaurs. The head of Ciudad Juárez civil protection called the material entertainment with no factual basis, according to Radio Net, and fact-checkers note that a large bird, a distorted camera image or digital editing would explain far more than a living prehistoric animal. By mid-November, a wave of TikTok edits, many of them obviously fake, had turned the sighting into a meme, and Google searches asking why people are talking about dinosaurs in Mexico began climbing.\n\nFact-checkers soon went further. IBTimes UK reported on Nov. 18 that specialists identified the silhouette as a great blue heron, a big wading bird with a wingspan of about 6 feet, and a paleontologist it quoted said the wing movement did not match how a pterosaur would fly. Snopes found signs of AI generation in the most-shared clip, including lettering on a building sign that changes shape mid-video, according to the Italian fact-checking site Open. La Rodadora, a children's museum in Ciudad Juárez, played along by posting a mock \"missing\" notice for its animatronic pterodactyl.\n\nFor parents and teachers, it is a useful, low-stakes example of how a blurry clip plus a confident claim can go viral before anyone checks it. If a child is worried, the simple answer is that no pterodactyl is flying over Mexico.",
+ "body": "When people say there are \"dinosaurs in Mexico,\" they are almost always joking. The phrase riffs on a handful of grainy videos from Ciudad Juárez, the border city across from El Paso, Texas, that show a dark winged silhouette crossing the sky. A typical post pairs a monster-movie clip with a caption like \"Mexico is not okay right now,\" or a friend texts, \"Stay inside, the pterodactyls are back.\"\n\nThe story began with a security-camera clip said to come from the Anapra neighborhood of Ciudad Juárez. Local outlet Norte Digital reported on Nov. 9 that it had aired on \"No Humano,\" a program hosted by Jaime Maussan, Mexico's best-known UFO promoter, who suggested the creature resembled a pterosaur. A second clip, reportedly filmed near the city's airport, followed around Nov. 10. Mexican paper La Razón reported that an AI-enhanced image of the supposed creature was also shown. The original camera files have not been made public, so the dates, locations and any editing cannot be verified.\n\nThere is no scientific support for the claim. Pterosaurs died out about 66 million years ago, and despite the nickname they were flying reptiles, not dinosaurs. The head of Ciudad Juárez civil protection called the material entertainment with no factual basis, according to Radio Net, and fact-checkers note that a large bird, a distorted camera image or digital editing would explain far more than a living prehistoric animal. By mid-November, a wave of TikTok edits, many of them obviously fake, had turned the sighting into a meme, and Google searches asking why people are talking about dinosaurs in Mexico began climbing.\n\nFact-checkers soon went further. IBTimes UK reported on Nov. 18 that specialists identified the silhouette as a great blue heron, a big wading bird with a wingspan of about 6 feet, and a paleontologist it quoted said the wing movement did not match how a pterosaur would fly. Snopes found signs of AI generation in the most-shared clip, including lettering on a building sign that changes shape mid-video, according to the Italian fact-checking site Open. La Rodadora, a children's museum in Ciudad Juárez, played along by posting a mock \"missing\" notice for its animatronic pterodactyl.\n\nThen the joke crossed borders. On Nov. 27, a post on X claimed to show two pterodactyls over Céspedes, in Argentina's Buenos Aires province, filmed the day before. Vice, which covered it the same day, treated the clips as a mix of AI videos and blurry footage of ordinary birds. Another fake went further: a made-up announcement that two pterodactyls had escaped from a cloning lab in Texas passed 10 million views. The Mexican news site Animal Político found no record of any such statement, and a detection tool flagged the voices in the video as likely deepfakes.\n\nFor parents and teachers, it is a useful, low-stakes example of how a blurry clip plus a confident claim can go viral before anyone checks it. If a child is worried, the simple answer is that no pterodactyl is flying over Mexico.",
  "in_the_news": "Clips of a so-called pterodactyl over Ciudad Juárez spread online in November 2026. By late November, fact-checkers had traced the shape to a heron and found signs of AI in the most-shared clip.",
  "faq": [
   {
@@ -19,6 +19,18 @@
   {
    "q": "What was actually in the videos?",
    "a": "Specialists cited by IBTimes UK identified the shape as a great blue heron, and fact-checkers found signs of AI generation in the most-shared clip. The original camera files have not been released."
+  },
+  {
+   "q": "Why are people saying pterodactyls are in Mexico?",
+   "a": "It is the same joke with a more exact name. The viral shape looked like a pterodactyl, and people use \"dinosaurs\" and \"pterodactyls\" for it interchangeably, even though pterosaurs were not dinosaurs."
+  },
+  {
+   "q": "Were pterodactyls seen in Argentina too?",
+   "a": "No real ones. A clip posted on Nov. 27, 2026, claimed to show two over Céspedes in Buenos Aires province, but nothing has confirmed it, and it followed the Mexican hoax by a few weeks."
+  },
+  {
+   "q": "Did pterodactyls escape from a lab in Texas?",
+   "a": "No. That story comes from a fake video with likely AI-made voices, according to a fact check by Animal Político."
   }
  ],
  "links": [
@@ -51,11 +63,23 @@
    "Open",
    "Uno pterodattilo vivo in Messico? Il video è generato con l'IA",
    "https://www.open.online/2026/11/24/video-pterodattilo-ciudad-juarez-messico-ia-fact-check/"
+  ],
+  [
+   "Vice",
+   "First Mexico, Now Argentina. What's Up With All the 'Pterodactyl' Sightings?",
+   "https://www.vice.com/en/article/first-mexico-now-argentina-whats-up-with-all-the-pterodactyl-sightings/"
+  ],
+  [
+   "Animal Político via Yahoo",
+   "Fact check of the Texas lab escape video (in Spanish)",
+   "https://es-us.noticias.yahoo.com/falso-sheinbaum-pterod%C3%A1ctilos-escaparon-laboratorio-213527371.html"
   ]
  ],
  "image_prompt": "A blurry dark silhouette of a large bird with wide wings gliding over a desert city skyline at dusk, seen as if through a grainy security camera, realistic photo style",
  "made": "2026-11-16T09:20:00Z",
  "first": "2026-11-16T09:20:00Z",
- "radar": {"first": "2026-11-16"},
- "updated": "2026-12-06T06:33:19Z"
+ "radar": {
+  "first": "2026-11-16"
+ },
+ "updated": "2026-12-28T18:54:25Z"
 }
