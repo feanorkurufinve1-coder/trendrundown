@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T05:47:39+00:00",
+ "checked": "2026-12-28T06:33:18+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -149,7 +149,7 @@
   },
   {
    "url": "/x/biggest-memes-of-2026",
-   "at": "2026-12-28T00:17:08+00:00",
+   "at": "2026-12-28T06:32:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -221,7 +221,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-28T00:18:11+00:00",
+   "at": "2026-12-28T06:33:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,9 +425,9 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-28T00:17:21+00:00",
+   "at": "2026-12-28T06:32:21+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -461,7 +461,7 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-28T00:17:27+00:00",
+   "at": "2026-12-28T06:32:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -682,7 +682,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-28T00:18:04+00:00",
+   "at": "2026-12-28T06:33:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -826,7 +826,7 @@
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
-   "at": "2026-12-28T00:17:58+00:00",
+   "at": "2026-12-28T06:32:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1078,7 +1078,7 @@
   },
   {
    "url": "/x/what-is-the-goku-saves-ai-trend",
-   "at": "2026-12-28T00:17:02+00:00",
+   "at": "2026-12-28T06:32:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1234,7 +1234,7 @@
   },
   {
    "url": "/x/what-is-the-jason-two-apples-meme",
-   "at": "2026-12-28T00:18:17+00:00",
+   "at": "2026-12-28T06:33:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1330,7 +1330,7 @@
   },
   {
    "url": "/x/what-is-the-lollipop-ghost-in-gilla",
-   "at": "2026-12-28T00:17:15+00:00",
+   "at": "2026-12-28T06:32:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1342,7 +1342,7 @@
   },
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
-   "at": "2026-12-28T00:17:40+00:00",
+   "at": "2026-12-28T06:32:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1690,7 +1690,7 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-28T00:17:33+00:00",
+   "at": "2026-12-28T06:32:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2043,7 +2043,7 @@
   },
   {
    "url": "/x/why-are-people-saying-there-will-be-no-christmas-in-2026",
-   "at": "2026-12-28T00:17:46+00:00",
+   "at": "2026-12-28T06:32:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2187,7 +2187,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-buckets",
-   "at": "2026-12-28T00:17:52+00:00",
+   "at": "2026-12-28T06:32:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2231,9 +2231,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 135,
+  "URL is unknown to Google": 136,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 13,
+  "Discovered - currently not indexed": 12,
   "error": 2
  }
 }
