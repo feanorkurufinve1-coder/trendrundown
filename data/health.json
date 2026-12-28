@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T17:02:09+00:00",
+ "checked": "2026-12-28T17:27:50+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1121,7 +1121,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-gta-5-trend",
-   "at": "2026-12-28T11:16:57+00:00",
+   "at": "2026-12-28T17:27:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1445,9 +1445,9 @@
   },
   {
    "url": "/x/what-is-the-one-in-a-krillion",
-   "at": "2026-12-28T11:17:04+00:00",
+   "at": "2026-12-28T17:27:50+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2317,8 +2317,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 143,
+  "URL is unknown to Google": 144,
   "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 12
+  "Discovered - currently not indexed": 11
  }
 }
