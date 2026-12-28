@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28T12:17:11+00:00",
+ "made": "2026-12-28T12:32:23+00:00",
  "days": [
   "2026-12-25",
   "2026-12-26",
@@ -7,20 +7,21 @@
  ],
  "pages": [
   {
-   "page": "/x/champions-league",
+   "page": "/x/hunters-moon",
    "clicks_3d": 0,
-   "impr_3d": 1,
-   "pos": 3.0,
+   "impr_3d": 2,
+   "pos": 4.5,
    "by_day": {
-    "2026-12-26": 0
+    "2026-12-26": 0,
+    "2026-12-27": 0
    },
    "manual": false
   },
   {
-   "page": "/x/hunters-moon",
+   "page": "/x/champions-league",
    "clicks_3d": 0,
    "impr_3d": 1,
-   "pos": 2.0,
+   "pos": 3.0,
    "by_day": {
     "2026-12-26": 0
    },
