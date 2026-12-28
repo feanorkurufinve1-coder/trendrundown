@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T18:54:07+00:00",
+ "checked": "2026-12-28T19:02:29+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1673,9 +1673,9 @@
   },
   {
    "url": "/x/what-is-the-twin-nem-dance",
-   "at": "2026-12-28T13:01:19+00:00",
+   "at": "2026-12-28T19:02:29+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2329,8 +2329,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 143,
+  "URL is unknown to Google": 142,
   "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 13
+  "Discovered - currently not indexed": 14
  }
 }
