@@ -24798,7 +24798,7 @@
   ]
  },
  "biggest-internet-trends-of-2026": {
-  "time": "2026-12-27T13:33:34+00:00",
+  "time": "2026-12-28T13:33:55+00:00",
   "query": "biggest internet trends of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24821,10 +24821,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-14",
-    true
-   ],
    [
     "2026-12-15",
     true
@@ -24876,11 +24872,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "most-viral-moments-of-2026": {
-  "time": "2026-12-27T13:33:37+00:00",
+  "time": "2026-12-28T13:33:57+00:00",
   "query": "most viral moments of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24917,10 +24917,6 @@
   },
   "history": [
    [
-    "2026-12-14",
-    true
-   ],
-   [
     "2026-12-15",
     true
    ],
@@ -24970,6 +24966,10 @@
    ],
    [
     "2026-12-27",
+    true
+   ],
+   [
+    "2026-12-28",
     true
    ]
   ]
@@ -31256,7 +31256,7 @@
   ]
  },
  "is-february-2027-a-perfect-month": {
-  "time": "2026-12-27T13:33:36+00:00",
+  "time": "2026-12-28T13:33:56+00:00",
   "query": "is february 2027 a perfect month",
   "in_suggest": true,
   "suggest": {
@@ -31296,11 +31296,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "what-is-the-2027-bird-meme": {
-  "time": "2026-12-27T13:33:38+00:00",
+  "time": "2026-12-28T13:33:58+00:00",
   "query": "what is the 2027 bird meme",
   "in_suggest": true,
   "suggest": {
@@ -31344,11 +31348,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "what-song-should-you-play-at-midnight-on-new-years-eve": {
-  "time": "2026-12-27T13:33:40+00:00",
+  "time": "2026-12-28T13:34:00+00:00",
   "query": "what song should you play at midnight on new year's eve",
   "in_suggest": false,
   "suggest": {
@@ -31378,11 +31386,15 @@
    [
     "2026-12-27",
     false
+   ],
+   [
+    "2026-12-28",
+    false
    ]
   ]
  },
  "when-is-quitters-day-2027": {
-  "time": "2026-12-27T13:33:41+00:00",
+  "time": "2026-12-28T13:34:01+00:00",
   "query": "when is quitter's day 2027",
   "in_suggest": true,
   "suggest": {
@@ -31409,11 +31421,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "why-are-people-saying-2027-is-the-new-2017": {
-  "time": "2026-12-27T13:33:43+00:00",
+  "time": "2026-12-28T13:34:03+00:00",
   "query": "why are people saying 2027 is the new 2017",
   "in_suggest": false,
   "suggest": {
@@ -31445,11 +31461,15 @@
    [
     "2026-12-27",
     false
+   ],
+   [
+    "2026-12-28",
+    false
    ]
   ]
  },
  "why-is-2027-the-year-of-the-goat": {
-  "time": "2026-12-27T13:33:44+00:00",
+  "time": "2026-12-28T13:34:04+00:00",
   "query": "why is 2027 the year of the goat",
   "in_suggest": true,
   "suggest": {
@@ -31515,11 +31535,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "why-is-everyone-joking-about-the-super-bowl-on-valentines-day": {
-  "time": "2026-12-27T13:33:46+00:00",
+  "time": "2026-12-28T13:34:06+00:00",
   "query": "why is everyone joking about the super bowl on valentine's day",
   "in_suggest": false,
   "suggest": {
@@ -31565,6 +31589,10 @@
    ],
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
