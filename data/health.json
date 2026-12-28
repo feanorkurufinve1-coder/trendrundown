@@ -329,7 +329,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-28T13:04:15+00:00",
+   "at": "2026-12-28T19:05:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -413,7 +413,7 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2026-12-28T13:04:02+00:00",
+   "at": "2026-12-28T19:05:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-does-fairs-mean-in-slang",
-   "at": "2026-12-28T13:04:21+00:00",
+   "at": "2026-12-28T19:05:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1169,7 +1169,7 @@
   },
   {
    "url": "/x/what-is-the-hi-people-i-have-good-news-dance",
-   "at": "2026-12-28T13:04:35+00:00",
+   "at": "2026-12-28T19:05:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1469,9 +1469,9 @@
   },
   {
    "url": "/x/what-is-the-orochimaru-evil-laugh-meme",
-   "at": "2026-12-28T13:03:49+00:00",
+   "at": "2026-12-28T19:04:49+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1493,7 +1493,7 @@
   },
   {
    "url": "/x/what-is-the-patrick-rabbit-meme",
-   "at": "2026-12-28T13:04:28+00:00",
+   "at": "2026-12-28T19:05:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1541,7 +1541,7 @@
   },
   {
    "url": "/x/what-is-the-randy-marsh-dance-meme",
-   "at": "2026-12-28T13:04:42+00:00",
+   "at": "2026-12-28T19:05:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1973,7 +1973,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-28T13:04:09+00:00",
+   "at": "2026-12-28T19:05:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2177,7 +2177,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-12-28T13:03:55+00:00",
+   "at": "2026-12-28T19:04:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2329,8 +2329,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 142,
+  "URL is unknown to Google": 143,
   "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 13
  }
 }
