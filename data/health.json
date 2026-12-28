@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T05:03:26+00:00",
+ "checked": "2026-12-28T05:47:39+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-27T23:29:02+00:00",
+   "at": "2026-12-28T05:47:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -473,7 +473,7 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-27T23:29:08+00:00",
+   "at": "2026-12-28T05:47:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -526,9 +526,9 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-27T23:28:50+00:00",
+   "at": "2026-12-28T05:47:08+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -538,7 +538,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-27T23:29:14+00:00",
+   "at": "2026-12-28T05:47:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -874,7 +874,7 @@
   },
   {
    "url": "/x/what-is-the-2027-lake-trend",
-   "at": "2026-12-27T23:28:43+00:00",
+   "at": "2026-12-28T05:47:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1750,7 +1750,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-27T23:29:21+00:00",
+   "at": "2026-12-28T05:47:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1942,7 +1942,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-27T23:28:56+00:00",
+   "at": "2026-12-28T05:47:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2231,9 +2231,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 136,
+  "URL is unknown to Google": 135,
   "Crawled - currently not indexed": 32,
-  "Discovered - currently not indexed": 12,
+  "Discovered - currently not indexed": 13,
   "error": 2
  }
 }
