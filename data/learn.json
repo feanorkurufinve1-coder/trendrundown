@@ -1,6 +1,6 @@
 {
- "made": "2026-12-28T10:54:02+00:00",
- "pages": 411,
+ "made": "2026-12-28T10:56:11+00:00",
+ "pages": 412,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 205,
+    "pages": 206,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 124,
+    "pages": 125,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 272,
+    "pages": 273,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 411,
+    "pages": 412,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -953,7 +953,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 27,
-   "age_days": 61.9,
+   "age_days": 62.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1958,7 +1958,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 63,
-   "age_days": 55.7,
+   "age_days": 55.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5049,6 +5049,21 @@
    "q_word": "what",
    "title_len": 67,
    "age_days": 9.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-abeto-christmas-tree",
+   "title": "What is the Abeto Christmas tree? A virtual tree for secret gifts",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 65,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
