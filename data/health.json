@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2026-12-28T15:18:13+00:00",
+   "at": "2026-12-28T21:33:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2026-12-28T15:18:19+00:00",
+   "at": "2026-12-28T21:33:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -173,7 +173,7 @@
   },
   {
    "url": "/x/how-to-do-the-purple-like-on-facebook",
-   "at": "2026-12-28T15:19:04+00:00",
+   "at": "2026-12-28T21:34:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -281,7 +281,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-20",
-   "at": "2026-12-28T15:17:47+00:00",
+   "at": "2026-12-28T21:33:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -305,7 +305,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-27",
-   "at": "2026-12-28T15:18:57+00:00",
+   "at": "2026-12-28T21:34:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/is-the-talking-john-dog-meme-real",
-   "at": "2026-12-28T15:17:54+00:00",
+   "at": "2026-12-28T21:33:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1073,7 +1073,7 @@
   },
   {
    "url": "/x/what-is-the-fashion-show-front-row-trend",
-   "at": "2026-12-28T15:18:51+00:00",
+   "at": "2026-12-28T21:34:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1553,13 +1553,13 @@
   },
   {
    "url": "/x/what-is-the-recorder-in-the-corner-trend",
-   "at": "2026-12-28T15:18:00+00:00",
+   "at": "2026-12-28T21:33:26+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "coverageState": "Crawled - currently not indexed",
+   "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-28T21:24:53Z",
    "googleCanonical": null,
    "userCanonical": null
   },
@@ -1577,7 +1577,7 @@
   },
   {
    "url": "/x/what-is-the-sent-for-a-hotdog-trend",
-   "at": "2026-12-28T15:18:06+00:00",
+   "at": "2026-12-28T21:33:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1613,7 +1613,7 @@
   },
   {
    "url": "/x/what-is-the-super-bowl-logo-theory",
-   "at": "2026-12-28T15:17:28+00:00",
+   "at": "2026-12-28T21:32:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1625,7 +1625,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2026-12-28T15:18:38+00:00",
+   "at": "2026-12-28T21:34:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1661,9 +1661,9 @@
   },
   {
    "url": "/x/what-is-the-travel-wrapped-trend",
-   "at": "2026-12-28T15:17:22+00:00",
+   "at": "2026-12-28T21:32:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1877,7 +1877,7 @@
   },
   {
    "url": "/x/who-is-the-tiktok-time-traveler-stuck-in-2027",
-   "at": "2026-12-28T15:17:34+00:00",
+   "at": "2026-12-28T21:33:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1985,7 +1985,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-bad",
-   "at": "2026-12-28T15:18:45+00:00",
+   "at": "2026-12-28T21:34:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2093,7 +2093,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2026-12-28T15:18:25+00:00",
+   "at": "2026-12-28T21:33:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2189,7 +2189,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2026-12-28T15:18:32+00:00",
+   "at": "2026-12-28T21:33:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2309,7 +2309,7 @@
   },
   {
    "url": "/x/will-the-world-go-dark-on-august-2-2027",
-   "at": "2026-12-28T15:17:41+00:00",
+   "at": "2026-12-28T21:33:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2329,8 +2329,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 139,
-  "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 17
+  "URL is unknown to Google": 137,
+  "Crawled - currently not indexed": 34,
+  "Discovered - currently not indexed": 18
  }
 }
