@@ -4,20 +4,20 @@
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-28T03:31:50.138Z",
-   "lastDownloaded": "2026-12-28T03:31:50.829Z",
-   "isPending": false,
+   "lastSubmitted": "2026-12-28T14:18:00.426Z",
+   "lastDownloaded": "2026-12-28T13:46:57.579Z",
+   "isPending": true,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "177",
+     "submitted": "180",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "175",
+     "submitted": "178",
      "indexed": "0"
     }
    ]
@@ -809,7 +809,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-28T08:17:13+00:00",
+   "at": "2026-12-28T14:18:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -965,7 +965,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-28T08:17:51+00:00",
+   "at": "2026-12-28T14:18:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1025,7 +1025,7 @@
   },
   {
    "url": "/x/what-is-the-doomsday-you-like-that-trend",
-   "at": "2026-12-28T08:17:39+00:00",
+   "at": "2026-12-28T14:18:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1061,7 +1061,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-28T08:17:45+00:00",
+   "at": "2026-12-28T14:18:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1157,7 +1157,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-28T08:17:58+00:00",
+   "at": "2026-12-28T14:18:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1841,7 +1841,7 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-28T08:17:20+00:00",
+   "at": "2026-12-28T14:18:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2033,7 +2033,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-28T08:17:26+00:00",
+   "at": "2026-12-28T14:18:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2153,7 +2153,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-28T08:17:32+00:00",
+   "at": "2026-12-28T14:18:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2249,7 +2249,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-28T08:17:07+00:00",
+   "at": "2026-12-28T14:18:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2308,7 +2308,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-28T08:17:00+00:00",
+ "sm_at": "2026-12-28T14:18:00+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
