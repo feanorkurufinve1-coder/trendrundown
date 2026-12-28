@@ -1,6 +1,6 @@
 {
- "made": "2026-12-28T22:46:51+00:00",
- "pages": 413,
+ "made": "2026-12-28T22:50:20+00:00",
+ "pages": 414,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 206,
+    "pages": 207,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 126,
+    "pages": 127,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 275,
+    "pages": 276,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 413,
+    "pages": 414,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -1148,7 +1148,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 48,
-   "age_days": 61.3,
+   "age_days": 61.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2003,7 +2003,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 74,
-   "age_days": 55.9,
+   "age_days": 56.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2018,7 +2018,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 55.9,
+   "age_days": 56.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3083,7 +3083,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 52.6,
+   "age_days": 52.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3578,7 +3578,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 51.4,
+   "age_days": 51.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4088,7 +4088,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 63,
-   "age_days": 48.9,
+   "age_days": 49.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5199,6 +5199,21 @@
    "q_word": "what",
    "title_len": 67,
    "age_days": 12.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-goku-saves-ai-trend",
+   "title": "What is the Goku saves trend? AI clips where Goku rescues anime heroes",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 70,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,

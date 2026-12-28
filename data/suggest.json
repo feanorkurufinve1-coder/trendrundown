@@ -24327,7 +24327,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-27T22:48:46+00:00",
+  "time": "2026-12-28T22:50:25+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -24354,10 +24354,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-14",
-    true
-   ],
    [
     "2026-12-15",
     true
@@ -24409,11 +24405,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-27T22:48:43+00:00",
+  "time": "2026-12-28T22:50:22+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24456,10 +24456,6 @@
   },
   "history": [
    [
-    "2026-12-14",
-    true
-   ],
-   [
     "2026-12-15",
     true
    ],
@@ -24510,11 +24506,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-27T22:48:44+00:00",
+  "time": "2026-12-28T22:50:23+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24535,9 +24535,9 @@
     "what is the slang word of 2026"
    ],
    "new slang words 2026": [
+    "new slang words 2026",
     "new slang words 2026 gen alpha",
     "new slang words 2026 urban dictionary",
-    "new slang words 2026",
     "new slang words 2026 tiktok",
     "new slang words 2026 funny",
     "new slang words 2026 reddit",
@@ -24548,10 +24548,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-14",
-    true
-   ],
    [
     "2026-12-15",
     true
@@ -24603,11 +24599,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-27T22:48:45+00:00",
+  "time": "2026-12-28T22:50:24+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24643,10 +24643,6 @@
   },
   "history": [
    [
-    "2026-12-14",
-    true
-   ],
-   [
     "2026-12-15",
     true
    ],
@@ -24696,6 +24692,10 @@
    ],
    [
     "2026-12-27",
+    true
+   ],
+   [
+    "2026-12-28",
     true
    ]
   ]
