@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T09:47:53+00:00",
+ "checked": "2026-12-28T10:17:28+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-28T04:02:15+00:00",
+   "at": "2026-12-28T10:17:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1841,7 +1841,7 @@
   },
   {
    "url": "/x/why-are-people-saying-2027-is-the-new-2017",
-   "at": "2026-12-28T04:01:56+00:00",
+   "at": "2026-12-28T10:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2110,7 +2110,7 @@
   },
   {
    "url": "/x/why-is-2027-the-year-of-the-goat",
-   "at": "2026-12-28T04:02:02+00:00",
+   "at": "2026-12-28T10:17:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2146,7 +2146,7 @@
   },
   {
    "url": "/x/why-is-everyone-joking-about-the-super-bowl-on-valentines-day",
-   "at": "2026-12-28T04:02:09+00:00",
+   "at": "2026-12-28T10:17:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
