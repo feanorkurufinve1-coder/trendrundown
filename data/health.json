@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T16:48:28+00:00",
+ "checked": "2026-12-28T17:02:09+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1313,9 +1313,9 @@
   },
   {
    "url": "/x/what-is-the-k-on-trend",
-   "at": "2026-12-28T10:51:51+00:00",
+   "at": "2026-12-28T17:02:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1397,7 +1397,7 @@
   },
   {
    "url": "/x/what-is-the-migos-dance-trend",
-   "at": "2026-12-28T10:54:02+00:00",
+   "at": "2026-12-28T17:02:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2317,8 +2317,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 144,
+  "URL is unknown to Google": 143,
   "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 11
+  "Discovered - currently not indexed": 12
  }
 }
