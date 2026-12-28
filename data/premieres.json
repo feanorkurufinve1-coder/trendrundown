@@ -1,50 +1,7 @@
 {
- "made": "2026-12-27T21:18:10+00:00",
+ "made": "2026-12-28T09:32:40+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-27",
-   "show": "Fixer Upper: Chip Bought a Mansion",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [
-    "DIY"
-   ],
-   "network": "Magnolia Network",
-   "premiered": "2026-12-27",
-   "summary": "Fixer Upper: Chip Bought a Mansion take viewers inside every step of the transformation as Chip and Jo navigate unexpected setbacks, budget challenges and the unique opportunities that come with renovating a property of this scale. In the premiere, the couple hosts a pre-renovation open house to gather feedback from realtors and the community as they develop a plan for the massive project ahead. T",
-   "url": "https://www.tvmaze.com/shows/95132/fixer-upper-chip-bought-a-mansion",
-   "official": null
-  },
-  {
-   "date": "2026-12-27",
-   "show": "Home Town",
-   "season": 11,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "DIY"
-   ],
-   "network": "HGTV",
-   "premiered": "2017-03-21",
-   "summary": "Erin and Ben Napier love their small Home Town of Laurel, Mississippi, especially the old historical houses. Using found materials and old textiles; they're keeping the character of these classic homes, but giving them modern and affordable updates. From Erin's imaginative hand sketches to Ben's custom handiwork, this couple is bringing Laurel's homes back to life, and making sure their small town",
-   "url": "https://www.tvmaze.com/shows/12135/home-town",
-   "official": "http://www.hgtv.com/shows/home-town"
-  },
-  {
-   "date": "2026-12-27",
-   "show": "Kennedy Center Honors",
-   "season": 2026,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [],
-   "network": "CBS",
-   "premiered": "1978-12-28",
-   "summary": "Since opening in 1971, the Kennedy Center has continued its efforts to fulfill his vision-presenting the greatest performers and performances from across America and around the world, nurturing new works and young artists, and serving the nation as a leader in arts education.",
-   "url": "https://www.tvmaze.com/shows/6865/kennedy-center-honors",
-   "official": "http://www.cbs.com/shows/kennedy_center_honors/"
-  },
   {
    "date": "2026-12-28",
    "show": "Rescue 911",
@@ -624,7 +581,7 @@
    ],
    "network": "Investigation Discovery",
    "premiered": "2027-01-05",
-   "summary": "",
+   "summary": "For decades, Vince McMahon reigns over a dominant WWE, but a wave of lawsuits and scandals threatens his legacy.",
    "url": "https://www.tvmaze.com/shows/96583/ringleader-vince-mcmahon-and-the-dark-world-of-wrestling",
    "official": "https://play.investigationdiscovery.com/"
   },
@@ -1102,6 +1059,19 @@
    "summary": "The Golden Globe Awards are accolades bestowed for excellence in both American and international film and television. It is an annual award ceremony held since 1944 to honor artists and professionals and their work.",
    "url": "https://www.tvmaze.com/shows/6736/golden-globe-awards",
    "official": "https://www.goldenglobes.com/"
+  },
+  {
+   "date": "2027-01-11",
+   "show": "Antiques Roadshow",
+   "season": 31,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [],
+   "network": "PBS",
+   "premiered": "1997-01-09",
+   "summary": "Antiques Roadshow turns 20! PBS' most-watched ongoing series celebrates 20 seasons with a new look, new hidden treasures and more appraisals than ever. Tune in to discover finds from Spokane, Washington; Tucson, Arizona; Little Rock, Arkansas; Charleston, South Carolina; Cleveland, Ohio; and Omaha, Nebraska. - Mondays, beginning January 4, 8:00-9:00 p.m. ET.",
+   "url": "https://www.tvmaze.com/shows/2457/antiques-roadshow",
+   "official": "http://www.pbs.org/wgbh/roadshow/"
   }
  ]
 }
