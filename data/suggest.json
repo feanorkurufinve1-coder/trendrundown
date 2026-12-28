@@ -32615,5 +32615,26 @@
     true
    ]
   ]
+ },
+ "what-is-the-migos-dance-trend": {
+  "time": "2026-12-28T10:54:03+00:00",
+  "query": "what is the migos dance trend",
+  "in_suggest": true,
+  "suggest": {
+   "the migos dance trend": [
+    "how to do the migos trend dance"
+   ],
+   "what is the migos dance trend": [],
+   "migos dance trend": [
+    "migos dance trend",
+    "what is the new dance trend called"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-28",
+    true
+   ]
+  ]
  }
 }
