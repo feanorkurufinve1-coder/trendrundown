@@ -32726,7 +32726,7 @@
   ]
  },
  "what-is-the-one-in-a-krillion": {
-  "time": "2026-12-27T22:56:20+00:00",
+  "time": "2026-12-28T23:02:02+00:00",
   "query": "what is the one in a krillion",
   "in_suggest": true,
   "suggest": {
@@ -32738,9 +32738,9 @@
     "one in a krillion today",
     "one in a krillion answers",
     "one in a krillion io",
-    "one in a krillion football",
     "one in a krillion movie",
-    "one in a krillion minecraft"
+    "one in a krillion minecraft",
+    "one in a krillion football"
    ],
    "what is one in a krillion": [
     "what is one in a krillion",
@@ -32753,11 +32753,11 @@
     "what is one in a krillion in trillion game"
    ],
    "what is the one in a krillion": [
-    "what is the one in a krillion today",
     "what is the one in a krillion",
+    "what is the one in a krillion today",
+    "what is the one in a krillion answers for today",
     "what is the one in a krillion game",
     "what is the one in a krillion noodle dish",
-    "what is the one in a krillion answers today",
     "what is the one in a krillion game called",
     "what is the one in a krillion for stranger things characters",
     "what is the one in a krillion for name a noodle dish",
@@ -32767,19 +32767,23 @@
    "one krillion": [
     "one krillion",
     "one krillion game",
-    "one krillion answers",
     "one krillion io",
-    "one krillion unlimited",
     "one krillion daily",
     "one krillion answers today",
     "one krillion today",
     "one krillion endless",
-    "one trillion dollars"
+    "one trillion dollars",
+    "one krillion movie",
+    "one krillion sports"
    ]
   },
   "history": [
    [
     "2026-12-27",
+    true
+   ],
+   [
+    "2026-12-28",
     true
    ]
   ]
