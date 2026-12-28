@@ -56,19 +56,6 @@
  "image_prompt": "A blurry dark silhouette of a large bird with wide wings gliding over a desert city skyline at dusk, seen as if through a grainy security camera, realistic photo style",
  "made": "2026-11-16T09:20:00Z",
  "first": "2026-11-16T09:20:00Z",
- "radar": {
-  "first": "2026-11-16",
-  "phrases": [
-   "why are people saying dinosaurs in mexico",
-   "why are people talking about dinosaurs in mexico"
-  ],
-  "where": [
-   "google",
-   "reddit"
-  ],
-  "reddit": [
-   "OutOfTheLoop"
-  ]
- },
+ "radar": {"first": "2026-11-16"},
  "updated": "2026-12-06T06:33:19Z"
 }

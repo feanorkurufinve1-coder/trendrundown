@@ -68,18 +68,7 @@
   ]
  ],
  "image_prompt": "A video game controller resting on a couch cushion in a dark living room lit by the glow of a television showing a sunny palm-lined beach, realistic photo style",
- "radar": {
-  "first": "2026-11-18",
-  "phrases": [
-   "why are people saying gta 6 is bad",
-   "why is everyone saying gta 6 is bad",
-   "why are people complaining about gta 6",
-   "why are people not liking gta 6"
-  ],
-  "where": [
-   "google"
-  ]
- },
+ "radar": {"first": "2026-11-18"},
  "made": "2026-11-19T13:50:00Z",
  "first": "2026-11-19T13:50:00Z",
  "image_local": "own-miami-night-gemini.jpg",
