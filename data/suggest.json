@@ -27084,7 +27084,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-27T04:02:09+00:00",
+  "time": "2026-12-28T04:02:22+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -27144,6 +27144,10 @@
    ],
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
@@ -27609,14 +27613,14 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-27T04:02:05+00:00",
+  "time": "2026-12-28T04:02:20+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
-    "patrick rabbit meme original",
     "patrick rabbit meme gif",
+    "patrick rabbit meme original",
     "patrick rabbit meme instagram",
     "patrick rabbit meme meaning",
     "patrick rabbit meme sound",
@@ -27686,6 +27690,10 @@
    ],
    [
     "2026-12-27",
+    true
+   ],
+   [
+    "2026-12-28",
     true
    ]
   ]
@@ -28309,7 +28317,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-27T04:02:02+00:00",
+  "time": "2026-12-28T04:02:17+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -28374,11 +28382,15 @@
    [
     "2026-12-27",
     true
+   ],
+   [
+    "2026-12-28",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-27T04:02:04+00:00",
+  "time": "2026-12-28T04:02:18+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -28430,6 +28442,10 @@
    ],
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
@@ -28944,7 +28960,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-27T04:02:06+00:00",
+  "time": "2026-12-28T04:02:21+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": false,
   "suggest": {
@@ -28992,6 +29008,10 @@
    ],
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
