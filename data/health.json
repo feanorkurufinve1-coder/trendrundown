@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-28T18:47:10+00:00",
+ "checked": "2026-12-28T18:54:07+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -221,7 +221,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-28T12:49:18+00:00",
+   "at": "2026-12-28T18:54:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,9 +425,9 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-28T12:48:27+00:00",
+   "at": "2026-12-28T18:53:09+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -461,7 +461,7 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-28T12:48:33+00:00",
+   "at": "2026-12-28T18:53:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -689,7 +689,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-28T12:49:11+00:00",
+   "at": "2026-12-28T18:53:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -845,7 +845,7 @@
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
-   "at": "2026-12-28T12:49:05+00:00",
+   "at": "2026-12-28T18:53:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1253,7 +1253,7 @@
   },
   {
    "url": "/x/what-is-the-jason-two-apples-meme",
-   "at": "2026-12-28T12:49:24+00:00",
+   "at": "2026-12-28T18:54:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1361,7 +1361,7 @@
   },
   {
    "url": "/x/what-is-the-lollipop-ghost-in-gilla",
-   "at": "2026-12-28T12:48:21+00:00",
+   "at": "2026-12-28T18:53:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1373,7 +1373,19 @@
   },
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
-   "at": "2026-12-28T12:48:46+00:00",
+   "at": "2026-12-28T18:53:29+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-me-no-fat-me-fluffy-cat-sound",
+   "at": "2026-12-28T18:52:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1769,7 +1781,7 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-28T12:48:40+00:00",
+   "at": "2026-12-28T18:53:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2129,7 +2141,7 @@
   },
   {
    "url": "/x/why-are-people-saying-there-will-be-no-christmas-in-2026",
-   "at": "2026-12-28T12:48:52+00:00",
+   "at": "2026-12-28T18:53:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2273,7 +2285,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-buckets",
-   "at": "2026-12-28T12:48:59+00:00",
+   "at": "2026-12-28T18:53:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2319,6 +2331,6 @@
   "Submitted and indexed": 1,
   "URL is unknown to Google": 143,
   "Crawled - currently not indexed": 33,
-  "Discovered - currently not indexed": 12
+  "Discovered - currently not indexed": 13
  }
 }

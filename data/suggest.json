@@ -32584,7 +32584,7 @@
   ]
  },
  "what-is-the-silent-food-challenge": {
-  "time": "2026-12-27T18:51:02+00:00",
+  "time": "2026-12-28T18:54:10+00:00",
   "query": "what is the silent food challenge",
   "in_suggest": false,
   "suggest": {
@@ -32595,6 +32595,10 @@
   "history": [
    [
     "2026-12-27",
+    false
+   ],
+   [
+    "2026-12-28",
     false
    ]
   ]
@@ -32908,6 +32912,23 @@
    "what is woo doo song": [],
    "what is the woo doo song on tiktok": [],
    "woo doo song tiktok": []
+  },
+  "history": [
+   [
+    "2026-12-28",
+    false
+   ]
+  ]
+ },
+ "what-is-the-me-no-fat-me-fluffy-cat-sound": {
+  "time": "2026-12-28T18:54:09+00:00",
+  "query": "what is the me no fat me fluffy cat sound",
+  "in_suggest": false,
+  "suggest": {
+   "\"me no fat, me fluffy\" cat sound": [],
+   "what is \"me no fat, me fluffy\" cat sound": [],
+   "what is the me no fat me fluffy cat sound": [],
+   "me no fat me fluffy cat sound": []
   },
   "history": [
    [
