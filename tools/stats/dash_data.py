@@ -1,14 +1,14 @@
 """Данные для панели «Статистика TrendRundown» (артефакт Claude, тип Data).
 
-Читает то, что сайт и радар уже собирают в репозитории, и пишет 6 файлов JSON вида {rows, meta}:
+Читает то, что сайт уже собирает в репозитории, и пишет 6 файлов JSON вида {rows, meta}:
   daily.json    — по дням за 30 дней (дни по Нью-Йорку): ЖИВЫЕ ЛЮДИ без роботов — всего и по источникам (ChatGPT и ИИ,
                   поисковики, соцсети, ссылки, прямые-читавшие), сколько читали по источникам; клики и показы в Google
   pages7.json   — страницы за 7 дней: просмотры всего и из ИИ
   sources7.json — откуда пришли за 7 дней (источник / канал)
   index.json    — сколько адресов сайта в поиске Google и почему остальные нет
-  radar.json    — сюжеты радара сейчас (subject, potential, n, growth, covered)
+  radar.json    — темы дня (необязательно: берутся из файла, который передали третьим)
   pages.json    — наши страницы (адрес, заголовок, дата выхода)
-Запуск: python3 tools/stats/dash_data.py <папка репозитория> <папка для файлов>
+Запуск: python3 tools/stats/dash_data.py <папка репозитория> <папка для файлов> [файл с темами дня]
 Ничего не отправляет в сеть и не меняет репозиторий.
 """
 import glob
@@ -137,13 +137,13 @@ order = ["В поиске", "Google смотрел, не взял", "Google зн
 write("index.json", [{"state": s, "pages": idx.pop(s, 0)} for s in order] + [{"state": k, "pages": v} for k, v in idx.items()],
       "data/health.json: summary (проверка адресов в Search Console)")
 
-# --- радар
-radar = load("laptop/radar.json")
+# --- темы дня: файл лежит не в этом репозитории; не передали — таблица пустая
+radar = json.load(open(sys.argv[3], encoding="utf-8")) if len(sys.argv) > 3 else {}
 made = radar.get("made", "")
 rows = []
 for s in (radar.get("stories") or [])[:20]:
     rows.append({"subject": s.get("subject") or s.get("key"), "potential": s.get("potential"), "n": s.get("n"),
                  "growth": s.get("growth"), "covered": bool(s.get("covered")), "first_seen": (s.get("first_seen") or "")[:10],
                  "radar_made": made, "version": radar.get("version")})
-write("radar.json", rows, "laptop/radar.json: stories (программа-радар на ноутбуке)")
+write("radar.json", rows, "темы дня")
 print("ok:", OUT, "days", len(daily), "pages", len(pages), "pages7", len(agg), "sources", len(src), "radar", len(rows))
