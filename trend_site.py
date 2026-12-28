@@ -4499,6 +4499,7 @@ def split_title(t):
     return (t[:i + 1], t[i + 2:].strip()) if i > 0 else (t, "")
 
 
+SIMILAR_ADDRESS = True      # 28.12: неверный, но похожий адрес открывает нужную страницу (tools/similar_address.js); выключить — False
 NO_ADS = {"about.html", "privacy.html", "contact.html", "404.html"}
 
 
@@ -6255,6 +6256,17 @@ def build_site(store):
     nf = page(f"Not found | {SITE_NAME}", "Page not found", nf_body, "404.html", 0)
     nf = re.sub(r'(href|src)="(?!https?:|/|#|mailto:|data:)([^"]*)"', r'\1="/\2"', nf)
     nf = re.sub(r"(href|src)='(?!https?:|/|#|mailto:|data:)([^']*)'", r"\1='/\2'", nf)
+    # 28.12: похожий, но неверный адрес (их придумывает ИИ) — сразу открываем нужную страницу; Google и роботы видят «не найдено», как раньше
+    if SIMILAR_ADDRESS:
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "similar_address.js"), encoding="utf-8") as fjs:
+                sim = "\n".join(ln for ln in fjs.read().splitlines() if not ln.lstrip().startswith("//"))
+            good = sorted(x["slug"] for x in ex.values() if x.get("manual"))
+            gone = sorted(k for k in (store.get("gone_at") or {}) if k not in good)
+            nf = nf.replace("<head>", "<head><script>(function(){try{" + sim + "\nvar t=similar(location.pathname," + json.dumps(good) + "," + json.dumps(gone)
+                            + ");if(t&&location.pathname!=='/x/'+t){location.replace('/x/'+t+location.search)}}catch(e){}})()</script>", 1)
+        except OSError:
+            pass
     w("404.html", nf)
     urls_all = ([f"{SITE_URL}/"] + ([] if AUTO_PAGES_OFF else [f"{SITE_URL}/archive"]) + ([f"{SITE_URL}/news"] if HAS_NEWS else [])
             + ([f"{SITE_URL}/explained"] if HAS_EXPLAINED else []) + ([f"{SITE_URL}/trends"] if HAS_TRENDS else [])
