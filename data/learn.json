@@ -1,6 +1,6 @@
 {
- "made": "2026-12-29T10:44:05+00:00",
- "pages": 415,
+ "made": "2026-12-29T10:46:41+00:00",
+ "pages": 414,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 208,
+    "pages": 207,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 128,
+    "pages": 127,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 277,
+    "pages": 276,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 415,
+    "pages": 414,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -3998,7 +3998,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 73,
-   "age_days": 50.2,
+   "age_days": 50.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4403,7 +4403,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 48.5,
+   "age_days": 48.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5544,21 +5544,6 @@
    "q_word": "what",
    "title_len": 61,
    "age_days": 3.7,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-is-the-my-2026-exit-song-trend",
-   "title": "What is the \"My 2026 exit song\" trend? TikTok's year-end game",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 61,
-   "age_days": 11.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,

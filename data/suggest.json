@@ -33216,5 +33216,27 @@
     true
    ]
   ]
+ },
+ "what-is-the-gorilla-dance-trend": {
+  "time": "2026-12-29T10:46:42+00:00",
+  "query": "what is the gorilla dance trend",
+  "in_suggest": true,
+  "suggest": {
+   "gorilla dance ai trend": [],
+   "what is gorilla dance ai trend": [],
+   "what is the gorilla dance trend": [],
+   "gorilla dance trend": [
+    "gorilla dance trend",
+    "what is the new dance trend called",
+    "dance trends in 2020",
+    "what are the latest dance trends"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-29",
+    true
+   ]
+  ]
  }
 }
