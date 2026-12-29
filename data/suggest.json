@@ -33370,5 +33370,41 @@
     false
    ]
   ]
+ },
+ "what-is-the-churro-bear-trend": {
+  "time": "2026-12-29T14:09:00+00:00",
+  "query": "what is the churro bear trend",
+  "in_suggest": false,
+  "suggest": {
+   "churro bear dancing trend": [],
+   "what is churro bear dancing trend": [],
+   "what is the churro bear trend": [],
+   "churro bear trend": []
+  },
+  "history": [
+   [
+    "2026-12-29",
+    false
+   ]
+  ]
+ },
+ "what-is-the-el-silbon-meme": {
+  "time": "2026-12-29T14:09:02+00:00",
+  "query": "what is the el silbon meme",
+  "in_suggest": true,
+  "suggest": {
+   "el silbon meme": [
+    "el silbon meme",
+    "el silbon silksong meme"
+   ],
+   "what is el silbon meme": [],
+   "what is the el silbon meme": []
+  },
+  "history": [
+   [
+    "2026-12-29",
+    true
+   ]
+  ]
  }
 }
