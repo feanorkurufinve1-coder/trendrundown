@@ -25487,7 +25487,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-28T16:17:05+00:00",
+  "time": "2026-12-29T16:19:08+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25508,10 +25508,6 @@
   },
   "history": [
    [
-    "2026-12-15",
-    false
-   ],
-   [
     "2026-12-16",
     false
    ],
@@ -25562,37 +25558,41 @@
    [
     "2026-12-28",
     false
+   ],
+   [
+    "2026-12-29",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-28T16:17:08+00:00",
+  "time": "2026-12-29T16:19:11+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
+    "merchant roots",
     "merchant marine",
-    "merchant",
     "merchandise",
     "merch",
-    "merchants bank",
-    "merchant seaman",
-    "merchant marine academy",
+    "merchant and mills",
+    "merchant",
     "merchant of venice",
-    "merchandiser jobs",
-    "merchants walk"
+    "merchants saloon",
+    "merchant roots sf",
+    "merchandiser jobs"
    ],
    "what is merch": [
     "what is merchandising",
     "what is merchant marine",
     "what is merch",
-    "what is merchant",
     "what is merchant services",
-    "what is merchandising experience",
+    "what is merchant",
     "what is merchants favor in wow forever",
-    "what is merchant mariner credentialing",
+    "what is merchandising experience",
+    "what is merchant silicon",
     "what is merchant banking",
-    "what is merchandise associate"
+    "what is merchant mariner credentialing"
    ],
    "what does merch mean in slang": [
     "what does merch mean in slang",
@@ -25609,8 +25609,8 @@
    "merch slang": [
     "merch slang",
     "merch slang meaning",
-    "merch slang definition",
     "merch slang origin",
+    "merch slang definition",
     "merch slang urban dictionary",
     "merch slang meaning tiktok",
     "merch slang nyc",
@@ -25620,10 +25620,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -25674,6 +25670,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
@@ -25778,9 +25778,9 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-28T16:17:11+00:00",
+  "time": "2026-12-29T16:19:14+00:00",
   "query": "what is the panem today panem tomorrow trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "panem today, panem tomorrow, panem forever": [
     "panem today panem tomorrow panem forever",
@@ -25791,29 +25791,32 @@
     "panem today panem tomorrow panem forever scene",
     "panem today panem tomorrow panem forever origin",
     "panem today panem tomorrow panem forever katniss",
-    "panem today panem tomorrow panem forever segregation",
-    "panem today panem tomorrow panem forever tiktok"
+    "panem today panem tomorrow panem forever tiktok",
+    "panem today panem tomorrow panem forever segregation"
    ],
    "what is panem today, panem tomorrow, panem forever": [
     "what is panem today panem tomorrow panem forever",
+    "what movie is panem today panem tomorrow panem forever",
     "what does panem today panem tomorrow panem forever mean",
+    "what does panem today panem tomorrow panem forever mean in the hunger games",
     "what is the context of panem today panem tomorrow panem forever",
-    "panem.today panem tomorrow panem forever movie",
     "panem today panem tomorrow panem forever gif",
     "panem today panem tomorrow panem forever meme",
     "panem today panem tomorrow panem forever katniss",
     "panem today panem tomorrow panem forever scene",
-    "panem today panem tomorrow panem forever quote",
     "panem today panem tomorrow panem forever reference"
    ],
    "what is the panem today panem tomorrow trend": [],
-   "panem today panem tomorrow trend": []
+   "panem today panem tomorrow trend": [
+    "panem today panem tomorrow panem forever trend",
+    "panem today panem tomorrow panem forever quote",
+    "panem today panem tomorrow panem forever meaning",
+    "what was panem before it was panem",
+    "is panem the only country in the hunger games",
+    "what caused panem"
+   ]
   },
   "history": [
-   [
-    "2026-12-15",
-    false
-   ],
    [
     "2026-12-16",
     false
@@ -25865,11 +25868,15 @@
    [
     "2026-12-28",
     false
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-28T16:17:13+00:00",
+  "time": "2026-12-29T16:19:16+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25879,6 +25886,7 @@
    ],
    "what is nicky hilton lobster salad debate": [
     "what is the nicky hilton lobster salad debate",
+    "nicky hilton lobster salad debate",
     "what is the viral lobster salad debate involving nicky hilton and her former nanny"
    ],
    "why is everyone talking about lobster salad": [
@@ -25887,17 +25895,14 @@
     "what is lobster salad"
    ],
    "everyone talking about lobster salad": [
-    "why is everyone talking about lobster salad",
+    "why's everyone talking about lobster salad",
+    "why does everyone keep talking about lobster salad",
     "is lobster salad healthy",
     "lobster salad calories",
     "what is lobster salad"
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -25948,6 +25953,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
@@ -26382,7 +26391,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-28T16:17:07+00:00",
+  "time": "2026-12-29T16:19:10+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26415,10 +26424,6 @@
   },
   "history": [
    [
-    "2026-12-15",
-    true
-   ],
-   [
     "2026-12-16",
     true
    ],
@@ -26469,46 +26474,46 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-28T16:17:10+00:00",
+  "time": "2026-12-29T16:19:13+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
    "\"my 2026 exit song\"": [
-    "my 2026 exit song tiktok",
     "my 2026 exit song aris jolee",
+    "my 2026 exit song lyrics",
+    "my 2026 exit song tiktok",
     "my 2026 exit song",
     "your 2026 exit song",
     "pick my 2026 exit song",
     "what is my 2026 exit song chat gpt",
     "what would my 2026 exit song be",
-    "what is my 2026 exit song ai",
     "what should my 2026 exit song be",
-    "what's my 2026 ending song"
+    "what is my 2026 exit song ai"
    ],
    "what is \"my 2026 exit song\"": [
-    "what is my 2026 exit song chat gpt",
     "what is my 2026 exit song and why",
+    "what is my 2026 exit song chat gpt",
     "what is my 2026 exit song tiktok",
     "what is my 2026 exit song based on what you know about me",
     "what is my 2026 exit song taylor swift",
     "what is my 2026 exit song",
     "what is my 2026 exit song ai",
     "what is my 2026 ending song",
-    "what is the 2026 exit song",
-    "what is your 2026 exit song"
+    "what is your 2026 exit song",
+    "what is the 2026 exit song"
    ],
    "what is the my 2026 exit song trend": [],
    "my 2026 exit song trend": []
   },
   "history": [
-   [
-    "2026-12-15",
-    false
-   ],
    [
     "2026-12-16",
     false
@@ -26559,6 +26564,10 @@
    ],
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
