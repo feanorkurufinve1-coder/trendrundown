@@ -1,66 +1,7 @@
 {
- "made": "2026-12-28T21:35:20+00:00",
+ "made": "2026-12-29T09:49:29+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-28",
-   "show": "Rescue 911",
-   "season": 1,
-   "new_series": true,
-   "type": "Reality",
-   "genres": [],
-   "network": "Discovery",
-   "premiered": "2026-12-28",
-   "summary": "A bold reimagining of the hit 1990s television series with an all-new format, Rescue 911 plunges viewers into the second-by-second drama of real-life emergencies from the instant a 911 call is answered. Told entirely through firsthand accounts and raw footage from cell phones, surveillance cameras, bodycams, and more, each episode captures the life-or-death moments when every decision matters, eve",
-   "url": "https://www.tvmaze.com/shows/95607/rescue-911",
-   "official": null
-  },
-  {
-   "date": "2026-12-28",
-   "show": "Contraband: Seized at the Border",
-   "season": 10,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "Crime"
-   ],
-   "network": "Discovery",
-   "premiered": "2023-05-23",
-   "summary": "The border between the USA and Mexico is the busiest in the world. This series follows the work of America's Customs and Border Protection agency, whose job is to defend the border and stop terrorists, drugs and illegal weapons from entering the country.",
-   "url": "https://www.tvmaze.com/shows/69072/contraband-seized-at-the-border",
-   "official": "https://go.discovery.com/show/contraband-seized-at-the-border-discovery-atve-us"
-  },
-  {
-   "date": "2026-12-28",
-   "show": "Maine Cabin Masters",
-   "season": 14,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "DIY"
-   ],
-   "network": "Magnolia Network",
-   "premiered": "2016-02-23",
-   "summary": "In Maine Cabin Masters, builder Chase Morrill is teaming up with his sister, brother-in-law and best friend to save and transform abandoned cabins buried deep in the remote woods of Maine. From historic cottages nearly a century old, to camp cabins in need of some major TLC, they'll give these properties the facelift they've needed for decades. And, you never know what you might find when you go f",
-   "url": "https://www.tvmaze.com/shows/23972/maine-cabin-masters",
-   "official": "https://mainecabinmasters.com/episode-guide/"
-  },
-  {
-   "date": "2026-12-28",
-   "show": "One Night in Idaho: The College Murders",
-   "season": 2,
-   "new_series": false,
-   "type": "Documentary",
-   "genres": [
-    "Crime",
-    "History"
-   ],
-   "network": "Prime Video",
-   "premiered": "2025-07-11",
-   "summary": "In the middle of the night on November 13th, 2022, four University students were brutally murdered in an off-campus house in the quiet college town of Moscow, Idaho. With exclusive and intimate access to figures closest to the victims, One Night in Idaho: The College Murders explores the emotional twists and turns of this American tragedy and its continued fallout.",
-   "url": "https://www.tvmaze.com/shows/85351/one-night-in-idaho-the-college-murders",
-   "official": "https://www.amazon.com/dp/B0F1KCBBCT"
-  },
   {
    "date": "2026-12-29",
    "show": "Quitters",
@@ -326,6 +267,19 @@
    "summary": "Newly paroled after doing time for a crime he didn't commit, James Rockford returns to his life as a private investigator using his charm and wit to solve cases around Los Angeles. It doesn't take long for his quest for legitimacy to land him squarely in the crosshairs of both local police and organized crime.",
    "url": "https://www.tvmaze.com/shows/90324/the-rockford-files",
    "official": null
+  },
+  {
+   "date": "2027-01-02",
+   "show": "Good Morning America: Weekend Edition",
+   "season": 2027,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "ABC",
+   "premiered": "1993-01-03",
+   "summary": "GMA Weekend expanded to seven days a week in September 2004, providing up-to-the-minute news, weather and topical features from the familiar set of the weekday program located at the crossroads of the world, Times Square. The show's increased focus on lifestyle, leisure and family-oriented topics are suited for the relaxed pace of the weekend, attracting engaged and loyal GMA viewers as they start",
+   "url": "https://www.tvmaze.com/shows/18876/good-morning-america-weekend-edition",
+   "official": "https://abc.com/shows/good-morning-america"
   },
   {
    "date": "2027-01-02",
@@ -870,7 +824,7 @@
    "premiered": "2027-01-07",
    "summary": "Strange Fortunes with Kevin Bacon explores the most outrageous true stories of fortunes made, lost, and blown in astonishing ways. From a man who tried to bury his friend but instead dug up more than 80 pounds of gold, to a legendary rock 'n' roll Hall of Famer who spent five figures on a midnight snack craving, to a famous hotelier who infuriated her family by leaving her multimillion-dollar fort",
    "url": "https://www.tvmaze.com/shows/96453/strange-fortunes-with-kevin-bacon",
-   "official": null
+   "official": "https://www.history.com/shows/strange-fortunes-with-kevin-bacon"
   },
   {
    "date": "2027-01-07",
@@ -1072,6 +1026,21 @@
    "summary": "Antiques Roadshow turns 20! PBS' most-watched ongoing series celebrates 20 seasons with a new look, new hidden treasures and more appraisals than ever. Tune in to discover finds from Spokane, Washington; Tucson, Arizona; Little Rock, Arkansas; Charleston, South Carolina; Cleveland, Ohio; and Omaha, Nebraska. - Mondays, beginning January 4, 8:00-9:00 p.m. ET.",
    "url": "https://www.tvmaze.com/shows/2457/antiques-roadshow",
    "official": "http://www.pbs.org/wgbh/roadshow/"
+  },
+  {
+   "date": "2027-01-12",
+   "show": "Finding Your Roots with Henry Louis Gates Jr.",
+   "season": 13,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "History"
+   ],
+   "network": "PBS",
+   "premiered": "2012-03-25",
+   "summary": "Since the premiere of his groundbreaking series African American Lives through the first season of Finding Your Roots, noted Harvard scholar Henry Louis Gates, Jr. has been helping people discover long-lost relatives hidden for generations within the branches of their family trees. Professor Gates utilizes a team of genealogists to reconstruct the paper trail left behind by our ancestors and the w",
+   "url": "https://www.tvmaze.com/shows/3211/finding-your-roots-with-henry-louis-gates-jr",
+   "official": "https://www.pbs.org/show/finding-your-roots/"
   }
  ]
 }
