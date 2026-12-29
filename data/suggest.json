@@ -27087,7 +27087,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-28T04:02:22+00:00",
+  "time": "2026-12-29T04:04:29+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -27097,10 +27097,6 @@
    "people saying internet going go down": []
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -27151,6 +27147,10 @@
    ],
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
@@ -27640,14 +27640,14 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-28T04:02:20+00:00",
+  "time": "2026-12-29T04:04:26+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
-    "patrick rabbit meme gif",
     "patrick rabbit meme original",
+    "patrick rabbit meme gif",
     "patrick rabbit meme instagram",
     "patrick rabbit meme meaning",
     "patrick rabbit meme sound",
@@ -27721,6 +27721,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
@@ -28380,7 +28384,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-28T04:02:17+00:00",
+  "time": "2026-12-29T04:04:23+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -28449,11 +28453,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-28T04:02:18+00:00",
+  "time": "2026-12-29T04:04:24+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -28509,6 +28517,10 @@
    ],
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
@@ -29055,7 +29067,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-28T04:02:21+00:00",
+  "time": "2026-12-29T04:04:27+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": false,
   "suggest": {
@@ -29107,6 +29119,10 @@
    ],
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
