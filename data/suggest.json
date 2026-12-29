@@ -32334,7 +32334,7 @@
   ]
  },
  "trending-instagram-reels-songs-right-now": {
-  "time": "2026-12-28T19:17:27+00:00",
+  "time": "2026-12-29T19:17:42+00:00",
   "query": "what songs are trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -32342,11 +32342,11 @@
     "trending reels songs",
     "trending reels songs this week",
     "trending reels songs hindi",
-    "trending reels songs today",
     "trending reels songs 2026",
+    "trending reels songs today",
+    "trending reels songs india",
     "trending reels songs on instagram",
     "trending reels songs free download",
-    "trending reels songs india",
     "trending reels songs tamil",
     "trending reels songs hindi 2026"
    ],
@@ -32385,11 +32385,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "trending-tiktok-dances-right-now": {
-  "time": "2026-12-28T19:17:29+00:00",
+  "time": "2026-12-29T19:17:44+00:00",
   "query": "what tiktok dances are trending right now",
   "in_suggest": true,
   "suggest": {
@@ -32398,12 +32402,12 @@
     "trending tiktok dances right now",
     "trending tiktok dances this week",
     "trending tiktok dances 2026",
-    "trending tiktok dances youtube",
     "trending tiktok dances rn",
-    "trending tiktok dances easy",
+    "trending tiktok dances youtube",
     "trending tiktok dances october 2026",
+    "trending tiktok dances easy",
     "trending tiktok dances november 2026",
-    "trending tiktok dances youtube shorts"
+    "trending tiktok dances now"
    ],
    "what is trending tiktok dances": [
     "what are trending tiktok dances right now",
@@ -32449,11 +32453,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "trending-tiktok-songs-right-now": {
-  "time": "2026-12-28T19:17:30+00:00",
+  "time": "2026-12-29T19:17:45+00:00",
   "query": "what songs are trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -32464,10 +32472,10 @@
     "trending tiktok songs 2026",
     "trending tiktok songs today",
     "trending tiktok songs rn",
-    "trending tiktok songs 2025",
     "trending tiktok songs now",
-    "trending tiktok songs october 2026",
-    "trending tiktok songs rap"
+    "trending tiktok songs 2025",
+    "trending tiktok songs dance",
+    "trending tiktok songs this month"
    ],
    "what is trending tiktok songs": [
     "what is the popular tiktok songs",
@@ -32517,6 +32525,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
