@@ -33324,5 +33324,22 @@
     true
    ]
   ]
+ },
+ "what-is-the-adios-2026-trend": {
+  "time": "2026-12-29T13:24:14+00:00",
+  "query": "what is the adios 2026 trend",
+  "in_suggest": false,
+  "suggest": {
+   "\"adiós 2026\" trend": [],
+   "what is \"adiós 2026\" trend": [],
+   "what is the adios 2026 trend": [],
+   "adios 2026 trend": []
+  },
+  "history": [
+   [
+    "2026-12-29",
+    false
+   ]
+  ]
  }
 }
