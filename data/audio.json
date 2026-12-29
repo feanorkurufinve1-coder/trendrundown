@@ -2316,10 +2316,10 @@
 },
 "x/why-are-people-saying-prepare-for-90-days": {
 "file": "audio/x/why-are-people-saying-prepare-for-90-days.mp3",
-"hash": "53f696dc9945",
-"made": "2026-12-28T19:46:34+00:00",
+"hash": "f1c8f7fdffed",
+"made": "2026-12-29T14:19:11+00:00",
 "voice": "af_bella",
-"sec": 272
+"sec": 322
 },
 "x/what-was-general-grant-doing-on-the-thermostat": {
 "file": "audio/x/what-was-general-grant-doing-on-the-thermostat.mp3",
@@ -2768,5 +2768,19 @@
 "made": "2026-12-29T13:28:08+00:00",
 "voice": "af_kore",
 "sec": 117
+},
+"x/what-is-the-churro-bear-trend": {
+"file": "audio/x/what-is-the-churro-bear-trend.mp3",
+"hash": "49c6437fcb0d",
+"made": "2026-12-29T14:13:44+00:00",
+"voice": "af_bella",
+"sec": 132
+},
+"x/what-is-the-el-silbon-meme": {
+"file": "audio/x/what-is-the-el-silbon-meme.mp3",
+"hash": "fb7a76d0f982",
+"made": "2026-12-29T14:15:35+00:00",
+"voice": "af_bella",
+"sec": 171
 }
 }
