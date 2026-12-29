@@ -33283,5 +33283,38 @@
     true
    ]
   ]
+ },
+ "what-is-the-camden-bop-dance": {
+  "time": "2026-12-29T12:56:48+00:00",
+  "query": "what is the camden bop dance",
+  "in_suggest": true,
+  "suggest": {
+   "camden bop dance": [
+    "camden bop dance",
+    "camden bop dance gif",
+    "camden bop dance tiktok",
+    "camden bop dance original",
+    "camden bop dance tutorial",
+    "camden bop dance song",
+    "camden bop dance video",
+    "camden bop dance r kelly",
+    "camden bop dance youtube",
+    "camden bop dance tutorial youtube"
+   ],
+   "what is camden bop dance": [
+    "what is the camden bop dance",
+    "what is the bop dance"
+   ],
+   "what is the camden bop dance": [
+    "what is the camden bop dance",
+    "what is the bop dance"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-29",
+    true
+   ]
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-29T12:03:23+00:00",
+ "checked": "2026-12-29T12:56:47+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-29T06:47:21+00:00",
+   "at": "2026-12-29T12:56:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -473,7 +473,7 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-29T06:47:27+00:00",
+   "at": "2026-12-29T12:56:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -545,7 +545,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-29T06:47:34+00:00",
+   "at": "2026-12-29T12:56:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -971,6 +971,18 @@
   {
    "url": "/x/what-is-the-born-from-culture-trend",
    "at": "2026-12-29T08:48:22+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-camden-bop-dance",
+   "at": "2026-12-29T12:56:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1875,7 +1887,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-29T06:47:40+00:00",
+   "at": "2026-12-29T12:56:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2067,7 +2079,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-29T06:47:15+00:00",
+   "at": "2026-12-29T12:56:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2363,7 +2375,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 134,
+  "URL is unknown to Google": 135,
   "Crawled - currently not indexed": 34,
   "Discovered - currently not indexed": 23,
   "error": 2
