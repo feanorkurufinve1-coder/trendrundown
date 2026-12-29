@@ -25238,7 +25238,7 @@
   ]
  },
  "what-is-the-i-want-a-burger-hehe-meme": {
-  "time": "2026-12-28T21:18:42+00:00",
+  "time": "2026-12-29T21:18:52+00:00",
   "query": "what is the i want a burger hehe meme",
   "in_suggest": true,
   "suggest": {
@@ -25258,10 +25258,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -25312,6 +25308,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
@@ -32800,7 +32800,7 @@
   ]
  },
  "what-is-the-boom-clap-trend": {
-  "time": "2026-12-28T21:18:40+00:00",
+  "time": "2026-12-29T21:18:51+00:00",
   "query": "what is the boom clap trend",
   "in_suggest": true,
   "suggest": {
@@ -32808,8 +32808,8 @@
     "the boom clap trend",
     "who started the boom clap trend",
     "when did the boom clap trend start",
-    "how to do the boom. clap trend",
-    "how to do the boom clap trend on tiktok"
+    "how to do the boom clap trend on tiktok",
+    "how to do the boom. clap trend"
    ],
    "what is the boom clap trend": [
     "what is the boom clap trend",
@@ -32827,8 +32827,8 @@
     "boom clap trend prompt",
     "boom clap trend lirik",
     "boom clap trend tiktok",
-    "boom clap trend lyrics tiktok",
-    "boom clap trend brooke monk"
+    "boom clap trend brooke monk",
+    "boom clap trend lyrics tiktok"
    ]
   },
   "history": [
@@ -32843,11 +32843,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "what-is-the-whats-your-wish-for-2027-trend": {
-  "time": "2026-12-28T21:18:43+00:00",
+  "time": "2026-12-29T21:18:54+00:00",
   "query": "what's your wish for 2027 trend",
   "in_suggest": false,
   "suggest": {
@@ -32867,6 +32871,10 @@
    ],
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
