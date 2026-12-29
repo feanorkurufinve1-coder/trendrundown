@@ -33094,5 +33094,40 @@
     false
    ]
   ]
+ },
+ "what-is-the-curl-your-toes-rhythm-game": {
+  "time": "2026-12-29T02:43:57+00:00",
+  "query": "what is the curl your toes rhythm game",
+  "in_suggest": false,
+  "suggest": {
+   "the curl your toes rhythm game": [],
+   "what is the curl your toes rhythm game": [],
+   "curl your toes rhythm game": []
+  },
+  "history": [
+   [
+    "2026-12-29",
+    false
+   ]
+  ]
+ },
+ "what-is-the-entering-2027-meme": {
+  "time": "2026-12-29T02:43:58+00:00",
+  "query": "what is the entering 2027 meme",
+  "in_suggest": true,
+  "suggest": {
+   "the entering 2027 meme": [],
+   "what is the entering 2027 meme": [],
+   "entering 2027 meme": [
+    "entering 2027 meme",
+    "how many hours until 2027"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-29",
+    true
+   ]
+  ]
  }
 }

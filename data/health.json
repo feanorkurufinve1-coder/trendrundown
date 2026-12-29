@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-29T02:02:39+00:00",
+ "checked": "2026-12-29T02:43:56+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -485,9 +485,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-songs-right-now",
-   "at": "2026-12-28T20:33:10+00:00",
+   "at": "2026-12-29T02:43:31+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -497,7 +497,7 @@
   },
   {
    "url": "/x/trending-tiktok-dances-right-now",
-   "at": "2026-12-28T20:33:16+00:00",
+   "at": "2026-12-29T02:43:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -509,7 +509,7 @@
   },
   {
    "url": "/x/trending-tiktok-songs-right-now",
-   "at": "2026-12-28T20:33:23+00:00",
+   "at": "2026-12-29T02:43:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -749,7 +749,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-28T20:33:35+00:00",
+   "at": "2026-12-29T02:43:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -809,7 +809,7 @@
   },
   {
    "url": "/x/what-is-maxxing",
-   "at": "2026-12-28T20:32:07+00:00",
+   "at": "2026-12-29T02:42:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -965,7 +965,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-28T20:32:45+00:00",
+   "at": "2026-12-29T02:43:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -978,6 +978,18 @@
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
    "at": "2026-12-28T21:39:47+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-curl-your-toes-rhythm-game",
+   "at": "2026-12-29T02:42:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1001,7 +1013,7 @@
   },
   {
    "url": "/x/what-is-the-dont-ever-tell-her-shes-too-large-meme",
-   "at": "2026-12-28T20:32:58+00:00",
+   "at": "2026-12-29T02:43:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1025,7 +1037,7 @@
   },
   {
    "url": "/x/what-is-the-doomsday-you-like-that-trend",
-   "at": "2026-12-28T20:32:32+00:00",
+   "at": "2026-12-29T02:42:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1038,6 +1050,18 @@
   {
    "url": "/x/what-is-the-driver-take-me-to-chanel-trend",
    "at": "2026-12-29T02:32:25+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-entering-2027-meme",
+   "at": "2026-12-29T02:42:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1061,7 +1085,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-28T20:32:39+00:00",
+   "at": "2026-12-29T02:43:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1157,7 +1181,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-28T20:32:51+00:00",
+   "at": "2026-12-29T02:43:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1745,7 +1769,7 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2026-12-28T20:33:04+00:00",
+   "at": "2026-12-29T02:43:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1853,7 +1877,7 @@
   },
   {
    "url": "/x/whats-trending-on-tiktok-right-now",
-   "at": "2026-12-28T20:32:13+00:00",
+   "at": "2026-12-29T02:42:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1949,7 +1973,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-28T20:33:29+00:00",
+   "at": "2026-12-29T02:43:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2045,7 +2069,7 @@
   },
   {
    "url": "/x/why-are-people-saying-lucia-cheats-on-jason",
-   "at": "2026-12-28T20:32:20+00:00",
+   "at": "2026-12-29T02:42:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2165,7 +2189,7 @@
   },
   {
    "url": "/x/why-are-people-throwing-mustard-at-lsu",
-   "at": "2026-12-28T20:32:26+00:00",
+   "at": "2026-12-29T02:42:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2261,7 +2285,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-its-2016-again",
-   "at": "2026-12-28T20:32:00+00:00",
+   "at": "2026-12-29T02:42:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2329,8 +2353,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 138,
+  "URL is unknown to Google": 139,
   "Crawled - currently not indexed": 34,
-  "Discovered - currently not indexed": 17
+  "Discovered - currently not indexed": 18
  }
 }
