@@ -1,203 +1,434 @@
 {
- "made": "2026-12-28T18:03:46+00:00",
- "day": "2026-12-27",
+ "made": "2026-12-29T03:49:01+00:00",
+ "day": "2026-12-28",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Beau Greaves",
-   "views": 125964,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+   "article": "Cuba",
+   "views": 288592,
+   "before": 44259,
+   "ratio": 6.5,
+   "url": "https://en.wikipedia.org/wiki/Cuba"
   },
   {
-   "article": "Bigg Boss Kannada season 13",
-   "views": 91240,
-   "before": 12233,
-   "ratio": 7.5,
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_Kannada_season_13"
-  },
-  {
-   "article": "Will Howard (American football)",
-   "views": 51505,
+   "article": "2026 United States attack on Cuba",
+   "views": 239004,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Will_Howard_%28American_football%29"
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
   },
   {
-   "article": "A Tale of Two Cities",
-   "views": 48460,
+   "article": "Jarman Impey",
+   "views": 146666,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+   "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
   },
   {
-   "article": "2026 Serbian presidential election",
-   "views": 42119,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
+   "article": "Miguel Díaz-Canel",
+   "views": 136104,
+   "before": 23187,
+   "ratio": 5.9,
+   "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
   },
   {
-   "article": "Kirk Cousins",
-   "views": 35788,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kirk_Cousins"
+   "article": "Fidel Castro",
+   "views": 121038,
+   "before": 20863,
+   "ratio": 5.8,
+   "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
   },
   {
-   "article": "Drew Allar",
-   "views": 35653,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Drew_Allar"
+   "article": "Marco Rubio",
+   "views": 116300,
+   "before": 15220,
+   "ratio": 7.6,
+   "url": "https://en.wikipedia.org/wiki/Marco_Rubio"
   },
   {
-   "article": "Radomir Saičić",
-   "views": 33687,
+   "article": "Paul Anka",
+   "views": 101907,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87"
+   "url": "https://en.wikipedia.org/wiki/Paul_Anka"
   },
   {
-   "article": "Cade Klubnik",
-   "views": 33544,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cade_Klubnik"
+   "article": "Raúl Castro",
+   "views": 96979,
+   "before": 17772,
+   "ratio": 5.5,
+   "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
   },
   {
-   "article": "Brock Purdy",
-   "views": 33380,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Brock_Purdy"
+   "article": "Bay of Pigs Invasion",
+   "views": 90445,
+   "before": 12836,
+   "ratio": 7.0,
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
   },
   {
-   "article": "A Tale of Two Cities (2026 TV series)",
-   "views": 31485,
+   "article": "David Foster",
+   "views": 85509,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_%282026_TV_series%29"
-  },
-  {
-   "article": "A Woman in Berlin",
-   "views": 30559,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/A_Woman_in_Berlin"
-  },
-  {
-   "article": "The Nature of the Firm",
-   "views": 29008,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Nature_of_the_Firm"
-  },
-  {
-   "article": "Victoria Wood",
-   "views": 28204,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Victoria_Wood"
-  },
-  {
-   "article": "Carrie Fisher",
-   "views": 27845,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Carrie_Fisher"
-  },
-  {
-   "article": "João Pedro (footballer, born 2001)",
-   "views": 26768,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_%28footballer%2C_born_2001%29"
-  },
-  {
-   "article": "Marcus Rashford",
-   "views": 25701,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Marcus_Rashford"
-  },
-  {
-   "article": "Deadalive",
-   "views": 25403,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Deadalive"
+   "url": "https://en.wikipedia.org/wiki/David_Foster"
   },
   {
    "article": "K. Jayakumar",
-   "views": 25022,
-   "before": null,
-   "ratio": null,
+   "views": 85024,
+   "before": 25022,
+   "ratio": 3.4,
    "url": "https://en.wikipedia.org/wiki/K._Jayakumar"
   },
   {
-   "article": "2026 Metro Manila Film Festival",
-   "views": 24740,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2026_Metro_Manila_Film_Festival"
+   "article": "Sheikh Hasina",
+   "views": 76690,
+   "before": 15679,
+   "ratio": 4.9,
+   "url": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
   },
   {
-   "article": "Scott Williams (darts player)",
-   "views": 24603,
+   "article": "Gerard Gallant",
+   "views": 76002,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Scott_Williams_%28darts_player%29"
+   "url": "https://en.wikipedia.org/wiki/Gerard_Gallant"
   },
   {
-   "article": "The Great Escape (film)",
-   "views": 23380,
+   "article": "Barbara Mandrell",
+   "views": 69236,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Great_Escape_%28film%29"
+   "url": "https://en.wikipedia.org/wiki/Barbara_Mandrell"
   },
   {
-   "article": "Hoxne Hoard",
-   "views": 23308,
+   "article": "Beatrix Potter",
+   "views": 55566,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hoxne_Hoard"
+   "url": "https://en.wikipedia.org/wiki/Beatrix_Potter"
   },
   {
-   "article": "Steve McQueen",
-   "views": 22516,
+   "article": "Andy Garcia",
+   "views": 48845,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Steve_McQueen"
+   "url": "https://en.wikipedia.org/wiki/Andy_Garcia"
   },
   {
-   "article": "Jayden Daniels",
-   "views": 21885,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jayden_Daniels"
+   "article": "Che Guevara",
+   "views": 48611,
+   "before": 10806,
+   "ratio": 4.5,
+   "url": "https://en.wikipedia.org/wiki/Che_Guevara"
   },
   {
-   "article": "Cooper Flagg",
-   "views": 21700,
+   "article": "David Mamet",
+   "views": 48023,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cooper_Flagg"
+   "url": "https://en.wikipedia.org/wiki/David_Mamet"
   },
   {
-   "article": "PDC World Darts Championship",
-   "views": 21418,
+   "article": "2026 United States strikes on Cuba",
+   "views": 42588,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_strikes_on_Cuba"
   },
   {
-   "article": "Frank Ocean",
-   "views": 21344,
+   "article": "Guantanamo Bay Naval Base",
+   "views": 41990,
+   "before": 12086,
+   "ratio": 3.5,
+   "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+  },
+  {
+   "article": "Daryl Gurney",
+   "views": 41179,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Frank_Ocean"
+   "url": "https://en.wikipedia.org/wiki/Daryl_Gurney"
+  },
+  {
+   "article": "Fulgencio Batista",
+   "views": 39709,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Fulgencio_Batista"
+  },
+  {
+   "article": "Cuban Missile Crisis",
+   "views": 37600,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+   "article": "Cuba–United States relations",
+   "views": 36139,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations"
+  },
+  {
+   "article": "Katharine McPhee",
+   "views": 35802,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Katharine_McPhee"
+  },
+  {
+   "article": "Trevor Lawrence",
+   "views": 34991,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
+  },
+  {
+   "article": "2026 United States fuel blockade on Cuba",
+   "views": 32161,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+  },
+  {
+   "article": "Ethel Cain",
+   "views": 31297,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ethel_Cain"
+  },
+  {
+   "article": "Guantánamo Bay",
+   "views": 29998,
+   "before": 9447,
+   "ratio": 3.2,
+   "url": "https://en.wikipedia.org/wiki/Guant%C3%A1namo_Bay"
+  },
+  {
+   "article": "Ice core",
+   "views": 29244,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ice_core"
+  },
+  {
+   "article": "Sagamihara stabbings",
+   "views": 29213,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sagamihara_stabbings"
+  },
+  {
+   "article": "Jim Hiller",
+   "views": 28630,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jim_Hiller"
+  },
+  {
+   "article": "Jerry Jones",
+   "views": 28380,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jerry_Jones"
+  },
+  {
+   "article": "T. E. Lawrence",
+   "views": 27947,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/T._E._Lawrence"
+  },
+  {
+   "article": "David Bedingham",
+   "views": 27482,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/David_Bedingham"
+  },
+  {
+   "article": "Cuban Revolution",
+   "views": 26550,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Cuban_Revolution"
+  },
+  {
+   "article": "President of Cuba",
+   "views": 25901,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/President_of_Cuba"
+  },
+  {
+   "article": "Satvika Veeravalli",
+   "views": 25799,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Satvika_Veeravalli"
+  },
+  {
+   "article": "Kendra Scott",
+   "views": 25581,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kendra_Scott"
+  },
+  {
+   "article": "Gene Wilder",
+   "views": 25310,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gene_Wilder"
+  },
+  {
+   "article": "Richard Marx",
+   "views": 25293,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Richard_Marx"
+  },
+  {
+   "article": "United States embargo against Cuba",
+   "views": 24563,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/United_States_embargo_against_Cuba"
+  },
+  {
+   "article": "2026 United States intervention in Venezuela",
+   "views": 24060,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+  },
+  {
+   "article": "Lawrence of Arabia (film)",
+   "views": 23973,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_%28film%29"
+  },
+  {
+   "article": "Janette Manrara",
+   "views": 23760,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Janette_Manrara"
+  },
+  {
+   "article": "Pete Hegseth",
+   "views": 23590,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pete_Hegseth"
+  },
+  {
+   "article": "Gang of Eight (intelligence)",
+   "views": 23033,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gang_of_Eight_%28intelligence%29"
+  },
+  {
+   "article": "Dan Caine",
+   "views": 22918,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dan_Caine"
+  },
+  {
+   "article": "Pranav V",
+   "views": 22827,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pranav_V"
+  },
+  {
+   "article": "Whisky War",
+   "views": 22720,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Whisky_War"
+  },
+  {
+   "article": "Kate Beckinsale",
+   "views": 22612,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kate_Beckinsale"
+  },
+  {
+   "article": "Cléreaux affair",
+   "views": 22314,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Cl%C3%A9reaux_affair"
+  },
+  {
+   "article": "Ross Smith (darts player)",
+   "views": 22261,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ross_Smith_%28darts_player%29"
+  },
+  {
+   "article": "Car lashes",
+   "views": 22033,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Car_lashes"
+  },
+  {
+   "article": "Guantanamo Bay detention camp",
+   "views": 21789,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp"
+  },
+  {
+   "article": "Dave Shaw",
+   "views": 21642,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dave_Shaw"
+  },
+  {
+   "article": "Boots Southerland",
+   "views": 21559,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Boots_Southerland"
+  },
+  {
+   "article": "M. Krishnan Nair (director)",
+   "views": 21511,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/M._Krishnan_Nair_%28director%29"
+  },
+  {
+   "article": "Sister (comedy sketch)",
+   "views": 21006,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Sister_%28comedy_sketch%29"
+  },
+  {
+   "article": "Colonel Tom Parker",
+   "views": 20789,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Colonel_Tom_Parker"
+  },
+  {
+   "article": "Havana",
+   "views": 20603,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Havana"
   }
  ]
 }
