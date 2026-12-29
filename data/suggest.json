@@ -33094,7 +33094,7 @@
   ]
  },
  "what-is-the-twin-nem-dance": {
-  "time": "2026-12-28T13:01:21+00:00",
+  "time": "2026-12-29T13:03:25+00:00",
   "query": "what is the twin nem dance",
   "in_suggest": false,
   "suggest": {
@@ -33105,6 +33105,10 @@
   "history": [
    [
     "2026-12-28",
+    false
+   ],
+   [
+    "2026-12-29",
     false
    ]
   ]
