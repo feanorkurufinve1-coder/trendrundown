@@ -5837,6 +5837,70 @@ api(1,{p:p,e:+mine}).then(function(d){delete b.dataset.w;try{localStorage.setIte
 .catch(function(){delete b.dataset.w;mine=was;n.textContent='Your vote did not go through. Please try again.';});});})();</script>"""
 
 
+# 29.12 (решение владельца: «сделай на одной посмотрим»): рамка «Trend check» — то, что знаем только мы: когда заметили тренд, как по дням менялся
+# интерес наших читателей, что они открывают дальше. Цифры — живые люди из Google Analytics (как в отчётах), на странице только доли от лучшего
+# дня: сколько у нас всего людей, не показываем. Доля считается от всех читателей дня, поэтому недосчитанный Google день её не искажает.
+TREND_CHECK = {"what-is-the-fashion-show-front-row-trend"}     # на каких страницах; пустое множество — выключить
+TREND_CHECK_DATA = {}
+TREND_CHECK_EX = {}
+
+
+def fill_trend_check(store, ex):
+    TREND_CHECK_DATA.clear()
+    TREND_CHECK_EX.clear()
+    TREND_CHECK_EX.update(ex)
+    ga = store.get("ga") or {}
+    live = lambda r, e, u: r[e] if r[2] in ("Direct", "Unassigned") else r[u]
+    total, page, nxt = {}, {}, {}
+    for r in ga.get("landing_day_30d") or []:
+        n = live(r, 4, 5)
+        total[r[0]] = total.get(r[0], 0) + n
+        slug = r[1].split("?")[0].rstrip("/").replace("/x/", "")
+        if slug in TREND_CHECK:
+            page.setdefault(slug, {})[r[0]] = page.get(slug, {}).get(r[0], 0) + n
+    for r in ga.get("next_pages_7d") or []:
+        a, b = (r[i].split("?")[0].rstrip("/").replace("/x/", "") for i in (0, 1))
+        if a in TREND_CHECK and b != a and b in ex and ex[b].get("manual"):
+            nxt.setdefault(a, {})[b] = nxt.get(a, {}).get(b, 0) + r[3]
+    try:
+        today = datetime.fromisoformat(ga["fetched"]).astimezone(timezone(timedelta(hours=-5))).strftime("%Y%m%d")
+    except Exception:
+        return
+    for slug, days in page.items():
+        ds = sorted(d for d in total if d < today and total[d] >= 100)[-7:]
+        ds = [d for d in ds if d >= min(days)]
+        if len(ds) < 3 or sum(days.get(d, 0) for d in ds) < 60:
+            continue                                  # мало данных — обычная рамка с датой
+        sh = [days.get(d, 0) / total[d] for d in ds]
+        TREND_CHECK_DATA[slug] = {"days": ds, "pct": [round(100 * v / max(sh)) for v in sh],
+                                  "next": [k for k, v in sorted((nxt.get(slug) or {}).items(), key=lambda kv: -kv[1]) if v >= 5][:2]}
+
+
+def trend_check_html(x, first, ex):
+    d = TREND_CHECK_DATA.get(x["slug"])
+    if not d:
+        return ""
+    day = lambda k: datetime.strptime(k, "%Y%m%d")
+    name = lambda k: f"{day(k).strftime('%b')}. {day(k).day}".replace("May.", "May")
+    pct, top = d["pct"], d["pct"].index(100)
+    if top == len(pct) - 1:
+        now = f"Reader interest is at its highest so far, as of {name(d['days'][-1])}."
+    elif pct[-1] >= 80:
+        now = f"Reader interest is holding near its {name(d['days'][top])} high."
+    else:
+        now = f"Reader interest peaked on {name(d['days'][top])} and was at {pct[-1]}% of that on {name(d['days'][-1])}."
+    bars = "".join(f'<div style="flex:1;max-width:64px;text-align:center"><div style="height:56px;display:flex;align-items:flex-end">'
+                   f'<div style="width:100%;height:{max(3, p)}%;background:{"var(--fg)" if i == top else "var(--muted)"}"></div></div>'
+                   f'<div style="font-size:.8em;margin-top:4px;white-space:nowrap">{E(name(k))}</div></div>' for i, (k, p) in enumerate(zip(d["days"], pct)))
+    nx = " and ".join(f'<a href="{E(k)}.html">{E(ex[k]["title"].split("?")[0] + ("?" if "?" in ex[k]["title"] else ""))}</a>' for k in d["next"] if k in ex)
+    return (f'<div class="box" style="font-size:.92em"><p style="margin:0 0 6px"><b>Trend check.</b> First spotted by our radar: {E(first)}.</p>'
+            f'<p style="margin:0 0 8px">{E(now)}</p>'
+            f'<div role="img" aria-label="{E("Share of our readers opening this page, by day: " + ", ".join(f"{name(k)} {p}%" for k, p in zip(d["days"], pct)))}" '
+            f'style="display:flex;gap:8px">{bars}</div>'
+            f'<p style="margin:6px 0 0;font-size:.85em;color:var(--muted)">Share of our own readers who came for this page each day, compared with its best day.</p>'
+            + (f'<p style="margin:8px 0 0">Readers also open: {nx}</p>' if nx else "") + '</div>')
+
+
 def radar_box(x):
     """«From our trend radar» — когда наш радар впервые заметил тренд. С 27.12 (решение владельца) в рамке только дата: где и как тренд
     замечен, не показываем. Поле radar ручной страницы: {"first": "2026-11-16"}; остальное, что в нём есть, на сайт не выходит."""
@@ -5848,6 +5912,9 @@ def radar_box(x):
         first = f"{d.strftime('%b')}. {d.day}, {d.year}".replace("May.", "May")
     except Exception:
         return ""
+    tc = trend_check_html(x, first, TREND_CHECK_EX)
+    if tc:
+        return tc
     return (f'<div class="box" style="font-size:.92em"><p style="margin:0"><b>From our trend radar.</b> First signal: {E(first)}.</p></div>')
 
 
@@ -6144,7 +6211,7 @@ def build_site(store):
             if not im and x.get("image_prompt"):     # 22.11: свободного фото нет — рисуем по описанию
                 im = ai_image(orig, x, ai_budget)
             x["img"] = im
-    EXPLAINERS.clear(); EXPLAINERS.update(ex); fill_stages(ex)
+    EXPLAINERS.clear(); EXPLAINERS.update(ex); fill_stages(ex); fill_trend_check(store, ex)
     global HAS_EXPLAINED, HAS_CAST, HAS_TRENDS, HAS_NEWS
     # 03.12: раздел «Explained» — только если есть пояснения не-новости и не-тренды (после чистки сайта их нет)
     HAS_EXPLAINED = any(x.get("manual") and not x.get("news") and not x.get("trend") for x in ex.values())
