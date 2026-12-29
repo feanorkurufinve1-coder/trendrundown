@@ -377,7 +377,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-29T01:48:24+00:00",
+   "at": "2026-12-29T08:03:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-29T01:48:30+00:00",
+   "at": "2026-12-29T08:03:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -557,7 +557,7 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-29T01:48:37+00:00",
+   "at": "2026-12-29T08:03:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -569,15 +569,15 @@
   },
   {
    "url": "/x/what-are-the-spotify-wrapped-2026-memes",
-   "at": "2026-12-29T01:48:43+00:00",
+   "at": "2026-12-29T08:03:35+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Crawled - currently not indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-12-18T21:46:24Z",
-   "googleCanonical": "https://trendrundown.com/x/what-are-the-spotify-wrapped-2026-memes",
-   "userCanonical": "https://trendrundown.com/x/what-are-the-spotify-wrapped-2026-memes"
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-are-the-viral-lucia-glasses-in-gta-6",
@@ -593,7 +593,7 @@
   },
   {
    "url": "/x/what-did-americans-google-most-in-2026",
-   "at": "2026-12-29T01:48:50+00:00",
+   "at": "2026-12-29T08:03:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/what-does-pord-mean",
-   "at": "2026-12-29T01:47:46+00:00",
+   "at": "2026-12-29T08:02:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -797,15 +797,8 @@
   },
   {
    "url": "/x/what-is-happening-on-tiktok-january-14-2027",
-   "at": "2026-12-29T01:48:11+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-29T08:03:03+00:00",
+   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "/x/what-is-maxxing",
@@ -929,7 +922,7 @@
   },
   {
    "url": "/x/what-is-the-ai-saberspark-meme",
-   "at": "2026-12-29T01:47:58+00:00",
+   "at": "2026-12-29T08:02:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1133,7 +1126,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2026-12-29T01:48:05+00:00",
+   "at": "2026-12-29T08:02:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1169,7 +1162,7 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2026-12-29T01:48:18+00:00",
+   "at": "2026-12-29T08:03:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1289,9 +1282,9 @@
   },
   {
    "url": "/x/what-is-the-jenny-dance",
-   "at": "2026-12-29T01:48:56+00:00",
+   "at": "2026-12-29T08:03:48+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1421,15 +1414,8 @@
   },
   {
    "url": "/x/what-is-the-meme-of-the-year-2026",
-   "at": "2026-12-29T01:47:39+00:00",
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "lastCrawlTime": null,
-   "googleCanonical": null,
-   "userCanonical": null
+   "at": "2026-12-29T08:02:32+00:00",
+   "error": "HTTP 500 {\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "/x/what-is-the-migos-dance-trend",
@@ -1589,7 +1575,7 @@
   },
   {
    "url": "/x/what-is-the-seaport-cheese-wheel-scandal",
-   "at": "2026-12-29T01:47:20+00:00",
+   "at": "2026-12-29T08:02:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1745,7 +1731,7 @@
   },
   {
    "url": "/x/what-is-the-viral-black-and-white-photo-trend",
-   "at": "2026-12-29T01:47:27+00:00",
+   "at": "2026-12-29T08:02:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2153,7 +2139,7 @@
   },
   {
    "url": "/x/why-are-people-saying-the-internet-is-going-to-go-down",
-   "at": "2026-12-29T01:47:52+00:00",
+   "at": "2026-12-29T08:02:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2237,7 +2223,7 @@
   },
   {
    "url": "/x/why-is-everyone-boycotting-ferrero-rocher",
-   "at": "2026-12-29T01:47:33+00:00",
+   "at": "2026-12-29T08:02:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2354,7 +2340,8 @@
  "summary": {
   "Submitted and indexed": 1,
   "URL is unknown to Google": 138,
-  "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 18
+  "Crawled - currently not indexed": 34,
+  "Discovered - currently not indexed": 17,
+  "error": 2
  }
 }
