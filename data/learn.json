@@ -1,6 +1,6 @@
 {
- "made": "2026-12-29T22:43:57+00:00",
- "pages": 424,
+ "made": "2026-12-29T22:46:11+00:00",
+ "pages": 423,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 213,
+    "pages": 212,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 137,
+    "pages": 136,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 285,
+    "pages": 284,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 424,
+    "pages": 423,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -1245,7 +1245,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 30,
-   "age_days": 61.7,
+   "age_days": 61.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4005,7 +4005,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 73,
-   "age_days": 50.7,
+   "age_days": 50.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4410,7 +4410,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 49.0,
+   "age_days": 49.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4635,7 +4635,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 6.3,
+   "age_days": 6.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4966,21 +4966,6 @@
    "q_word": "what",
    "title_len": 64,
    "age_days": 49.9,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
-   "slug": "what-happened-to-punch-the-monkey",
-   "title": "What happened to Punch the monkey? The viral macaque died Dec. 11",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 65,
-   "age_days": 9.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5565,7 +5550,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 4.3,
+   "age_days": 4.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
