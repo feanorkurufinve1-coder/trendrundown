@@ -1,6 +1,6 @@
 {
- "made": "2026-12-29T18:52:58+00:00",
- "pages": 415,
+ "made": "2026-12-29T18:55:27+00:00",
+ "pages": 416,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 208,
+    "pages": 209,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 128,
+    "pages": 129,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 278,
+    "pages": 279,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -157,7 +157,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 415,
+    "pages": 416,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -443,7 +443,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 49,
-   "age_days": 65.5,
+   "age_days": 65.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -458,7 +458,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 35,
-   "age_days": 65.5,
+   "age_days": 65.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2348,7 +2348,7 @@
    "source": "auto",
    "q_word": "where",
    "title_len": 66,
-   "age_days": 55.1,
+   "age_days": 55.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2753,7 +2753,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 69,
-   "age_days": 54.5,
+   "age_days": 54.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3818,7 +3818,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 79,
-   "age_days": 51.6,
+   "age_days": 51.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4899,6 +4899,21 @@
    "q_word": "what",
    "title_len": 57,
    "age_days": 9.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-does-to-me-my-x-men-mean",
+   "title": "What does \"To me, my X-Men\" mean? A rally-the-team movie meme",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 61,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
