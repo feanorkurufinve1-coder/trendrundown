@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-29T21:22:02+00:00",
+ "checked": "2026-12-29T22:43:57+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -89,7 +89,7 @@
   },
   {
    "url": "/x/telerally",
-   "at": "2026-12-29T16:22:54+00:00",
+   "at": "2026-12-29T22:42:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -158,6 +158,18 @@
    "lastCrawlTime": "2026-12-04T15:17:43Z",
    "googleCanonical": "https://trendrundown.com/x/biggest-memes-of-2026",
    "userCanonical": "https://trendrundown.com/x/biggest-memes-of-2026"
+  },
+  {
+   "url": "/x/did-walt-disney-leave-a-kill-goofy-note",
+   "at": "2026-12-29T22:42:08+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/embassy-of-finland-canberra-meme",
@@ -317,7 +329,7 @@
   },
   {
    "url": "/x/is-february-2027-a-perfect-month",
-   "at": "2026-12-29T16:23:33+00:00",
+   "at": "2026-12-29T22:43:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -629,7 +641,7 @@
   },
   {
    "url": "/x/what-does-cochita-consentida-mean",
-   "at": "2026-12-29T16:23:01+00:00",
+   "at": "2026-12-29T22:42:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -761,7 +773,7 @@
   },
   {
    "url": "/x/what-is-airport-theory",
-   "at": "2026-12-29T16:22:48+00:00",
+   "at": "2026-12-29T22:42:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -869,7 +881,7 @@
   },
   {
    "url": "/x/what-is-the-2026-to-2027-6-7-meme",
-   "at": "2026-12-29T16:23:20+00:00",
+   "at": "2026-12-29T22:43:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -881,7 +893,7 @@
   },
   {
    "url": "/x/what-is-the-2027-bird-meme",
-   "at": "2026-12-29T16:23:39+00:00",
+   "at": "2026-12-29T22:43:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -989,7 +1001,7 @@
   },
   {
    "url": "/x/what-is-the-boom-clap-trend",
-   "at": "2026-12-29T16:23:58+00:00",
+   "at": "2026-12-29T22:43:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1037,7 +1049,7 @@
   },
   {
    "url": "/x/what-is-the-copy-the-monkey-challenge",
-   "at": "2026-12-29T16:23:07+00:00",
+   "at": "2026-12-29T22:43:05+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1085,7 +1097,7 @@
   },
   {
    "url": "/x/what-is-the-dont-put-too-much-weight-on-it-meme",
-   "at": "2026-12-29T16:23:26+00:00",
+   "at": "2026-12-29T22:43:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1337,7 +1349,7 @@
   },
   {
    "url": "/x/what-is-the-i-havent-done-much-this-year-trend",
-   "at": "2026-12-29T16:22:22+00:00",
+   "at": "2026-12-29T22:42:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1781,7 +1793,7 @@
   },
   {
    "url": "/x/what-is-the-theater-going-insane-trend",
-   "at": "2026-12-29T16:22:35+00:00",
+   "at": "2026-12-29T22:42:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1829,7 +1841,7 @@
   },
   {
    "url": "/x/what-is-the-unicorn-toothpaste-trend",
-   "at": "2026-12-29T16:22:41+00:00",
+   "at": "2026-12-29T22:42:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1841,7 +1853,7 @@
   },
   {
    "url": "/x/what-is-the-viral-bbc-interview",
-   "at": "2026-12-29T16:22:28+00:00",
+   "at": "2026-12-29T22:42:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1865,7 +1877,7 @@
   },
   {
    "url": "/x/what-is-the-viral-orchestra-game",
-   "at": "2026-12-29T16:22:16+00:00",
+   "at": "2026-12-29T22:42:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1937,7 +1949,7 @@
   },
   {
    "url": "/x/what-song-should-you-play-at-midnight-on-new-years-eve",
-   "at": "2026-12-29T16:23:45+00:00",
+   "at": "2026-12-29T22:43:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1997,7 +2009,7 @@
   },
   {
    "url": "/x/when-is-quitters-day-2027",
-   "at": "2026-12-29T16:23:52+00:00",
+   "at": "2026-12-29T22:43:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2045,7 +2057,7 @@
   },
   {
    "url": "/x/why-are-people-refunding-doomsday-tickets",
-   "at": "2026-12-29T16:23:14+00:00",
+   "at": "2026-12-29T22:43:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2461,7 +2473,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 139,
+  "URL is unknown to Google": 140,
   "Crawled - currently not indexed": 35,
   "Discovered - currently not indexed": 26
  }

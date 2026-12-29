@@ -33791,5 +33791,29 @@
     true
    ]
   ]
+ },
+ "did-walt-disney-leave-a-kill-goofy-note": {
+  "time": "2026-12-29T22:43:59+00:00",
+  "query": "did walt disney leave a kill goofy note",
+  "in_suggest": true,
+  "suggest": {
+   "walt disney \"kill goofy\" note": [],
+   "what is walt disney \"kill goofy\" note": [],
+   "did walt disney leave a kill goofy note": [
+    "did walt disney leave a kill goofy note",
+    "did walt disney really leave a kill goofy note"
+   ],
+   "walt disney leave kill goofy note": [
+    "did walt disney leave a kill goofy note",
+    "did walt disney really leave a kill goofy note",
+    "walt disney last words"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-29",
+    true
+   ]
+  ]
  }
 }
