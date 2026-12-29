@@ -24972,21 +24972,21 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-28T16:48:32+00:00",
+  "time": "2026-12-29T17:03:45+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
    "the greeter in gilla": [
     "the greeter in gilla",
     "the greeter in villa picture",
-    "the greeter in villa vr",
+    "the greeter in gilla vr",
+    "the greeter in gilla picture",
     "is the greeter in villa real",
     "is the greeter in villa vr real",
-    "is the greeter in villa real or fake",
     "the greeter ghost in gilla",
+    "is the greeter in villa real or fake",
     "is the greeter in villa actually real",
-    "the greeter in gila",
-    "the greeter gilla image"
+    "is the greeter in villa fake"
    ],
    "what is the greeter in gilla": [
     "what is the greeter in gilla",
@@ -24994,30 +24994,26 @@
     "what code is the greeter in gilla",
     "what is the greeter ghost in gilla",
     "what is the greeter in gila",
-    "what does the greeter in gilla show",
     "what does the greeter in gilla show you",
-    "what does the greeter do in villa",
+    "what does the greeter show in villa",
     "what does the greeter look like in villa",
-    "what the greeter shows in villa"
+    "what does the greeter do in villa",
+    "what picture does the greeter show in villa"
    ],
    "greeter gilla": [
-    "greeter gilla image",
     "greeter gilla",
-    "greeter gilla photo",
+    "greeter gilla image",
+    "greeter gilla ghost",
     "greeter gilla picture",
+    "greeter gilla photo",
     "greeter gilla code",
     "greater village",
-    "greeter gilla ghost",
     "greeter gilla sound",
     "greeter gila codes",
     "greeter gilla sound effect"
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -25069,11 +25065,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-28T16:48:30+00:00",
+  "time": "2026-12-29T17:03:43+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25094,10 +25094,6 @@
   },
   "history": [
    [
-    "2026-12-15",
-    false
-   ],
-   [
     "2026-12-16",
     false
    ],
@@ -25148,11 +25144,15 @@
    [
     "2026-12-28",
     false
+   ],
+   [
+    "2026-12-29",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-28T16:48:31+00:00",
+  "time": "2026-12-29T17:03:44+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -25173,8 +25173,8 @@
     "zombie apocalypse real life",
     "zombie apocalypse reality tv show",
     "zombie apocalypse real life game",
-    "zombie apocalypse realistic",
     "zombie apocalypse real life 2026",
+    "zombie apocalypse realistic",
     "zombie apocalypse real or fake",
     "zombie apocalypse reality show",
     "zombie apocalypse real life simulation",
@@ -25182,10 +25182,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -25236,6 +25232,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
@@ -25415,7 +25415,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-28T16:48:33+00:00",
+  "time": "2026-12-29T17:03:46+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": true,
   "suggest": {
@@ -25428,10 +25428,6 @@
    "what is the home alone ai trend": []
   },
   "history": [
-   [
-    "2026-12-15",
-    false
-   ],
    [
     "2026-12-16",
     false
@@ -25482,6 +25478,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
