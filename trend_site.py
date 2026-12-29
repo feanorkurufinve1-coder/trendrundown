@@ -4500,7 +4500,7 @@ def split_title(t):
 
 
 SIMILAR_ADDRESS = True      # 28.12: неверный, но похожий адрес открывает нужную страницу (tools/similar_address.js); выключить — False
-NO_ADS = {"about.html", "privacy.html", "contact.html", "404.html"}
+NO_ADS = {"about.html", "editorial-policy.html", "terms.html", "privacy.html", "contact.html", "404.html"}
 
 
 NAV_CATS = []    # разделы, в которых есть темы (заполняется при сборке сайта)
@@ -4582,7 +4582,7 @@ def _page(title, desc, body, path, depth, extra_head="", og_img=""):
 <div class="dateline"><span>Vol. I · No. {issue_no()}</span><span>{E(today_line())}</span><span>United States Edition · Price: Free</span></div>
 <nav><a href="{up}index.html">{"Front page" if AUTO_PAGES_OFF else "Trending now"}</a>{f'<a href="{up}news.html">News</a>' if HAS_NEWS else ''}{f'<a href="{up}cast.html">Cast guides</a>' if HAS_CAST else ''}{f'<a href="{up}trends.html">Internet trends</a>' if HAS_TRENDS else ''}{f'<a href="{up}explained.html">Explained</a>' if HAS_EXPLAINED else ''}{"".join(f'<a href="{up}c/{c}.html">{E(CATS[c])}</a>' for c in NAV_CATS)}{"" if AUTO_PAGES_OFF else f'<a href="{up}archive.html">Archive</a>'}</nav></header>
 {body}
-<footer><a href="{up}about.html">About</a><a href="{up}privacy.html">Privacy</a><a href="{up}contact.html">Contact</a>
+<footer><a href="{up}about.html">About</a><a href="{up}editorial-policy.html" style="display:inline-block">Editorial policy</a><a href="{up}privacy.html">Privacy</a><a href="{up}terms.html">Terms</a><a href="{up}contact.html">Contact</a>
 <p>{FOOT_NOTE}</p></footer>
 </div></body></html>"""
 
@@ -6058,6 +6058,11 @@ def build_archive(store):
 STATIC = {
     "about.html": ("About", f"<h1>About {SITE_NAME}</h1>"
         f"<p>{SITE_NAME} is a small independent website that explains the internet trends Americans are searching for right now: what a new slang word or meme means, where a viral story came from and why everyone is suddenly talking about it.</p>"
+        "<p>The internet moves fast. New memes, challenges, AI trends and slang appear every day, and it's easy to lose track of where they came from and what they mean. We cut through the noise with short, clear explanations.</p>"
+        "<h2>What we cover</h2>"
+        "<p><b>TikTok and Reels trends.</b> Viral videos, songs, dances and challenges: what they are, where they started and how people take part.</p>"
+        "<p><b>Memes and slang.</b> The origin, context and meaning of the phrases and jokes that fill your feed.</p>"
+        "<p><b>AI trends and online culture.</b> New filters, AI templates and the online stories everyone is suddenly talking about.</p>"
         "<h2>How we work</h2>"
         "<p><b>Choosing topics.</b> We follow what people in the United States are talking about online and explain new slang, memes and viral stories while a clear answer is still hard to find. We publish a few pages a day, not hundreds.</p>"
         "<p><b>Finding trends early.</b> We use our own tools to spot new slang, memes and viral stories early. When one starts spreading, we explain it quickly, based on the posts and videos where it is spreading. If a trend is brand-new and its origin is still unclear, the page says so, and we update it as more becomes known.</p>"
@@ -6065,7 +6070,7 @@ STATIC = {
         "<p><b>What we will not do.</b> We do not copy other publishers' articles, report rumors as fact, call anyone guilty before a court does, or publish private people's personal details. We do not use news agency or manufacturer photos.</p>"
         "<p><b>Images.</b> Photos come from Wikimedia Commons under free licenses, with the author and license shown under each photo. Some pages use illustrations made for this site; they are labeled as illustrations and do not show real events or real people.</p>"
         "<p><b>Updates.</b> When an event happens or new facts come out, we update the page. The \"updated\" date changes only when the content does.</p>"
-        "<h2>Corrections</h2><p>If something on a page is wrong or out of date, email us. We check every report and fix or remove the error, usually within 24 hours.</p>"
+        "<h2>Corrections</h2><p>If something on a page is wrong or out of date, email us. We check every report and fix or remove the error, usually within 24 hours. Our full rules are in the <a href='editorial-policy.html'>editorial policy</a>.</p>"
         "<h2>AI assistants and bots</h2><p>If ChatGPT, another AI assistant or any bot takes information from our pages, a person must read the original page to confirm it is accurate.</p>"
         f"<h2>Contact</h2><p>{CONTACT_EMAIL}</p>"),
     "privacy.html": ("Privacy policy", f"<h1>Privacy policy</h1><p><i>Last updated: December 18, 2026</i></p>"
@@ -6078,6 +6083,21 @@ STATIC = {
         "<h2>Links to other websites</h2><p>Our pages link to sources such as news sites, social networks and Wikipedia. Those websites have their own privacy policies, which we do not control.</p>"
         "<h2>Changes</h2><p>If we change this policy, we will update the date at the top of this page.</p>"
         f"<h2>Contact</h2><p>Questions about this policy: {CONTACT_EMAIL}</p>"),
+    # 29.12 (решение владельца): правила и условия по его тексту; слов о людях-редакторах и о том, как находим тренды, здесь нет намеренно
+    "editorial-policy.html": ("Editorial policy", f"<h1>Editorial policy</h1><p><i>Last updated: December 29, 2026</i></p>"
+        f"<p>Viral content often spreads along with misinformation or missing context. These are the rules {SITE_NAME} follows for every page.</p>"
+        "<h2>Checking a trend</h2><p>We try to trace each trend back to the earliest source we can verify, such as the original post, its date or its creator. If the origin is unclear, the page says so. Claims about real people, health, money or safety need at least two independent sources.</p>"
+        "<h2>Adding something useful</h2><p>Pages are researched and drafted with AI tools and checked against their sources. We don't republish other people's articles. Each page should explain what the trend means, where it came from, why it is spreading now and, where it applies, how people take part.</p>"
+        "<h2>Corrections and updates</h2><p>Trends change quickly. When new facts come out or we find an error, we update the page. To report a mistake, use the <a href='contact.html'>contact page</a>.</p>"
+        "<h2>Independence and advertising</h2><p>Advertisers do not choose our topics or change what we write. Any sponsored content, affiliate links or ads will be clearly marked and kept apart from our articles.</p>"),
+    "terms.html": ("Terms of use", f"<h1>Terms of use</h1><p><i>Last updated: December 29, 2026</i></p>"
+        f"<p>By using {SITE_NAME} (trendrundown.com), you agree to these terms.</p>"
+        f"<h2>Our content</h2><p>The original text and design of {SITE_NAME} belong to {SITE_NAME}. You are welcome to link to our pages or quote short excerpts with credit and a direct link to the original page. To republish a whole article, email us first.</p>"
+        "<h2>Other people's content</h2><p>Our pages describe and link to public posts on platforms such as TikTok, YouTube, X and Instagram. Trademarks and other people's posts, songs and images belong to their owners. Photos under free licenses are credited on the page.</p>"
+        "<h2>No guarantees</h2><p>Our pages are for information and entertainment. We work to keep them accurate, but online trends change quickly and we can't guarantee that every detail is complete or current.</p>"
+        f"<h2>Liability</h2><p>To the extent the law allows, {SITE_NAME} is not liable for damages that result from using this site or relying on its information.</p>"
+        "<h2>Changes</h2><p>We may update these terms. The date at the top shows the latest version, and using the site after a change means you accept it.</p>"
+        f"<h2>Contact</h2><p>{CONTACT_EMAIL}</p>"),
     "contact.html": ("Contact", f"<h1>Contact</h1><p>Corrections, publisher requests or anything else: <b>{CONTACT_EMAIL}</b></p><p>If you are a publisher and want a link removed, email us and we'll remove it within 24 hours.</p>"),
 }
 
