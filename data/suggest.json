@@ -24319,7 +24319,7 @@
   ]
  },
  "whats-trending-on-the-internet-today": {
-  "time": "2026-12-28T22:50:25+00:00",
+  "time": "2026-12-29T22:52:22+00:00",
   "query": "what's trending on the internet today",
   "in_suggest": true,
   "suggest": {
@@ -24346,10 +24346,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -24401,11 +24397,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "biggest-memes-of-2026": {
-  "time": "2026-12-28T22:50:22+00:00",
+  "time": "2026-12-29T22:52:18+00:00",
   "query": "biggest memes of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24413,13 +24413,13 @@
     "biggest memes of 2026",
     "biggest memes of 2026 so far",
     "biggest memes of 2026 by month",
+    "biggest memes of 2026 reddit",
     "best memes of 2026",
     "best memes of 2026 so far",
     "best memes of 2026 reddit",
     "best memes of 2026 tiktok",
     "best memes of 2026 gif",
-    "best memes of 2026 india",
-    "best world cup games 2026"
+    "best memes of 2026 india"
    ],
    "what is biggest memes of 2026": [
     "what is the biggest meme of 2026",
@@ -24448,10 +24448,6 @@
   },
   "history": [
    [
-    "2026-12-15",
-    true
-   ],
-   [
     "2026-12-16",
     true
    ],
@@ -24502,11 +24498,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "new-slang-words-of-2026": {
-  "time": "2026-12-28T22:50:23+00:00",
+  "time": "2026-12-29T22:52:19+00:00",
   "query": "new slang words 2026",
   "in_suggest": true,
   "suggest": {
@@ -24541,10 +24541,6 @@
   },
   "history": [
    [
-    "2026-12-15",
-    true
-   ],
-   [
     "2026-12-16",
     true
    ],
@@ -24595,11 +24591,15 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "tiktok-trends-of-2026": {
-  "time": "2026-12-28T22:50:24+00:00",
+  "time": "2026-12-29T22:52:20+00:00",
   "query": "tiktok trends 2026",
   "in_suggest": true,
   "suggest": {
@@ -24627,17 +24627,13 @@
     "tiktok trends 2026 november",
     "tiktok trends 2026 dance",
     "tiktok trends 2026 - youtube",
-    "tiktok trends 2026 september",
     "tiktok trends 2026 philippines",
     "tiktok trends 2026 january",
-    "tiktok trends 2026 march"
+    "tiktok trends 2026 march",
+    "tiktok trends 2026 april"
    ]
   },
   "history": [
-   [
-    "2026-12-15",
-    true
-   ],
    [
     "2026-12-16",
     true
@@ -24688,6 +24684,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
