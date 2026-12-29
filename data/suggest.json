@@ -32986,7 +32986,7 @@
   ]
  },
  "what-is-the-k-on-trend": {
-  "time": "2026-12-28T10:51:52+00:00",
+  "time": "2026-12-29T10:53:39+00:00",
   "query": "what is the k-on trend",
   "in_suggest": true,
   "suggest": {
@@ -33023,6 +33023,10 @@
   "history": [
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
