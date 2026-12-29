@@ -33595,5 +33595,29 @@
     true
    ]
   ]
+ },
+ "what-is-the-blue-gigabart-meme": {
+  "time": "2026-12-29T18:53:00+00:00",
+  "query": "what is the blue gigabart meme",
+  "in_suggest": false,
+  "suggest": {
+   "blue gigabart meme": [
+    "blue giga bart meme",
+    "what does a blue heart meme mean",
+    "blue days meaning"
+   ],
+   "what is blue gigabart meme": [],
+   "what is the blue gigabart meme": [
+    "what is the blue giga bart meme",
+    "what does a blue heart meme mean",
+    "what is the blue meanie"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-29",
+    false
+   ]
+  ]
  }
 }
