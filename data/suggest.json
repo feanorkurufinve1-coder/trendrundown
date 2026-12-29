@@ -32825,7 +32825,7 @@
   ]
  },
  "how-to-do-the-purple-like-on-facebook": {
-  "time": "2026-12-28T02:52:21+00:00",
+  "time": "2026-12-29T03:01:57+00:00",
   "query": "how to do the purple like on facebook",
   "in_suggest": true,
   "suggest": {
@@ -32867,20 +32867,24 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "what-does-the-grapes-in-mouth-meme-mean": {
-  "time": "2026-12-28T02:52:23+00:00",
+  "time": "2026-12-29T03:01:59+00:00",
   "query": "what does the grapes in mouth meme mean",
   "in_suggest": true,
   "suggest": {
    "grapes in mouth meme": [
     "grapes in mouth meme",
     "grapes in mouth meme meaning",
-    "grapes in mouth meme explained",
-    "grapes in mouth meme ai",
     "grapes in mouth meme origin",
+    "grapes in mouth meme ai",
+    "grapes in mouth meme explained",
     "grapes in mouth meme guy",
     "47 grapes in mouth meme",
     "fitting grapes in mouth meme",
@@ -32910,13 +32914,17 @@
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    true
    ]
   ]
  },
  "what-is-the-viral-orchestra-game": {
-  "time": "2026-12-28T02:52:24+00:00",
+  "time": "2026-12-29T03:02:00+00:00",
   "query": "what is the viral orchestra game",
-  "in_suggest": true,
+  "in_suggest": false,
   "suggest": {
    "crash the cymbals at will": [
     "crash the cymbals at will",
@@ -32924,15 +32932,16 @@
    ],
    "what is crash the cymbals at will": [],
    "what is the viral orchestra game": [],
-   "viral orchestra game": [
-    "viral orchestra game",
-    "popular namco games"
-   ]
+   "viral orchestra game": []
   },
   "history": [
    [
     "2026-12-28",
     true
+   ],
+   [
+    "2026-12-29",
+    false
    ]
   ]
  },
