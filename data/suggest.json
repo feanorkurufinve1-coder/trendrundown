@@ -30511,7 +30511,7 @@
   ]
  },
  "what-is-the-human-printer-trend": {
-  "time": "2026-12-28T11:49:12+00:00",
+  "time": "2026-12-29T12:03:24+00:00",
   "query": "what is the human printer trend",
   "in_suggest": false,
   "suggest": {
@@ -30555,11 +30555,15 @@
    [
     "2026-12-28",
     false
+   ],
+   [
+    "2026-12-29",
+    false
    ]
   ]
  },
  "what-is-the-lalala-pipipi-trend": {
-  "time": "2026-12-28T11:49:14+00:00",
+  "time": "2026-12-29T12:03:25+00:00",
   "query": "what is the lalala pipipi trend",
   "in_suggest": true,
   "suggest": {
@@ -30604,6 +30608,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
