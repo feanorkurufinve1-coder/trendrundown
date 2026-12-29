@@ -2099,10 +2099,10 @@
 },
 "x/what-is-the-my-2026-exit-song-trend": {
 "file": "audio/x/what-is-the-my-2026-exit-song-trend.mp3",
-"hash": "c73724635ded",
-"made": "2026-12-24T16:54:02+00:00",
+"hash": "788f05984912",
+"made": "2026-12-29T10:54:36+00:00",
 "voice": "af_sarah",
-"sec": 220
+"sec": 264
 },
 "x/why-is-everyone-commenting-washington": {
 "file": "audio/x/why-is-everyone-commenting-washington.mp3",
@@ -2747,5 +2747,12 @@
 "made": "2026-12-29T10:48:22+00:00",
 "voice": "af_bella",
 "sec": 137
+},
+"x/what-is-the-gorilla-dance-trend": {
+"file": "audio/x/what-is-the-gorilla-dance-trend.mp3",
+"hash": "c5f02fb0537e",
+"made": "2026-12-29T10:53:07+00:00",
+"voice": "af_kore",
+"sec": 116
 }
 }
