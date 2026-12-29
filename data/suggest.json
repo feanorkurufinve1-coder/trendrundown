@@ -32673,7 +32673,7 @@
   ]
  },
  "what-is-the-jenny-dance": {
-  "time": "2026-12-28T13:05:15+00:00",
+  "time": "2026-12-29T13:16:55+00:00",
   "query": "what is the jenny dance",
   "in_suggest": true,
   "suggest": {
@@ -32702,6 +32702,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
