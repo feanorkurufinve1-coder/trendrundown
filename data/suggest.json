@@ -31897,7 +31897,7 @@
   ]
  },
  "what-is-the-under-arrest-dance": {
-  "time": "2026-12-28T03:02:02+00:00",
+  "time": "2026-12-29T03:34:24+00:00",
   "query": "what is the under arrest dance",
   "in_suggest": true,
   "suggest": {
@@ -31931,6 +31931,10 @@
    ],
    [
     "2026-12-28",
+    true
+   ],
+   [
+    "2026-12-29",
     true
    ]
   ]
