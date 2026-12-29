@@ -6058,7 +6058,8 @@ def build_archive(store):
 STATIC = {
     "about.html": ("About", f"<h1>About {SITE_NAME}</h1>"
         f"<p>{SITE_NAME} is a small independent website that explains the internet trends Americans are searching for right now: what a new slang word or meme means, where a viral story came from and why everyone is suddenly talking about it.</p>"
-        "<p>The internet moves fast. New memes, challenges, AI trends and slang appear every day, and it's easy to lose track of where they came from and what they mean. We cut through the noise with short, clear explanations.</p>"
+        "<p>The internet moves fast. New memes, challenges, AI trends and slang appear every day, and it's easy to lose track of where they came from and what they mean.</p>"
+        "<p><b>Keeping up shouldn't take hours of scrolling.</b> You don't have to jump between apps, videos and comment threads to figure out what everyone is talking about. We gather the trends in one place, sort out the confusing parts and explain each one in plain English: what it is, where it came from and why it's everywhere right now.</p>"
         "<h2>What we cover</h2>"
         "<p><b>TikTok and Reels trends.</b> Viral videos, songs, dances and challenges: what they are, where they started and how people take part.</p>"
         "<p><b>Memes and slang.</b> The origin, context and meaning of the phrases and jokes that fill your feed.</p>"

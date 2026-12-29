@@ -18,7 +18,7 @@
 
 ## 29.12.2026 — «О нас» дополнена, новые страницы «Правила редакции» и «Условия»
 
-Что: в About — раздел «What we cover»; новые editorial-policy.html и terms.html, ссылки на них внизу каждой страницы.
+Что: в About — раздел «What we cover» и абзац «Keeping up shouldn't take hours of scrolling» (не нужно искать по разным сайтам, мы собираем и объясняем); новые editorial-policy.html и terms.html, ссылки на них внизу каждой страницы.
 Зачем: владелец прислал текст 29.12: «возьми, чуть-чуть добавь». Слова о людях-редакторах не взяты: тексты готовятся с помощью ИИ, это сказано честно.
 Как проверить: https://trendrundown.com/editorial-policy и https://trendrundown.com/terms
 Откат: `git revert` коммита «Editorial policy and terms pages».
