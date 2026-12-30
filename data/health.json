@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-30T18:32:40+00:00",
+ "checked": "2026-12-30T18:43:25+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -967,6 +967,18 @@
    "lastCrawlTime": "2026-12-18T21:29:46Z",
    "googleCanonical": "https://trendrundown.com/x/what-is-the-2027-vision-board-trend",
    "userCanonical": "https://trendrundown.com/x/what-is-the-2027-vision-board-trend"
+  },
+  {
+   "url": "/x/what-is-the-2027-you-will-filter",
+   "at": "2026-12-30T18:43:25+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
   },
   {
    "url": "/x/what-is-the-abeto-christmas-tree",
@@ -2562,7 +2574,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 136,
+  "URL is unknown to Google": 137,
   "Crawled - currently not indexed": 35,
   "Discovered - currently not indexed": 37,
   "error": 1
