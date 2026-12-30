@@ -33035,7 +33035,7 @@
   ]
  },
  "what-is-the-2027-lake-trend": {
-  "time": "2026-12-29T11:31:59+00:00",
+  "time": "2026-12-30T11:32:24+00:00",
   "query": "what is the 2027 lake trend",
   "in_suggest": false,
   "suggest": {
@@ -33055,6 +33055,10 @@
    ],
    [
     "2026-12-29",
+    false
+   ],
+   [
+    "2026-12-30",
     false
    ]
   ]
