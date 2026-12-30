@@ -24967,7 +24967,7 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-29T17:03:45+00:00",
+  "time": "2026-12-30T17:03:54+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
@@ -24998,21 +24998,17 @@
    "greeter gilla": [
     "greeter gilla",
     "greeter gilla image",
+    "greeter gilla photo",
+    "greeter gilla sound",
     "greeter gilla ghost",
     "greeter gilla picture",
-    "greeter gilla photo",
-    "greeter gilla code",
+    "greeter gilla image girl",
     "greater village",
-    "greeter gilla sound",
-    "greeter gila codes",
-    "greeter gilla sound effect"
+    "greeter gilla code",
+    "greeter gila codes"
    ]
   },
   "history": [
-   [
-    "2026-12-16",
-    true
-   ],
    [
     "2026-12-17",
     true
@@ -25064,11 +25060,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-29T17:03:43+00:00",
+  "time": "2026-12-30T17:03:52+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25089,10 +25089,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    false
-   ],
-   [
     "2026-12-17",
     false
    ],
@@ -25143,11 +25139,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-29T17:03:44+00:00",
+  "time": "2026-12-30T17:03:53+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -25178,10 +25178,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    true
-   ],
-   [
     "2026-12-17",
     true
    ],
@@ -25231,6 +25227,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -25409,7 +25409,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-29T17:03:46+00:00",
+  "time": "2026-12-30T17:03:56+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": true,
   "suggest": {
@@ -25422,10 +25422,6 @@
    "what is the home alone ai trend": []
   },
   "history": [
-   [
-    "2026-12-16",
-    false
-   ],
    [
     "2026-12-17",
     true
@@ -25476,6 +25472,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
