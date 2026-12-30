@@ -34620,5 +34620,22 @@
     false
    ]
   ]
+ },
+ "what-is-the-not-right-now-honey-trend": {
+  "time": "2026-12-30T22:42:27+00:00",
+  "query": "what is the not right now honey trend",
+  "in_suggest": false,
+  "suggest": {
+   "the \"not right now, honey\" trend": [],
+   "what is the \"not right now, honey\" trend": [],
+   "what is the not right now honey trend": [],
+   "not right now honey trend": []
+  },
+  "history": [
+   [
+    "2026-12-30",
+    false
+   ]
+  ]
  }
 }
