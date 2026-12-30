@@ -33640,7 +33640,7 @@
   ]
  },
  "what-is-happening-on-may-26-2027": {
-  "time": "2026-12-29T14:16:58+00:00",
+  "time": "2026-12-30T14:17:59+00:00",
   "query": "what is happening on may 26 2027",
   "in_suggest": true,
   "suggest": {
@@ -33648,8 +33648,7 @@
    "what is may 26, 2027 social media rule": [],
    "what is happening on may 26 2027": [
     "what is happening on may 26 2027",
-    "what will happen on may 26 2027",
-    "what is may 26 2027"
+    "what will happen on may 26 2027"
    ],
    "happening may 26 2027": [
     "whats happening may 26 2027"
@@ -33663,11 +33662,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-new-year-same-me-cat-meme": {
-  "time": "2026-12-29T14:16:59+00:00",
+  "time": "2026-12-30T14:18:00+00:00",
   "query": "what is the new year same me cat meme",
   "in_suggest": false,
   "suggest": {
@@ -33688,11 +33691,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-is-the-woo-doo-song-on-tiktok": {
-  "time": "2026-12-29T14:17:01+00:00",
+  "time": "2026-12-30T14:18:02+00:00",
   "query": "what is the woo doo song on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -33714,6 +33721,10 @@
    ],
    [
     "2026-12-29",
+    false
+   ],
+   [
+    "2026-12-30",
     false
    ]
   ]
