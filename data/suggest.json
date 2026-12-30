@@ -32643,14 +32643,16 @@
   ]
  },
  "what-is-the-goku-saves-ai-trend": {
-  "time": "2026-12-29T23:18:41+00:00",
+  "time": "2026-12-30T23:34:11+00:00",
   "query": "what is the goku saves trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "goku saves ai trend": [],
    "what is goku saves ai trend": [],
    "what is the goku saves trend": [],
-   "goku saves trend": []
+   "goku saves trend": [
+    "goku saves trend"
+   ]
   },
   "history": [
    [
@@ -32672,6 +32674,10 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
@@ -33560,21 +33566,21 @@
   ]
  },
  "what-is-the-one-in-a-krillion": {
-  "time": "2026-12-29T23:18:43+00:00",
+  "time": "2026-12-30T23:34:12+00:00",
   "query": "what is the one in a krillion",
   "in_suggest": true,
   "suggest": {
    "one in a krillion": [
     "one in a krillion",
-    "one in a krillion game",
     "one in a krillion answers today",
+    "one in a krillion game",
     "one in a krillion unlimited",
     "one in a krillion today",
     "one in a krillion answers",
     "one in a krillion io",
     "one in a krillion minecraft",
-    "one in a krillion football",
-    "one in a krillion movie"
+    "one in a krillion movie",
+    "one in a krillion noodle dish"
    ],
    "what is one in a krillion": [
     "what is one in a krillion",
@@ -33602,13 +33608,13 @@
     "one krillion",
     "one krillion game",
     "one krillion io",
-    "one krillion answers",
     "one krillion daily",
     "one krillion today",
     "one krillion endless",
     "one trillion dollars",
-    "one krillion infinite",
-    "one krillion minecraft"
+    "one krillion number",
+    "one krillion movie",
+    "one krillion infinite"
    ]
   },
   "history": [
@@ -33622,6 +33628,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
