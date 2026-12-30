@@ -33472,7 +33472,7 @@
   ]
  },
  "what-is-the-k-on-trend": {
-  "time": "2026-12-29T10:53:39+00:00",
+  "time": "2026-12-30T11:02:38+00:00",
   "query": "what is the k-on trend",
   "in_suggest": true,
   "suggest": {
@@ -33494,7 +33494,8 @@
     "what are those trend"
    ],
    "k-on trend": [
-    "k on trend",
+    "k-on trend",
+    "k-on trend ai",
     "k drama on trending",
     "k trendy",
     "k trendz",
@@ -33502,8 +33503,7 @@
     "k trendz surat",
     "k trending name girl",
     "k trend shop",
-    "k bind sachet",
-    "k trending name boy"
+    "k bind sachet"
    ]
   },
   "history": [
@@ -33514,11 +33514,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-migos-dance-trend": {
-  "time": "2026-12-29T10:57:43+00:00",
+  "time": "2026-12-30T11:02:40+00:00",
   "query": "what is the migos dance trend",
   "in_suggest": true,
   "suggest": {
@@ -33539,6 +33543,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
