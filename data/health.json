@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-30T15:45:41+00:00",
+ "checked": "2026-12-30T16:02:41+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -502,9 +502,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-songs-right-now",
-   "at": "2026-12-30T09:48:50+00:00",
+   "at": "2026-12-30T16:02:28+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -514,9 +514,9 @@
   },
   {
    "url": "/x/trending-tiktok-dances-right-now",
-   "at": "2026-12-30T09:49:03+00:00",
+   "at": "2026-12-30T16:02:41+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1054,7 +1054,7 @@
   },
   {
    "url": "/x/what-is-the-born-from-culture-trend",
-   "at": "2026-12-30T09:48:25+00:00",
+   "at": "2026-12-30T16:02:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1126,7 +1126,7 @@
   },
   {
    "url": "/x/what-is-the-dont-ever-tell-her-shes-too-large-meme",
-   "at": "2026-12-30T09:48:38+00:00",
+   "at": "2026-12-30T16:02:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1150,7 +1150,7 @@
   },
   {
    "url": "/x/what-is-the-doom-demands-a-banana-split-meme",
-   "at": "2026-12-30T09:48:57+00:00",
+   "at": "2026-12-30T16:02:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1222,7 +1222,7 @@
   },
   {
    "url": "/x/what-is-the-eye-trend-on-tiktok",
-   "at": "2026-12-30T09:48:19+00:00",
+   "at": "2026-12-30T16:01:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1330,7 +1330,7 @@
   },
   {
    "url": "/x/what-is-the-greeter-in-gilla",
-   "at": "2026-12-30T09:48:31+00:00",
+   "at": "2026-12-30T16:02:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1966,7 +1966,7 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2026-12-30T09:48:44+00:00",
+   "at": "2026-12-30T16:02:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2550,9 +2550,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 139,
+  "URL is unknown to Google": 137,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 33,
+  "Discovered - currently not indexed": 35,
   "error": 1
  }
 }
