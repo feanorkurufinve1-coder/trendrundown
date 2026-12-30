@@ -1,38 +1,7 @@
 {
- "made": "2026-12-29T22:02:59+00:00",
+ "made": "2026-12-30T10:05:03+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-29",
-   "show": "Quitters",
-   "season": 1,
-   "new_series": true,
-   "type": "Scripted",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "network": "Angel Studios",
-   "premiered": "2026-12-29",
-   "summary": "In an addiction recovery center, a soccer mom learns to come to terms with her opioid addiction through the help of an eclectic group of patients and counselors.",
-   "url": "https://www.tvmaze.com/shows/96460/quitters",
-   "official": null
-  },
-  {
-   "date": "2026-12-29",
-   "show": "Fixer to Fabulous",
-   "season": 8,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "DIY"
-   ],
-   "network": "HGTV",
-   "premiered": "2019-10-22",
-   "summary": "Dave and Jenny Marrs embrace small-town America by renovating classic homes in and around their hometown of Bentonville, Arkansas. This resourceful and creative couple transforms historic houses in desperate need of an update and turns them into charming forever homes.",
-   "url": "https://www.tvmaze.com/shows/44656/fixer-to-fabulous",
-   "official": "https://www.hgtv.com/shows/fixer-to-fabulous"
-  },
   {
    "date": "2026-12-30",
    "show": "Wife Swap: The Real Housewives Edition",
@@ -1041,6 +1010,79 @@
    "summary": "Since the premiere of his groundbreaking series African American Lives through the first season of Finding Your Roots, noted Harvard scholar Henry Louis Gates, Jr. has been helping people discover long-lost relatives hidden for generations within the branches of their family trees. Professor Gates utilizes a team of genealogists to reconstruct the paper trail left behind by our ancestors and the w",
    "url": "https://www.tvmaze.com/shows/3211/finding-your-roots-with-henry-louis-gates-jr",
    "official": "https://www.pbs.org/show/finding-your-roots/"
+  },
+  {
+   "date": "2027-01-13",
+   "show": "Transparent Earth",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [],
+   "network": "PBS",
+   "premiered": "2027-01-13",
+   "summary": "Filmed throughout the world, from Iceland to Tokyo, the Alps to the Sahara, Belize to Morocco, and across the Americas, Transparent Earth reveals that beneath our feet lies a hidden history shaped by 4.5 billion years of geological and climatic upheaval. Archaeologists, paleontologists, and geologists take viewers into the field to uncover evidence of the extraordinary chain reactions set in motio",
+   "url": "https://www.tvmaze.com/shows/96438/transparent-earth",
+   "official": null
+  },
+  {
+   "date": "2027-01-13",
+   "show": "Criminal",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "network": "Prime Video",
+   "premiered": "2027-01-13",
+   "summary": "Based on the multi-Eisner Award-winning graphic novel series created by Ed Brubaker and Sean Phillips, Criminal tells the interweaving saga of several generations of families tied together by the crimes and murders of the past.",
+   "url": "https://www.tvmaze.com/shows/73877/criminal",
+   "official": null
+  },
+  {
+   "date": "2027-01-13",
+   "show": "Fallout Shelter: The Experiment",
+   "season": 1,
+   "new_series": true,
+   "type": "Reality",
+   "genres": [
+    "Sports"
+   ],
+   "network": "Prime Video",
+   "premiered": "2027-01-13",
+   "summary": "From the epic world of the smash hit drama series and one of the most celebrated video game franchises of all time, Fallout Shelter: The Experiment is a new reality competition series that invites everyday participants to test their aptitude for the apocalypse in Vault-Tec's state-of-the-art bomb-proof vault shelters. They will go head-to-head in a series of high-octane drills, psychological dilem",
+   "url": "https://www.tvmaze.com/shows/96435/fallout-shelter-the-experiment",
+   "official": null
+  },
+  {
+   "date": "2027-01-13",
+   "show": "The Spot",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [],
+   "network": "Hulu",
+   "premiered": "2027-01-13",
+   "summary": "The Spot centers on a successful surgeon and her schoolteacher husband starting to suspect she may be responsible for a child's hit-and-run death. Their quest for truth only spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.",
+   "url": "https://www.tvmaze.com/shows/79197/the-spot",
+   "official": null
+  },
+  {
+   "date": "2027-01-13",
+   "show": "Your Friendly Neighborhood Spider-Man",
+   "season": 2,
+   "new_series": false,
+   "type": "Animation",
+   "genres": [
+    "Action",
+    "Science-Fiction"
+   ],
+   "network": "Disney+",
+   "premiered": "2025-01-29",
+   "summary": "Your Friendly Neighborhood Spider-Man is an animated series that follows Peter Parker on his way to becoming a hero, with a journey unlike we've ever seen and a style that celebrates the character's early comic book roots.",
+   "url": "https://www.tvmaze.com/shows/58952/your-friendly-neighborhood-spider-man",
+   "official": "https://disneyplus.com/en-gb/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO"
   }
  ]
 }
