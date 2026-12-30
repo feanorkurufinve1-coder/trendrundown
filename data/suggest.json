@@ -27924,7 +27924,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-29T15:31:54+00:00",
+  "time": "2026-12-30T15:45:42+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -27945,10 +27945,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    false
-   ],
-   [
     "2026-12-17",
     false
    ],
@@ -27999,11 +27995,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-29T15:32:05+00:00",
+  "time": "2026-12-30T15:45:53+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
@@ -28016,10 +28016,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    false
-   ],
-   [
     "2026-12-17",
     false
    ],
@@ -28070,11 +28066,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-29T15:32:12+00:00",
+  "time": "2026-12-30T15:46:01+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -28084,10 +28084,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    false
-   ],
-   [
     "2026-12-17",
     false
    ],
@@ -28137,6 +28133,10 @@
    ],
    [
     "2026-12-29",
+    false
+   ],
+   [
+    "2026-12-30",
     false
    ]
   ]
@@ -28743,7 +28743,7 @@
   ]
  },
  "what-does-24-25-26-mean": {
-  "time": "2026-12-29T15:31:59+00:00",
+  "time": "2026-12-30T15:45:48+00:00",
   "query": "what does 24/25/26 mean",
   "in_suggest": true,
   "suggest": {
@@ -28751,33 +28751,35 @@
     "= 0.0369230769",
     "24/25/26",
     "24/25/26 date",
-    "24/25/26/27",
+    "24/25/26 meaning",
     "24/25/26 christmas",
+    "24/25/26/27",
     "24/25/26 christmas meaning",
-    "24/25/26 first time in history",
-    "24/25/26 christmas eve meaning",
-    "24/25/26 date meaning",
     "24/25/26 this year",
-    "24/25/26 meaning"
+    "24/25/26 meme",
+    "24/25/26 first time in history",
+    "24/25/26 christmas eve meaning"
    ],
    "what is 24/25/26": [
     "= 0.0369230769",
     "what is 24/25/26",
     "what is 24/25/26 mean",
+    "what is 24/25/26 christmas eve",
     "what is 24/25/26 calendar",
-    "what is 24/25/26 this year"
+    "what is 24/25/26 this year",
+    "what is 24/25/26 date"
    ],
    "what does 24/25/26 mean": [
     "what does 24/25/26 mean",
     "what does 24/25/26 mean this year",
+    "what does 24/25/26 mean for christmas eve",
     "what does 24 25 26 mean",
     "what does christmas 24/25/26 mean",
     "what does 24 25 26 mean this year",
     "what does 24 25 26 mean for christmas eve",
     "what does luke 24 25 26 mean",
     "what does matthew 25 24 26 mean",
-    "what does the date 24/25/26 mean",
-    "what is 24 25 26 mean"
+    "what does the date 24/25/26 mean"
    ]
   },
   "history": [
@@ -28832,17 +28834,22 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-jingle-bell-brazil-dance": {
-  "time": "2026-12-29T15:32:07+00:00",
+  "time": "2026-12-30T15:45:56+00:00",
   "query": "what is the jingle bell brazil dance",
   "in_suggest": true,
   "suggest": {
    "jingle bell brazil dance": [
     "jingle bell brazil dance",
     "jingle bell rock brazil dance",
+    "jingle bell x brazilian dance",
     "jingle bells brazilian christmas dance"
    ],
    "what is jingle bell brazil dance": [
@@ -28907,15 +28914,22 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-rainbow-breath-trend": {
-  "time": "2026-12-29T15:32:09+00:00",
+  "time": "2026-12-30T15:45:58+00:00",
   "query": "what is the rainbow breath trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "rainbow breath trend": [],
+   "rainbow breath trend": [
+    "rainbow breath trend",
+    "what is a rainbow breath"
+   ],
    "what is rainbow breath trend": [],
    "what is the rainbow breath trend": []
   },
@@ -28971,6 +28985,10 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
@@ -29372,7 +29390,7 @@
   ]
  },
  "what-does-cochita-consentida-mean": {
-  "time": "2026-12-29T15:32:01+00:00",
+  "time": "2026-12-30T15:45:49+00:00",
   "query": "what does cochita consentida mean",
   "in_suggest": false,
   "suggest": {
@@ -29396,11 +29414,11 @@
     "cochita consentida meaning",
     "conchita consentida lyrics english",
     "cochita consentida lyrics english",
-    "cochita consentida",
     "conchita consentida meaning",
     "cochita consentida cancion",
     "conchita consentida nico salas letra",
-    "istihkam okulu nedir"
+    "istihkam okulu nedir",
+    "pagé ou pajé"
    ]
   },
   "history": [
@@ -29451,11 +29469,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-is-the-copy-the-monkey-challenge": {
-  "time": "2026-12-29T15:32:04+00:00",
+  "time": "2026-12-30T15:45:52+00:00",
   "query": "what is the copy the monkey challenge",
   "in_suggest": true,
   "suggest": {
@@ -29521,11 +29543,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "why-are-people-refunding-doomsday-tickets": {
-  "time": "2026-12-29T15:32:15+00:00",
+  "time": "2026-12-30T15:46:04+00:00",
   "query": "why are people refunding doomsday tickets",
   "in_suggest": true,
   "suggest": {
@@ -29538,7 +29564,7 @@
     "why are disney tickets non refundable"
    ],
    "people refunding doomsday tickets": [
-    "are people refunding doomsday tickets",
+    "people refunding doomsday tickets",
     "are nhl tickets refundable",
     "can you get a refund on walt disney world tickets"
    ]
@@ -29590,6 +29616,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -30440,7 +30470,7 @@
   ]
  },
  "what-is-the-i-havent-done-much-this-year-trend": {
-  "time": "2026-12-29T15:32:06+00:00",
+  "time": "2026-12-30T15:45:55+00:00",
   "query": "what is the i haven't done much this year trend",
   "in_suggest": true,
   "suggest": {
@@ -30504,11 +30534,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-viral-bbc-interview": {
-  "time": "2026-12-29T15:32:13+00:00",
+  "time": "2026-12-30T15:46:02+00:00",
   "query": "what is the viral bbc interview",
   "in_suggest": true,
   "suggest": {
@@ -30517,8 +30551,9 @@
    "what is the viral bbc interview": [],
    "viral bbc interview": [
     "viral bbc interview",
+    "viral bbc interview 1971",
+    "viral bbc interview girls",
     "viral bbc cricket interview",
-    "viral 1971 bbc interview",
     "dad in viral bbc interview speaks out",
     "kids from viral bbc interview",
     "bbc interview process",
@@ -30568,6 +30603,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -30868,7 +30907,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-20": {
-  "time": "2026-12-29T15:31:56+00:00",
+  "time": "2026-12-30T15:45:44+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -30927,11 +30966,15 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "is-the-talking-john-dog-meme-real": {
-  "time": "2026-12-29T15:31:58+00:00",
+  "time": "2026-12-30T15:45:47+00:00",
   "query": "is the talking john dog meme real",
   "in_suggest": true,
   "suggest": {
@@ -30939,6 +30982,7 @@
     "talking john dog meme",
     "talking john dog meme explained",
     "talking john dog virus meme",
+    "talking john dog app meme",
     "is the talking john dog meme real",
     "talking john dog know your meme",
     "how do dogs say human meme"
@@ -30996,11 +31040,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-recorder-in-the-corner-trend": {
-  "time": "2026-12-29T15:32:11+00:00",
+  "time": "2026-12-30T15:46:00+00:00",
   "query": "what is the recorder in the corner trend",
   "in_suggest": false,
   "suggest": {
@@ -31048,6 +31096,10 @@
    ],
    [
     "2026-12-29",
+    false
+   ],
+   [
+    "2026-12-30",
     false
    ]
   ]
@@ -31326,45 +31378,44 @@
   ]
  },
  "what-is-the-lollipop-ghost-in-gilla": {
-  "time": "2026-12-29T15:32:08+00:00",
+  "time": "2026-12-30T15:45:57+00:00",
   "query": "what is the lollipop ghost in gilla",
   "in_suggest": true,
   "suggest": {
    "the lollipop ghost in gilla": [
     "the lollipop ghost in gilla",
     "is the lollipop ghost in villa real",
-    "is the lollipop ghost in villa vr real",
+    "is the lollipop ghost in villa vs real",
     "is the lollipop ghost in gilla actually real",
+    "is the lollipop ghost in villa fake",
     "what does the lollipop ghost do in villa",
     "what does the lollipop ghost look like in villa",
     "what is the lollipop ghost in gilla vr",
     "is the lollipop ghost real in gilla",
-    "how to get the lollipop ghost in gilla",
-    "does the lollipop ghost exist in gila"
+    "how to find lollipop ghost in villa"
    ],
    "what is the lollipop ghost in gilla": [
     "what is the lollipop ghost in gilla",
+    "what is the lollipop ghost in gila",
     "what is the lollipop ghost in gilla vr",
     "what does the lollipop ghost do in villa",
     "what does the lollipop ghost look like in villa",
     "is the lollipop ghost in villa real",
-    "is the lollipop ghost in villa vr real",
+    "is the lollipop ghost in villa vs real",
     "is the lollipop ghost in gilla actually real",
-    "what does the lollipop ghost do in gilla",
-    "how to make halloween ghost lollipops",
-    "who are the ghosts in ghosts"
+    "is the lollipop ghost in villa fake",
+    "what does the lollipop ghost do in villa vr"
    ],
    "lollipop ghost gilla": [
     "lollipop ghost girl",
-    "lollipop ghost girl code",
-    "lollipop ghost gilla vr",
-    "lollipop ghost villa codes",
+    "lollipop ghost villa code",
+    "lollipop ghost girl picture",
+    "lollipop ghost gilla song",
+    "lollipop ghost gila codes",
     "lollipop ghost girl image",
     "lollipop ghost girl explained",
-    "lollipop gilla ghost song",
     "what is the lollipop ghost in gilla",
-    "is the lollipop ghost in villa real",
-    "ghost lollipops diy"
+    "is the lollipop ghost in villa real"
    ]
   },
   "history": [
@@ -31398,6 +31449,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -31517,7 +31572,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-23": {
-  "time": "2026-12-29T15:31:57+00:00",
+  "time": "2026-12-30T15:45:45+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -31564,19 +31619,27 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-is-the-abeto-christmas-tree": {
-  "time": "2026-12-29T15:32:02+00:00",
+  "time": "2026-12-30T15:45:51+00:00",
   "query": "what is the abeto christmas tree",
   "in_suggest": true,
   "suggest": {
-   "abeto virtual christmas tree": [],
+   "abeto virtual christmas tree": [
+    "abeto virtual christmas tree"
+   ],
    "what is abeto virtual christmas tree": [],
    "what is the abeto christmas tree": [
     "what is the abeto christmas tree",
     "what is the abeto christmas tree app",
+    "what is the abeto christmas tree thing",
+    "what is the abeto christmas tree trend",
     "abeto christmas tree' website",
     "what does it mean to christmas tree a test",
     "what does the christmas tree symbol mean",
@@ -31584,16 +31647,16 @@
     "what does the christmas tree stand for"
    ],
    "abeto christmas tree": [
-    "abeto christmas tree",
-    "abeto christmas tree instagram",
-    "abeto christmas tree message",
-    "abeto christmas tree website",
-    "abeto christmas tree gifts",
-    "abeto christmas tree what to write",
-    "abeto christmas tree code",
     "abeto christmas tree app",
+    "abeto christmas tree",
     "abeto christmas tree link",
-    "abeto christmas tree message ideas"
+    "abeto christmas tree instagram",
+    "abeto christmas tree gifts",
+    "abeto christmas tree messages",
+    "abeto christmas tree leave a gift",
+    "abeto christmas tree ai",
+    "abeto christmas tree purpose",
+    "abeto christmas tree website"
    ]
   },
   "history": [
@@ -31624,25 +31687,29 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "why-are-people-saying-merry-chrysler": {
-  "time": "2026-12-29T15:32:16+00:00",
+  "time": "2026-12-30T15:46:05+00:00",
   "query": "why are people saying merry chrysler",
   "in_suggest": true,
   "suggest": {
    "merry chrysler": [
     "merry chrysler",
     "merry chrysler meme",
+    "merry chrysler meaning",
     "merry chrysler girl",
     "merry chrysler vine",
     "merry chrysler gif",
-    "merry chrysler meaning",
     "merry chrysler video",
-    "merry chrysler shirt",
-    "merry chrysler sweater",
-    "merry chrysler happy honda days"
+    "merry chrysler and happy honda days",
+    "merry chrysler movie",
+    "merry chrysler shirt"
    ],
    "what is merry chrysler": [
     "what is merry chrysler from",
@@ -31659,11 +31726,13 @@
    "why are people saying merry chrysler": [
     "why are people saying merry chrysler",
     "why do people say happy chrysler",
-    "why do people keep saying merry chrysler"
+    "why do people keep saying merry chrysler",
+    "where did the saying merry chrysler come from"
    ],
    "people saying merry chrysler": [
     "why people say merry chrysler",
-    "why do people keep saying merry chrysler"
+    "why do people keep saying merry chrysler",
+    "where did the saying merry chrysler come from"
    ]
   },
   "history": [
@@ -31693,6 +31762,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
