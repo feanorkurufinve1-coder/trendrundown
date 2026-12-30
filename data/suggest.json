@@ -33744,7 +33744,7 @@
   ]
  },
  "what-is-the-gorilla-dance-trend": {
-  "time": "2026-12-29T10:46:42+00:00",
+  "time": "2026-12-30T10:50:25+00:00",
   "query": "what is the gorilla dance trend",
   "in_suggest": true,
   "suggest": {
@@ -33761,6 +33761,10 @@
   "history": [
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
