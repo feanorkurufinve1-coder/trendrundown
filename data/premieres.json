@@ -1,7 +1,22 @@
 {
- "made": "2026-12-30T10:05:03+00:00",
+ "made": "2026-12-30T22:18:37+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
+  {
+   "date": "2026-12-30",
+   "show": "NFL Pro Bowl Selection Show",
+   "season": 1,
+   "new_series": true,
+   "type": "Award Show",
+   "genres": [
+    "Sports"
+   ],
+   "network": "ABC",
+   "premiered": "2026-12-30",
+   "summary": "The NFL Pro Bowl Selection Show is the centerpiece of a new approach to the Pro Bowl that began December 30, 2026. The honor itself takes center stage, with a class of 88 players and no alternate selections. Rosters are determined through equally weighted voting among players, coaches and fans. ",
+   "url": "https://www.tvmaze.com/shows/96827/nfl-pro-bowl-selection-show",
+   "official": null
+  },
   {
    "date": "2026-12-30",
    "show": "Wife Swap: The Real Housewives Edition",
@@ -995,6 +1010,21 @@
    "summary": "Antiques Roadshow turns 20! PBS' most-watched ongoing series celebrates 20 seasons with a new look, new hidden treasures and more appraisals than ever. Tune in to discover finds from Spokane, Washington; Tucson, Arizona; Little Rock, Arkansas; Charleston, South Carolina; Cleveland, Ohio; and Omaha, Nebraska. - Mondays, beginning January 4, 8:00-9:00 p.m. ET.",
    "url": "https://www.tvmaze.com/shows/2457/antiques-roadshow",
    "official": "http://www.pbs.org/wgbh/roadshow/"
+  },
+  {
+   "date": "2027-01-11",
+   "show": "Contraband: Seized at the Border",
+   "season": 10,
+   "new_series": false,
+   "type": "Reality",
+   "genres": [
+    "Crime"
+   ],
+   "network": "Discovery",
+   "premiered": "2023-05-23",
+   "summary": "The border between the USA and Mexico is the busiest in the world. This series follows the work of America's Customs and Border Protection agency, whose job is to defend the border and stop terrorists, drugs and illegal weapons from entering the country.",
+   "url": "https://www.tvmaze.com/shows/69072/contraband-seized-at-the-border",
+   "official": "https://play.discovery.com/show/e45052fe-b11f-48ff-9517-a40e4f244009"
   },
   {
    "date": "2027-01-12",
