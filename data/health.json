@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-30T07:02:03+00:00",
+ "checked": "2026-12-30T07:32:40+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-30T01:17:31+00:00",
+   "at": "2026-12-30T07:32:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -485,13 +485,13 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-30T01:17:37+00:00",
+   "at": "2026-12-30T07:32:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "lastCrawlTime": "2026-12-28T08:31:57Z",
+   "lastCrawlTime": "2026-12-30T01:51:42Z",
    "googleCanonical": "https://trendrundown.com/x/trending-instagram-reels-right-now",
    "userCanonical": "https://trendrundown.com/x/trending-instagram-reels-right-now"
   },
@@ -545,7 +545,7 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-30T01:17:12+00:00",
+   "at": "2026-12-30T07:32:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -557,7 +557,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-30T01:17:43+00:00",
+   "at": "2026-12-30T07:32:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1037,7 +1037,7 @@
   },
   {
    "url": "/x/what-is-the-camden-bop-dance",
-   "at": "2026-12-30T01:17:18+00:00",
+   "at": "2026-12-30T07:32:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1997,7 +1997,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-30T01:17:50+00:00",
+   "at": "2026-12-30T07:32:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2189,7 +2189,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-30T01:17:25+00:00",
+   "at": "2026-12-30T07:32:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
