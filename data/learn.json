@@ -1,6 +1,6 @@
 {
- "made": "2026-12-30T14:13:26+00:00",
- "pages": 429,
+ "made": "2026-12-30T14:15:26+00:00",
+ "pages": 430,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 218,
+    "pages": 219,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 142,
+    "pages": 143,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 287,
+    "pages": 288,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 429,
+    "pages": 430,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -2595,7 +2595,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 67,
-   "age_days": 55.5,
+   "age_days": 55.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3975,7 +3975,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 64,
-   "age_days": 51.5,
+   "age_days": 51.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5415,7 +5415,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 59,
-   "age_days": 20.1,
+   "age_days": 20.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5911,6 +5911,21 @@
    "q_word": "what",
    "title_len": 63,
    "age_days": 6.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-travel-wrapped-trend",
+   "title": "What is the Travel Wrapped trend? Your 2026 trips on a 3D globe",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 63,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
