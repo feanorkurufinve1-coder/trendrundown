@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-30T13:47:36+00:00",
+ "checked": "2026-12-30T14:08:52+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -149,7 +149,7 @@
   },
   {
    "url": "/x/biggest-memes-of-2026",
-   "at": "2026-12-30T08:02:07+00:00",
+   "at": "2026-12-30T14:07:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -233,7 +233,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-02",
-   "at": "2026-12-30T08:03:16+00:00",
+   "at": "2026-12-30T14:08:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -430,7 +430,7 @@
   },
   {
    "url": "/x/new-slang-words-of-2026",
-   "at": "2026-12-30T08:02:26+00:00",
+   "at": "2026-12-30T14:07:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -466,7 +466,7 @@
   },
   {
    "url": "/x/tiktok-trends-of-2026",
-   "at": "2026-12-30T08:02:32+00:00",
+   "at": "2026-12-30T14:08:00+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -694,7 +694,7 @@
   },
   {
    "url": "/x/what-does-my-kid-mean-slang-guide",
-   "at": "2026-12-30T08:03:10+00:00",
+   "at": "2026-12-30T14:08:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -850,7 +850,7 @@
   },
   {
    "url": "/x/what-is-the-2011-jupiter-incident",
-   "at": "2026-12-30T08:03:04+00:00",
+   "at": "2026-12-30T14:08:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1246,7 +1246,7 @@
   },
   {
    "url": "/x/what-is-the-goku-saves-ai-trend",
-   "at": "2026-12-30T08:02:01+00:00",
+   "at": "2026-12-30T14:07:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1377,6 +1377,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-i-hate-chess-meme",
+   "at": "2026-12-30T14:07:15+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-i-havent-done-much-this-year-trend",
    "at": "2026-12-30T11:02:37+00:00",
    "verdict": "NEUTRAL",
@@ -1414,7 +1426,7 @@
   },
   {
    "url": "/x/what-is-the-jason-two-apples-meme",
-   "at": "2026-12-30T08:03:22+00:00",
+   "at": "2026-12-30T14:08:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1509,6 +1521,18 @@
    "userCanonical": "https://trendrundown.com/x/what-is-the-lalala-pipipi-trend"
   },
   {
+   "url": "/x/what-is-the-last-elevator-game",
+   "at": "2026-12-30T14:07:22+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-leaving-my-old-self-in-2026-trend",
    "at": "2026-12-30T13:32:51+00:00",
    "verdict": "NEUTRAL",
@@ -1534,7 +1558,7 @@
   },
   {
    "url": "/x/what-is-the-lollipop-ghost-in-gilla",
-   "at": "2026-12-30T08:02:20+00:00",
+   "at": "2026-12-30T14:07:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1546,7 +1570,7 @@
   },
   {
    "url": "/x/what-is-the-losing-our-baby-faces-together-trend",
-   "at": "2026-12-30T08:02:45+00:00",
+   "at": "2026-12-30T14:08:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1558,7 +1582,7 @@
   },
   {
    "url": "/x/what-is-the-me-no-fat-me-fluffy-cat-sound",
-   "at": "2026-12-30T08:02:14+00:00",
+   "at": "2026-12-30T14:07:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1966,7 +1990,7 @@
   },
   {
    "url": "/x/what-is-the-word-of-the-year-2026",
-   "at": "2026-12-30T08:02:38+00:00",
+   "at": "2026-12-30T14:08:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2326,7 +2350,7 @@
   },
   {
    "url": "/x/why-are-people-saying-there-will-be-no-christmas-in-2026",
-   "at": "2026-12-30T08:02:51+00:00",
+   "at": "2026-12-30T14:08:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2470,7 +2494,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-buckets",
-   "at": "2026-12-30T08:02:57+00:00",
+   "at": "2026-12-30T14:08:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2514,7 +2538,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 134,
+  "URL is unknown to Google": 136,
   "Crawled - currently not indexed": 35,
   "Discovered - currently not indexed": 35,
   "error": 1
