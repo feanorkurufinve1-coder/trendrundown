@@ -33581,11 +33581,14 @@
   ]
  },
  "what-is-the-twin-nem-dance": {
-  "time": "2026-12-29T13:03:25+00:00",
+  "time": "2026-12-30T13:04:12+00:00",
   "query": "what is the twin nem dance",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
-   "twin nem dance": [],
+   "twin nem dance": [
+    "twin nem dance",
+    "twin nem lyrics"
+   ],
    "what is twin nem dance": [],
    "what is the twin nem dance": []
   },
@@ -33597,6 +33600,10 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
