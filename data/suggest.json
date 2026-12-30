@@ -25481,7 +25481,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-29T16:19:08+00:00",
+  "time": "2026-12-30T16:22:37+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25501,10 +25501,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-16",
-    false
-   ],
    [
     "2026-12-17",
     false
@@ -25556,37 +25552,41 @@
    [
     "2026-12-29",
     false
+   ],
+   [
+    "2026-12-30",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-29T16:19:11+00:00",
+  "time": "2026-12-30T16:22:40+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
-    "merchant roots",
     "merchant marine",
-    "merchandise",
-    "merch",
-    "merchant and mills",
     "merchant",
-    "merchant of venice",
-    "merchants saloon",
-    "merchant roots sf",
-    "merchandiser jobs"
+    "merchants bank",
+    "merchandise",
+    "merchant seaman",
+    "merch",
+    "merchants walk",
+    "merchandiser jobs",
+    "merchant marine academy",
+    "merchant of venice"
    ],
    "what is merch": [
     "what is merchandising",
     "what is merchant marine",
     "what is merch",
     "what is merchant services",
-    "what is merchant",
     "what is merchants favor in wow forever",
+    "what is merchant",
     "what is merchandising experience",
-    "what is merchant silicon",
     "what is merchant banking",
-    "what is merchant mariner credentialing"
+    "what is merchant mariner credentialing",
+    "what is merchandise associate"
    ],
    "what does merch mean in slang": [
     "what does merch mean in slang",
@@ -25615,10 +25615,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    true
-   ],
-   [
     "2026-12-17",
     true
    ],
@@ -25668,6 +25664,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -25772,7 +25772,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-29T16:19:14+00:00",
+  "time": "2026-12-30T16:22:42+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": true,
   "suggest": {
@@ -25783,10 +25783,10 @@
     "panem today panem tomorrow panem forever meme",
     "panem today panem tomorrow panem forever reference",
     "panem today panem tomorrow panem forever scene",
-    "panem today panem tomorrow panem forever origin",
     "panem today panem tomorrow panem forever katniss",
-    "panem today panem tomorrow panem forever tiktok",
-    "panem today panem tomorrow panem forever segregation"
+    "panem today panem tomorrow panem forever origin",
+    "panem today panem tomorrow panem forever clip",
+    "panem today panem tomorrow panem forever tiktok"
    ],
    "what is panem today, panem tomorrow, panem forever": [
     "what is panem today panem tomorrow panem forever",
@@ -25811,10 +25811,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-16",
-    false
-   ],
    [
     "2026-12-17",
     false
@@ -25866,11 +25862,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-29T16:19:16+00:00",
+  "time": "2026-12-30T16:22:44+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25898,10 +25898,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    true
-   ],
-   [
     "2026-12-17",
     true
    ],
@@ -25951,6 +25947,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
@@ -26385,7 +26385,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-29T16:19:10+00:00",
+  "time": "2026-12-30T16:22:38+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26395,6 +26395,7 @@
     "is the grinch its name species or job",
     "does the grinch have a first name",
     "is the grinch an animal or human",
+    "names in grinch",
     "does the grinch's dog have a name"
    ],
    "what is is the grinch his name, species or job?": [
@@ -26408,6 +26409,7 @@
     "is the grinch its name species or job",
     "does the grinch have a first name",
     "is the grinch an animal or human",
+    "names in grinch",
     "does the grinch's dog have a name"
    ],
    "grinch his name species job": [
@@ -26418,10 +26420,6 @@
   },
   "history": [
    [
-    "2026-12-16",
-    true
-   ],
-   [
     "2026-12-17",
     true
    ],
@@ -26472,18 +26470,22 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-29T16:19:13+00:00",
+  "time": "2026-12-30T16:22:41+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
    "\"my 2026 exit song\"": [
+    "my 2026 exit song tiktok",
     "my 2026 exit song aris jolee",
     "my 2026 exit song lyrics",
-    "my 2026 exit song tiktok",
     "my 2026 exit song",
     "your 2026 exit song",
     "pick my 2026 exit song",
@@ -26494,12 +26496,12 @@
    ],
    "what is \"my 2026 exit song\"": [
     "what is my 2026 exit song and why",
+    "what is my 2026 exit song based on what you know about me",
     "what is my 2026 exit song chat gpt",
     "what is my 2026 exit song tiktok",
-    "what is my 2026 exit song based on what you know about me",
     "what is my 2026 exit song taylor swift",
-    "what is my 2026 exit song",
     "what is my 2026 exit song ai",
+    "what is my 2026 exit song",
     "what is my 2026 ending song",
     "what is your 2026 exit song",
     "what is the 2026 exit song"
@@ -26508,10 +26510,6 @@
    "my 2026 exit song trend": []
   },
   "history": [
-   [
-    "2026-12-16",
-    false
-   ],
    [
     "2026-12-17",
     false
@@ -26562,6 +26560,10 @@
    ],
    [
     "2026-12-29",
+    false
+   ],
+   [
+    "2026-12-30",
     false
    ]
   ]
