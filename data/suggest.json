@@ -32237,14 +32237,14 @@
   ]
  },
  "what-is-the-under-arrest-dance": {
-  "time": "2026-12-29T03:34:24+00:00",
+  "time": "2026-12-30T03:47:15+00:00",
   "query": "what is the under arrest dance",
   "in_suggest": true,
   "suggest": {
    "under arrest dance": [
     "under arrest dance",
-    "under arrest dance practice",
     "under arrest dance tutorial",
+    "under arrest dance practice",
     "under arrest dance illit",
     "under arrest dance trend",
     "under arrest dance tut",
@@ -32275,6 +32275,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
