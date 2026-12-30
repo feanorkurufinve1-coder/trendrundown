@@ -56,6 +56,7 @@ OURS = [flt("pageReferrer", "trendrundown.com", "CONTAINS")]
 for back in (0, 1, 2, 3, 7):
     h, k = span(back), "after" if not back else f"before{back}"
     ask(k + "_ch", ["sessionDefaultChannelGroup"], BASE, h)
+    ask(k + "_country", ["country", "sessionDefaultChannelGroup"], BASE, h)
     ask(k + "_human", [], ["totalUsers", "eventCount"], h, [flt("eventName", "human")])
     ask(k + "_second", [], ["totalUsers", "eventCount"], h, [flt("eventName", "page_view"), *OURS])
     ask(k + "_human_second", [], ["totalUsers", "eventCount"], h, [flt("eventName", "human"), *OURS])
