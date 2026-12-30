@@ -1,23 +1,23 @@
 {
  "v": 3,
- "checked": "2026-12-30T21:33:40+00:00",
+ "checked": "2026-12-30T21:47:26+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-30T14:47:15.599Z",
-   "lastDownloaded": "2026-12-30T14:47:16.205Z",
+   "lastSubmitted": "2026-12-30T19:16:59.379Z",
+   "lastDownloaded": "2026-12-30T19:16:59.963Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "203",
+     "submitted": "205",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "200",
+     "submitted": "202",
      "indexed": "0"
     }
    ]
@@ -545,7 +545,7 @@
   },
   {
    "url": "/x/viral-ai-trends-of-2026",
-   "at": "2026-12-30T15:45:34+00:00",
+   "at": "2026-12-30T21:47:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -749,7 +749,7 @@
   },
   {
    "url": "/x/what-does-to-me-my-x-men-mean",
-   "at": "2026-12-30T15:45:09+00:00",
+   "at": "2026-12-30T21:46:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -809,9 +809,9 @@
   },
   {
    "url": "/x/what-is-happening-on-may-26-2027",
-   "at": "2026-12-30T15:45:15+00:00",
+   "at": "2026-12-30T21:47:01+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -857,7 +857,7 @@
   },
   {
    "url": "/x/what-is-the-17-products-trend-on-tiktok",
-   "at": "2026-12-30T15:45:41+00:00",
+   "at": "2026-12-30T21:47:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1673,7 +1673,7 @@
   },
   {
    "url": "/x/what-is-the-new-year-same-me-cat-meme",
-   "at": "2026-12-30T15:45:22+00:00",
+   "at": "2026-12-30T21:47:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2021,7 +2021,7 @@
   },
   {
    "url": "/x/what-is-the-woo-doo-song-on-tiktok",
-   "at": "2026-12-30T15:45:28+00:00",
+   "at": "2026-12-30T21:47:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2572,7 +2572,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-30T15:45:02+00:00",
+ "sm_at": "2026-12-30T21:46:48+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
@@ -2581,8 +2581,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 137,
+  "URL is unknown to Google": 136,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 38
+  "Discovered - currently not indexed": 39
  }
 }
