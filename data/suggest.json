@@ -32686,7 +32686,7 @@
   ]
  },
  "trending-instagram-reels-songs-right-now": {
-  "time": "2026-12-29T19:17:42+00:00",
+  "time": "2026-12-30T19:32:07+00:00",
   "query": "what songs are trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -32695,12 +32695,12 @@
     "trending reels songs this week",
     "trending reels songs hindi",
     "trending reels songs 2026",
-    "trending reels songs today",
     "trending reels songs india",
     "trending reels songs on instagram",
     "trending reels songs free download",
     "trending reels songs tamil",
-    "trending reels songs hindi 2026"
+    "trending reels songs hindi 2026",
+    "trending reels songs today"
    ],
    "what is trending reels songs": [],
    "what songs are trending on instagram reels right now": [
@@ -32741,11 +32741,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "trending-tiktok-dances-right-now": {
-  "time": "2026-12-29T19:17:44+00:00",
+  "time": "2026-12-30T19:32:09+00:00",
   "query": "what tiktok dances are trending right now",
   "in_suggest": true,
   "suggest": {
@@ -32809,11 +32813,15 @@
    [
     "2026-12-29",
     true
+   ],
+   [
+    "2026-12-30",
+    true
    ]
   ]
  },
  "trending-tiktok-songs-right-now": {
-  "time": "2026-12-29T19:17:45+00:00",
+  "time": "2026-12-30T19:32:10+00:00",
   "query": "what songs are trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -32823,11 +32831,11 @@
     "trending tiktok songs right now",
     "trending tiktok songs 2026",
     "trending tiktok songs today",
-    "trending tiktok songs rn",
     "trending tiktok songs now",
+    "trending tiktok songs rn",
     "trending tiktok songs 2025",
     "trending tiktok songs dance",
-    "trending tiktok songs this month"
+    "trending tiktok songs october 2026"
    ],
    "what is trending tiktok songs": [
     "what is the popular tiktok songs",
@@ -32881,6 +32889,10 @@
    ],
    [
     "2026-12-29",
+    true
+   ],
+   [
+    "2026-12-30",
     true
    ]
   ]
