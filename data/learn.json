@@ -1,6 +1,6 @@
 {
- "made": "2026-12-31T10:50:02+00:00",
- "pages": 444,
+ "made": "2026-12-31T10:53:52+00:00",
+ "pages": 446,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 225,
+    "pages": 227,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 157,
+    "pages": 159,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 299,
+    "pages": 301,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 444,
+    "pages": 446,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -379,7 +379,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 41,
-   "age_days": 68.4,
+   "age_days": 68.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2299,7 +2299,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 66,
-   "age_days": 57.3,
+   "age_days": 57.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2584,7 +2584,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 76,
-   "age_days": 56.4,
+   "age_days": 56.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2884,7 +2884,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 78,
-   "age_days": 55.9,
+   "age_days": 56.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3589,7 +3589,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 53.9,
+   "age_days": 54.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3604,7 +3604,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 53.9,
+   "age_days": 54.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4099,7 +4099,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 63,
-   "age_days": 51.4,
+   "age_days": 51.5,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5743,6 +5743,21 @@
    "top_queries": []
   },
   {
+   "slug": "what-is-the-k-on-trend",
+   "title": "What is the K-On trend? A tough guy dropped into a cute anime ending",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 68,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "what-is-the-la-bamba-subway-trend",
    "title": "What is the La Bamba subway trend? TikTok's AI sing-along",
    "kind": "term",
@@ -5809,7 +5824,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 15.8,
+   "age_days": 15.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5825,6 +5840,21 @@
    "q_word": "what",
    "title_len": 61,
    "age_days": 5.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-migos-dance-trend",
+   "title": "What is the Migos dance trend? A solo street dance to \"Hotel Lobby\"",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 67,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6604,7 +6634,7 @@
    "source": "manual",
    "q_word": "why",
    "title_len": 68,
-   "age_days": 15.8,
+   "age_days": 15.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
