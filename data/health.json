@@ -4,20 +4,20 @@
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
-   "lastSubmitted": "2026-12-30T19:16:59.379Z",
-   "lastDownloaded": "2026-12-30T19:16:59.963Z",
+   "lastSubmitted": "2026-12-31T03:16:53.402Z",
+   "lastDownloaded": "2026-12-31T03:16:54.517Z",
    "isPending": false,
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "205",
+     "submitted": "207",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "202",
+     "submitted": "205",
      "indexed": "0"
     }
    ]
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2026-12-30T21:32:32+00:00",
+   "at": "2026-12-31T03:47:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -425,7 +425,7 @@
   },
   {
    "url": "/x/new-memes-this-week",
-   "at": "2026-12-30T21:33:40+00:00",
+   "at": "2026-12-31T03:48:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -473,7 +473,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2026-12-30T21:32:38+00:00",
+   "at": "2026-12-31T03:47:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -581,7 +581,7 @@
   },
   {
    "url": "/x/what-are-the-new-years-resolution-trends-for-2027",
-   "at": "2026-12-30T21:32:44+00:00",
+   "at": "2026-12-31T03:47:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -593,7 +593,7 @@
   },
   {
    "url": "/x/what-are-the-spotify-wrapped-2026-memes",
-   "at": "2026-12-30T21:32:51+00:00",
+   "at": "2026-12-31T03:47:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -617,7 +617,7 @@
   },
   {
    "url": "/x/what-did-americans-google-most-in-2026",
-   "at": "2026-12-30T21:32:57+00:00",
+   "at": "2026-12-31T03:47:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -749,7 +749,7 @@
   },
   {
    "url": "/x/what-does-to-me-my-x-men-mean",
-   "at": "2026-12-30T21:46:55+00:00",
+   "at": "2026-12-31T03:48:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -809,7 +809,7 @@
   },
   {
    "url": "/x/what-is-happening-on-may-26-2027",
-   "at": "2026-12-30T21:47:01+00:00",
+   "at": "2026-12-31T03:48:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -821,7 +821,7 @@
   },
   {
    "url": "/x/what-is-happening-on-tiktok-january-14-2027",
-   "at": "2026-12-30T21:32:19+00:00",
+   "at": "2026-12-31T03:47:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -845,7 +845,7 @@
   },
   {
    "url": "/x/what-is-the-12-grapes-under-the-table-trend",
-   "at": "2026-12-30T21:33:09+00:00",
+   "at": "2026-12-31T03:48:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -965,7 +965,7 @@
   },
   {
    "url": "/x/what-is-the-2027-vision-board-trend",
-   "at": "2026-12-30T21:33:15+00:00",
+   "at": "2026-12-31T03:48:12+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1025,7 +1025,7 @@
   },
   {
    "url": "/x/what-is-the-avril-lavigne-slow-motion-trend",
-   "at": "2026-12-30T21:33:28+00:00",
+   "at": "2026-12-31T03:48:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1301,7 +1301,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2026-12-30T21:32:13+00:00",
+   "at": "2026-12-31T03:47:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1337,7 +1337,7 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2026-12-30T21:32:26+00:00",
+   "at": "2026-12-31T03:47:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1481,7 +1481,7 @@
   },
   {
    "url": "/x/what-is-the-jenny-dance",
-   "at": "2026-12-30T21:33:03+00:00",
+   "at": "2026-12-31T03:47:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2069,7 +2069,7 @@
   },
   {
    "url": "/x/what-is-third-option-theory",
-   "at": "2026-12-30T21:33:34+00:00",
+   "at": "2026-12-31T03:48:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2105,7 +2105,7 @@
   },
   {
    "url": "/x/what-will-be-trending-in-2027",
-   "at": "2026-12-30T21:33:21+00:00",
+   "at": "2026-12-31T03:48:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2596,7 +2596,7 @@
    "userCanonical": null
   }
  ],
- "sm_at": "2026-12-30T21:46:48+00:00",
+ "sm_at": "2026-12-31T03:47:01+00:00",
  "first_indexed": {
   "/x/cyber-monday": "2026-11-13T16:25:58+00:00",
   "/": "2026-11-13T16:25:58+00:00",
