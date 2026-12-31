@@ -35211,5 +35211,27 @@
     true
    ]
   ]
+ },
+ "what-is-the-monkey-and-giraffe-meme": {
+  "time": "2026-12-31T22:41:29+00:00",
+  "query": "what is the monkey and giraffe meme",
+  "in_suggest": true,
+  "suggest": {
+   "the monkey and giraffe \"is it deep?\" meme": [],
+   "what is the monkey and giraffe \"is it deep?\" meme": [],
+   "what is the monkey and giraffe meme": [],
+   "monkey giraffe meme": [
+    "monkey giraffe meme",
+    "do monkeys eat baby monkeys",
+    "are mandrill monkeys dangerous",
+    "are gibbon monkeys dangerous"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-31",
+    true
+   ]
+  ]
  }
 }
