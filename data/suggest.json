@@ -25492,7 +25492,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-09": {
-  "time": "2026-12-30T16:22:37+00:00",
+  "time": "2026-12-31T16:31:50+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25512,10 +25512,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -25567,25 +25563,29 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-does-merch-mean-in-slang": {
-  "time": "2026-12-30T16:22:40+00:00",
+  "time": "2026-12-31T16:31:53+00:00",
   "query": "what does merch mean in slang",
   "in_suggest": true,
   "suggest": {
    "merch": [
     "merchant marine",
-    "merchant",
     "merchants bank",
-    "merchandise",
+    "merchant",
     "merchant seaman",
+    "merchandise",
     "merch",
-    "merchants walk",
     "merchandiser jobs",
-    "merchant marine academy",
-    "merchant of venice"
+    "merchant and trade",
+    "merchants national bank",
+    "merchant marine academy"
    ],
    "what is merch": [
     "what is merchandising",
@@ -25626,10 +25626,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -25679,6 +25675,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -25783,7 +25783,7 @@
   ]
  },
  "what-is-the-panem-today-panem-tomorrow-trend": {
-  "time": "2026-12-30T16:22:42+00:00",
+  "time": "2026-12-31T16:31:56+00:00",
   "query": "what is the panem today panem tomorrow trend",
   "in_suggest": true,
   "suggest": {
@@ -25823,10 +25823,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -25877,11 +25873,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-lobster-salad": {
-  "time": "2026-12-30T16:22:44+00:00",
+  "time": "2026-12-31T16:31:58+00:00",
   "query": "why is everyone talking about lobster salad",
   "in_suggest": true,
   "suggest": {
@@ -25909,10 +25909,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -25962,6 +25958,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -26396,7 +26396,7 @@
   ]
  },
  "is-the-grinch-his-name-species-or-job": {
-  "time": "2026-12-30T16:22:38+00:00",
+  "time": "2026-12-31T16:31:52+00:00",
   "query": "is the grinch his name species or job",
   "in_suggest": true,
   "suggest": {
@@ -26431,10 +26431,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -26485,11 +26481,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-my-2026-exit-song-trend": {
-  "time": "2026-12-30T16:22:41+00:00",
+  "time": "2026-12-31T16:31:55+00:00",
   "query": "what is the my 2026 exit song trend",
   "in_suggest": false,
   "suggest": {
@@ -26507,9 +26507,9 @@
    ],
    "what is \"my 2026 exit song\"": [
     "what is my 2026 exit song and why",
+    "what is my 2026 exit song tiktok",
     "what is my 2026 exit song based on what you know about me",
     "what is my 2026 exit song chat gpt",
-    "what is my 2026 exit song tiktok",
     "what is my 2026 exit song taylor swift",
     "what is my 2026 exit song ai",
     "what is my 2026 exit song",
@@ -26521,10 +26521,6 @@
    "my 2026 exit song trend": []
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -26575,6 +26571,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
