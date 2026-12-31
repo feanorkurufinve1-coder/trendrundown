@@ -34025,7 +34025,7 @@
   ]
  },
  "what-is-the-curl-your-toes-rhythm-game": {
-  "time": "2026-12-30T02:45:54+00:00",
+  "time": "2026-12-31T02:47:15+00:00",
   "query": "what is the curl your toes rhythm game",
   "in_suggest": false,
   "suggest": {
@@ -34041,11 +34041,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-entering-2027-meme": {
-  "time": "2026-12-30T02:45:55+00:00",
+  "time": "2026-12-31T02:47:16+00:00",
   "query": "what is the entering 2027 meme",
   "in_suggest": true,
   "suggest": {
@@ -34063,6 +34067,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -34369,7 +34377,7 @@
   ]
  },
  "what-is-the-2026-vs-2027-handshake-trend": {
-  "time": "2026-12-30T02:45:52+00:00",
+  "time": "2026-12-31T02:47:14+00:00",
   "query": "what is the 2026 vs 2027 handshake trend",
   "in_suggest": false,
   "suggest": {
@@ -34381,6 +34389,10 @@
   "history": [
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
