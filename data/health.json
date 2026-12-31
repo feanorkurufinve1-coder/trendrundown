@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T20:17:13+00:00",
+ "checked": "2026-12-31T20:47:49+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -65,7 +65,7 @@
   },
   {
    "url": "/trends",
-   "at": "2026-12-31T14:43:41+00:00",
+   "at": "2026-12-31T20:47:30+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -509,7 +509,7 @@
   },
   {
    "url": "/x/trending-instagram-reels-right-now",
-   "at": "2026-12-31T14:43:47+00:00",
+   "at": "2026-12-31T20:47:36+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -569,7 +569,7 @@
   },
   {
    "url": "/x/viral-ai-trends-right-now",
-   "at": "2026-12-31T14:32:08+00:00",
+   "at": "2026-12-31T20:47:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -581,7 +581,7 @@
   },
   {
    "url": "/x/viral-challenges-right-now",
-   "at": "2026-12-31T14:43:53+00:00",
+   "at": "2026-12-31T20:47:42+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1109,7 +1109,7 @@
   },
   {
    "url": "/x/what-is-the-camden-bop-dance",
-   "at": "2026-12-31T14:32:15+00:00",
+   "at": "2026-12-31T20:47:17+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2165,7 +2165,7 @@
   },
   {
    "url": "/x/whats-trending-on-the-internet-today",
-   "at": "2026-12-31T14:44:00+00:00",
+   "at": "2026-12-31T20:47:49+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2369,7 +2369,7 @@
   },
   {
    "url": "/x/why-are-people-saying-julia-stiles-went-to-juilliard",
-   "at": "2026-12-31T14:32:21+00:00",
+   "at": "2026-12-31T20:47:23+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
