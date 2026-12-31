@@ -1,6 +1,6 @@
 {
- "made": "2026-12-31T18:50:45+00:00",
- "pages": 445,
+ "made": "2026-12-31T18:53:12+00:00",
+ "pages": 446,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 229,
+    "pages": 230,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 158,
+    "pages": 159,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 300,
+    "pages": 301,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 445,
+    "pages": 446,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -844,7 +844,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 21,
-   "age_days": 65.9,
+   "age_days": 66.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -874,7 +874,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 34,
-   "age_days": 65.9,
+   "age_days": 66.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1564,7 +1564,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 57,
-   "age_days": 61.7,
+   "age_days": 61.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1579,7 +1579,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 68,
-   "age_days": 61.7,
+   "age_days": 61.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5765,6 +5765,21 @@
    "q_word": "what",
    "title_len": 70,
    "age_days": 16.2,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-me-no-fat-me-fluffy-cat-sound",
+   "title": "What is the \"Me no fat, me fluffy\" cat sound? A chubby pet's comeback",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 69,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
