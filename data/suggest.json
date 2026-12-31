@@ -14371,7 +14371,7 @@
   ]
  },
  "why-are-people-saying-dinosaurs-in-mexico": {
-  "time": "2026-12-30T16:17:52+00:00",
+  "time": "2026-12-31T16:19:00+00:00",
   "query": "why are people saying dinosaurs in mexico",
   "in_suggest": true,
   "suggest": {
@@ -14412,10 +14412,6 @@
    "people saying dinosaurs mexico": []
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -14466,6 +14462,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -26669,20 +26669,20 @@
   ]
  },
  "what-happened-to-punch-the-monkey": {
-  "time": "2026-12-30T16:17:45+00:00",
+  "time": "2026-12-31T16:18:52+00:00",
   "query": "what happened to punch the monkey",
   "in_suggest": true,
   "suggest": {
    "punch the monkey": [
     "punch the monkey",
     "punch the monkey died",
+    "punch the monkey cause of death",
     "punch the monkey funeral",
-    "punch the monkey burning in hell",
     "punch the monkey update",
     "punch the monkey statue",
     "punch the monkey stuffed animal",
-    "punch the monkey book",
-    "punch the monkey cause of death",
+    "punch the monkey dead",
+    "punch the monkey update today youtube",
     "punch the monkey now"
    ],
    "what is punch the monkey": [
@@ -26712,21 +26712,17 @@
    "punch monkey": [
     "punch monkey",
     "punch monkey died",
-    "punch monkey cause of death",
-    "punch monkey stuffed animal",
-    "punch monkey zoo",
-    "punch monkey update",
-    "punch monkey dead",
-    "punch monkey plush",
     "punch monkey died reason",
+    "punch monkey stuffed animal",
+    "punch monkey funeral",
+    "punch monkey zoo",
+    "punch monkey dead",
+    "punch monkey statue",
+    "punch monkey plush",
     "punch monkey croods"
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -26778,11 +26774,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-13": {
-  "time": "2026-12-30T16:17:44+00:00",
+  "time": "2026-12-31T16:18:51+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -26803,10 +26803,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -26857,11 +26853,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "why-is-everyone-saying-its-2016-again": {
-  "time": "2026-12-30T16:17:55+00:00",
+  "time": "2026-12-31T16:19:03+00:00",
   "query": "why is everyone saying it's 2016 again",
   "in_suggest": true,
   "suggest": {
@@ -26877,10 +26877,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -26931,11 +26927,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-seaport-cheese-wheel-scandal": {
-  "time": "2026-12-30T16:17:49+00:00",
+  "time": "2026-12-31T16:18:57+00:00",
   "query": "viral seaport cheese wheel scandal",
   "in_suggest": true,
   "suggest": {
@@ -26948,10 +26948,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -27002,11 +26998,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-viral-black-and-white-photo-trend": {
-  "time": "2026-12-30T16:17:51+00:00",
+  "time": "2026-12-31T16:18:58+00:00",
   "query": "viral black and white photo",
   "in_suggest": true,
   "suggest": {
@@ -27044,10 +27044,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -27097,6 +27093,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -27251,7 +27251,7 @@
   ]
  },
  "what-is-the-losing-our-baby-faces-together-trend": {
-  "time": "2026-12-30T16:17:48+00:00",
+  "time": "2026-12-31T16:18:55+00:00",
   "query": "what is the losing our baby faces together trend",
   "in_suggest": true,
   "suggest": {
@@ -27284,10 +27284,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -27338,11 +27334,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-there-will-be-no-christmas-in-2026": {
-  "time": "2026-12-30T16:17:54+00:00",
+  "time": "2026-12-31T16:19:01+00:00",
   "query": "why are people saying there will be no christmas in 2026",
   "in_suggest": true,
   "suggest": {
@@ -27360,10 +27360,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -27414,11 +27410,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-is-everyone-talking-about-buckets": {
-  "time": "2026-12-30T16:17:57+00:00",
+  "time": "2026-12-31T16:19:05+00:00",
   "query": "why is everyone talking about buckets",
   "in_suggest": true,
   "suggest": {
@@ -27451,10 +27451,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -27504,6 +27500,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -31370,7 +31370,7 @@
   ]
  },
  "what-is-the-avril-lavigne-slow-motion-trend": {
-  "time": "2026-12-30T16:17:47+00:00",
+  "time": "2026-12-31T16:18:54+00:00",
   "query": "what is the avril lavigne slow motion trend",
   "in_suggest": false,
   "suggest": {
@@ -31418,6 +31418,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
