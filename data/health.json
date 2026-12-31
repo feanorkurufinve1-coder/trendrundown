@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T20:47:49+00:00",
+ "checked": "2026-12-31T21:32:34+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-31T15:17:35+00:00",
+   "at": "2026-12-31T21:32:34+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2026-12-31T15:17:22+00:00",
+   "at": "2026-12-31T21:32:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1121,7 +1121,7 @@
   },
   {
    "url": "/x/what-is-the-cant-flirt-but-i-can-teach-you-meme",
-   "at": "2026-12-31T15:16:57+00:00",
+   "at": "2026-12-31T21:31:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1757,9 +1757,9 @@
   },
   {
    "url": "/x/what-is-the-orochimaru-evil-laugh-meme",
-   "at": "2026-12-31T15:17:10+00:00",
+   "at": "2026-12-31T21:32:08+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1997,7 +1997,7 @@
   },
   {
    "url": "/x/what-is-the-twin-nem-dance",
-   "at": "2026-12-31T15:17:03+00:00",
+   "at": "2026-12-31T21:32:02+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2309,7 +2309,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-31T15:17:29+00:00",
+   "at": "2026-12-31T21:32:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2513,7 +2513,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-12-31T15:17:16+00:00",
+   "at": "2026-12-31T21:32:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2665,8 +2665,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 136,
+  "URL is unknown to Google": 137,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 46
+  "Discovered - currently not indexed": 45
  }
 }
