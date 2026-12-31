@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T04:47:19+00:00",
+ "checked": "2026-12-31T06:33:48+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -41,7 +41,7 @@
  "urls": [
   {
    "url": "/",
-   "at": "2026-12-31T00:17:34+00:00",
+   "at": "2026-12-31T06:32:51+00:00",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
@@ -101,7 +101,7 @@
   },
   {
    "url": "/x/mutual-option",
-   "at": "2026-12-31T00:17:02+00:00",
+   "at": "2026-12-31T06:32:19+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -113,7 +113,7 @@
   },
   {
    "url": "/x/dane-cook-brother",
-   "at": "2026-12-31T00:17:08+00:00",
+   "at": "2026-12-31T06:32:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -125,7 +125,7 @@
   },
   {
    "url": "/x/cyber-monday",
-   "at": "2026-12-31T00:17:27+00:00",
+   "at": "2026-12-31T06:32:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -641,7 +641,7 @@
   },
   {
    "url": "/x/what-does-24-25-26-mean",
-   "at": "2026-12-31T00:17:47+00:00",
+   "at": "2026-12-31T06:33:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1277,7 +1277,7 @@
   },
   {
    "url": "/x/what-is-the-gojo-filter",
-   "at": "2026-12-31T00:18:19+00:00",
+   "at": "2026-12-31T06:33:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1505,7 +1505,7 @@
   },
   {
    "url": "/x/what-is-the-jingle-bell-brazil-dance",
-   "at": "2026-12-31T00:17:54+00:00",
+   "at": "2026-12-31T06:33:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1517,7 +1517,7 @@
   },
   {
    "url": "/x/what-is-the-jingle-bells-singing-cat-ai-trend",
-   "at": "2026-12-31T00:18:13+00:00",
+   "at": "2026-12-31T06:33:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1529,7 +1529,7 @@
   },
   {
    "url": "/x/what-is-the-k-on-trend",
-   "at": "2026-12-31T00:31:55+00:00",
+   "at": "2026-12-31T06:33:48+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1733,7 +1733,7 @@
   },
   {
    "url": "/x/what-is-the-panem-today-panem-tomorrow-trend",
-   "at": "2026-12-31T00:17:14+00:00",
+   "at": "2026-12-31T06:32:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1793,7 +1793,7 @@
   },
   {
    "url": "/x/what-is-the-rainbow-breath-trend",
-   "at": "2026-12-31T00:18:00+00:00",
+   "at": "2026-12-31T06:33:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2165,7 +2165,7 @@
   },
   {
    "url": "/x/why-are-people-climbing-out-of-manholes",
-   "at": "2026-12-31T00:17:40+00:00",
+   "at": "2026-12-31T06:32:57+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2285,7 +2285,7 @@
   },
   {
    "url": "/x/why-are-people-saying-he-wanna-pay-full-price",
-   "at": "2026-12-31T00:18:25+00:00",
+   "at": "2026-12-31T06:33:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2345,7 +2345,7 @@
   },
   {
    "url": "/x/why-are-people-saying-ohio-isnt-a-state",
-   "at": "2026-12-31T00:18:06+00:00",
+   "at": "2026-12-31T06:33:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2573,7 +2573,7 @@
   },
   {
    "url": "/x/why-is-everyone-talking-about-lobster-salad",
-   "at": "2026-12-31T00:17:21+00:00",
+   "at": "2026-12-31T06:32:38+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
