@@ -17542,7 +17542,7 @@
   ]
  },
  "why-are-people-wearing-pajamas-to-sunrise-on-the-reaping": {
-  "time": "2026-12-30T19:17:14+00:00",
+  "time": "2026-12-31T19:31:55+00:00",
   "query": "why are people wearing pajamas to sunrise on the reaping",
   "in_suggest": true,
   "suggest": {
@@ -17564,10 +17564,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -17618,6 +17614,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -31647,7 +31647,7 @@
   ]
  },
  "why-is-everyone-saying-this-is-the-last-christmas": {
-  "time": "2026-12-30T19:17:15+00:00",
+  "time": "2026-12-31T19:31:56+00:00",
   "query": "why is everyone saying this is the last christmas",
   "in_suggest": false,
   "suggest": {
@@ -31691,6 +31691,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
