@@ -32910,7 +32910,7 @@
   ]
  },
  "trending-instagram-reels-songs-right-now": {
-  "time": "2026-12-30T19:32:07+00:00",
+  "time": "2026-12-31T19:48:55+00:00",
   "query": "what songs are trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -32969,11 +32969,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "trending-tiktok-dances-right-now": {
-  "time": "2026-12-30T19:32:09+00:00",
+  "time": "2026-12-31T19:48:56+00:00",
   "query": "what tiktok dances are trending right now",
   "in_suggest": true,
   "suggest": {
@@ -33041,11 +33045,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "trending-tiktok-songs-right-now": {
-  "time": "2026-12-30T19:32:10+00:00",
+  "time": "2026-12-31T19:48:58+00:00",
   "query": "what songs are trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -33117,6 +33125,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
