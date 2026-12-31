@@ -1349,9 +1349,9 @@
   },
   {
    "url": "/x/what-is-the-gorilla-dance-trend",
-   "at": "2026-12-31T00:02:05+00:00",
+   "at": "2026-12-31T06:17:12+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2033,7 +2033,7 @@
   },
   {
    "url": "/x/what-is-the-whats-your-wish-for-2027-trend",
-   "at": "2026-12-31T00:01:59+00:00",
+   "at": "2026-12-31T06:17:06+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2201,7 +2201,7 @@
   },
   {
    "url": "/x/why-are-people-saying-2027-is-the-new-2017",
-   "at": "2026-12-31T00:02:11+00:00",
+   "at": "2026-12-31T06:17:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2477,7 +2477,7 @@
   },
   {
    "url": "/x/why-is-2027-the-year-of-the-goat",
-   "at": "2026-12-31T00:02:17+00:00",
+   "at": "2026-12-31T06:17:24+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2513,7 +2513,7 @@
   },
   {
    "url": "/x/why-is-everyone-joking-about-the-super-bowl-on-valentines-day",
-   "at": "2026-12-31T00:16:55+00:00",
+   "at": "2026-12-31T06:17:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2605,8 +2605,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 136,
+  "URL is unknown to Google": 135,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 41
+  "Discovered - currently not indexed": 42
  }
 }
