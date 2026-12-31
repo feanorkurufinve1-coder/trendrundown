@@ -34120,7 +34120,7 @@
   ]
  },
  "what-is-the-2026-season-comes-to-an-end-sound": {
-  "time": "2026-12-30T10:46:25+00:00",
+  "time": "2026-12-31T10:46:38+00:00",
   "query": "what is the 2026 season comes to an end sound",
   "in_suggest": true,
   "suggest": {
@@ -34152,6 +34152,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -34442,7 +34446,7 @@
   ]
  },
  "what-is-the-2026-stone-statue-2027-trend": {
-  "time": "2026-12-30T10:43:18+00:00",
+  "time": "2026-12-31T10:46:39+00:00",
   "query": "what is the 2026 stone statue 2027 trend",
   "in_suggest": false,
   "suggest": {
@@ -34455,11 +34459,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-photogenic-filter-on-tiktok": {
-  "time": "2026-12-30T10:46:27+00:00",
+  "time": "2026-12-31T10:46:41+00:00",
   "query": "what is the photogenic filter on tiktok",
   "in_suggest": true,
   "suggest": {
@@ -34474,6 +34482,10 @@
   "history": [
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
