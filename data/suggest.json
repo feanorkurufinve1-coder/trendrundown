@@ -21264,7 +21264,7 @@
   ]
  },
  "why-are-people-climbing-out-of-manholes": {
-  "time": "2026-12-30T18:03:33+00:00",
+  "time": "2026-12-31T18:18:42+00:00",
   "query": "why are people climbing out of manholes",
   "in_suggest": true,
   "suggest": {
@@ -21295,10 +21295,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -21349,11 +21345,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-ohio-isnt-a-state": {
-  "time": "2026-12-30T18:03:38+00:00",
+  "time": "2026-12-31T18:18:48+00:00",
   "query": "why are people saying ohio isn't a state",
   "in_suggest": true,
   "suggest": {
@@ -21362,17 +21362,12 @@
    "why are people saying ohio isn't a state": [
     "why are people saying ohio isn't a state",
     "why is ohio technically not a state",
-    "why is ohio not a state",
     "was ohio always a red state",
     "why is ohio such an important state"
    ],
    "people saying ohio isn't state": []
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -21424,11 +21419,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-prepare-for-90-days": {
-  "time": "2026-12-30T18:03:40+00:00",
+  "time": "2026-12-31T18:18:49+00:00",
   "query": "why are people saying prepare for 90 days",
   "in_suggest": true,
   "suggest": {
@@ -21439,6 +21438,7 @@
     "why are people saying prep for 90 days",
     "why are people saying prepare for a 90 day blackout",
     "why are people preparing for 90 days",
+    "why are people preparing for 90 days without power",
     "why are people preparing for 90 day power outage"
    ],
    "people saying prepare 90 days": [
@@ -21450,10 +21450,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -21503,6 +21499,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -21836,7 +21836,7 @@
   ]
  },
  "what-is-the-my-moon-my-man-trend": {
-  "time": "2026-12-30T18:03:31+00:00",
+  "time": "2026-12-31T18:18:41+00:00",
   "query": "what is the my moon my man trend",
   "in_suggest": true,
   "suggest": {
@@ -21878,10 +21878,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -21932,6 +21928,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -22217,7 +22217,7 @@
   ]
  },
  "what-is-the-born-from-culture-trend": {
-  "time": "2026-12-30T18:03:27+00:00",
+  "time": "2026-12-31T18:18:37+00:00",
   "query": "what is the born from culture trend",
   "in_suggest": true,
   "suggest": {
@@ -22237,10 +22237,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -22292,11 +22288,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-cillian-murphy-is-dr-doom": {
-  "time": "2026-12-30T18:03:34+00:00",
+  "time": "2026-12-31T18:18:44+00:00",
   "query": "why are people saying cillian murphy is dr doom",
   "in_suggest": true,
   "suggest": {
@@ -22335,10 +22335,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -22388,6 +22384,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -22729,7 +22729,7 @@
   ]
  },
  "internet-trends-this-week-2026-11-29": {
-  "time": "2026-12-30T18:03:24+00:00",
+  "time": "2026-12-31T18:18:33+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -22749,10 +22749,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -22803,6 +22799,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -23144,7 +23144,7 @@
   ]
  },
  "new-slang-november-2026": {
-  "time": "2026-12-30T18:03:26+00:00",
+  "time": "2026-12-31T18:18:36+00:00",
   "query": "new slang november 2026",
   "in_suggest": true,
   "suggest": {
@@ -23157,10 +23157,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -23212,11 +23208,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-fortnite-is-ending": {
-  "time": "2026-12-30T18:03:36+00:00",
+  "time": "2026-12-31T18:18:45+00:00",
   "query": "why are people saying fortnite is ending",
   "in_suggest": true,
   "suggest": {
@@ -23243,10 +23243,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -23296,6 +23292,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -23592,7 +23592,7 @@
   ]
  },
  "what-is-the-goodbye-gta-5-trend": {
-  "time": "2026-12-30T18:03:28+00:00",
+  "time": "2026-12-31T18:18:38+00:00",
   "query": "what is the goodbye gta 5 trend",
   "in_suggest": false,
   "suggest": {
@@ -23601,10 +23601,6 @@
    "what is the goodbye gta 5 trend": []
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -23656,11 +23652,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "why-are-people-saying-hulk-is-on-dooms-side": {
-  "time": "2026-12-30T18:03:37+00:00",
+  "time": "2026-12-31T18:18:47+00:00",
   "query": "why are people saying hulk is on doom's side",
   "in_suggest": true,
   "suggest": {
@@ -23681,10 +23681,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -23734,6 +23730,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -23881,7 +23881,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-02": {
-  "time": "2026-12-30T18:03:25+00:00",
+  "time": "2026-12-31T18:18:34+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -23901,10 +23901,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -23955,6 +23951,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -24055,7 +24055,7 @@
   ]
  },
  "what-is-the-jason-two-apples-meme": {
-  "time": "2026-12-30T18:03:29+00:00",
+  "time": "2026-12-31T18:18:39+00:00",
   "query": "what is the jason two apples meme",
   "in_suggest": true,
   "suggest": {
@@ -24070,10 +24070,6 @@
    "what is the jason two apples meme": []
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -24124,6 +24120,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -24704,7 +24704,7 @@
   ]
  },
  "why-are-people-saying-you-cant-steal-cars-in-gta-6": {
-  "time": "2026-12-30T18:03:41+00:00",
+  "time": "2026-12-31T18:18:51+00:00",
   "query": "why are people saying you can't steal cars in gta 6",
   "in_suggest": true,
   "suggest": {
@@ -24744,10 +24744,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -24798,6 +24794,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -32728,7 +32728,7 @@
   ]
  },
  "what-is-the-meme-of-the-year-2026": {
-  "time": "2026-12-30T18:03:30+00:00",
+  "time": "2026-12-31T18:18:40+00:00",
   "query": "meme of the year 2026",
   "in_suggest": true,
   "suggest": {
@@ -32785,6 +32785,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
