@@ -27937,7 +27937,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-16": {
-  "time": "2026-12-30T15:45:42+00:00",
+  "time": "2026-12-31T15:48:25+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -27958,10 +27958,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -28012,11 +28008,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-google-headbop-trend": {
-  "time": "2026-12-30T15:45:53+00:00",
+  "time": "2026-12-31T15:48:36+00:00",
   "query": "what is the google headbop trend",
   "in_suggest": false,
   "suggest": {
@@ -28029,10 +28029,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -28083,11 +28079,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-steering-wheel-transition-trend": {
-  "time": "2026-12-30T15:46:01+00:00",
+  "time": "2026-12-31T15:48:43+00:00",
   "query": "what is the steering wheel transition trend",
   "in_suggest": false,
   "suggest": {
@@ -28097,10 +28097,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -28150,6 +28146,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -28756,7 +28756,7 @@
   ]
  },
  "what-does-24-25-26-mean": {
-  "time": "2026-12-30T15:45:48+00:00",
+  "time": "2026-12-31T15:48:31+00:00",
   "query": "what does 24/25/26 mean",
   "in_suggest": true,
   "suggest": {
@@ -28797,10 +28797,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -28851,11 +28847,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-jingle-bell-brazil-dance": {
-  "time": "2026-12-30T15:45:56+00:00",
+  "time": "2026-12-31T15:48:39+00:00",
   "query": "what is the jingle bell brazil dance",
   "in_suggest": true,
   "suggest": {
@@ -28877,10 +28877,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -28931,11 +28927,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-rainbow-breath-trend": {
-  "time": "2026-12-30T15:45:58+00:00",
+  "time": "2026-12-31T15:48:41+00:00",
   "query": "what is the rainbow breath trend",
   "in_suggest": true,
   "suggest": {
@@ -28948,10 +28948,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -29001,6 +28997,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -29423,7 +29423,7 @@
   ]
  },
  "what-does-cochita-consentida-mean": {
-  "time": "2026-12-30T15:45:49+00:00",
+  "time": "2026-12-31T15:48:32+00:00",
   "query": "what does cochita consentida mean",
   "in_suggest": false,
   "suggest": {
@@ -29506,11 +29506,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-copy-the-monkey-challenge": {
-  "time": "2026-12-30T15:45:52+00:00",
+  "time": "2026-12-31T15:48:35+00:00",
   "query": "what is the copy the monkey challenge",
   "in_suggest": true,
   "suggest": {
@@ -29580,11 +29584,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-refunding-doomsday-tickets": {
-  "time": "2026-12-30T15:46:04+00:00",
+  "time": "2026-12-31T15:48:46+00:00",
   "query": "why are people refunding doomsday tickets",
   "in_suggest": true,
   "suggest": {
@@ -29653,6 +29661,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -30547,7 +30559,7 @@
   ]
  },
  "what-is-the-i-havent-done-much-this-year-trend": {
-  "time": "2026-12-30T15:45:55+00:00",
+  "time": "2026-12-31T15:48:37+00:00",
   "query": "what is the i haven't done much this year trend",
   "in_suggest": true,
   "suggest": {
@@ -30615,11 +30627,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-viral-bbc-interview": {
-  "time": "2026-12-30T15:46:02+00:00",
+  "time": "2026-12-31T15:48:45+00:00",
   "query": "what is the viral bbc interview",
   "in_suggest": true,
   "suggest": {
@@ -30684,6 +30700,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -31004,7 +31024,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-20": {
-  "time": "2026-12-30T15:45:44+00:00",
+  "time": "2026-12-31T15:48:27+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -31067,18 +31087,21 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "is-the-talking-john-dog-meme-real": {
-  "time": "2026-12-30T15:45:47+00:00",
+  "time": "2026-12-31T15:48:30+00:00",
   "query": "is the talking john dog meme real",
   "in_suggest": true,
   "suggest": {
    "talking john dog meme": [
     "talking john dog meme",
     "talking john dog meme explained",
-    "talking john dog virus meme",
     "talking john dog app meme",
     "is the talking john dog meme real",
     "talking john dog know your meme",
@@ -31141,11 +31164,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-recorder-in-the-corner-trend": {
-  "time": "2026-12-30T15:46:00+00:00",
+  "time": "2026-12-31T15:48:42+00:00",
   "query": "what is the recorder in the corner trend",
   "in_suggest": false,
   "suggest": {
@@ -31197,6 +31224,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -31497,7 +31528,7 @@
   ]
  },
  "what-is-the-lollipop-ghost-in-gilla": {
-  "time": "2026-12-30T15:45:57+00:00",
+  "time": "2026-12-31T15:48:40+00:00",
   "query": "what is the lollipop ghost in gilla",
   "in_suggest": true,
   "suggest": {
@@ -31527,6 +31558,7 @@
    ],
    "lollipop ghost gilla": [
     "lollipop ghost girl",
+    "lollipop ghost gilla vr",
     "lollipop ghost villa code",
     "lollipop ghost girl picture",
     "lollipop ghost gilla song",
@@ -31572,6 +31604,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -31699,7 +31735,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-23": {
-  "time": "2026-12-30T15:45:45+00:00",
+  "time": "2026-12-31T15:48:28+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -31750,11 +31786,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "what-is-the-abeto-christmas-tree": {
-  "time": "2026-12-30T15:45:51+00:00",
+  "time": "2026-12-31T15:48:34+00:00",
   "query": "what is the abeto christmas tree",
   "in_suggest": true,
   "suggest": {
@@ -31776,14 +31816,14 @@
    "abeto christmas tree": [
     "abeto christmas tree app",
     "abeto christmas tree",
-    "abeto christmas tree link",
     "abeto christmas tree instagram",
     "abeto christmas tree gifts",
     "abeto christmas tree messages",
     "abeto christmas tree leave a gift",
     "abeto christmas tree ai",
     "abeto christmas tree purpose",
-    "abeto christmas tree website"
+    "abeto christmas tree website",
+    "abeto christmas tree app reddit"
    ]
   },
   "history": [
@@ -31818,18 +31858,22 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "why-are-people-saying-merry-chrysler": {
-  "time": "2026-12-30T15:46:05+00:00",
+  "time": "2026-12-31T15:48:47+00:00",
   "query": "why are people saying merry chrysler",
   "in_suggest": true,
   "suggest": {
    "merry chrysler": [
     "merry chrysler",
-    "merry chrysler meme",
     "merry chrysler meaning",
+    "merry chrysler meme",
     "merry chrysler girl",
     "merry chrysler vine",
     "merry chrysler gif",
@@ -31893,6 +31937,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
