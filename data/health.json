@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T17:55:16+00:00",
+ "checked": "2026-12-31T18:32:26+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -341,7 +341,7 @@
   },
   {
    "url": "/x/is-february-2027-a-perfect-month",
-   "at": "2026-12-31T12:17:11+00:00",
+   "at": "2026-12-31T18:31:55+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -893,9 +893,9 @@
   },
   {
    "url": "/x/what-is-the-2026-season-comes-to-an-end-sound",
-   "at": "2026-12-31T12:17:43+00:00",
+   "at": "2026-12-31T18:32:26+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -941,7 +941,7 @@
   },
   {
    "url": "/x/what-is-the-2027-bird-meme",
-   "at": "2026-12-31T12:17:17+00:00",
+   "at": "2026-12-31T18:32:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1073,7 +1073,7 @@
   },
   {
    "url": "/x/what-is-the-boom-clap-trend",
-   "at": "2026-12-31T12:17:36+00:00",
+   "at": "2026-12-31T18:32:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2117,7 +2117,7 @@
   },
   {
    "url": "/x/what-song-should-you-play-at-midnight-on-new-years-eve",
-   "at": "2026-12-31T12:17:23+00:00",
+   "at": "2026-12-31T18:32:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2177,7 +2177,7 @@
   },
   {
    "url": "/x/when-is-quitters-day-2027",
-   "at": "2026-12-31T12:17:30+00:00",
+   "at": "2026-12-31T18:32:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2641,8 +2641,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 141,
+  "URL is unknown to Google": 140,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 39
+  "Discovered - currently not indexed": 40
  }
 }
