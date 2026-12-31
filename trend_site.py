@@ -6489,6 +6489,7 @@ def build_site(store):
         w("pulse.json", json.dumps(store["pulse"]))          # цифры для виджета владельца
     w("random.json", json.dumps(sorted(k for k, v in ex.items() if v.get("manual") and v.get("trend") and not v.get("live")
                                        and not v.get("pinned") and not v.get("news") and not k.startswith("internet-trends-this-week"))))
+    w("socradar.txt", "socradar-verification=BAD3ZQCD9S6S\n")   # 31.12.2026: подтверждение владельца для SOCRadar; убрать, когда снимут метку (код до 14.01.2027)
     w("robots.txt", ai_block + f"User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: {SITE_URL}/sitemap.xml\n"
       + (f"Sitemap: {SITE_URL}/sitemap-news.xml\n" if HAS_NEWS else ""))      # 03.12: новостей нет — новостная карта не нужна
     # темы для сборщика на ноутбуке владельца: свежие тренды за сутки (он раскапывает их «растущие запросы» в Google Trends)
