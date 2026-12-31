@@ -1,6 +1,6 @@
 {
- "made": "2026-12-31T12:58:18+00:00",
- "pages": 446,
+ "made": "2026-12-31T13:01:49+00:00",
+ "pages": 447,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 227,
+    "pages": 228,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 159,
+    "pages": 160,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 301,
+    "pages": 302,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 446,
+    "pages": 447,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -2239,7 +2239,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 53,
-   "age_days": 57.6,
+   "age_days": 57.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2569,7 +2569,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 56.5,
+   "age_days": 56.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3259,7 +3259,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 65,
-   "age_days": 55.0,
+   "age_days": 55.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3574,7 +3574,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 80,
-   "age_days": 54.0,
+   "age_days": 54.1,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5959,7 +5959,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 13.9,
+   "age_days": 14.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6148,6 +6148,21 @@
    "top_queries": []
   },
   {
+   "slug": "what-is-the-twin-nem-dance",
+   "title": "What is the Twin Nem dance? A best-friend duo with a freeze and a stare",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 71,
+   "age_days": 3.0,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
    "slug": "what-is-the-under-arrest-dance",
    "title": "What is the Under Arrest dance? A K-pop whistle routine on TikTok",
    "kind": "term",
@@ -6259,7 +6274,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 62,
-   "age_days": 13.9,
+   "age_days": 14.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,

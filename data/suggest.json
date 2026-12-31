@@ -34219,7 +34219,7 @@
   ]
  },
  "what-is-the-camden-bop-dance": {
-  "time": "2026-12-30T12:58:36+00:00",
+  "time": "2026-12-31T13:01:51+00:00",
   "query": "what is the camden bop dance",
   "in_suggest": true,
   "suggest": {
@@ -34251,6 +34251,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -34523,16 +34527,16 @@
   ]
  },
  "what-is-the-babydoll-dance": {
-  "time": "2026-12-30T12:58:35+00:00",
+  "time": "2026-12-31T13:01:50+00:00",
   "query": "what is the babydoll dance",
   "in_suggest": true,
   "suggest": {
    "babydoll dance": [
     "babydoll dance",
     "babydoll dance tutorial",
+    "babydoll dance jamie miller",
     "babydoll dance trend",
     "babydoll dance video",
-    "babydoll dance jamie miller",
     "babydoll dance youtube",
     "babydoll dance steps",
     "babydoll dance jamie miller youtube",
@@ -34567,6 +34571,10 @@
   "history": [
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
