@@ -33847,7 +33847,7 @@
   ]
  },
  "what-is-the-k-on-trend": {
-  "time": "2026-12-30T11:02:38+00:00",
+  "time": "2026-12-31T11:17:18+00:00",
   "query": "what is the k-on trend",
   "in_suggest": true,
   "suggest": {
@@ -33893,11 +33893,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-migos-dance-trend": {
-  "time": "2026-12-30T11:02:40+00:00",
+  "time": "2026-12-31T11:17:19+00:00",
   "query": "what is the migos dance trend",
   "in_suggest": true,
   "suggest": {
@@ -33922,6 +33926,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
