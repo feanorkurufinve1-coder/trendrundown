@@ -34836,5 +34836,42 @@
     false
    ]
   ]
+ },
+ "new-slang-december-2026": {
+  "time": "2026-12-31T14:06:02+00:00",
+  "query": "new slang december 2026",
+  "in_suggest": true,
+  "suggest": {
+   "new slang, december 2026": [
+    "new slang december 2026"
+   ],
+   "what is new slang, december 2026": [],
+   "new slang december 2026": [
+    "new slang december 2026"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-31",
+    true
+   ]
+  ]
+ },
+ "what-is-the-thunder-and-lightning-push-up-challenge": {
+  "time": "2026-12-31T14:06:03+00:00",
+  "query": "what is the thunder and lightning push up challenge",
+  "in_suggest": false,
+  "suggest": {
+   "thunder and lightning push-up challenge": [],
+   "what is thunder and lightning push-up challenge": [],
+   "what is the thunder and lightning push up challenge": [],
+   "thunder lightning push up challenge": []
+  },
+  "history": [
+   [
+    "2026-12-31",
+    false
+   ]
+  ]
  }
 }
