@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T00:31:55+00:00",
+ "checked": "2026-12-31T00:47:21+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -977,9 +977,9 @@
   },
   {
    "url": "/x/what-is-the-2027-you-will-filter",
-   "at": "2026-12-30T18:43:25+00:00",
+   "at": "2026-12-31T00:47:21+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1637,7 +1637,7 @@
   },
   {
    "url": "/x/what-is-the-migos-dance-trend",
-   "at": "2026-12-30T18:32:27+00:00",
+   "at": "2026-12-31T00:47:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2345,7 +2345,7 @@
   },
   {
    "url": "/x/why-are-people-saying-prepare-for-90-days",
-   "at": "2026-12-30T18:32:34+00:00",
+   "at": "2026-12-31T00:47:08+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2537,7 +2537,7 @@
   },
   {
    "url": "/x/why-is-everyone-saying-this-is-the-last-christmas",
-   "at": "2026-12-30T18:32:40+00:00",
+   "at": "2026-12-31T00:47:14+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2593,8 +2593,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 142,
+  "URL is unknown to Google": 141,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 34
+  "Discovered - currently not indexed": 35
  }
 }
