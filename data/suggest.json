@@ -35003,5 +35003,33 @@
     false
    ]
   ]
+ },
+ "who-is-the-yellow-guy-of-the-2020s": {
+  "time": "2026-12-31T18:42:10+00:00",
+  "query": "who is the yellow guy of the 2020s",
+  "in_suggest": true,
+  "suggest": {
+   "the yellow guy of the 2020s": [
+    "the yellow guy of the 2020s",
+    "whos the 2020s yellow.guy"
+   ],
+   "what is the yellow guy of the 2020s": [
+    "who is the yellow guy of the 2020s",
+    "why is everyone wearing yellow today"
+   ],
+   "who is the yellow guy of the 2020s": [
+    "who is the yellow guy of the 2020s"
+   ],
+   "yellow guy 2020s": [
+    "yellow guy 2020s",
+    "2020s yellow guy verity"
+   ]
+  },
+  "history": [
+   [
+    "2026-12-31",
+    true
+   ]
+  ]
  }
 }
