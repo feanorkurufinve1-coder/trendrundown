@@ -1,217 +1,168 @@
 {
- "made": "2026-12-30T23:18:34+00:00",
- "day": "2026-12-29",
+ "made": "2026-12-31T05:19:16+00:00",
+ "day": "2026-12-30",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Eve Brenner",
-   "views": 94081,
-   "before": 9099,
-   "ratio": 10.3,
-   "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
-  },
-  {
-   "article": "Mazzy Star",
-   "views": 73737,
+   "article": "Diógenes (footballer, born 2001)",
+   "views": 156615,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+   "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
   },
   {
-   "article": "Julián Quiñones",
-   "views": 49275,
-   "before": 12725,
-   "ratio": 3.9,
-   "url": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Qui%C3%B1ones"
+   "article": "Alexandr Wang",
+   "views": 109188,
+   "before": 16598,
+   "ratio": 6.6,
+   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
   },
   {
-   "article": "Hope Sandoval",
-   "views": 48724,
+   "article": "Michael A. Hess",
+   "views": 63356,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+   "url": "https://en.wikipedia.org/wiki/Michael_A._Hess"
   },
   {
-   "article": "Draymond Green",
-   "views": 48400,
+   "article": "Philomena Lee",
+   "views": 63296,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+   "url": "https://en.wikipedia.org/wiki/Philomena_Lee"
   },
   {
-   "article": "The Hand That Signed the Paper",
-   "views": 47430,
+   "article": "Green",
+   "views": 47990,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Hand_That_Signed_the_Paper"
+   "url": "https://en.wikipedia.org/wiki/Green"
   },
   {
-   "article": "Alina Fernández",
-   "views": 44150,
-   "before": 12271,
-   "ratio": 3.6,
-   "url": "https://en.wikipedia.org/wiki/Alina_Fern%C3%A1ndez"
-  },
-  {
-   "article": "Anthony Davis",
-   "views": 43568,
+   "article": "Chizaram Ezenwata",
+   "views": 40481,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+   "url": "https://en.wikipedia.org/wiki/Chizaram_Ezenwata"
   },
   {
-   "article": "J. J. McCarthy",
-   "views": 43229,
+   "article": "Grigori Rasputin",
+   "views": 33494,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/J._J._McCarthy"
+   "url": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
   },
   {
-   "article": "Backbone.js",
-   "views": 41529,
+   "article": "Busy Philipps",
+   "views": 32349,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Backbone.js"
+   "url": "https://en.wikipedia.org/wiki/Busy_Philipps"
   },
   {
-   "article": "Jahmyr Gibbs",
-   "views": 40461,
+   "article": "Cheryl Baker",
+   "views": 32317,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs"
+   "url": "https://en.wikipedia.org/wiki/Cheryl_Baker"
   },
   {
-   "article": "Ryan Joyce",
-   "views": 39292,
+   "article": "Shield of the Americas",
+   "views": 29968,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ryan_Joyce"
+   "url": "https://en.wikipedia.org/wiki/Shield_of_the_Americas"
   },
   {
-   "article": "TamilRockers",
-   "views": 37158,
+   "article": "Joyce Carol Oates",
+   "views": 25748,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/TamilRockers"
+   "url": "https://en.wikipedia.org/wiki/Joyce_Carol_Oates"
   },
   {
-   "article": "Cam Crabtree",
-   "views": 35124,
+   "article": "Exo",
+   "views": 25196,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Cam_Crabtree"
+   "url": "https://en.wikipedia.org/wiki/Exo"
   },
   {
-   "article": "Socialist fraternal kiss",
-   "views": 34889,
+   "article": "ShipGoo001",
+   "views": 25195,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Socialist_fraternal_kiss"
+   "url": "https://en.wikipedia.org/wiki/ShipGoo001"
   },
   {
-   "article": "1 in 8 Billion",
-   "views": 30403,
+   "article": "Love, Inc. (TV series)",
+   "views": 25019,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/1_in_8_Billion"
+   "url": "https://en.wikipedia.org/wiki/Love%2C_Inc._%28TV_series%29"
   },
   {
-   "article": "Stephen Bunting",
-   "views": 26938,
+   "article": "Trey Nyoni",
+   "views": 24087,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stephen_Bunting"
+   "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
   },
   {
-   "article": "Gerónimo Rulli",
-   "views": 26383,
+   "article": "Bodhana Sivanandan",
+   "views": 23999,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ger%C3%B3nimo_Rulli"
+   "url": "https://en.wikipedia.org/wiki/Bodhana_Sivanandan"
   },
   {
-   "article": "Jared Goff",
-   "views": 26138,
+   "article": "Maria Callas",
+   "views": 23675,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jared_Goff"
+   "url": "https://en.wikipedia.org/wiki/Maria_Callas"
   },
   {
-   "article": "Rhys Ifans",
-   "views": 25992,
+   "article": "Lucy Guo",
+   "views": 22213,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Rhys_Ifans"
+   "url": "https://en.wikipedia.org/wiki/Lucy_Guo"
   },
   {
-   "article": "Maddox Schultz",
-   "views": 25691,
+   "article": "2027 New Year Honours",
+   "views": 22003,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Maddox_Schultz"
+   "url": "https://en.wikipedia.org/wiki/2027_New_Year_Honours"
   },
   {
-   "article": "Amon-Ra St. Brown",
-   "views": 25147,
+   "article": "Jonathan Massaquoi",
+   "views": 21661,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Amon-Ra_St._Brown"
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Massaquoi"
   },
   {
-   "article": "Daniel Correa Freitas",
-   "views": 25056,
+   "article": "Philomena (film)",
+   "views": 21661,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Daniel_Correa_Freitas"
+   "url": "https://en.wikipedia.org/wiki/Philomena_%28film%29"
   },
   {
-   "article": "Dave Allen (comedian)",
-   "views": 23341,
+   "article": "Law Roach",
+   "views": 21277,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dave_Allen_%28comedian%29"
+   "url": "https://en.wikipedia.org/wiki/Law_Roach"
   },
   {
-   "article": "One Flew Over the Cuckoo's Nest (film)",
-   "views": 22807,
+   "article": "Patrick Swayze",
+   "views": 20066,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_%28film%29"
-  },
-  {
-   "article": "Mike Waltz",
-   "views": 21313,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
-  },
-  {
-   "article": "Manned Maneuvering Unit",
-   "views": 21017,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Manned_Maneuvering_Unit"
-  },
-  {
-   "article": "Christopher Biggins",
-   "views": 20977,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Christopher_Biggins"
-  },
-  {
-   "article": "Raymond van Barneveld",
-   "views": 20713,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Raymond_van_Barneveld"
-  },
-  {
-   "article": "Paul Collingwood",
-   "views": 20154,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paul_Collingwood"
+   "url": "https://en.wikipedia.org/wiki/Patrick_Swayze"
   }
  ]
 }
