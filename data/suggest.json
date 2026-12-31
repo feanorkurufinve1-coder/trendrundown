@@ -34268,7 +34268,7 @@
   ]
  },
  "what-is-the-adios-2026-trend": {
-  "time": "2026-12-30T13:34:03+00:00",
+  "time": "2026-12-31T13:43:44+00:00",
   "query": "what is the adios 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -34284,6 +34284,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
