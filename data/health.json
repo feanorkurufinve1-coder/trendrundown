@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T14:44:00+00:00",
+ "checked": "2026-12-31T15:17:35+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -329,7 +329,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-30",
-   "at": "2026-12-31T08:48:49+00:00",
+   "at": "2026-12-31T15:16:51+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2026-12-31T09:03:22+00:00",
+   "at": "2026-12-31T15:17:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2026-12-31T09:03:09+00:00",
+   "at": "2026-12-31T15:17:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1109,9 +1109,9 @@
   },
   {
    "url": "/x/what-is-the-cant-flirt-but-i-can-teach-you-meme",
-   "at": "2026-12-31T09:02:44+00:00",
+   "at": "2026-12-31T15:16:57+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1745,7 +1745,7 @@
   },
   {
    "url": "/x/what-is-the-orochimaru-evil-laugh-meme",
-   "at": "2026-12-31T09:02:56+00:00",
+   "at": "2026-12-31T15:17:10+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1985,7 +1985,7 @@
   },
   {
    "url": "/x/what-is-the-twin-nem-dance",
-   "at": "2026-12-31T09:02:50+00:00",
+   "at": "2026-12-31T15:17:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2285,7 +2285,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2026-12-31T09:03:15+00:00",
+   "at": "2026-12-31T15:17:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2489,7 +2489,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2026-12-31T09:03:03+00:00",
+   "at": "2026-12-31T15:17:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2641,8 +2641,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 138,
+  "URL is unknown to Google": 137,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 42
+  "Discovered - currently not indexed": 43
  }
 }
