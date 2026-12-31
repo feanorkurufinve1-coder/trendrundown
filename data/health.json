@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2026-12-31T22:51:04+00:00",
+ "checked": "2026-12-31T23:07:29+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -545,9 +545,9 @@
   },
   {
    "url": "/x/trending-tiktok-songs-right-now",
-   "at": "2026-12-31T17:01:54+00:00",
+   "at": "2026-12-31T23:07:10+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -785,9 +785,9 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2026-12-31T17:02:07+00:00",
+   "at": "2026-12-31T23:07:23+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1745,7 +1745,7 @@
   },
   {
    "url": "/x/what-is-the-not-right-now-honey-trend",
-   "at": "2026-12-31T17:02:14+00:00",
+   "at": "2026-12-31T23:07:29+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2297,7 +2297,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2026-12-31T17:02:01+00:00",
+   "at": "2026-12-31T23:07:16+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2677,8 +2677,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 137,
+  "URL is unknown to Google": 139,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 46
+  "Discovered - currently not indexed": 44
  }
 }
