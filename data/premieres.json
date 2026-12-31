@@ -1,67 +1,7 @@
 {
- "made": "2026-12-30T22:18:37+00:00",
+ "made": "2026-12-31T10:33:40+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
-  {
-   "date": "2026-12-30",
-   "show": "NFL Pro Bowl Selection Show",
-   "season": 1,
-   "new_series": true,
-   "type": "Award Show",
-   "genres": [
-    "Sports"
-   ],
-   "network": "ABC",
-   "premiered": "2026-12-30",
-   "summary": "The NFL Pro Bowl Selection Show is the centerpiece of a new approach to the Pro Bowl that began December 30, 2026. The honor itself takes center stage, with a class of 88 players and no alternate selections. Rosters are determined through equally weighted voting among players, coaches and fans. ",
-   "url": "https://www.tvmaze.com/shows/96827/nfl-pro-bowl-selection-show",
-   "official": null
-  },
-  {
-   "date": "2026-12-30",
-   "show": "Wife Swap: The Real Housewives Edition",
-   "season": 2,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [],
-   "network": "Bravo",
-   "premiered": "2025-10-21",
-   "summary": "Based on the hit global format, each standalone episode follows a different Real Housewife and real wife as they navigate swapping their everyday comforts and luxuries to fully immerse themselves in a vastly different familial experience. Through unexpected conflicts, eye-opening moments and emotional breakthroughs, the journey challenges everything they thought they knew about themselves and the ",
-   "url": "https://www.tvmaze.com/shows/87186/wife-swap-the-real-housewives-edition",
-   "official": "https://www.bravotv.com/wife-swap-the-real-housewives-edition"
-  },
-  {
-   "date": "2026-12-30",
-   "show": "Expedition Unknown",
-   "season": 18,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "Adventure",
-    "Mystery",
-    "History"
-   ],
-   "network": "Discovery",
-   "premiered": "2015-01-08",
-   "summary": "In the hit series Expedition Unknown, Travel Channel's witty explorer Josh Gates seeks answers to some of the world's most captivating unsolved stories and legends. Gates is on a mission to find the truth behind each iconic legend, digging through years of historical evidence, facts and myths. Leaving no stone unturned, his adventures take him around the globe as he immerses himself in the core lo",
-   "url": "https://www.tvmaze.com/shows/612/expedition-unknown",
-   "official": "https://www.discovery.com/shows/expedition-unknown"
-  },
-  {
-   "date": "2026-12-30",
-   "show": "The Later Daters",
-   "season": 2,
-   "new_series": false,
-   "type": "Reality",
-   "genres": [
-    "Romance"
-   ],
-   "network": "Netflix",
-   "premiered": "2024-11-29",
-   "summary": "Six silver singles learn the new rules of modern dating while overcoming trust and self-esteem issues on their journey to find meaningful connections.",
-   "url": "https://www.tvmaze.com/shows/80841/the-later-daters",
-   "official": "https://www.netflix.com/title/81665880"
-  },
   {
    "date": "2026-12-31",
    "show": "Abilene",
@@ -181,19 +121,6 @@
   },
   {
    "date": "2027-01-01",
-   "show": "Rose Parade",
-   "season": 2027,
-   "new_series": false,
-   "type": "Variety",
-   "genres": [],
-   "network": "NBC",
-   "premiered": "2017-01-02",
-   "summary": "The Rose Parade, also known as the Tournament of Roses Parade and the Rose Parade presented by Honda, is part of \"America's New Year Celebration\" held in Pasadena, California each year on New Year's Day (or on Monday, January 2 if New Year's Day falls on a Sunday). The parade includes flower-covered floats, marching bands, and equestrian units and is followed by the Rose Bowl college football game",
-   "url": "https://www.tvmaze.com/shows/24160/rose-parade",
-   "official": "https://www.tournamentofroses.com/events/roseparade"
-  },
-  {
-   "date": "2027-01-01",
    "show": "Belle Collective",
    "season": 9,
    "new_series": false,
@@ -264,6 +191,19 @@
    "summary": "GMA Weekend expanded to seven days a week in September 2004, providing up-to-the-minute news, weather and topical features from the familiar set of the weekday program located at the crossroads of the world, Times Square. The show's increased focus on lifestyle, leisure and family-oriented topics are suited for the relaxed pace of the weekend, attracting engaged and loyal GMA viewers as they start",
    "url": "https://www.tvmaze.com/shows/18876/good-morning-america-weekend-edition",
    "official": "https://abc.com/shows/good-morning-america"
+  },
+  {
+   "date": "2027-01-02",
+   "show": "Rose Parade",
+   "season": 2027,
+   "new_series": false,
+   "type": "Variety",
+   "genres": [],
+   "network": "NBC",
+   "premiered": "2017-01-02",
+   "summary": "The Rose Parade, also known as the Tournament of Roses Parade and the Rose Parade presented by Honda, is part of \"America's New Year Celebration\" held in Pasadena, California each year on New Year's Day (or on Monday, January 2 if New Year's Day falls on a Sunday). The parade includes flower-covered floats, marching bands, and equestrian units and is followed by the Rose Bowl college football game",
+   "url": "https://www.tvmaze.com/shows/24160/rose-parade",
+   "official": "https://www.tournamentofroses.com/events/roseparade"
   },
   {
    "date": "2027-01-02",
@@ -1113,6 +1053,53 @@
    "summary": "Your Friendly Neighborhood Spider-Man is an animated series that follows Peter Parker on his way to becoming a hero, with a journey unlike we've ever seen and a style that celebrates the character's early comic book roots.",
    "url": "https://www.tvmaze.com/shows/58952/your-friendly-neighborhood-spider-man",
    "official": "https://disneyplus.com/en-gb/series/your-friendly-neighborhood-spider-man/7e5MeUbivjlO"
+  },
+  {
+   "date": "2027-01-14",
+   "show": "The Palladino Files with Ronan Farrow",
+   "season": 1,
+   "new_series": true,
+   "type": "Documentary",
+   "genres": [
+    "Crime"
+   ],
+   "network": "HBO",
+   "premiered": "2027-01-14",
+   "summary": "The Palladino Files with Ronan Farrow follows Ronan Farrow as he delves into the killing of a private investigator who once investigated Farrow for Harvey Weinstein. When Farrow reported on Jack Palladino's efforts to dig into the journalist's life and those of his sources, Palladino dodged requests for comment. After Palladino's death, his lawyer called with a surprise and, near the end of his li",
+   "url": "https://www.tvmaze.com/shows/96711/the-palladino-files-with-ronan-farrow",
+   "official": null
+  },
+  {
+   "date": "2027-01-14",
+   "show": "Grown Ups",
+   "season": 1,
+   "new_series": true,
+   "type": "Scripted",
+   "genres": [
+    "Drama"
+   ],
+   "network": "Netflix",
+   "premiered": "2027-01-14",
+   "summary": "Set in south county Dublin, Grown Ups follows the chaotic lives of the Casey clan, a noisy, tight-knit Irish family, who are bound together by a tangled web of loyalty, resentment, money, memory, and love. When the rock of the family, the \"good son,\" dies unexpectedly, it sets off a seismic emotional reckoning. Over the course of the next year, the Caseys will fall in and out of love, confront old",
+   "url": "https://www.tvmaze.com/shows/87064/grown-ups",
+   "official": "https://www.netflix.com/title/81692301"
+  },
+  {
+   "date": "2027-01-14",
+   "show": "3 Body Problem",
+   "season": 2,
+   "new_series": false,
+   "type": "Scripted",
+   "genres": [
+    "Drama",
+    "Science-Fiction",
+    "Thriller"
+   ],
+   "network": "Netflix",
+   "premiered": "2024-03-21",
+   "summary": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+   "url": "https://www.tvmaze.com/shows/53277/3-body-problem",
+   "official": "https://www.netflix.com/title/81024821"
   }
  ]
 }
