@@ -35049,7 +35049,7 @@
   ]
  },
  "what-is-the-not-right-now-honey-trend": {
-  "time": "2026-12-30T22:42:27+00:00",
+  "time": "2026-12-31T22:44:18+00:00",
   "query": "what is the not right now honey trend",
   "in_suggest": false,
   "suggest": {
@@ -35061,6 +35061,10 @@
   "history": [
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
