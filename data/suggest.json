@@ -27102,7 +27102,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-30T04:17:37+00:00",
+  "time": "2026-12-31T04:18:26+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -27112,10 +27112,6 @@
    "people saying internet going go down": []
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -27166,6 +27162,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -27671,18 +27671,18 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-30T04:17:34+00:00",
+  "time": "2026-12-31T04:18:24+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
-    "patrick rabbit meme original",
+    "patrick rabbit meme song",
     "patrick rabbit meme gif",
     "patrick rabbit meme youtube",
     "patrick rabbit meme sound",
     "patrick rabbit meme meaning",
-    "patrick rabbit meme song",
+    "patrick rabbit meme original",
     "patrick rabbit meme instagram",
     "patrick rabbit meme original video",
     "patrick rabbit meme translation"
@@ -27702,10 +27702,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -27756,6 +27752,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -28451,7 +28451,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-30T04:17:32+00:00",
+  "time": "2026-12-31T04:18:21+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -28478,10 +28478,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -28532,11 +28528,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-30T04:17:33+00:00",
+  "time": "2026-12-31T04:18:22+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -28547,10 +28547,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -28600,6 +28596,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
@@ -29229,7 +29229,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-30T04:17:36+00:00",
+  "time": "2026-12-31T04:18:25+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": true,
   "suggest": {
@@ -29301,6 +29301,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
