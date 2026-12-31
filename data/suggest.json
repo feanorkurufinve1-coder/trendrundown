@@ -24978,7 +24978,7 @@
   ]
  },
  "what-is-the-greeter-in-gilla": {
-  "time": "2026-12-30T17:03:54+00:00",
+  "time": "2026-12-31T17:16:57+00:00",
   "query": "what is the greeter in gilla",
   "in_suggest": true,
   "suggest": {
@@ -25013,17 +25013,13 @@
     "greeter gilla sound",
     "greeter gilla ghost",
     "greeter gilla picture",
-    "greeter gilla image girl",
     "greater village",
     "greeter gilla code",
-    "greeter gila codes"
+    "greeter gila codes",
+    "greeter gilla sound effect"
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -25075,11 +25071,15 @@
    [
     "2026-12-30",
     true
+   ],
+   [
+    "2026-12-31",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-06": {
-  "time": "2026-12-30T17:03:52+00:00",
+  "time": "2026-12-31T17:16:55+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -25100,10 +25100,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -25154,11 +25150,15 @@
    [
     "2026-12-30",
     false
+   ],
+   [
+    "2026-12-31",
+    false
    ]
   ]
  },
  "is-the-zombie-apocalypse-real": {
-  "time": "2026-12-30T17:03:53+00:00",
+  "time": "2026-12-31T17:16:56+00:00",
   "query": "is the zombie apocalypse real",
   "in_suggest": true,
   "suggest": {
@@ -25189,10 +25189,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    true
-   ],
-   [
     "2026-12-18",
     true
    ],
@@ -25242,6 +25238,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
@@ -25420,7 +25420,7 @@
   ]
  },
  "what-is-the-home-alone-ai-trend": {
-  "time": "2026-12-30T17:03:56+00:00",
+  "time": "2026-12-31T17:16:58+00:00",
   "query": "what is the home alone ai trend",
   "in_suggest": true,
   "suggest": {
@@ -25433,10 +25433,6 @@
    "what is the home alone ai trend": []
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -25487,6 +25483,10 @@
    ],
    [
     "2026-12-30",
+    true
+   ],
+   [
+    "2026-12-31",
     true
    ]
   ]
