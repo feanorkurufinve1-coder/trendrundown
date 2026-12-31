@@ -1,6 +1,6 @@
 {
- "made": "2026-12-31T02:47:12+00:00",
- "pages": 443,
+ "made": "2026-12-31T02:54:37+00:00",
+ "pages": 444,
  "summary": {
   "kind": {
    "event": {
@@ -25,7 +25,7 @@
     "clicks_per_page": 0.0
    },
    "other": {
-    "pages": 54,
+    "pages": 55,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 156,
+    "pages": 157,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 298,
+    "pages": 299,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 443,
+    "pages": 444,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -1354,7 +1354,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 18,
-   "age_days": 62.3,
+   "age_days": 62.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1654,7 +1654,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 61,
-   "age_days": 60.6,
+   "age_days": 60.7,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1834,7 +1834,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 56,
-   "age_days": 59.3,
+   "age_days": 59.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2809,7 +2809,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 55.7,
+   "age_days": 55.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2824,7 +2824,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 68,
-   "age_days": 55.7,
+   "age_days": 55.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3919,7 +3919,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 54,
-   "age_days": 52.2,
+   "age_days": 52.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -3949,7 +3949,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 71,
-   "age_days": 52.1,
+   "age_days": 52.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -6170,6 +6170,21 @@
    "q_word": "what",
    "title_len": 66,
    "age_days": 16.5,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-viral-orchestra-game",
+   "title": "What is the viral orchestra game? Crash the Cymbals, free online",
+   "kind": "other",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 64,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
