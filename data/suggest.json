@@ -33590,7 +33590,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-27": {
-  "time": "2026-12-30T14:35:32+00:00",
+  "time": "2026-12-31T14:44:01+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -33624,6 +33624,10 @@
    ],
    [
     "2026-12-30",
+    false
+   ],
+   [
+    "2026-12-31",
     false
    ]
   ]
