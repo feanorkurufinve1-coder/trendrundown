@@ -27099,7 +27099,7 @@
   ]
  },
  "why-are-people-saying-the-internet-is-going-to-go-down": {
-  "time": "2026-12-31T04:18:26+00:00",
+  "time": "2027-01-01T04:33:36+00:00",
   "query": "why are people saying the internet is going to go down",
   "in_suggest": false,
   "suggest": {
@@ -27109,10 +27109,6 @@
    "people saying internet going go down": []
   },
   "history": [
-   [
-    "2026-12-18",
-    false
-   ],
    [
     "2026-12-19",
     false
@@ -27163,6 +27159,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -27668,41 +27668,35 @@
   ]
  },
  "what-is-the-patrick-rabbit-meme": {
-  "time": "2026-12-31T04:18:24+00:00",
+  "time": "2027-01-01T04:33:33+00:00",
   "query": "what is the patrick rabbit meme",
   "in_suggest": true,
   "suggest": {
    "patrick rabbit meme": [
     "patrick rabbit meme",
-    "patrick rabbit meme song",
     "patrick rabbit meme gif",
     "patrick rabbit meme youtube",
     "patrick rabbit meme sound",
+    "patrick rabbit meme song",
     "patrick rabbit meme meaning",
     "patrick rabbit meme original",
     "patrick rabbit meme instagram",
-    "patrick rabbit meme original video",
-    "patrick rabbit meme translation"
+    "patrick rabbit meme translation",
+    "patrick rabbit meme original video"
    ],
    "what is patrick rabbit meme": [
-    "what is the patrick rabbit meme",
-    "what does the patrick rabbit meme mean",
+    "what is patrick rabbit meme",
     "is patrick rabbit meme ai",
     "is jessica rabbit a rabbit",
     "why is jessica rabbit not a rabbit"
    ],
    "what is the patrick rabbit meme": [
     "what is the patrick rabbit meme",
-    "what does the patrick rabbit meme mean",
     "is patrick rabbit meme ai",
     "how is jessica rabbit a rabbit"
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -27753,6 +27747,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -28455,7 +28453,7 @@
   ]
  },
  "what-is-the-i-want-a-hamburger-please-sir-meme": {
-  "time": "2026-12-31T04:18:21+00:00",
+  "time": "2027-01-01T04:33:31+00:00",
   "query": "what is the i want a hamburger please sir meme",
   "in_suggest": true,
   "suggest": {
@@ -28482,10 +28480,6 @@
   },
   "history": [
    [
-    "2026-12-18",
-    true
-   ],
-   [
     "2026-12-19",
     true
    ],
@@ -28536,11 +28530,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-leaving-my-old-self-in-2026-trend": {
-  "time": "2026-12-31T04:18:22+00:00",
+  "time": "2027-01-01T04:33:32+00:00",
   "query": "what is the leaving my old self in 2026 trend",
   "in_suggest": false,
   "suggest": {
@@ -28551,10 +28549,6 @@
   },
   "history": [
    [
-    "2026-12-18",
-    false
-   ],
-   [
     "2026-12-19",
     false
    ],
@@ -28604,6 +28598,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -29245,7 +29243,7 @@
   ]
  },
  "what-is-the-please-stop-asking-santa-trend": {
-  "time": "2026-12-31T04:18:25+00:00",
+  "time": "2027-01-01T04:33:35+00:00",
   "query": "what is the please stop asking santa trend",
   "in_suggest": true,
   "suggest": {
@@ -29256,8 +29254,19 @@
     "how to stop asking so many questions",
     "when did you stop believing in santa"
    ],
-   "what is \"please stop asking santa\" trend": [],
-   "what is the please stop asking santa trend": [],
+   "what is \"please stop asking santa\" trend": [
+    "please stop asking santa trend",
+    "can you please stop asking santa for the perfect woman",
+    "why is santa always happy",
+    "when did you stop believing in santa reddit"
+   ],
+   "what is the please stop asking santa trend": [
+    "please stop asking santa trend",
+    "can you please stop asking santa for the perfect woman",
+    "why is santa always happy",
+    "when did you stop believing in santa reddit",
+    "what is santa last stop"
+   ],
    "please stop asking santa trend": [
     "please stop asking santa trend",
     "can you please stop asking santa for the perfect woman",
@@ -29267,10 +29276,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    false
-   ],
    [
     "2026-12-19",
     false
@@ -29321,6 +29326,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
