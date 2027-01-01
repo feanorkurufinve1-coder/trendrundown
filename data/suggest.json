@@ -34880,22 +34880,22 @@
   ]
  },
  "what-is-the-lois-is-the-mom-peter-is-the-dad-song": {
-  "time": "2026-12-31T18:50:46+00:00",
+  "time": "2027-01-01T19:02:36+00:00",
   "query": "lois is the mom peter is the dad song",
   "in_suggest": true,
   "suggest": {
    "\"lois is the mom, peter is the dad\" song": [
-    "lois is the mom peter is the dad song lyrics",
-    "lois is the mom peter is the dad song riptide",
     "lois is the mom peter is the dad song",
+    "lois is the mom peter is the dad song riptide",
+    "lois is the mom peter is the dad song lyrics",
     "did peter have a son",
     "does peter have a son"
    ],
    "what is \"lois is the mom, peter is the dad\" song": [],
    "lois is the mom peter is the dad song": [
-    "lois is the mom peter is the dad song lyrics",
-    "lois is the mom peter is the dad song riptide",
     "lois is the mom peter is the dad song",
+    "lois is the mom peter is the dad song riptide",
+    "lois is the mom peter is the dad song lyrics",
     "did peter have a son",
     "does peter have a son"
    ],
@@ -34915,6 +34915,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
