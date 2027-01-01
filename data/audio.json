@@ -2890,17 +2890,17 @@
 },
 "x/new-slang-december-2026": {
 "file": "audio/x/new-slang-december-2026.mp3",
-"hash": "44e140d84ddc",
-"made": "2026-12-31T14:11:31+00:00",
+"hash": "4fdae371d1f1",
+"made": "2027-01-01T14:18:56+00:00",
 "voice": "af_sarah",
-"sec": 302
+"sec": 300
 },
 "x/what-is-the-thunder-and-lightning-push-up-challenge": {
 "file": "audio/x/what-is-the-thunder-and-lightning-push-up-challenge.mp3",
-"hash": "aa5c1a499ab4",
-"made": "2026-12-31T14:12:42+00:00",
+"hash": "6ec587f80cac",
+"made": "2027-01-01T14:20:24+00:00",
 "voice": "af_bella",
-"sec": 144
+"sec": 150
 },
 "x/what-is-the-chicken-wing-animation-meme": {
 "file": "audio/x/what-is-the-chicken-wing-animation-meme.mp3",
@@ -2918,10 +2918,10 @@
 },
 "x/what-is-a-mog-battle": {
 "file": "audio/x/what-is-a-mog-battle.mp3",
-"hash": "95be9f00faa4",
-"made": "2026-12-31T18:48:54+00:00",
+"hash": "2d7da38f213b",
+"made": "2027-01-01T14:15:46+00:00",
 "voice": "af_kore",
-"sec": 140
+"sec": 147
 },
 "x/what-is-the-monkey-and-giraffe-meme": {
 "file": "audio/x/what-is-the-monkey-and-giraffe-meme.mp3",
@@ -2943,5 +2943,19 @@
 "made": "2027-01-01T10:48:07+00:00",
 "voice": "af_kore",
 "sec": 128
+},
+"x/what-is-the-chipmunks-dance": {
+"file": "audio/x/what-is-the-chipmunks-dance.mp3",
+"hash": "1a792beffcc1",
+"made": "2027-01-01T14:12:29+00:00",
+"voice": "af_sarah",
+"sec": 160
+},
+"x/what-is-the-play-in-the-snow-dance": {
+"file": "audio/x/what-is-the-play-in-the-snow-dance.mp3",
+"hash": "c9d651d3fc23",
+"made": "2027-01-01T14:14:12+00:00",
+"voice": "af_heart",
+"sec": 162
 }
 }
