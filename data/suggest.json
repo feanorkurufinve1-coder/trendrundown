@@ -35101,7 +35101,7 @@
   ]
  },
  "did-walt-disney-leave-a-kill-goofy-note": {
-  "time": "2026-12-31T22:46:50+00:00",
+  "time": "2027-01-01T22:51:29+00:00",
   "query": "did walt disney leave a kill goofy note",
   "in_suggest": true,
   "suggest": {
@@ -35131,6 +35131,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
