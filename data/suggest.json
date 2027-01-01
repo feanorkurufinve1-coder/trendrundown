@@ -35483,7 +35483,7 @@
   ]
  },
  "who-is-the-yellow-guy-of-the-2020s": {
-  "time": "2026-12-31T18:42:10+00:00",
+  "time": "2027-01-01T18:42:45+00:00",
   "query": "who is the yellow guy of the 2020s",
   "in_suggest": true,
   "suggest": {
@@ -35506,6 +35506,10 @@
   "history": [
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -35700,6 +35704,28 @@
    [
     "2027-01-01",
     false
+   ]
+  ]
+ },
+ "what-is-the-do-you-get-deja-vu-trend": {
+  "time": "2027-01-01T18:42:44+00:00",
+  "query": "what is the do you get deja vu trend",
+  "in_suggest": true,
+  "suggest": {
+   "the \"do you get deja vu?\" 2027 trend": [],
+   "what is the \"do you get deja vu?\" 2027 trend": [],
+   "what is the do you get deja vu trend": [
+    "do you get deja vu trend"
+   ],
+   "you get deja vu trend": [
+    "do you get deja vu trend",
+    "do you get deja vu dance trend"
+   ]
+  },
+  "history": [
+   [
+    "2027-01-01",
+    true
    ]
   ]
  }
