@@ -33549,7 +33549,7 @@
   ]
  },
  "what-is-the-dont-put-too-much-weight-on-it-meme": {
-  "time": "2026-12-31T02:54:38+00:00",
+  "time": "2027-01-01T03:01:48+00:00",
   "query": "don't put too much weight on it meme",
   "in_suggest": true,
   "suggest": {
@@ -33586,6 +33586,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
