@@ -24801,7 +24801,7 @@
   ]
  },
  "biggest-internet-trends-of-2026": {
-  "time": "2026-12-31T13:49:36+00:00",
+  "time": "2027-01-01T14:02:13+00:00",
   "query": "biggest internet trends of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24823,10 +24823,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -24878,11 +24874,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "most-viral-moments-of-2026": {
-  "time": "2026-12-31T13:49:39+00:00",
+  "time": "2027-01-01T14:02:16+00:00",
   "query": "most viral moments of 2026",
   "in_suggest": true,
   "suggest": {
@@ -24918,10 +24918,6 @@
   },
   "history": [
    [
-    "2026-12-18",
-    true
-   ],
-   [
     "2026-12-19",
     true
    ],
@@ -24971,6 +24967,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -32220,12 +32220,13 @@
   ]
  },
  "is-february-2027-a-perfect-month": {
-  "time": "2026-12-31T13:49:38+00:00",
+  "time": "2027-01-01T14:02:14+00:00",
   "query": "is february 2027 a perfect month",
   "in_suggest": true,
   "suggest": {
    "february 2027, the \"perfect month\"": [
     "february 2027 perfect month",
+    "february 2027 calendar perfect month",
     "how often is february a perfect month",
     "how many months until february 2027",
     "how often does a perfect february happen"
@@ -32239,6 +32240,7 @@
    ],
    "february 2027 perfect month": [
     "february 2027 perfect month",
+    "february 2027 calendar perfect month",
     "how often is february a perfect month",
     "how many months until february 2027",
     "how often does a perfect february happen"
@@ -32276,11 +32278,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-2027-bird-meme": {
-  "time": "2026-12-31T13:49:40+00:00",
+  "time": "2027-01-01T14:02:17+00:00",
   "query": "what is the 2027 bird meme",
   "in_suggest": true,
   "suggest": {
@@ -32298,14 +32304,14 @@
    "2027 bird meme": [
     "2027 bird meme",
     "2027 bird meme explained",
-    "2027 bird meme song",
-    "2027 bird meme origin",
+    "2027 bird meme meaning",
     "2027 bird meme name",
+    "2027 bird meme explanation",
+    "2027 bird meme origin",
+    "2027 bird meme song",
     "2027 bird meme gif",
     "2027 white bird meme",
-    "2027 arctic bird meme",
-    "2027 ice bird meme",
-    "2027 snow bird meme"
+    "2027 arctic bird meme"
    ]
   },
   "history": [
@@ -32340,11 +32346,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-song-should-you-play-at-midnight-on-new-years-eve": {
-  "time": "2026-12-31T13:49:41+00:00",
+  "time": "2027-01-01T14:02:18+00:00",
   "query": "what song should you play at midnight on new year's eve",
   "in_suggest": false,
   "suggest": {
@@ -32390,11 +32400,15 @@
    [
     "2026-12-31",
     false
+   ],
+   [
+    "2027-01-01",
+    false
    ]
   ]
  },
  "when-is-quitters-day-2027": {
-  "time": "2026-12-31T13:49:42+00:00",
+  "time": "2027-01-01T14:02:19+00:00",
   "query": "when is quitter's day 2027",
   "in_suggest": true,
   "suggest": {
@@ -32437,11 +32451,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "why-are-people-saying-2027-is-the-new-2017": {
-  "time": "2026-12-31T13:49:44+00:00",
+  "time": "2027-01-01T14:02:20+00:00",
   "query": "why are people saying 2027 is the new 2017",
   "in_suggest": false,
   "suggest": {
@@ -32452,7 +32470,8 @@
    ],
    "what is \"2027 is the new 2017\"": [
     "is 2027 is the new 2017",
-    "what was new in 2017"
+    "what was new in 2017",
+    "is 2027 the end"
    ],
    "why are people saying 2027 is the new 2017": [],
    "people saying 2027 new 2017": []
@@ -32489,11 +32508,15 @@
    [
     "2026-12-31",
     false
+   ],
+   [
+    "2027-01-01",
+    false
    ]
   ]
  },
  "why-is-2027-the-year-of-the-goat": {
-  "time": "2026-12-31T13:49:45+00:00",
+  "time": "2027-01-01T14:02:22+00:00",
   "query": "why is 2027 the year of the goat",
   "in_suggest": true,
   "suggest": {
@@ -32512,22 +32535,21 @@
    "what is 2027, the year of the goat": [
     "what is 2027 year of the goat",
     "what element is 2027 year of the goat",
-    "is 2027 the year of the goat and what does that mean",
+    "2027 is the year of the goat what does that mean",
     "is 2027 the year of the goat or sheep",
     "is 2027 the year of the goat or ram",
     "what will 2027 year of the goat bring",
     "what does 2027 year of the goat bring",
-    "2027 the year of the goat meaning",
     "what happens in the year of the goat 2027",
-    "is 2027 the year of the fire goat"
+    "is 2027 the year of the fire goat",
+    "is 2027 the year of the earth goat"
    ],
    "why is 2027 the year of the goat": [
     "why is 2027 the year of the goat",
     "why is 2027 the year of the fire goat",
     "is 2027 the year of the goat or sheep",
     "is 2027 the year of the goat or ram",
-    "is 2027 the year of the goat and what does that mean",
-    "2027 the year of the goat meaning",
+    "2027 is the year of the goat what does that mean",
     "is 2027 the year of the earth goat",
     "is 2027 the chinese year of the goat",
     "is 2027 really the year of the goat"
@@ -32577,11 +32599,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "why-is-everyone-joking-about-the-super-bowl-on-valentines-day": {
-  "time": "2026-12-31T13:49:47+00:00",
+  "time": "2027-01-01T14:02:23+00:00",
   "query": "why is everyone joking about the super bowl on valentine's day",
   "in_suggest": false,
   "suggest": {
@@ -32643,6 +32669,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
