@@ -17544,7 +17544,7 @@
   ]
  },
  "why-are-people-wearing-pajamas-to-sunrise-on-the-reaping": {
-  "time": "2026-12-31T19:31:55+00:00",
+  "time": "2027-01-01T19:49:02+00:00",
   "query": "why are people wearing pajamas to sunrise on the reaping",
   "in_suggest": true,
   "suggest": {
@@ -17566,10 +17566,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -17620,6 +17616,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -31765,7 +31765,7 @@
   ]
  },
  "why-is-everyone-saying-this-is-the-last-christmas": {
-  "time": "2026-12-31T19:31:56+00:00",
+  "time": "2027-01-01T19:49:04+00:00",
   "query": "why is everyone saying this is the last christmas",
   "in_suggest": false,
   "suggest": {
@@ -31813,6 +31813,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -33120,7 +33124,7 @@
   ]
  },
  "trending-instagram-reels-songs-right-now": {
-  "time": "2026-12-31T19:48:55+00:00",
+  "time": "2027-01-01T19:48:58+00:00",
   "query": "what songs are trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -33183,11 +33187,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "trending-tiktok-dances-right-now": {
-  "time": "2026-12-31T19:48:56+00:00",
+  "time": "2027-01-01T19:48:59+00:00",
   "query": "what tiktok dances are trending right now",
   "in_suggest": true,
   "suggest": {
@@ -33201,7 +33209,7 @@
     "trending tiktok dances october 2026",
     "trending tiktok dances easy",
     "trending tiktok dances november 2026",
-    "trending tiktok dances now"
+    "trending tiktok dances right now youtube"
    ],
    "what is trending tiktok dances": [
     "what are trending tiktok dances right now",
@@ -33259,11 +33267,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "trending-tiktok-songs-right-now": {
-  "time": "2026-12-31T19:48:58+00:00",
+  "time": "2027-01-01T19:49:01+00:00",
   "query": "what songs are trending on tiktok right now",
   "in_suggest": true,
   "suggest": {
@@ -33277,7 +33289,7 @@
     "trending tiktok songs rn",
     "trending tiktok songs 2025",
     "trending tiktok songs dance",
-    "trending tiktok songs october 2026"
+    "trending tiktok songs this month"
    ],
    "what is trending tiktok songs": [
     "what is the popular tiktok songs",
@@ -33339,6 +33351,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
