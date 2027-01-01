@@ -5696,7 +5696,7 @@ def build_news_index(ex):
 
 SHOW_QUICK = True
 LIVE_TILES = ["whats-trending-on-tiktok-right-now", "trending-instagram-reels-right-now", "trending-tiktok-songs-right-now",
-              "trending-tiktok-dances-right-now", "new-memes-this-week", "new-years-eve-tiktok-trends"]   # порядок плиток на главной
+              "trending-tiktok-dances-right-now", "new-memes-this-week", "trending-tiktok-filters-right-now"]   # порядок плиток на главной
 
 
 def quick_html(x):
@@ -5720,6 +5720,7 @@ LIVE_BTN = {"whats-trending-on-tiktok-right-now": "{n} TikTok trends today",
             "trending-tiktok-songs-right-now": "{n} TikTok songs today",
             "trending-instagram-reels-songs-right-now": "{n} Reels songs today",
             "trending-tiktok-dances-right-now": "{n} TikTok dances today",
+            "trending-tiktok-filters-right-now": "{n} TikTok filters today",
             "viral-challenges-right-now": "{n} viral challenges today",
             "viral-ai-trends-right-now": "{n} viral AI trends today",
             "new-memes-this-week": "{n} new memes this week",
@@ -5737,11 +5738,13 @@ def live_list_for(x):
     sec, md = sec_of(x), to_et(datetime.now(timezone.utc))[0].strftime("%m-%d")
     want = [x.get("live_to") or ""]
     nye = "new-years-eve-tiktok-trends"
-    if (md >= "12-15" or md <= "01-01") and (re.search(r"new-years|grapes|resolution|vision-board|exit-song", slug)
+    if md >= "12-15" and (re.search(r"new-years|grapes|resolution|vision-board|exit-song", slug)
                                              or f"/x/{slug}" in (EXPLAINERS.get(nye) or {}).get("body", "")):
-        want.append(nye)                                  # новогоднее — до 1 января, потом по обычным правилам
+        want.append(nye)                                  # новогоднее — до 31 декабря, с 1 января по обычным правилам
     if re.search(r"trends-this-week|internet-trends-of|moments-of|google-most|trending-in-20", slug):
         want.append("whats-trending-on-the-internet-today")
+    elif re.search(r"\bfilters?\b", t):
+        want.append("trending-tiktok-filters-right-now")
     elif "danc" in t:
         want.append("trending-tiktok-dances-right-now")
     elif "challenge" in t:
