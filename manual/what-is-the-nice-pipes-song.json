@@ -1,0 +1,92 @@
+{
+ "subject": "\"Nice Pipes\" Mario song",
+ "kind": "term",
+ "trend": true,
+ "sec": "memes",
+ "query": "what is the nice pipes song",
+ "title": "What is the Nice Pipes song? An AI-made Mario tune about a real glitch",
+ "answer": "The \"Nice Pipes\" song is a fan-made \"Super Mario Bros.\" song and animation that was posted on X on Dec. 25, 2026. Its creator made it with Claude AI to congratulate the engineer who found a way to run new code inside the 1985 game using only the controller.",
+ "quick": [
+  [
+   "Song",
+   "\"Nice Pipes,\" a fan song, not a Nintendo release"
+  ],
+  [
+   "Started by",
+   "A developer on X, using Claude AI"
+  ],
+  [
+   "First posted",
+   "Dec. 25, 2026, on X"
+  ],
+  [
+   "Original video",
+   "Watch it on X",
+   "https://x.com/i/status/2136258649395782035"
+  ],
+  [
+   "What it's about",
+   "A newly found \"Super Mario Bros.\" glitch"
+  ]
+ ],
+ "in_the_news": "Know Your Meme and meme.com both had pages about \"Nice Pipes\" by Jan. 1, 2027, a week after the song was posted, and fans were already making their own versions.",
+ "body": "The video looks like a lost scene from an old Nintendo game: blocky pixel art, a small Mario on a blue floor and a giant Mario head on a green pipe. Synthetic voices sing praise for a very nerdy achievement. The title is a pun. Green warp pipes are everywhere in \"Super Mario Bros.,\" and \"nice pipes\" is also an old compliment for a good singing voice.\n\nThe glitch behind it is real. In World 1-2, a precise series of button presses can confuse the game's memory so that the console starts treating controller input as instructions. Players call this arbitrary code execution, or ACE. It means somebody can load something new into the game without changing the cartridge. Hobbyists have already used it to run a version of \"Doom\" and a tiny neural network.\n\nThe song uses the same trick, according to its TV Tropes page: the animation is a long list of controller inputs fed into an unaltered copy of the game. We couldn't confirm that the musical has been played on an original console.\n\nHow it happened: meme.com dates the glitch announcement to Dec. 24, 2026, and the song to Dec. 25. A speedrun made with the same glitch, which finishes the game in 56.839 seconds, also came out around Christmas. Parody songs and remixes followed before the end of December. By Jan. 1, 2027, people were looking up the song's lyrics and meaning. For more jokes from this week, see https://trendrundown.com/x/new-memes-this-week",
+ "examples": [
+  "\"I don't understand the glitch, but I know every word of the song.\"",
+  "\"My toxic trait is thinking I could do this with my old controller.\"",
+  "\"Somebody fixed a bug at work today. Nice pipes.\"",
+  "A remix that puts the melody over footage from a different retro game",
+  "A parody that congratulates a friend on a very small technical victory"
+ ],
+ "faq": [
+  {
+   "q": "What does \"Nice Pipes\" mean in the Mario song?",
+   "a": "It's a play on words. It points to the green warp pipes in \"Super Mario Bros.,\" and in everyday English \"nice pipes\" can also be a compliment for a strong singing voice. In the song, it works as a cheerful \"well done\" to the engineer who found the glitch."
+  },
+  {
+   "q": "Is \"Nice Pipes\" an official Nintendo song?",
+   "a": "No. It's a fan song and animation made with Claude AI and posted on X on Dec. 25, 2026. It wasn't part of the original 1985 game."
+  },
+  {
+   "q": "What are the \"Nice Pipes\" lyrics about?",
+   "a": "They congratulate the engineer who found the code execution glitch, and they use the game's pipes as a running joke. To hear the words, play the original post on X."
+  },
+  {
+   "q": "Is the \"Nice Pipes\" song related to the Shark Tank company?",
+   "a": "No. NicePipes is a leg and arm warmer brand that was pitched on \"Shark Tank\" in January 2017. The Mario song only shares the name."
+  }
+ ],
+ "links": [
+  [
+   "meme.com",
+   "Nice Pipes: Claude AI Song for an NES Mario ACE Exploit",
+   "https://meme.com/memes/nice-pipes"
+  ],
+  [
+   "Know Your Meme",
+   "Nice Pipes",
+   "https://knowyourmeme.com/memes/nice-pipes"
+  ],
+  [
+   "TV Tropes",
+   "Nice Pipes (Web Animation)",
+   "https://tvtropes.org/pmwiki/pmwiki.php/WebAnimation/NicePipes"
+  ],
+  [
+   "TechSpot",
+   "Super Mario Bros. glitch lets hackers run a 1.7KB neural network in the NES's 2KB of RAM",
+   "https://www.techspot.com/news/115160-super-mario-bros-exploit-hackers-run-ai-doom.html"
+  ],
+  [
+   "Tom's Hardware",
+   "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game",
+   "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram"
+  ]
+ ],
+ "radar": {
+  "first": "2027-01-01"
+ },
+ "image_prompt": "A single shiny green pipe standing upright with three colorful music notes floating above it, plain light blue background, soft illustrated style",
+ "made": "2027-01-01T21:34:57Z",
+ "first": "2027-01-01T21:34:57Z"
+}
