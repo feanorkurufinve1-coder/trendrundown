@@ -34382,7 +34382,7 @@
   ]
  },
  "what-is-happening-on-may-26-2027": {
-  "time": "2026-12-31T14:18:26+00:00",
+  "time": "2027-01-01T14:22:59+00:00",
   "query": "what is happening on may 26 2027",
   "in_suggest": true,
   "suggest": {
@@ -34393,7 +34393,7 @@
     "what will happen on may 26 2027"
    ],
    "happening may 26 2027": [
-    "whats happening may 26 2027"
+    "what's happening on may 26 2027"
    ]
   },
   "history": [
@@ -34412,11 +34412,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-new-year-same-me-cat-meme": {
-  "time": "2026-12-31T14:18:30+00:00",
+  "time": "2027-01-01T14:23:02+00:00",
   "query": "what is the new year same me cat meme",
   "in_suggest": false,
   "suggest": {
@@ -34445,11 +34449,15 @@
    [
     "2026-12-31",
     false
+   ],
+   [
+    "2027-01-01",
+    false
    ]
   ]
  },
  "what-is-the-woo-doo-song-on-tiktok": {
-  "time": "2026-12-31T14:18:31+00:00",
+  "time": "2027-01-01T14:23:04+00:00",
   "query": "what is the woo doo song on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -34479,6 +34487,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -34725,7 +34737,7 @@
   ]
  },
  "what-is-the-churro-bear-trend": {
-  "time": "2026-12-31T14:18:28+00:00",
+  "time": "2027-01-01T14:23:00+00:00",
   "query": "what is the churro bear trend",
   "in_suggest": false,
   "suggest": {
@@ -34746,16 +34758,21 @@
    [
     "2026-12-31",
     false
+   ],
+   [
+    "2027-01-01",
+    false
    ]
   ]
  },
  "what-is-the-el-silbon-meme": {
-  "time": "2026-12-31T14:18:29+00:00",
+  "time": "2027-01-01T14:23:01+00:00",
   "query": "what is the el silbon meme",
   "in_suggest": true,
   "suggest": {
    "el silbon meme": [
     "el silbon meme",
+    "el silbon meme explained",
     "el silbon silksong meme",
     "what is el silbon",
     "el silbon summary",
@@ -34776,6 +34793,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -35176,7 +35197,7 @@
   ]
  },
  "internet-trends-this-week-2026-12-30": {
-  "time": "2026-12-31T14:18:25+00:00",
+  "time": "2027-01-01T14:22:57+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -35202,6 +35223,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
