@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-01T06:15:16+00:00",
+ "checked": "2027-01-01T06:21:05+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -53,7 +53,7 @@
   },
   {
    "url": "/news",
-   "at": "2027-01-01T00:17:29+00:00",
+   "at": "2027-01-01T06:20:20+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -77,7 +77,7 @@
   },
   {
    "url": "/explained",
-   "at": "2027-01-01T00:17:35+00:00",
+   "at": "2027-01-01T06:20:26+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -317,9 +317,9 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-27",
-   "at": "2027-01-01T00:18:13+00:00",
+   "at": "2027-01-01T06:21:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -377,7 +377,7 @@
   },
   {
    "url": "/x/is-the-talking-john-dog-meme-real",
-   "at": "2027-01-01T00:17:10+00:00",
+   "at": "2027-01-01T06:20:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1325,7 +1325,7 @@
   },
   {
    "url": "/x/what-is-the-fashion-show-front-row-trend",
-   "at": "2027-01-01T00:18:06+00:00",
+   "at": "2027-01-01T06:20:58+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1901,7 +1901,7 @@
   },
   {
    "url": "/x/what-is-the-recorder-in-the-corner-trend",
-   "at": "2027-01-01T00:17:16+00:00",
+   "at": "2027-01-01T06:20:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -1925,7 +1925,7 @@
   },
   {
    "url": "/x/what-is-the-sent-for-a-hotdog-trend",
-   "at": "2027-01-01T00:17:23+00:00",
+   "at": "2027-01-01T06:20:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1973,7 +1973,7 @@
   },
   {
    "url": "/x/what-is-the-talk-to-me-doja-trend",
-   "at": "2027-01-01T00:17:54+00:00",
+   "at": "2027-01-01T06:20:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2357,7 +2357,7 @@
   },
   {
    "url": "/x/why-are-people-saying-gta-6-is-bad",
-   "at": "2027-01-01T00:18:00+00:00",
+   "at": "2027-01-01T06:20:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2465,7 +2465,7 @@
   },
   {
    "url": "/x/why-are-people-saying-remember-november-2026-is-coming",
-   "at": "2027-01-01T00:17:42+00:00",
+   "at": "2027-01-01T06:20:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2561,7 +2561,7 @@
   },
   {
    "url": "/x/why-are-people-wearing-pajamas-to-sunrise-on-the-reaping",
-   "at": "2027-01-01T00:17:48+00:00",
+   "at": "2027-01-01T06:20:39+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2701,8 +2701,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 145,
+  "URL is unknown to Google": 146,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 40
+  "Discovered - currently not indexed": 39
  }
 }
