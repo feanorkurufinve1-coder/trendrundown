@@ -1,6 +1,6 @@
 {
- "made": "2027-01-01T18:44:50+00:00",
- "pages": 453,
+ "made": "2027-01-01T18:47:35+00:00",
+ "pages": 454,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 236,
+    "pages": 237,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 166,
+    "pages": 167,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 306,
+    "pages": 307,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 453,
+    "pages": 454,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -439,7 +439,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 40,
-   "age_days": 69.1,
+   "age_days": 69.2,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -1069,7 +1069,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 25,
-   "age_days": 65.5,
+   "age_days": 65.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2734,7 +2734,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 57.5,
+   "age_days": 57.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -2749,7 +2749,7 @@
    "source": "auto",
    "q_word": "none",
    "title_len": 66,
-   "age_days": 57.5,
+   "age_days": 57.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4129,7 +4129,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 76,
-   "age_days": 52.7,
+   "age_days": 52.8,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5810,6 +5810,21 @@
    "q_word": "what",
    "title_len": 67,
    "age_days": 15.7,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-lois-is-the-mom-peter-is-the-dad-song",
+   "title": "What is the \"Lois is the mom, Peter is the dad\" song? A Family Guy parody",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 73,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
