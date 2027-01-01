@@ -25681,7 +25681,7 @@
   ]
  },
  "what-does-pord-mean": {
-  "time": "2026-12-31T00:47:22+00:00",
+  "time": "2027-01-01T00:47:39+00:00",
   "query": "what does pord mean",
   "in_suggest": true,
   "suggest": {
@@ -25691,11 +25691,11 @@
     "pord meaning",
     "pordenone italy",
     "pordenone",
+    "porder batrol",
+    "pord weather",
+    "prodigy",
     "pordier at war",
-    "pordiosero significado",
-    "portos",
-    "porda",
-    "porder batrol"
+    "lord miser"
    ],
    "what is pord": [
     "what is pord",
@@ -25721,10 +25721,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -25775,6 +25771,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -26308,7 +26308,7 @@
   ]
  },
  "why-is-everyone-commenting-washington": {
-  "time": "2026-12-31T00:47:26+00:00",
+  "time": "2027-01-01T00:47:44+00:00",
   "query": "why is everyone commenting washington",
   "in_suggest": true,
   "suggest": {
@@ -26322,9 +26322,9 @@
     "why are people commenting washington",
     "why are people commenting washington on posts",
     "why are people commenting washington everywhere",
-    "why are people commenting washington on social media",
+    "why are people commenting washington on my post",
     "why are people commenting washington on videos",
-    "why are people commenting washington on my post"
+    "why are people commenting washington on social media"
    ],
    "everyone commenting washington": [
     "why everyone commenting washington",
@@ -26334,10 +26334,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-17",
-    true
-   ],
    [
     "2026-12-18",
     true
@@ -26388,6 +26384,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -28288,7 +28288,7 @@
   ]
  },
  "what-is-the-17-products-trend-on-tiktok": {
-  "time": "2026-12-31T00:47:23+00:00",
+  "time": "2027-01-01T00:47:41+00:00",
   "query": "what is the 17 products trend on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -28299,10 +28299,6 @@
   },
   "history": [
    [
-    "2026-12-17",
-    false
-   ],
-   [
     "2026-12-18",
     false
    ],
@@ -28352,47 +28348,54 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
  },
  "what-is-the-driver-take-me-to-chanel-trend": {
-  "time": "2026-12-31T00:47:25+00:00",
+  "time": "2027-01-01T00:47:42+00:00",
   "query": "what is the driver take me to chanel trend",
-  "in_suggest": false,
+  "in_suggest": true,
   "suggest": {
    "driver, take me to chanel": [
     "driver take me to chanel",
-    "driver take me to chanel yung miami",
     "driver take me to chanel original",
+    "driver take me to chanel yung miami",
     "driver take me to chanel meme",
+    "driver take me to chanel meaning",
     "driver take me to chanel tiktok",
     "driver take me to channel sound",
-    "driver take me to chanel meaning",
     "driver take me to chanel lyrics",
     "driver take me to chanel gif",
     "driver take me to channel right now"
    ],
    "what is driver, take me to chanel": [
+    "what does driver take me to chanel mean",
     "driver take me to chanel",
     "driver take me to chanel yung miami",
     "driver take me to chanel original",
     "driver take me to chanel meme",
     "driver take me to chanel gif",
-    "driver take me to chanel meaning",
     "driver take me to channel right now",
     "driver take me to chanel lyrics",
     "driver take me to chanel song",
     "driver take me to chanel overwatch"
    ],
-   "what is the driver take me to chanel trend": [],
-   "driver take me chanel trend": []
+   "what is the driver take me to chanel trend": [
+    "driver take me to chanel.trend",
+    "how does uber decide which driver gets the ride",
+    "is tipping an uber driver expected",
+    "does uber show the driver the destination"
+   ],
+   "driver take me chanel trend": [
+    "driver take me to chanel.trend"
+   ]
   },
   "history": [
-   [
-    "2026-12-17",
-    false
-   ],
    [
     "2026-12-18",
     false
@@ -28444,6 +28447,10 @@
    [
     "2026-12-31",
     false
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
