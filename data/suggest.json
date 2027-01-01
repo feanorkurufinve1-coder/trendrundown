@@ -32678,7 +32678,7 @@
   ]
  },
  "what-is-the-gojo-filter": {
-  "time": "2026-12-31T14:32:24+00:00",
+  "time": "2027-01-01T14:47:25+00:00",
   "query": "what is the gojo filter",
   "in_suggest": true,
   "suggest": {
@@ -32729,11 +32729,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "why-are-people-saying-he-wanna-pay-full-price": {
-  "time": "2026-12-31T14:32:27+00:00",
+  "time": "2027-01-01T14:47:28+00:00",
   "query": "why are people saying he wanna pay full price",
   "in_suggest": true,
   "suggest": {
@@ -32755,7 +32759,7 @@
     "what episode is he wanna pay full price",
     "what is the he wanna pay full price trend",
     "what episode is he wanna pay full price snl",
-    "what show is he wanna pay full price from",
+    "what show is he wanna pay full price",
     "what movie is he wanna pay full price from",
     "what is he want to pay full price from",
     "who is the he wanna pay full price guy",
@@ -32800,6 +32804,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -32860,7 +32868,7 @@
   ]
  },
  "what-is-the-jingle-bells-singing-cat-ai-trend": {
-  "time": "2026-12-31T14:32:25+00:00",
+  "time": "2027-01-01T14:47:26+00:00",
   "query": "what is the jingle bells singing cat ai trend",
   "in_suggest": false,
   "suggest": {
@@ -32895,6 +32903,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -33009,7 +33021,7 @@
   ]
  },
  "what-is-the-2026-to-2027-6-7-meme": {
-  "time": "2026-12-31T14:32:23+00:00",
+  "time": "2027-01-01T14:47:24+00:00",
   "query": "what is the 2026 to 2027 6-7 meme",
   "in_suggest": true,
   "suggest": {
@@ -33047,6 +33059,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -33791,21 +33807,21 @@
   ]
  },
  "what-is-evil-gotham-chess": {
-  "time": "2026-12-31T14:32:22+00:00",
+  "time": "2027-01-01T14:47:22+00:00",
   "query": "what is evil gotham chess",
   "in_suggest": true,
   "suggest": {
    "evil gotham chess": [
     "evil gotham chess",
     "evil gotham chess bot",
-    "evil gotham chess meme",
     "evil gotham chess vs mittens",
     "evil gotham chess bot all lines",
     "evil gotham chess bot meme",
     "evil gotham chess gif",
+    "evil gotham chess bot lines",
     "evil gotham chess lines",
     "evil gotham chess png",
-    "evil gotham chess bot lines"
+    "evil gotham chess image"
    ],
    "what is evil gotham chess": [
     "what is the evil gotham chess bot",
@@ -33834,11 +33850,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-travel-wrapped-trend": {
-  "time": "2026-12-31T14:32:26+00:00",
+  "time": "2027-01-01T14:47:27+00:00",
   "query": "what is the travel wrapped trend",
   "in_suggest": true,
   "suggest": {
@@ -33850,6 +33870,7 @@
    "travel wrapped trend": [
     "travel wrapped trend",
     "2025 travel wrapped trend",
+    "2026 travel wrapped trend",
     "what is travel style",
     "how to keep wrap dress from flying open"
    ]
@@ -33874,11 +33895,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "internet-trends-this-week-2026-12-27": {
-  "time": "2026-12-31T14:44:01+00:00",
+  "time": "2027-01-01T14:47:22+00:00",
   "query": "what's trending on the internet this week",
   "in_suggest": false,
   "suggest": {
@@ -33916,6 +33941,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
