@@ -5593,21 +5593,21 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2026-12-31T10:08:48+00:00",
+  "time": "2027-01-01T10:16:50+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
     "uncommon goods",
-    "unc basketball",
     "unc football",
+    "uncle phil",
+    "uncle fester",
     "uncle buck",
-    "unconventional quartet nyt",
     "uncrustables",
     "uncut gems",
-    "unclaimed money",
-    "unclaimed baggage",
-    "unc"
+    "unc basketball",
+    "unc",
+    "uncanny valley"
    ],
    "what is unc": [
     "what is uncured ham",
@@ -5631,14 +5631,10 @@
     "what does unc mean for threads",
     "what does unc mean in bolts",
     "what does unc mean on voter registration",
-    "what does unc mean on tiktok"
+    "what does unc mean slang urban dictionary"
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -5689,6 +5685,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -32068,7 +32068,7 @@
   ]
  },
  "trending-instagram-reels-right-now": {
-  "time": "2026-12-31T10:08:46+00:00",
+  "time": "2027-01-01T10:16:48+00:00",
   "query": "what's trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -32151,11 +32151,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "viral-challenges-right-now": {
-  "time": "2026-12-31T10:08:47+00:00",
+  "time": "2027-01-01T10:16:49+00:00",
   "query": "what challenges are going viral right now",
   "in_suggest": false,
   "suggest": {
@@ -32195,6 +32199,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
