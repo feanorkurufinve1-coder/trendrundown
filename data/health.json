@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-01T09:02:25+00:00",
+ "checked": "2027-01-01T10:02:54+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -353,7 +353,7 @@
   },
   {
    "url": "/x/is-leonida-a-real-place",
-   "at": "2027-01-01T03:47:39+00:00",
+   "at": "2027-01-01T10:02:35+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -449,7 +449,7 @@
   },
   {
    "url": "/x/new-slang-november-2026",
-   "at": "2027-01-01T03:47:27+00:00",
+   "at": "2027-01-01T10:02:22+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -701,7 +701,7 @@
   },
   {
    "url": "/x/what-does-fairs-mean-in-slang",
-   "at": "2027-01-01T03:50:06+00:00",
+   "at": "2027-01-01T10:02:41+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1138,9 +1138,9 @@
   },
   {
    "url": "/x/what-is-the-cant-flirt-but-i-can-teach-you-meme",
-   "at": "2027-01-01T03:47:02+00:00",
+   "at": "2027-01-01T10:01:56+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1426,7 +1426,7 @@
   },
   {
    "url": "/x/what-is-the-hi-people-i-have-good-news-dance",
-   "at": "2027-01-01T03:50:18+00:00",
+   "at": "2027-01-01T10:02:54+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1786,7 +1786,7 @@
   },
   {
    "url": "/x/what-is-the-orochimaru-evil-laugh-meme",
-   "at": "2027-01-01T03:47:14+00:00",
+   "at": "2027-01-01T10:02:09+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1810,7 +1810,7 @@
   },
   {
    "url": "/x/what-is-the-patrick-rabbit-meme",
-   "at": "2027-01-01T03:50:12+00:00",
+   "at": "2027-01-01T10:02:47+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2026,7 +2026,7 @@
   },
   {
    "url": "/x/what-is-the-twin-nem-dance",
-   "at": "2027-01-01T03:47:08+00:00",
+   "at": "2027-01-01T10:02:03+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2338,7 +2338,7 @@
   },
   {
    "url": "/x/why-are-people-saying-fortnite-is-ending",
-   "at": "2027-01-01T03:47:33+00:00",
+   "at": "2027-01-01T10:02:28+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2542,7 +2542,7 @@
   },
   {
    "url": "/x/why-are-people-trying-to-move-the-bean",
-   "at": "2027-01-01T03:47:20+00:00",
+   "at": "2027-01-01T10:02:15+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2694,9 +2694,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 143,
+  "URL is unknown to Google": 142,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 41,
+  "Discovered - currently not indexed": 42,
   "error": 1
  }
 }
