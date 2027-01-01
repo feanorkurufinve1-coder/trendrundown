@@ -437,9 +437,9 @@
   },
   {
    "url": "/x/new-slang-december-2026",
-   "at": "2027-01-01T08:31:51+00:00",
+   "at": "2027-01-01T14:32:02+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2730,9 +2730,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 167,
+  "URL is unknown to Google": 166,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 20,
+  "Discovered - currently not indexed": 21,
   "error": 1
  }
 }
