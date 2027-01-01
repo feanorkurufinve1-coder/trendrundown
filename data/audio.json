@@ -2099,10 +2099,10 @@
 },
 "x/what-is-the-my-2026-exit-song-trend": {
 "file": "audio/x/what-is-the-my-2026-exit-song-trend.mp3",
-"hash": "871eb20078e4",
-"made": "2026-12-31T10:52:51+00:00",
+"hash": "f9f36c64d364",
+"made": "2027-01-01T06:18:58+00:00",
 "voice": "af_sarah",
-"sec": 309
+"sec": 357
 },
 "x/why-is-everyone-commenting-washington": {
 "file": "audio/x/why-is-everyone-commenting-washington.mp3",
@@ -2929,5 +2929,12 @@
 "made": "2026-12-31T22:45:48+00:00",
 "voice": "af_bella",
 "sec": 131
+},
+"x/tiktok-trends-january-2027": {
+"file": "audio/x/tiktok-trends-january-2027.mp3",
+"hash": "0e87a8c96745",
+"made": "2027-01-01T06:16:51+00:00",
+"voice": "af_heart",
+"sec": 229
 }
 }
