@@ -1,6 +1,6 @@
 {
- "made": "2027-01-01T18:47:35+00:00",
- "pages": 454,
+ "made": "2027-01-01T18:49:56+00:00",
+ "pages": 455,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 237,
+    "pages": 238,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 167,
+    "pages": 168,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 307,
+    "pages": 308,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 454,
+    "pages": 455,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -889,7 +889,7 @@
    "source": "auto",
    "q_word": "who",
    "title_len": 19,
-   "age_days": 66.8,
+   "age_days": 66.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4549,7 +4549,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 29.3,
+   "age_days": 29.4,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5270,6 +5270,21 @@
    "q_word": "what",
    "title_len": 66,
    "age_days": 11.2,
+   "rival_exact": null,
+   "impr": 0,
+   "clicks": 0,
+   "best_pos": null,
+   "title_matches_top_query": false,
+   "top_queries": []
+  },
+  {
+   "slug": "what-is-the-blue-gigabart-meme",
+   "title": "What is the Blue Gigabart meme? A scary face with very polite manners",
+   "kind": "term",
+   "source": "manual",
+   "q_word": "what",
+   "title_len": 69,
+   "age_days": 3.0,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
