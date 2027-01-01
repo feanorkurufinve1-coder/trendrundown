@@ -35687,7 +35687,7 @@
   ]
  },
  "what-is-the-monkey-and-giraffe-meme": {
-  "time": "2026-12-31T22:41:29+00:00",
+  "time": "2027-01-01T22:41:35+00:00",
   "query": "what is the monkey and giraffe meme",
   "in_suggest": true,
   "suggest": {
@@ -35704,6 +35704,10 @@
   "history": [
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -35870,6 +35874,22 @@
    [
     "2027-01-01",
     true
+   ]
+  ]
+ },
+ "what-is-the-bassa-sababa-animation-meme": {
+  "time": "2027-01-01T22:41:33+00:00",
+  "query": "what is the bassa sababa animation meme",
+  "in_suggest": false,
+  "suggest": {
+   "bassa sababa animation meme": [],
+   "what is bassa sababa animation meme": [],
+   "what is the bassa sababa animation meme": []
+  },
+  "history": [
+   [
+    "2027-01-01",
+    false
    ]
   ]
  }
