@@ -35353,7 +35353,7 @@
   ]
  },
  "what-is-the-2027-you-will-filter": {
-  "time": "2026-12-31T18:44:28+00:00",
+  "time": "2027-01-01T18:44:53+00:00",
   "query": "what is the 2027 you will filter on tiktok",
   "in_suggest": false,
   "suggest": {
@@ -35371,6 +35371,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -35515,33 +35519,33 @@
   ]
  },
  "what-is-a-mog-battle": {
-  "time": "2026-12-31T18:44:27+00:00",
+  "time": "2027-01-01T18:44:51+00:00",
   "query": "what is a mog battle",
   "in_suggest": true,
   "suggest": {
    "mog battle": [
     "mog battle",
-    "mog battle website",
-    "mog battle liverpool",
     "mog battles uk",
+    "mog battle website",
     "mog battle meaning",
     "mog battle 1v1",
-    "mog battle codes roblox",
-    "mog battle video",
-    "mog battle south park",
-    "mog battle omegle"
+    "mog battle reddit",
+    "mog battle youtube",
+    "mog battle amsterdam",
+    "mog battle liverpool",
+    "mog battle video"
    ],
    "what is mog battle": [
     "what is mog battle",
     "what is mog battle liverpool",
-    "what is the mog battle website",
     "what is a mog battle slang",
+    "what is the mog battle website",
+    "what is a mog battle game",
     "what is mog off battle",
     "what episode is mog battle south park",
     "mogg war",
-    "what does mog battle meaning",
-    "what mog means",
-    "what does mog stand for"
+    "what is a mog battle liverpool today",
+    "what does mog battle meaning"
    ],
    "what is a mog battle": [
     "what is a mog battle",
@@ -35549,16 +35553,20 @@
     "what is a mog battle liverpool",
     "what is a mog battle liverpool today",
     "what is a mog battle game",
+    "what is a mog off battle",
     "mogg war",
+    "what is a mog fight",
     "what is the mog battle website",
-    "what is mog off battle",
-    "what episode is mog battle south park",
-    "what does mog battle meaning"
+    "what is s mog battle"
    ]
   },
   "history": [
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
