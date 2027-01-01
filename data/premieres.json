@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01T10:44:45+00:00",
+ "made": "2027-01-01T22:46:59+00:00",
  "about": "Премьеры сериалов и новых сезонов в США на 14 дней вперёд (TVmaze). new_series = совсем новый сериал. Сырьё для прогнозов «is X a true story», «X cast», «X season N release time».",
  "premieres": [
   {
@@ -892,6 +892,21 @@
    "summary": "Since the premiere of his groundbreaking series African American Lives through the first season of Finding Your Roots, noted Harvard scholar Henry Louis Gates, Jr. has been helping people discover long-lost relatives hidden for generations within the branches of their family trees. Professor Gates utilizes a team of genealogists to reconstruct the paper trail left behind by our ancestors and the w",
    "url": "https://www.tvmaze.com/shows/3211/finding-your-roots-with-henry-louis-gates-jr",
    "official": "https://www.pbs.org/show/finding-your-roots/"
+  },
+  {
+   "date": "2027-01-12",
+   "show": "Frontline",
+   "season": 2027,
+   "new_series": false,
+   "type": "Documentary",
+   "genres": [
+    "Drama"
+   ],
+   "network": "PBS",
+   "premiered": "1983-01-17",
+   "summary": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex human experience. Frontline's goal is to extend the impact of the documentary beyond its initial broadcast by serving as a catalyst for change..",
+   "url": "https://www.tvmaze.com/shows/1837/frontline",
+   "official": "http://www.pbs.org/wgbh/frontline/"
   },
   {
    "date": "2027-01-13",
