@@ -35839,5 +35839,26 @@
     true
    ]
   ]
+ },
+ "what-is-the-nice-pipes-song": {
+  "time": "2027-01-01T21:36:01+00:00",
+  "query": "what is the nice pipes song",
+  "in_suggest": true,
+  "suggest": {
+   "\"nice pipes\" mario song": [],
+   "what is \"nice pipes\" mario song": [],
+   "what is the nice pipes song": [],
+   "nice pipes song": [
+    "nice pipes song",
+    "current popular rap songs",
+    "latest nice songs"
+   ]
+  },
+  "history": [
+   [
+    "2027-01-01",
+    true
+   ]
+  ]
  }
 }

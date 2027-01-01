@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-01T21:32:35+00:00",
+ "checked": "2027-01-01T21:35:59+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -1061,7 +1061,7 @@
   },
   {
    "url": "/x/what-is-the-adios-2026-trend",
-   "at": "2027-01-01T15:33:15+00:00",
+   "at": "2027-01-01T21:35:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1794,6 +1794,18 @@
   {
    "url": "/x/what-is-the-new-year-same-me-cat-meme",
    "at": "2027-01-01T17:16:50+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-nice-pipes-song",
+   "at": "2027-01-01T21:35:53+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2749,7 +2761,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 178,
+  "URL is unknown to Google": 179,
   "Crawled - currently not indexed": 35,
   "Discovered - currently not indexed": 11
  }
