@@ -25250,7 +25250,7 @@
   ]
  },
  "what-is-the-i-want-a-burger-hehe-meme": {
-  "time": "2026-12-31T21:47:26+00:00",
+  "time": "2027-01-01T22:03:58+00:00",
   "query": "what is the i want a burger hehe meme",
   "in_suggest": true,
   "suggest": {
@@ -25269,10 +25269,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -25323,6 +25319,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
@@ -33666,7 +33666,7 @@
   ]
  },
  "what-is-the-boom-clap-trend": {
-  "time": "2026-12-31T21:47:23+00:00",
+  "time": "2027-01-01T22:03:55+00:00",
   "query": "what is the boom clap trend",
   "in_suggest": true,
   "suggest": {
@@ -33721,11 +33721,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-whats-your-wish-for-2027-trend": {
-  "time": "2026-12-31T21:47:27+00:00",
+  "time": "2027-01-01T22:03:59+00:00",
   "query": "what's your wish for 2027 trend",
   "in_suggest": false,
   "suggest": {
@@ -33757,6 +33761,10 @@
    ],
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -35053,7 +35061,7 @@
   ]
  },
  "what-is-the-doom-demands-a-banana-split-meme": {
-  "time": "2026-12-31T21:47:24+00:00",
+  "time": "2027-01-01T22:03:56+00:00",
   "query": "what is the doom demands a banana split meme",
   "in_suggest": true,
   "suggest": {
@@ -35066,7 +35074,7 @@
     "why did the banana split joke"
    ],
    "what is the doom demands a banana split meme": [
-    "what is the doom demands a banana split meme",
+    "doom demands a banana split meme",
     "why did the banana split joke"
    ],
    "doom demands banana split meme": [
@@ -35084,6 +35092,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
