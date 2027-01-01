@@ -1,6 +1,6 @@
 {
- "made": "2027-01-01T10:43:57+00:00",
- "pages": 451,
+ "made": "2027-01-01T10:47:17+00:00",
+ "pages": 450,
  "summary": {
   "kind": {
    "event": {
@@ -53,7 +53,7 @@
     "clicks_per_page": 0.0
    },
    "term": {
-    "pages": 234,
+    "pages": 233,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 1,
@@ -83,7 +83,7 @@
     "clicks_per_page": 0.0
    },
    "manual": {
-    "pages": 164,
+    "pages": 163,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 0,
@@ -120,7 +120,7 @@
     "clicks_per_page": 0.0
    },
    "what": {
-    "pages": 305,
+    "pages": 304,
     "with_impr_%": 1,
     "top3_%": 0,
     "clicks": 2,
@@ -164,7 +164,7 @@
   },
   "title_matches_top_query": {
    "False": {
-    "pages": 451,
+    "pages": 450,
     "with_impr_%": 0,
     "top3_%": 0,
     "clicks": 2,
@@ -1249,7 +1249,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 30,
-   "age_days": 64.2,
+   "age_days": 64.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4009,7 +4009,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 73,
-   "age_days": 53.2,
+   "age_days": 53.3,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4414,7 +4414,7 @@
    "source": "auto",
    "q_word": "what",
    "title_len": 66,
-   "age_days": 51.5,
+   "age_days": 51.6,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -4654,7 +4654,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 70,
-   "age_days": 8.8,
+   "age_days": 8.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
@@ -5473,21 +5473,6 @@
    "top_queries": []
   },
   {
-   "slug": "what-is-the-goodbye-2026-welcome-2027-trend",
-   "title": "What is the \"Goodbye 2026, welcome 2027\" trend? The giant climb",
-   "kind": "term",
-   "source": "manual",
-   "q_word": "what",
-   "title_len": 63,
-   "age_days": 7.9,
-   "rival_exact": null,
-   "impr": 0,
-   "clicks": 0,
-   "best_pos": null,
-   "title_matches_top_query": false,
-   "top_queries": []
-  },
-  {
    "slug": "what-is-the-goodbye-gta-5-trend",
    "title": "What is the goodbye GTA 5 trend? Fans' farewells to Los Santos",
    "kind": "term",
@@ -5734,7 +5719,7 @@
    "source": "manual",
    "q_word": "what",
    "title_len": 69,
-   "age_days": 6.8,
+   "age_days": 6.9,
    "rival_exact": null,
    "impr": 0,
    "clicks": 0,
