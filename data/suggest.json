@@ -35303,7 +35303,7 @@
   ]
  },
  "new-slang-december-2026": {
-  "time": "2026-12-31T14:06:02+00:00",
+  "time": "2027-01-01T14:07:04+00:00",
   "query": "new slang december 2026",
   "in_suggest": true,
   "suggest": {
@@ -35319,11 +35319,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-thunder-and-lightning-push-up-challenge": {
-  "time": "2026-12-31T14:06:03+00:00",
+  "time": "2027-01-01T14:07:08+00:00",
   "query": "what is the thunder and lightning push up challenge",
   "in_suggest": false,
   "suggest": {
@@ -35335,6 +35339,10 @@
   "history": [
    [
     "2026-12-31",
+    false
+   ],
+   [
+    "2027-01-01",
     false
    ]
   ]
@@ -35513,6 +35521,61 @@
    ],
    "what is the 2027 months leaked meme": [],
    "2027 months leaked meme": []
+  },
+  "history": [
+   [
+    "2027-01-01",
+    false
+   ]
+  ]
+ },
+ "what-is-the-chipmunks-dance": {
+  "time": "2027-01-01T14:07:05+00:00",
+  "query": "what is the chipmunks dance",
+  "in_suggest": true,
+  "suggest": {
+   "the chipmunks dance": [
+    "the chipmunks dance",
+    "the chipmunks dancers",
+    "the chipmunk dance song",
+    "alvin and chipmunks dance",
+    "alvin and chipmunks dance trend",
+    "alvin and chipmunks dance off",
+    "alvin and chipmunks dance gif",
+    "alvin and the chipmunks dance tiktok",
+    "alvin and the chipmunks dance battle",
+    "alvin and the chipmunks dance youtube"
+   ],
+   "what is the chipmunks dance": [],
+   "chipmunks dance": [
+    "chipmunks dance",
+    "chipmunks dance trend",
+    "chipmunks dance tiktok",
+    "chipmunks dance tutorial",
+    "chipmunks dance youtube",
+    "chipmunks dance battle",
+    "chipmunks dance song",
+    "chipmunks dancers",
+    "chipmunks dance music",
+    "chipmunks dance off"
+   ]
+  },
+  "history": [
+   [
+    "2027-01-01",
+    true
+   ]
+  ]
+ },
+ "what-is-the-play-in-the-snow-dance": {
+  "time": "2027-01-01T14:07:06+00:00",
+  "query": "what is the play in the snow dance",
+  "in_suggest": false,
+  "suggest": {
+   "the \"play in the snow\" dance": [],
+   "what is the \"play in the snow\" dance": [],
+   "what is the play in the snow dance": [],
+   "play snow dance": []
   },
   "history": [
    [
