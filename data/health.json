@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-01T10:02:54+00:00",
+ "checked": "2027-01-01T10:43:56+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -245,7 +245,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-06",
-   "at": "2027-01-01T04:31:55+00:00",
+   "at": "2027-01-01T10:42:21+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -401,7 +401,7 @@
   },
   {
    "url": "/x/most-viral-challenges-of-2026",
-   "at": "2027-01-01T04:33:23+00:00",
+   "at": "2027-01-01T10:43:50+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -485,7 +485,7 @@
   },
   {
    "url": "/x/new-years-eve-tiktok-trends",
-   "at": "2027-01-01T04:33:30+00:00",
+   "at": "2027-01-01T10:43:56+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -761,7 +761,7 @@
   },
   {
    "url": "/x/what-does-pord-mean",
-   "at": "2027-01-01T04:32:45+00:00",
+   "at": "2027-01-01T10:43:11+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -869,7 +869,7 @@
   },
   {
    "url": "/x/what-is-happening-on-tiktok-january-14-2027",
-   "at": "2027-01-01T04:33:11+00:00",
+   "at": "2027-01-01T10:43:37+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -965,9 +965,9 @@
   },
   {
    "url": "/x/what-is-the-2026-vs-2027-handshake-trend",
-   "at": "2027-01-01T04:32:39+00:00",
+   "at": "2027-01-01T10:43:05+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1004,6 +1004,18 @@
    "at": "2027-01-01T08:48:43+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-2027-months-leaked-meme",
+   "at": "2027-01-01T10:42:14+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -1061,7 +1073,7 @@
   },
   {
    "url": "/x/what-is-the-ai-saberspark-meme",
-   "at": "2027-01-01T04:32:58+00:00",
+   "at": "2027-01-01T10:43:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1162,7 +1174,7 @@
   },
   {
    "url": "/x/what-is-the-churro-bear-trend",
-   "at": "2027-01-01T04:32:01+00:00",
+   "at": "2027-01-01T10:42:27+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1270,7 +1282,7 @@
   },
   {
    "url": "/x/what-is-the-el-silbon-meme",
-   "at": "2027-01-01T04:32:07+00:00",
+   "at": "2027-01-01T10:42:33+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1354,7 +1366,7 @@
   },
   {
    "url": "/x/what-is-the-goodbye-2026-welcome-2027-trend",
-   "at": "2027-01-01T04:33:05+00:00",
+   "at": "2027-01-01T10:43:31+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1390,7 +1402,7 @@
   },
   {
    "url": "/x/what-is-the-google-obsession-trend",
-   "at": "2027-01-01T04:33:17+00:00",
+   "at": "2027-01-01T10:43:44+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1690,7 +1702,7 @@
   },
   {
    "url": "/x/what-is-the-meme-of-the-year-2026",
-   "at": "2027-01-01T04:32:33+00:00",
+   "at": "2027-01-01T10:42:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1906,7 +1918,7 @@
   },
   {
    "url": "/x/what-is-the-seaport-cheese-wheel-scandal",
-   "at": "2027-01-01T04:32:14+00:00",
+   "at": "2027-01-01T10:42:40+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2074,7 +2086,7 @@
   },
   {
    "url": "/x/what-is-the-viral-black-and-white-photo-trend",
-   "at": "2027-01-01T04:32:20+00:00",
+   "at": "2027-01-01T10:42:46+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2494,7 +2506,7 @@
   },
   {
    "url": "/x/why-are-people-saying-the-internet-is-going-to-go-down",
-   "at": "2027-01-01T04:32:52+00:00",
+   "at": "2027-01-01T10:43:18+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2578,7 +2590,7 @@
   },
   {
    "url": "/x/why-is-everyone-boycotting-ferrero-rocher",
-   "at": "2027-01-01T04:32:27+00:00",
+   "at": "2027-01-01T10:42:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Crawled - currently not indexed",
    "robotsTxtState": "ALLOWED",
@@ -2694,9 +2706,9 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 142,
+  "URL is unknown to Google": 144,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 42,
+  "Discovered - currently not indexed": 41,
   "error": 1
  }
 }

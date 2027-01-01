@@ -35404,5 +35404,31 @@
     false
    ]
   ]
+ },
+ "what-is-the-2027-months-leaked-meme": {
+  "time": "2027-01-01T10:43:58+00:00",
+  "query": "what is the 2027 months leaked meme",
+  "in_suggest": false,
+  "suggest": {
+   "the \"2027 months": [
+    "the economist cover 2027 months",
+    "how many months until 2027",
+    "how many months until june 2027"
+   ],
+   "what is the \"2027 months": [
+    "what is spring 2027 months",
+    "what is fall 2027 months",
+    "how many months until 2027",
+    "how many months until june 2027"
+   ],
+   "what is the 2027 months leaked meme": [],
+   "2027 months leaked meme": []
+  },
+  "history": [
+   [
+    "2027-01-01",
+    false
+   ]
+  ]
  }
 }
