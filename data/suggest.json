@@ -34201,7 +34201,7 @@
   ]
  },
  "what-is-the-k-on-trend": {
-  "time": "2026-12-31T11:17:18+00:00",
+  "time": "2027-01-01T11:20:10+00:00",
   "query": "what is the k-on trend",
   "in_suggest": true,
   "suggest": {
@@ -34226,10 +34226,10 @@
     "k-on trend",
     "k-on trend ai",
     "k drama on trending",
+    "k on edit trend",
     "k trendy",
     "k trendz",
     "k trend vina expo",
-    "k trendz surat",
     "k trending name girl",
     "k trend shop",
     "k bind sachet"
@@ -34251,11 +34251,15 @@
    [
     "2026-12-31",
     true
+   ],
+   [
+    "2027-01-01",
+    true
    ]
   ]
  },
  "what-is-the-migos-dance-trend": {
-  "time": "2026-12-31T11:17:19+00:00",
+  "time": "2027-01-01T11:20:11+00:00",
   "query": "what is the migos dance trend",
   "in_suggest": true,
   "suggest": {
@@ -34284,6 +34288,10 @@
    ],
    [
     "2026-12-31",
+    true
+   ],
+   [
+    "2027-01-01",
     true
    ]
   ]
