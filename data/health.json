@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-02T10:20:41+00:00",
+ "checked": "2027-01-02T10:42:45+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -186,6 +186,18 @@
   {
    "url": "/x/how-to-do-the-purple-like-on-facebook",
    "at": "2027-01-02T07:18:22+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/how-to-do-the-sprinkle-hair-trend",
+   "at": "2027-01-02T10:42:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1180,6 +1192,18 @@
    "userCanonical": null
   },
   {
+   "url": "/x/what-is-the-cat-learning-the-alphabet-trend",
+   "at": "2027-01-02T10:42:39+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
    "url": "/x/what-is-the-chicken-wing-animation-meme",
    "at": "2027-01-02T09:32:01+00:00",
    "verdict": "NEUTRAL",
@@ -1832,6 +1856,18 @@
    "at": "2027-01-02T10:02:32+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "lastCrawlTime": null,
+   "googleCanonical": null,
+   "userCanonical": null
+  },
+  {
+   "url": "/x/what-is-the-nicki-minaj-new-years-resolution-sound",
+   "at": "2027-01-02T10:42:45+00:00",
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2785,7 +2821,7 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 178,
+  "URL is unknown to Google": 181,
   "Crawled - currently not indexed": 35,
   "Discovered - currently not indexed": 14
  }

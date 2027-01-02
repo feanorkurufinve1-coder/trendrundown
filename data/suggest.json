@@ -35996,5 +35996,62 @@
     false
    ]
   ]
+ },
+ "how-to-do-the-sprinkle-hair-trend": {
+  "time": "2027-01-02T10:42:47+00:00",
+  "query": "how to do the sprinkle hair trend on tiktok",
+  "in_suggest": true,
+  "suggest": {
+   "sprinkle hair trend": [
+    "sprinkle hair trend",
+    "sprinkle hair style",
+    "sprinkle hair style men",
+    "what is the current hair trend"
+   ],
+   "what is sprinkle hair trend": [],
+   "how to do the sprinkle hair trend on tiktok": [
+    "how to do the sprinkle hair trend on tiktok"
+   ],
+   "sprinkle hair trend tiktok": []
+  },
+  "history": [
+   [
+    "2027-01-02",
+    true
+   ]
+  ]
+ },
+ "what-is-the-cat-learning-the-alphabet-trend": {
+  "time": "2027-01-02T10:42:48+00:00",
+  "query": "what is the cat learning the alphabet trend",
+  "in_suggest": false,
+  "suggest": {
+   "cat learning the alphabet ai trend": [],
+   "what is cat learning the alphabet ai trend": [],
+   "what is the cat learning the alphabet trend": [],
+   "cat learning alphabet trend": []
+  },
+  "history": [
+   [
+    "2027-01-02",
+    false
+   ]
+  ]
+ },
+ "what-is-the-nicki-minaj-new-years-resolution-sound": {
+  "time": "2027-01-02T10:42:49+00:00",
+  "query": "what is the nicki minaj new year's resolution sound",
+  "in_suggest": false,
+  "suggest": {
+   "nicki minaj new year's resolution sound": [],
+   "what is nicki minaj new year's resolution sound": [],
+   "what is the nicki minaj new year's resolution sound": []
+  },
+  "history": [
+   [
+    "2027-01-02",
+    false
+   ]
+  ]
  }
 }
