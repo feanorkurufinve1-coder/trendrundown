@@ -1,413 +1,567 @@
 {
- "made": "2027-01-01T22:04:00+00:00",
- "day": "2026-12-31",
+ "made": "2027-01-02T04:18:40+00:00",
+ "day": "2027-01-01",
  "about": "Всплески просмотров английской Википедии за вчера: views — просмотров вчера, before — максимум за 3 прошлых дня (null = статьи не было в топ-1000). Идеи для страниц «who is / what is»; проверять факты по новостям.",
  "spikes": [
   {
-   "article": "Mary Bell",
-   "views": 98033,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mary_Bell"
-  },
-  {
-   "article": "New Year's Eve",
-   "views": 92074,
-   "before": 10978,
-   "ratio": 8.4,
-   "url": "https://en.wikipedia.org/wiki/New_Year%27s_Eve"
-  },
-  {
-   "article": "Peter Walker (actor)",
-   "views": 88159,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Peter_Walker_%28actor%29"
-  },
-  {
-   "article": "Linford Christie",
-   "views": 84460,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Linford_Christie"
-  },
-  {
-   "article": "Auld Lang Syne",
-   "views": 73504,
-   "before": 13382,
-   "ratio": 5.5,
-   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
-  },
-  {
-   "article": "Devon Dampier",
-   "views": 61695,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Devon_Dampier"
-  },
-  {
-   "article": "Steps (pop group)",
-   "views": 60509,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Steps_%28pop_group%29"
-  },
-  {
-   "article": "Twelve Grapes",
-   "views": 56750,
-   "before": 13321,
-   "ratio": 4.3,
-   "url": "https://en.wikipedia.org/wiki/Twelve_Grapes"
-  },
-  {
-   "article": "James Pearce Jr.",
-   "views": 56488,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/James_Pearce_Jr."
-  },
-  {
-   "article": "Morgan Scalley",
-   "views": 54153,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Morgan_Scalley"
-  },
-  {
-   "article": "Sharleen Spiteri",
-   "views": 51444,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sharleen_Spiteri"
-  },
-  {
-   "article": "Paul Rudd",
-   "views": 50942,
-   "before": 8899,
-   "ratio": 5.7,
-   "url": "https://en.wikipedia.org/wiki/Paul_Rudd"
-  },
-  {
-   "article": "Alias Rukmini",
-   "views": 50827,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Alias_Rukmini"
-  },
-  {
-   "article": "Paul Heaton",
-   "views": 49958,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paul_Heaton"
-  },
-  {
-   "article": "Andrew Scott (actor)",
-   "views": 49856,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andrew_Scott_%28actor%29"
-  },
-  {
-   "article": "2027",
-   "views": 48317,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/2027"
-  },
-  {
-   "article": "Claire Foy",
-   "views": 47186,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Claire_Foy"
-  },
-  {
-   "article": "Jamie Dornan",
-   "views": 45015,
-   "before": 11318,
-   "ratio": 4.0,
-   "url": "https://en.wikipedia.org/wiki/Jamie_Dornan"
-  },
-  {
-   "article": "Stephen Hawking",
-   "views": 44823,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Stephen_Hawking"
-  },
-  {
-   "article": "Blue (English group)",
-   "views": 42775,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Blue_%28English_group%29"
-  },
-  {
-   "article": "Michelle Visage",
-   "views": 41377,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michelle_Visage"
-  },
-  {
-   "article": "Teddy Swims",
-   "views": 39853,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Teddy_Swims"
-  },
-  {
-   "article": "JJ Gabriel",
-   "views": 36583,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/JJ_Gabriel"
-  },
-  {
-   "article": "Jools Holland",
-   "views": 33662,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jools_Holland"
-  },
-  {
-   "article": "Michelle de Swarte",
-   "views": 33039,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michelle_de_Swarte"
-  },
-  {
-   "article": "Faye Tozer",
-   "views": 31781,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Faye_Tozer"
-  },
-  {
-   "article": "Lee Ryan",
-   "views": 31313,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lee_Ryan"
-  },
-  {
-   "article": "Claire Richards",
-   "views": 31017,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Claire_Richards"
-  },
-  {
-   "article": "Lisa Scott-Lee",
-   "views": 30802,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lisa_Scott-Lee"
-  },
-  {
-   "article": "Duncan James",
-   "views": 30542,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Duncan_James"
-  },
-  {
-   "article": "Texas (band)",
-   "views": 29641,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Texas_%28band%29"
-  },
-  {
-   "article": "Lee Latchford-Evans",
-   "views": 29596,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Lee_Latchford-Evans"
-  },
-  {
-   "article": "Jane McDonald",
-   "views": 29429,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Jane_McDonald"
-  },
-  {
-   "article": "Meg Ryan",
-   "views": 29285,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Meg_Ryan"
-  },
-  {
-   "article": "Andy Cohen",
-   "views": 28509,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Andy_Cohen"
-  },
-  {
-   "article": "Icehouse (band)",
-   "views": 28388,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Icehouse_%28band%29"
-  },
-  {
-   "article": "Sinking of U-352",
-   "views": 27583,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Sinking_of_U-352"
-  },
-  {
-   "article": "The Towering Inferno",
-   "views": 27538,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/The_Towering_Inferno"
-  },
-  {
-   "article": "Ian \"H\" Watkins",
-   "views": 27445,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Ian_%22H%22_Watkins"
-  },
-  {
    "article": "New Year's Day",
-   "views": 27062,
-   "before": null,
-   "ratio": null,
+   "views": 248016,
+   "before": 27062,
+   "ratio": 9.2,
    "url": "https://en.wikipedia.org/wiki/New_Year%27s_Day"
   },
   {
-   "article": "Iva Davies",
-   "views": 26123,
+   "article": "Journey (band)",
+   "views": 147476,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Iva_Davies"
+   "url": "https://en.wikipedia.org/wiki/Journey_%28band%29"
   },
   {
-   "article": "Kiribati",
-   "views": 26116,
+   "article": "Steve Perry",
+   "views": 140570,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Kiribati"
+   "url": "https://en.wikipedia.org/wiki/Steve_Perry"
   },
   {
-   "article": "Max Showalter",
-   "views": 25916,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Max_Showalter"
+   "article": "Andy Cohen",
+   "views": 139180,
+   "before": 28509,
+   "ratio": 4.9,
+   "url": "https://en.wikipedia.org/wiki/Andy_Cohen"
   },
   {
-   "article": "Michael Paynter",
-   "views": 25708,
+   "article": "Bear Bachmeier",
+   "views": 128113,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Michael_Paynter"
+   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier"
   },
   {
-   "article": "Dinner for One",
-   "views": 24796,
+   "article": "Arnel Pineda",
+   "views": 127587,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Dinner_for_One"
+   "url": "https://en.wikipedia.org/wiki/Arnel_Pineda"
   },
   {
-   "article": "Simon Webbe",
-   "views": 23631,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Simon_Webbe"
+   "article": "Anderson Cooper",
+   "views": 125726,
+   "before": 15454,
+   "ratio": 8.1,
+   "url": "https://en.wikipedia.org/wiki/Anderson_Cooper"
   },
   {
-   "article": "Paul Hogan",
-   "views": 23548,
+   "article": "Chaka Khan",
+   "views": 104769,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Paul_Hogan"
+   "url": "https://en.wikipedia.org/wiki/Chaka_Khan"
   },
   {
-   "article": "Antony Costa",
-   "views": 23307,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Antony_Costa"
+   "article": "Raye",
+   "views": 100449,
+   "before": 12879,
+   "ratio": 7.8,
+   "url": "https://en.wikipedia.org/wiki/Raye"
   },
   {
-   "article": "Mick Hucknall",
-   "views": 23133,
+   "article": "Tugan Sokhiev",
+   "views": 90323,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Mick_Hucknall"
+   "url": "https://en.wikipedia.org/wiki/Tugan_Sokhiev"
   },
   {
-   "article": "Utah Utes football",
-   "views": 22450,
+   "article": "Marcus Freeman",
+   "views": 75399,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Utah_Utes_football"
+   "url": "https://en.wikipedia.org/wiki/Marcus_Freeman"
   },
   {
-   "article": "Patty Mullen",
-   "views": 22207,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Patty_Mullen"
+   "article": "Ryan Seacrest",
+   "views": 74723,
+   "before": 10992,
+   "ratio": 6.8,
+   "url": "https://en.wikipedia.org/wiki/Ryan_Seacrest"
   },
   {
-   "article": "Tierra del Fuego",
-   "views": 21852,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Tierra_del_Fuego"
+   "article": "David Attenborough",
+   "views": 73183,
+   "before": 9817,
+   "ratio": 7.5,
+   "url": "https://en.wikipedia.org/wiki/David_Attenborough"
   },
   {
-   "article": "U.S. Route 31 in Michigan",
-   "views": 21764,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/U.S._Route_31_in_Michigan"
+   "article": "Jamie Miller (singer)",
+   "views": 70746,
+   "before": 8831,
+   "ratio": 8.0,
+   "url": "https://en.wikipedia.org/wiki/Jamie_Miller_%28singer%29"
   },
   {
-   "article": "Evil Under the Sun (1982 film)",
-   "views": 21432,
+   "article": "Eve (rapper)",
+   "views": 65865,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Evil_Under_the_Sun_%281982_film%29"
+   "url": "https://en.wikipedia.org/wiki/Eve_%28rapper%29"
   },
   {
-   "article": "Douglas Corrigan",
-   "views": 20328,
+   "article": "Jessie Ware",
+   "views": 62194,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Douglas_Corrigan"
+   "url": "https://en.wikipedia.org/wiki/Jessie_Ware"
   },
   {
-   "article": "Hogmanay",
-   "views": 20103,
+   "article": "Ashe (singer)",
+   "views": 61623,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Hogmanay"
+   "url": "https://en.wikipedia.org/wiki/Ashe_%28singer%29"
   },
   {
-   "article": "Susan Boyle",
-   "views": 20057,
-   "before": null,
-   "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Susan_Boyle"
+   "article": "Lainey Wilson",
+   "views": 61461,
+   "before": 7820,
+   "ratio": 7.9,
+   "url": "https://en.wikipedia.org/wiki/Lainey_Wilson"
   },
   {
-   "article": "Marlboro Man",
-   "views": 20007,
+   "article": "CJ Carr",
+   "views": 60966,
    "before": null,
    "ratio": null,
-   "url": "https://en.wikipedia.org/wiki/Marlboro_Man"
+   "url": "https://en.wikipedia.org/wiki/CJ_Carr"
+  },
+  {
+   "article": "Arthur Sales (footballer, born 2002)",
+   "views": 58912,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Arthur_Sales_%28footballer%2C_born_2002%29"
+  },
+  {
+   "article": "Doctor Foster (TV series)",
+   "views": 58829,
+   "before": 9092,
+   "ratio": 6.5,
+   "url": "https://en.wikipedia.org/wiki/Doctor_Foster_%28TV_series%29"
+  },
+  {
+   "article": "Mark Lester",
+   "views": 57563,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mark_Lester"
+  },
+  {
+   "article": "The Twin (TV series)",
+   "views": 54713,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Twin_%28TV_series%29"
+  },
+  {
+   "article": "Earth, Wind & Fire",
+   "views": 53923,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Earth%2C_Wind_%26_Fire"
+  },
+  {
+   "article": "Dick Clark",
+   "views": 52891,
+   "before": 9092,
+   "ratio": 5.8,
+   "url": "https://en.wikipedia.org/wiki/Dick_Clark"
+  },
+  {
+   "article": "Ricky Martin",
+   "views": 51365,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ricky_Martin"
+  },
+  {
+   "article": "Mayan: Chapter 1 – Beyond the Shadows",
+   "views": 51172,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mayan%3A_Chapter_1_%E2%80%93_Beyond_the_Shadows"
+  },
+  {
+   "article": "Gloria Vanderbilt",
+   "views": 47031,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Gloria_Vanderbilt"
+  },
+  {
+   "article": "Oliver! (film)",
+   "views": 46464,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Oliver%21_%28film%29"
+  },
+  {
+   "article": "Jack Wild",
+   "views": 46072,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jack_Wild"
+  },
+  {
+   "article": "Kirk Ferentz",
+   "views": 44163,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz"
+  },
+  {
+   "article": "Boyz II Men",
+   "views": 41038,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Boyz_II_Men"
+  },
+  {
+   "article": "Pat Monahan",
+   "views": 40719,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Pat_Monahan"
+  },
+  {
+   "article": "The Smashing Pumpkins",
+   "views": 40592,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Smashing_Pumpkins"
+  },
+  {
+   "article": "Carly Rae Jepsen",
+   "views": 40345,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Carly_Rae_Jepsen"
+  },
+  {
+   "article": "Train (band)",
+   "views": 39439,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Train_%28band%29"
+  },
+  {
+   "article": "Billy Corgan",
+   "views": 39173,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Billy_Corgan"
+  },
+  {
+   "article": "Louie Pérez",
+   "views": 38830,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Louie_P%C3%A9rez"
+  },
+  {
+   "article": "Hilary Duff",
+   "views": 38448,
+   "before": 7900,
+   "ratio": 4.9,
+   "url": "https://en.wikipedia.org/wiki/Hilary_Duff"
+  },
+  {
+   "article": "Joe Burrow",
+   "views": 38215,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Joe_Burrow"
+  },
+  {
+   "article": "Times Square Ball",
+   "views": 38168,
+   "before": 12234,
+   "ratio": 3.1,
+   "url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+  },
+  {
+   "article": "Rita Ora",
+   "views": 38091,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Rita_Ora"
+  },
+  {
+   "article": "Shani Wallis",
+   "views": 37972,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Shani_Wallis"
+  },
+  {
+   "article": "Barbra Streisand",
+   "views": 37909,
+   "before": 9269,
+   "ratio": 4.1,
+   "url": "https://en.wikipedia.org/wiki/Barbra_Streisand"
+  },
+  {
+   "article": "Neal Schon",
+   "views": 37349,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Neal_Schon"
+  },
+  {
+   "article": "Li Wenliang",
+   "views": 36461,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Li_Wenliang"
+  },
+  {
+   "article": "Dick Clark's New Year's Rockin' Eve",
+   "views": 35828,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dick_Clark%27s_New_Year%27s_Rockin%27_Eve"
+  },
+  {
+   "article": "Laure Ferrari",
+   "views": 35793,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Laure_Ferrari"
+  },
+  {
+   "article": "Kalani Sitake",
+   "views": 35764,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Kalani_Sitake"
+  },
+  {
+   "article": "Nigel Farage",
+   "views": 34713,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Nigel_Farage"
+  },
+  {
+   "article": "Julia Stiles",
+   "views": 34560,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Julia_Stiles"
+  },
+  {
+   "article": "Lemon pig",
+   "views": 33890,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Lemon_pig"
+  },
+  {
+   "article": "Oresteia",
+   "views": 33214,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Oresteia"
+  },
+  {
+   "article": "Vertigo (film)",
+   "views": 33123,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Vertigo_%28film%29"
+  },
+  {
+   "article": "Benson Boone",
+   "views": 32935,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Benson_Boone"
+  },
+  {
+   "article": "Andrew Roachford",
+   "views": 32877,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Andrew_Roachford"
+  },
+  {
+   "article": "Shaboozey",
+   "views": 31794,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Shaboozey"
+  },
+  {
+   "article": "Hank Bachmeier",
+   "views": 31367,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Hank_Bachmeier"
+  },
+  {
+   "article": "Jesse Palmer",
+   "views": 31236,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jesse_Palmer"
+  },
+  {
+   "article": "Jacoby Brissett",
+   "views": 30837,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Jacoby_Brissett"
+  },
+  {
+   "article": "Bill de Blasio",
+   "views": 30400,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bill_de_Blasio"
+  },
+  {
+   "article": "Ron Moody",
+   "views": 30399,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ron_Moody"
+  },
+  {
+   "article": "Stella Lefty",
+   "views": 30244,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Stella_Lefty"
+  },
+  {
+   "article": "Philip Bailey",
+   "views": 30068,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Philip_Bailey"
+  },
+  {
+   "article": "Oliver Reed",
+   "views": 29985,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Oliver_Reed"
+  },
+  {
+   "article": "Rob Gronkowski",
+   "views": 29608,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Rob_Gronkowski"
+  },
+  {
+   "article": "Mackenzie Davis",
+   "views": 29228,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Mackenzie_Davis"
+  },
+  {
+   "article": "Dominic Calvert-Lewin",
+   "views": 29181,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Dominic_Calvert-Lewin"
+  },
+  {
+   "article": "Cary Grant",
+   "views": 29055,
+   "before": 7988,
+   "ratio": 3.6,
+   "url": "https://en.wikipedia.org/wiki/Cary_Grant"
+  },
+  {
+   "article": "Long Pause (Polynesian settlement)",
+   "views": 28936,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Long_Pause_%28Polynesian_settlement%29"
+  },
+  {
+   "article": "The Ministry of Ungentlemanly Warfare",
+   "views": 27736,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/The_Ministry_of_Ungentlemanly_Warfare"
+  },
+  {
+   "article": "Ashanti (singer)",
+   "views": 27295,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Ashanti_%28singer%29"
+  },
+  {
+   "article": "Los Lobos",
+   "views": 25930,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Los_Lobos"
+  },
+  {
+   "article": "Natasha Bedingfield",
+   "views": 25869,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Natasha_Bedingfield"
+  },
+  {
+   "article": "Rianne Downey",
+   "views": 25671,
+   "before": 8552,
+   "ratio": 3.0,
+   "url": "https://en.wikipedia.org/wiki/Rianne_Downey"
+  },
+  {
+   "article": "Bebe Rexha",
+   "views": 24891,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Bebe_Rexha"
+  },
+  {
+   "article": "Tony Dalton",
+   "views": 24705,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Tony_Dalton"
+  },
+  {
+   "article": "Andrei Iosivas",
+   "views": 24691,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Andrei_Iosivas"
+  },
+  {
+   "article": "Robinio Vaz",
+   "views": 24386,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/Robinio_Vaz"
+  },
+  {
+   "article": "North by Northwest",
+   "views": 23736,
+   "before": null,
+   "ratio": null,
+   "url": "https://en.wikipedia.org/wiki/North_by_Northwest"
   }
  ]
 }
