@@ -35773,7 +35773,7 @@
   ]
  },
  "tiktok-trends-january-2027": {
-  "time": "2027-01-01T06:12:46+00:00",
+  "time": "2027-01-02T06:16:55+00:00",
   "query": "what are the tiktok trends for january 2027",
   "in_suggest": false,
   "suggest": {
@@ -35786,11 +35786,15 @@
    [
     "2027-01-01",
     false
+   ],
+   [
+    "2027-01-02",
+    false
    ]
   ]
  },
  "trending-tiktok-filters-right-now": {
-  "time": "2027-01-01T06:12:47+00:00",
+  "time": "2027-01-02T06:16:56+00:00",
   "query": "what tiktok filters are trending right now",
   "in_suggest": false,
   "suggest": {
@@ -35809,6 +35813,10 @@
   "history": [
    [
     "2027-01-01",
+    false
+   ],
+   [
+    "2027-01-02",
     false
    ]
   ]
