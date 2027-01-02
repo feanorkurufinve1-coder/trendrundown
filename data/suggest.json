@@ -27567,7 +27567,7 @@
   ]
  },
  "what-is-the-dont-ever-tell-her-shes-too-large-meme": {
-  "time": "2027-01-01T00:03:47+00:00",
+  "time": "2027-01-02T00:17:25+00:00",
   "query": "don't ever tell her she's too large meme",
   "in_suggest": true,
   "suggest": {
@@ -27595,10 +27595,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    true
-   ],
    [
     "2026-12-19",
     true
@@ -27649,6 +27645,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -29136,7 +29136,7 @@
   ]
  },
  "why-is-everyone-boycotting-ferrero-rocher": {
-  "time": "2027-01-01T00:03:50+00:00",
+  "time": "2027-01-02T00:17:28+00:00",
   "query": "why is everyone boycotting ferrero rocher",
   "in_suggest": true,
   "suggest": {
@@ -29173,10 +29173,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    false
-   ],
    [
     "2026-12-19",
     false
@@ -29227,6 +29223,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -30425,7 +30425,7 @@
   ]
  },
  "what-is-the-jimmy-neutron-wassup-dance": {
-  "time": "2027-01-01T00:03:49+00:00",
+  "time": "2027-01-02T00:17:26+00:00",
   "query": "what is the jimmy neutron wassup dance",
   "in_suggest": true,
   "suggest": {
@@ -30447,10 +30447,6 @@
    ]
   },
   "history": [
-   [
-    "2026-12-18",
-    false
-   ],
    [
     "2026-12-19",
     false
@@ -30501,6 +30497,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -30959,7 +30959,7 @@
   ]
  },
  "what-is-the-don-moretti-trend": {
-  "time": "2027-01-01T00:03:46+00:00",
+  "time": "2027-01-02T00:17:23+00:00",
   "query": "what is the don moretti trend",
   "in_suggest": true,
   "suggest": {
@@ -31021,6 +31021,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -31860,7 +31864,7 @@
   ]
  },
  "what-is-airport-theory": {
-  "time": "2027-01-01T00:03:45+00:00",
+  "time": "2027-01-02T00:17:22+00:00",
   "query": "tiktok trend causing missed flights",
   "in_suggest": true,
   "suggest": {
@@ -31932,6 +31936,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
