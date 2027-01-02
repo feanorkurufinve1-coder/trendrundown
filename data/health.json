@@ -281,7 +281,7 @@
   },
   {
    "url": "/x/internet-trends-this-week-2026-12-16",
-   "at": "2027-01-02T03:17:10+00:00",
+   "at": "2027-01-02T09:32:07+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1181,7 +1181,7 @@
   },
   {
    "url": "/x/what-is-the-chicken-wing-animation-meme",
-   "at": "2027-01-02T03:17:04+00:00",
+   "at": "2027-01-02T09:32:01+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2093,9 +2093,9 @@
   },
   {
    "url": "/x/what-is-the-thunder-and-lightning-push-up-challenge",
-   "at": "2027-01-02T03:16:57+00:00",
+   "at": "2027-01-02T09:31:55+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -2129,7 +2129,7 @@
   },
   {
    "url": "/x/what-is-the-under-arrest-dance",
-   "at": "2027-01-02T03:17:17+00:00",
+   "at": "2027-01-02T09:32:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2785,8 +2785,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 175,
+  "URL is unknown to Google": 176,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 17
+  "Discovered - currently not indexed": 16
  }
 }
