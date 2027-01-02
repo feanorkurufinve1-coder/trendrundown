@@ -5593,33 +5593,33 @@
   ]
  },
  "what-does-unc-mean": {
-  "time": "2027-01-01T10:16:50+00:00",
+  "time": "2027-01-02T10:20:44+00:00",
   "query": "what does unc mean",
   "in_suggest": true,
   "suggest": {
    "unc": [
+    "unconventional diner",
+    "uncle julio's",
     "uncommon goods",
+    "uncle clifford",
+    "unconventional diner menu",
     "unc football",
-    "uncle phil",
-    "uncle fester",
-    "uncle buck",
     "uncrustables",
-    "uncut gems",
-    "unc basketball",
     "unc",
-    "uncanny valley"
+    "uncle buck",
+    "uncut gems"
    ],
    "what is unc": [
+    "what is uncle clifford rule 24.5",
     "what is uncured ham",
-    "what is uncured bacon",
     "what is uncanny valley",
+    "what is uncured bacon",
     "what is unc",
     "what is unconditional love",
     "what is uncured pepperoni",
     "what is uncured meat",
     "what is unconscious bias",
-    "what is uncaria tomentosa",
-    "what is unclaimed property"
+    "what is uncw"
    ],
    "what does unc mean": [
     "what does unc mean",
@@ -5630,15 +5630,11 @@
     "what does unc mean in gen z slang",
     "what does unc mean for threads",
     "what does unc mean in bolts",
-    "what does unc mean on voter registration",
-    "what does unc mean slang urban dictionary"
+    "what does unc mean slang urban dictionary",
+    "what does unc mean on tiktok"
    ]
   },
   "history": [
-   [
-    "2026-12-19",
-    true
-   ],
    [
     "2026-12-20",
     true
@@ -5689,6 +5685,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -32186,7 +32186,7 @@
   ]
  },
  "trending-instagram-reels-right-now": {
-  "time": "2027-01-01T10:16:48+00:00",
+  "time": "2027-01-02T10:20:42+00:00",
   "query": "what's trending on instagram reels right now",
   "in_suggest": true,
   "suggest": {
@@ -32273,11 +32273,15 @@
    [
     "2027-01-01",
     true
+   ],
+   [
+    "2027-01-02",
+    true
    ]
   ]
  },
  "viral-challenges-right-now": {
-  "time": "2027-01-01T10:16:49+00:00",
+  "time": "2027-01-02T10:20:43+00:00",
   "query": "what challenges are going viral right now",
   "in_suggest": false,
   "suggest": {
@@ -32321,6 +32325,10 @@
    ],
    [
     "2027-01-01",
+    false
+   ],
+   [
+    "2027-01-02",
     false
    ]
   ]
