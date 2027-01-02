@@ -1,6 +1,6 @@
 {
  "v": 3,
- "checked": "2027-01-02T04:48:14+00:00",
+ "checked": "2027-01-02T06:02:59+00:00",
  "sitemaps": [
   {
    "path": "https://trendrundown.com/sitemap.xml",
@@ -533,9 +533,9 @@
   },
   {
    "url": "/x/trending-instagram-reels-songs-right-now",
-   "at": "2027-01-01T23:47:14+00:00",
+   "at": "2027-01-02T06:02:19+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -545,9 +545,9 @@
   },
   {
    "url": "/x/trending-tiktok-dances-right-now",
-   "at": "2027-01-01T23:47:26+00:00",
+   "at": "2027-01-02T06:02:32+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -569,9 +569,9 @@
   },
   {
    "url": "/x/trending-tiktok-songs-right-now",
-   "at": "2027-01-01T23:47:33+00:00",
+   "at": "2027-01-02T06:02:38+00:00",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
@@ -809,7 +809,7 @@
   },
   {
    "url": "/x/what-happened-to-punch-the-monkey",
-   "at": "2027-01-01T23:47:45+00:00",
+   "at": "2027-01-02T06:02:52+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1301,7 +1301,7 @@
   },
   {
    "url": "/x/what-is-the-doom-demands-a-banana-split-meme",
-   "at": "2027-01-01T23:47:20+00:00",
+   "at": "2027-01-02T06:02:25+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -1841,7 +1841,7 @@
   },
   {
    "url": "/x/what-is-the-not-right-now-honey-trend",
-   "at": "2027-01-01T23:47:52+00:00",
+   "at": "2027-01-02T06:02:59+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2189,7 +2189,7 @@
   },
   {
    "url": "/x/what-is-the-what-languages-do-you-speak-trend",
-   "at": "2027-01-01T23:47:07+00:00",
+   "at": "2027-01-02T06:02:13+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2405,7 +2405,7 @@
   },
   {
    "url": "/x/why-are-people-saying-cillian-murphy-is-dr-doom",
-   "at": "2027-01-01T23:47:39+00:00",
+   "at": "2027-01-02T06:02:45+00:00",
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
@@ -2785,8 +2785,8 @@
  },
  "summary": {
   "Submitted and indexed": 1,
-  "URL is unknown to Google": 178,
+  "URL is unknown to Google": 177,
   "Crawled - currently not indexed": 35,
-  "Discovered - currently not indexed": 14
+  "Discovered - currently not indexed": 15
  }
 }
