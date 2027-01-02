@@ -34823,7 +34823,7 @@
   ]
  },
  "what-is-the-2026-season-comes-to-an-end-sound": {
-  "time": "2027-01-01T10:47:18+00:00",
+  "time": "2027-01-02T10:47:20+00:00",
   "query": "what is the 2026 season comes to an end sound",
   "in_suggest": true,
   "suggest": {
@@ -34863,6 +34863,10 @@
    ],
    [
     "2027-01-01",
+    true
+   ],
+   [
+    "2027-01-02",
     true
    ]
   ]
@@ -35233,7 +35237,7 @@
   ]
  },
  "what-is-the-2026-stone-statue-2027-trend": {
-  "time": "2027-01-01T10:47:20+00:00",
+  "time": "2027-01-02T10:47:21+00:00",
   "query": "what is the 2026 stone statue 2027 trend",
   "in_suggest": false,
   "suggest": {
@@ -35253,6 +35257,10 @@
    ],
    [
     "2027-01-01",
+    false
+   ],
+   [
+    "2027-01-02",
     false
    ]
   ]
