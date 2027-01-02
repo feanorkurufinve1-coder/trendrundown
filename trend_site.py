@@ -4420,6 +4420,44 @@ img.whole{object-fit:contain!important;background:var(--chip)}
 .card img,.lead img,figure.hero img{object-position:50% 22%}
 @media (max-width:700px){.lead.has-img{grid-template-columns:1fr}}
 """
+# 02.01.2027 (решение владельца «заточить под iPhone»): на телефоне — нижняя полоса с кнопкой к живому списку, кнопки и ссылки выше
+# (Apple советует 44 точки под палец), мелкий текст крупнее. Только экраны до 700 px, компьютер не меняется. False — вернуть как было.
+PHONE_UI = True
+PHONE_CSS = """
+.gobar{display:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:700px){
+a,button{touch-action:manipulation}
+.motto{font-size:13px}.dateline{font-size:12px}h2{font-size:13.5px;letter-spacing:.14em}
+nav{font-size:12.5px;padding:0}nav a{display:inline-flex;align-items:center;min-height:40px;border-left:0}nav a+a{box-shadow:inset 1px 0 0 var(--soft)}
+.meta,.small{font-size:13.5px}
+article>.meta{white-space:normal;overflow:visible;font-size:13.5px;line-height:1.5;margin:0 0 8px}
+article>.meta:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;margin:0 0 4px}.cr{display:none}
+article>.meta:first-child .cat{letter-spacing:.03em}
+article>.meta.src{line-height:1.3}article>.meta.src a{display:inline-block;padding:12px 2px;text-decoration:underline;text-underline-offset:3px}
+.num,.badge,.list .src,.chip-s.c-memes,.chip-s.c-tiktok,.chip-s.c-ai,.chip-s.c-review{font-size:12px;letter-spacing:.07em}.chip-s{font-size:12.5px}
+.card .head,.live-tile .lt-sub{font-size:14px}.card .snip{font-size:16px}.list .t{padding:9px 0}
+.qf dt{font-size:12px;letter-spacing:.05em}.st{font-size:12.5px}.li p.li-sig{font-size:14px}figure.hero figcaption{font-size:13px}.ct th{font-size:12px}
+.now{padding:0;border-bottom:0}.now b{display:block;font-size:13px;margin:0 0 2px;padding-top:4px}.now .sep{display:none}
+.now a{display:flex;align-items:center;min-height:44px;padding:5px 0;font-size:16px;line-height:1.3;border-top:1px solid var(--soft)}
+.now a:last-child{border-bottom:1px solid var(--soft)}
+.li h3 a{padding:5px 0 7px}.li p.li-go{margin:0}.li p.li-go a{display:block;padding:10px 0}
+.cp{min-height:44px;min-width:72px;font-size:12.5px;margin:4px 0 4px 8px}.rx-b{height:44px}.ls button{min-height:44px;font-size:13px}
+.xlinks a{margin:0;padding:10px 0}
+footer{font-size:13.5px;padding-bottom:10px}footer a{display:inline-block!important;margin:0 4px;padding:13px 6px;letter-spacing:.05em}
+.gobar{display:flex;position:fixed;z-index:50;left:0;right:0;bottom:0;background:var(--fg);color:var(--bg);padding-bottom:env(safe-area-inset-bottom);
+  transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+.gobar.on{transform:none;visibility:visible}
+.gobar a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:6px 4px 6px 48px;
+  font:700 clamp(13px,3.85vw,15px)/1.25 "Old Standard TT",serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none}
+.gobar i{flex:none;width:9px;height:9px;border-radius:50%;background:#e5533d}
+.gobar button{flex:none;width:48px;min-height:50px;border:0;background:transparent;color:inherit;font:24px/1 Georgia,serif;cursor:pointer}
+}
+@media print{.gobar{display:none}}
+@media (prefers-reduced-motion:reduce){.gobar{transition:none}}
+"""
+if PHONE_UI:
+    CSS += PHONE_CSS
 
 
 REAL_PEOPLE = True   # 27.12 (решение владельца): строка real_people в Аналитике — сколько живых ЛЮДЕЙ; False — убрать со всех страниц
@@ -5072,7 +5110,7 @@ def source_line(t, ai):
                 seen.add(h); links.append((h, u))
     if not links:
         return ""
-    return ('<p class="meta" style="margin-top:26px">Sources: ' + " · ".join(
+    return ('<p class="meta src" style="margin-top:26px">Sources: ' + " · ".join(
         f'<a href="{E(u)}" target="_blank" rel="noopener nofollow">{E(n)}</a>' for n, u in links[:12]) + "</p>")
 
 
@@ -5635,7 +5673,7 @@ def build_explainer(x, topics):
 {ad("in_article")}
 <h2>Background</h2>{paras}"""
     body = f"""<article>
-<p class="meta"><a href="../index.html">{SITE_NAME}</a> › <a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
+<p class="meta"><span class="cr"><a href="../index.html">{SITE_NAME}</a> › </span><a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
 {live_button(x) if x.get("manual") and x.get("trend") and not lst else ""}
@@ -5653,10 +5691,10 @@ def build_explainer(x, topics):
 {reactions_html("x/" + x["slug"])}
 {('<h2 class="sec">' + more_title + '</h2><div class="xlinks">' + "".join(f'<a href="{E(y["slug"])}.html">{E(y["title"])} →</a>' for y in more) + '</div>') if more else ''}
 {ad("middle")}
-{('<p class="meta" style="margin-top:26px">Sources: ' + src + '</p>') if src else ''}
+{('<p class="meta src" style="margin-top:26px">Sources: ' + src + '</p>') if src else ''}
 <p class="meta">Updated {E(fmt_et(x["made"]))}.</p>
-<p class="meta">If ChatGPT, another AI assistant or any bot took information from this page, a person must read the original page to confirm it is accurate: <a href="{SITE_URL}/x/{E(x["slug"])}">{SITE_URL}/x/{E(x["slug"])}</a></p>
-</article>"""
+<p class="meta">If ChatGPT, another AI assistant or any bot took information from this page, a person must read the original page to confirm it is accurate: <a href="{SITE_URL}/x/{E(x["slug"])}" style="overflow-wrap:anywhere">{SITE_URL}/x/{E(x["slug"])}</a></p>
+</article>{phone_bar(x) if x.get("manual") and x.get("trend") else ""}"""
     # 03.12 (решение владельца): открыто, на виду у всех: если информацию взял ChatGPT, другой ИИ или бот, человек должен
     # прочитать оригинал для достоверности. Ничего скрытого: невидимый текст для ботов — обман, за него наказывают поисковики.
     gt = x.get("gtitle") or x["title"]          # для Google — фраза из поиска, на странице — свой заголовок
@@ -5783,6 +5821,28 @@ def live_button(x):
     text = text[:1].upper() + text[1:]
     return (f'<p class="golive"><a href="{E(y["slug"])}.html" onclick="window.gtag&amp;&amp;gtag(\'event\','
             f'document.referrer.indexOf(\'/x/{E(y["slug"])}\')>0?\'feat_back\':\'feat_live\')"><i></i>{E(text)} <span>→</span></a></p>')
+
+
+# Полоса видна, когда человек пролистал начало, а кнопки под ответом и подвала на экране нет; крестик убирает её до конца визита.
+# Пришёл с этого самого списка — полосы нет. Нажатие — событие feat_bar, крестик — feat_bar_close.
+BAR_JS = """<script>(function(){var b=document.getElementById('gobar');if(!b||!window.IntersectionObserver)return;
+try{if(sessionStorage.getItem('gobar'))return}catch(e){}
+var a=b.querySelector('a');if(document.referrer.split(/[?#]/)[0].replace('.html','')===a.href.replace('.html',''))return;
+var v=new Set(),t=0;function s(){t=0;b.classList.toggle('on',scrollY>350&&!v.size)}
+function q(){if(!t)t=requestAnimationFrame(s)}
+var o=new IntersectionObserver(function(l){l.forEach(function(e){e.isIntersecting?v.add(e.target):v.delete(e.target)});q()});
+function w(){document.querySelectorAll('.golive,footer').forEach(function(e){o.observe(e)})}
+document.readyState=='loading'?document.addEventListener('DOMContentLoaded',w):w();addEventListener('scroll',q,{passive:true});
+a.addEventListener('click',function(){window.gtag&&gtag('event','feat_bar')});
+b.querySelector('button').onclick=function(){removeEventListener('scroll',q);o.disconnect();b.classList.remove('on');
+try{sessionStorage.setItem('gobar','1')}catch(e){}window.gtag&&gtag('event','feat_bar_close')};})()</script>"""
+
+
+def phone_bar(x):
+    """02.01.2027 (решение владельца): та же кнопка к живому списку тонкой полосой внизу экрана телефона."""
+    m = re.search(r'<a href="([^"]+)".*?</i>(.*?)</a>', live_button(x), re.S) if PHONE_UI else None
+    return (f'<div class="gobar" id="gobar"><a href="{m.group(1)}"><i></i>{m.group(2)}</a>'
+            f'<button type="button" aria-label="Close">×</button></div>' + BAR_JS) if m else ""
 
 
 def examples_html(x):
@@ -5936,7 +5996,7 @@ def trending_now(x, k=3):
     def _q(t):
         q = t.split("?")[0].strip()
         return q + "?" if "?" in t else q
-    links = " · ".join(f'<a href="{E(y["slug"])}.html">{E(_q(y["title"]))}</a>' for y in items)
+    links = '<span class="sep"> · </span>'.join(f'<a href="{E(y["slug"])}.html">{E(_q(y["title"]))}</a>' for y in items)
     return f'<p class="now"><b>Trending now</b> {links}</p>'
 
 
