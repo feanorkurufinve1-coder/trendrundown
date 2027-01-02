@@ -3609,7 +3609,9 @@ def ai_image(store, x, budget):
         return None            # 16.11: суточная бесплатная квота уже кончилась — ждём 00:00 UTC (05:00 Караганда)
     f = fails.get(x["slug"])
     which = "cf_ai" if os.environ.get("CF_AI_TOKEN") else "deploy"
-    if f and f.get("tok") == which and hours_since(f["at"]) < 12:   # с новым ключом пробуем сразу
+    ph = hashlib.md5(prompt.encode()).hexdigest()[:10]
+    # 02.01.2027: описание переписали — пробуем сразу; ложный отказ «NSFW» (код 8007) — повтор через час, остальное — через 12 часов
+    if f and f.get("tok") == which and f.get("ph") == ph and hours_since(f["at"]) < (1 if "8007" in f.get("err", "") else 12):
         return None
     budget[0] -= 1
     try:
@@ -3645,12 +3647,12 @@ def ai_image(store, x, budget):
             fails.pop(x["slug"], None)    # страница не виновата — нарисуем первой после обнуления квоты
             log("картинки: суточная бесплатная квота Cloudflare кончилась — продолжу после 00:00 UTC")
             return None
-        fails[x["slug"]] = {"at": now_iso(), "err": f"{e.code} {body}", "tok": which}
+        fails[x["slug"]] = {"at": now_iso(), "err": f"{e.code} {body}", "tok": which, "ph": ph}
         log(f"картинка '{x['slug']}' не нарисована: {e.code} {body}")
         if e.code in (401, 403):
             budget[0] = 0      # ключ без доступа к Workers AI — дальше не пробуем в этом обновлении
     except Exception as e:
-        fails[x["slug"]] = {"at": now_iso(), "err": str(e)[:200], "tok": which}
+        fails[x["slug"]] = {"at": now_iso(), "err": str(e)[:200], "tok": which, "ph": ph}
         log(f"картинка '{x['slug']}' не нарисована: {e}")
     return None
 
