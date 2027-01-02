@@ -4423,8 +4423,12 @@ img.whole{object-fit:contain!important;background:var(--chip)}
 # 02.01.2027 (решение владельца «заточить под iPhone»): на телефоне — нижняя полоса с кнопкой к живому списку, кнопки и ссылки выше
 # (Apple советует 44 точки под палец), мелкий текст крупнее. Только экраны до 700 px, компьютер не меняется. False — вернуть как было.
 PHONE_UI = True
+# 02.01.2027 (решение владельца): на телефоне у страниц трендов картинка сразу под заголовком, рамка с ответом под ней.
+# На компьютере картинка остаётся ниже ответа (order). False — вернуть как было.
+PIC_UP = True
 PHONE_CSS = """
 .gobar{display:none}
+@media (min-width:701px){.hd{display:flex;flex-direction:column}.hd>*{min-width:0}.hd>figure.hero{order:1}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (max-width:700px){
 a,button{touch-action:manipulation}
@@ -4432,8 +4436,9 @@ a,button{touch-action:manipulation}
 nav{font-size:12.5px;padding:0}nav a{display:inline-flex;align-items:center;min-height:40px;border-left:0}nav a+a{box-shadow:inset 1px 0 0 var(--soft)}
 .meta,.small{font-size:13.5px}
 article>.meta{white-space:normal;overflow:visible;font-size:13.5px;line-height:1.5;margin:0 0 8px}
-article>.meta:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;margin:0 0 4px}.cr{display:none}
-article>.meta:first-child .cat{letter-spacing:.03em}
+.hd figure.hero{margin:6px 0 8px}.hd figure.hero img,.hd figure.hero img.whole{aspect-ratio:3/2;object-fit:cover!important;object-position:50% 50%}.hd figure.hero.ph img{object-position:50% 22%}.hd figure.hero figcaption{border-bottom:0;padding:0;margin-top:2px;font-size:12px}
+article>.meta:first-child,.hd>.meta:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;margin:0 0 4px}.cr{display:none}
+article>.meta:first-child .cat,.hd>.meta:first-child .cat{letter-spacing:.03em}
 article>.meta.src{line-height:1.3}article>.meta.src a{display:inline-block;padding:12px 2px;text-decoration:underline;text-underline-offset:3px}
 .num,.badge,.list .src,.chip-s.c-memes,.chip-s.c-tiktok,.chip-s.c-ai,.chip-s.c-review{font-size:12px;letter-spacing:.07em}.chip-s{font-size:12.5px}
 .card .head,.live-tile .lt-sub{font-size:14px}.card .snip{font-size:16px}.list .t{padding:9px 0}
@@ -5642,7 +5647,7 @@ def build_explainer(x, topics):
         im["file"] = seo_pic(im["file"], x["slug"])       # 21.11: имя файла картинки = тема страницы (для поиска по картинкам)
     alt = re.split(r"\?", x["title"])[0].strip() or x["subject"]
     alt += " (illustration)" if (im.get("own") or im.get("ai")) else ""
-    hero_x = (f'<figure class="hero">{pic(im["file"], "../", alt, lazy=False, sizes="(max-width: 700px) 100vw, 680px")}'
+    hero_x = (f'<figure class="hero{"" if im.get("own") or im.get("ai") else " ph"}">{pic(im["file"], "../", alt, lazy=False, sizes="(max-width: 700px) 100vw, 680px")}'
               + ('<figcaption>Illustration: AI-generated for TrendRundown</figcaption></figure>' if im.get("own") else
                  '<figcaption>Illustration: AI-generated for TrendRundown</figcaption></figure>' if im.get("ai") else
                  f'<figcaption>{"Illustration based on a photo by " if im.get("styled") else "Photo: "}{E(im["credit"])} / <a href="{E(im["src"])}" target="_blank" rel="noopener">{E(im["license"])}</a>, via Wikimedia Commons{"; stylized by TrendRundown" if im.get("styled") else ""}</figcaption></figure>')
@@ -5652,6 +5657,7 @@ def build_explainer(x, topics):
         head = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
     audio_x = audio_player("x/" + x["slug"], tts_text(x), live=bool(x.get("live")) or x["slug"] == "whats-trending-on-the-internet-today")
     lst = split_list([p for p in x["body"].split("\n\n") if p.strip()]) if x.get("manual") else None
+    pic_up = bool(PIC_UP and hero_x and not lst and x.get("manual") and x.get("trend"))
     if lst:
         # 06.12 (решение владельца, «если упадут просмотры — вернём»): у страниц-списков сам список сразу под коротким ответом,
         # названия пунктов — заголовками, ссылка на подробную страницу — отдельной строкой; «как составлен список»,
@@ -5665,22 +5671,23 @@ def build_explainer(x, topics):
                   + (("<h2>About this list</h2>" + "".join(f"<p>{own_links(E(p))}</p>" for p in about)) if about else "")
                   + hero_x + audio_x)
     else:
-        main_x = f"""{hero_x}
+        main_x = f"""{"" if pic_up else hero_x}
 {stage_line(x) if x.get("trend") else ""}
 {audio_x}
 {("<h2>" + ("Why people are talking about it" if x.get("trend") else "Why it's in the news") + "</h2><p>" + E(x["in_the_news"]) + "</p>") if x["in_the_news"].strip() else ""}
 {('<ul class="list">' + newslist + '</ul>') if newslist and not AUTO_PAGES_OFF else ''}
 {ad("in_article")}
 <h2>Background</h2>{paras}"""
-    body = f"""<article>
+    body = f"""<article>{'<div class="hd">' if pic_up else ""}
 <p class="meta"><span class="cr"><a href="../index.html">{SITE_NAME}</a> › </span><a class="cat" href="../{sec_file}.html">{sec_name}</a> · updated {E(fmt_et(x["made"]))}</p>
 <h1>{E(x["title"])}</h1>
+{hero_x if pic_up else ""}
 <div class="box answer"><p style="margin:0">{E(x["answer"])}</p></div>
 {live_button(x) if x.get("manual") and x.get("trend") and not lst else ""}
 {quick_html(x) if not lst else ""}
 {trending_now(x) if x.get("manual") and not lst else ""}
 {poll_html(x) if x.get("poll") else ""}
-{radar_box(x) if x.get("trend") and not lst else ''}
+{radar_box(x) if x.get("trend") and not lst else ''}{"</div>" if pic_up else ""}
 {main_x}
 {trending_now(x) if x.get("manual") and lst else ""}
 {examples_html(x) if not lst else ''}
